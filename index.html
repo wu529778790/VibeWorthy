@@ -130,21 +130,26 @@ async function render() {
       jf(`data/${date}/arbitrage.json`).catch(() => ({ candidates: [] })),
     ]);
     const entrants = ne.new_entrants ?? [];
-    const brandNew = entrants.filter((a) => a.brand_new);
-    const fresh = entrants.filter((a) => a.freshly_verified && !a.brand_new);
-    const others = entrants.filter((a) => !a.brand_new && !a.freshly_verified);
+    const young = ne.young_on_charts ?? [];
+    const youngIds = new Set(young.map((a) => `${a.region}:${a.id}`));
+    const brandNew = young.filter((a) => a.brand_new);
+    const fresh = [
+      ...young.filter((a) => !a.brand_new),
+      ...entrants.filter((a) => a.freshly_verified && !a.brand_new && !youngIds.has(`${a.region}:${a.id}`)),
+    ];
+    const others = entrants.filter((a) => !a.freshly_verified);
     const opps = (arb.candidates ?? []).filter((r) => r.arbitrage_hint);
 
-    $("#meta").textContent = `第 ${idx + 1} / ${dates.length} 天 · 对比基线 ${ne.compared_against ?? "无（首日）"}`;
+    $("#meta").textContent = `第 ${idx + 1} / ${dates.length} 天 · 对比基线 ${ne.compared_against ?? "暂无更早快照"}`;
     $("#main").innerHTML = `
       <section>
         <h2>🆕 新 App 冲榜 <span style="color:var(--new)">${brandNew.length}</span></h2>
-        <p class="sub">上榜（付费/免费/畅销榜）且上架 ≤30 天的新 App —— 既新、又有人买单</p>
+        <p class="sub">当前在榜（付费/免费榜）且上架 ≤30 天的新 App —— 既新、又有人买单</p>
         ${table(headApp, brandNew.map(rowApp))}
       </section>
       <section>
         <h2>🔥 被验证的赚钱信号 <span style="color:var(--fire)">${fresh.length}</span></h2>
-        <p class="sub">榜单新面孔中上架 ≤90 天者 = 刚被市场验证（全部新面孔 ${entrants.length} 个${others.length ? `，其余 ${others.length} 个为老 App 名次波动，见 JSON` : ""}）</p>
+        <p class="sub">在榜且上架 31–90 天 = 上架三个月内就被用户用钱投票（另有 ${others.length} 个老 App 榜单新面孔，见 JSON）</p>
         ${table(headApp, fresh.map(rowApp))}
       </section>
       <section>

@@ -4,7 +4,7 @@
 // 管道 A 改由“榜单新面孔中上架≤30天的 App”承担——数量少但信号强。
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { fetchChart, lookup, searchDeveloperApps, daysSince } from "./lib/itunes.mjs";
+import { fetchChart, fetchChartWithDates, lookup, searchDeveloperApps, daysSince } from "./lib/itunes.mjs";
 
 const KINDS = [
   ["topgrossingapplications", "grossing"],
@@ -20,7 +20,7 @@ async function findPrevSnapshot(dataRoot, today) {
   return dirs.at(-1) ?? null;
 }
 
-export async function runCharts(dataRoot, today, { indieScanMax = 6 } = {}) {
+export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMax = 8 } = {}) {
   const dataDir = join(dataRoot, today);
   await mkdir(dataDir, { recursive: true });
 
@@ -33,6 +33,44 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6 } = {}) {
     }
     await writeFile(join(dataDir, `charts-${cc}.json`), JSON.stringify(charts[cc], null, 1));
   }
+
+  // 免历史的“年轻 App”扫描：新版官方榜单每条自带 releaseDate，
+  // 当天榜单上 age ≤90 天的 App 直接就是“新 App 被市场买单”的证据，不依赖差集。
+  const youngOnCharts = [];
+  for (const cc of ["us", "cn"]) {
+    const catById = new Map();
+    for (const key of KINDS.map(([, k]) => k))
+      for (const a of charts[cc][key]) if (a.category) catById.set(a.id, a.category);
+    for (const key of ["free", "paid"]) {
+      let dated;
+      try {
+        dated = await fetchChartWithDates(cc, key === "free" ? "top-free" : "top-paid");
+      } catch { continue; } // 单源失败不影响整体
+      for (const d of dated) {
+        const age = daysSince(d.releaseDate);
+        if (age == null || age > 90) continue;
+        youngOnCharts.push({
+          id: d.id, name: d.name, developer: d.developer, url: d.url,
+          category: catById.get(d.id) ?? null,
+          releaseDate: d.releaseDate, age_days: age,
+          brand_new: age <= 30, freshly_verified: true,
+          region: cc, chart: key, rank: d.rank,
+        });
+      }
+    }
+  }
+  // 独立开发者识别：优先最新面孔
+  for (const app of youngOnCharts.sort((a, b) => a.age_days - b.age_days).slice(0, youngScanMax)) {
+    try {
+      const dev = await searchDeveloperApps(app.developer, app.region);
+      app.developer_app_count = dev.count;
+      app.is_indie = dev.count > 0 && dev.count <= 2;
+    } catch {
+      app.developer_app_count = null;
+      app.is_indie = null;
+    }
+  }
+  youngOnCharts.sort((a, b) => a.age_days - b.age_days);
 
   // 与上一个快照日比对
   const prevDir = await findPrevSnapshot(dataRoot, today);
@@ -49,7 +87,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6 } = {}) {
   const newEntrants = [];
   for (const cc of ["us", "cn"]) {
     if (!prev[cc]) continue;
-    for (const [key] of KINDS) {
+    for (const [, key] of KINDS) {
       const prevIds = new Set((prev[cc]?.[key] ?? []).map((a) => a.id));
       for (const app of charts[cc][key]) {
         if (prevIds.has(app.id) || seen.has(app.id)) continue;
@@ -88,6 +126,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6 } = {}) {
   await writeFile(join(dataDir, "new-entrants.json"), JSON.stringify({
     compared_against: prevDir,
     new_entrants: newEntrants,
+    young_on_charts: youngOnCharts,
   }, null, 1));
 
   return {
@@ -95,6 +134,9 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6 } = {}) {
     entrant_count: newEntrants.length,
     freshly_verified: newEntrants.filter((a) => a.freshly_verified).length,
     brand_new: newEntrants.filter((a) => a.brand_new).length,
+    young_count: youngOnCharts.length,
+    young_new: youngOnCharts.filter((a) => a.brand_new).length,
+    young_on_charts: youngOnCharts,
     new_entrants: newEntrants,
   };
 }

@@ -19,49 +19,44 @@ const table = (apps, cols) =>
 
 async function writeReport(today, b, c) {
   const entrants = b.new_entrants ?? [];
-  const brandNew = entrants.filter((a) => a.brand_new);
-  const fresh = entrants.filter((a) => a.freshly_verified && !a.brand_new);
+  const young = b.young_on_charts ?? [];
+  const youngIds = new Set(young.map((a) => `${a.region}:${a.id}`));
+  const brandNew = young.filter((a) => a.brand_new);
+  const fresh = [
+    ...young.filter((a) => !a.brand_new),
+    ...entrants.filter((a) => a.freshly_verified && !a.brand_new && !youngIds.has(`${a.region}:${a.id}`)),
+  ];
+
+  const appCols = [
+    (a) => `[${a.name}](${a.url ?? `https://apps.apple.com/${a.region}/app/id${a.id}`})`,
+    (a) => a.category ?? "-",
+    (a) => a.developer ?? "-",
+    (a) => `${a.region.toUpperCase()} ${a.chart} #${a.rank}`,
+    (a) => String(a.age_days ?? "?"),
+    (a) => a.is_indie == null ? "?" : a.is_indie ? "是" : "否",
+  ];
+  const headApp = "| App | 分类 | 开发者 | 榜位 | 上架天数 | indie? |\n|---|---|---|---|---|---|";
 
   const lines = [
     `# VibeWorthy 每日情报 · ${today}`,
     "",
     `> 数据来源：Apple 官方榜单 RSS / Search API。赚钱证据 = 榜单上榜；可信度分档见 brief。`,
-    `> 与 ${b.prev_dir ?? "（首日，无历史快照）"} 比对。`,
+    `> 与 ${b.prev_dir ?? "（暂无更早快照）"} 比对。`,
     "",
-    `## 🆕 管道 A · 新 App 冲榜（上榜且上架 ≤30 天，${brandNew.length} 款）`,
+    `## 🆕 管道 A · 新 App 冲榜（在榜且上架 ≤30 天，${brandNew.length} 款）`,
     "",
   ];
-  if (brandNew.length) {
-    lines.push("| App | 分类 | 开发者 | 榜位 | 上架天数 | indie? |", "|---|---|---|---|---|---|");
-    lines.push(table(brandNew, [
-      (a) => `[${a.name}](${a.url ?? ""})`,
-      (a) => a.category ?? "-",
-      (a) => a.developer ?? "-",
-      (a) => `${a.region.toUpperCase()} ${a.chart} #${a.rank}`,
-      (a) => String(a.age_days ?? "?"),
-      (a) => a.is_indie == null ? "?" : a.is_indie ? "是" : "否",
-    ]));
-  } else {
-    lines.push("_今日无。_");
-  }
+  lines.push(brandNew.length
+    ? headApp + "\n" + table(brandNew, appCols)
+    : "_今日无。_");
   lines.push(
     "",
-    `## 🔥 管道 B · 老 App 新上榜被验证（榜单新面孔中上架 ≤90 天，${fresh.length} 款；全部新面孔 ${b.entrant_count} 个）`,
+    `## 🔥 管道 B · 被验证的赚钱信号（在榜且上架 31–90 天，${fresh.length} 款）`,
     "",
   );
-  if (fresh.length) {
-    lines.push("| App | 分类 | 开发者 | 榜位 | 上架天数 | indie? |", "|---|---|---|---|---|---|");
-    lines.push(table(fresh, [
-      (a) => `[${a.name}](${a.url ?? ""})`,
-      (a) => a.category ?? "-",
-      (a) => a.developer ?? "-",
-      (a) => `${a.region.toUpperCase()} ${a.chart} #${a.rank}`,
-      (a) => String(a.age_days ?? "?"),
-      (a) => a.is_indie == null ? "?" : a.is_indie ? "是" : "否",
-    ]));
-  } else {
-    lines.push("_今日无。_");
-  }
+  lines.push(fresh.length
+    ? headApp + "\n" + table(fresh, appCols)
+    : "_今日无。_");
   lines.push(
     "",
     `## 🌍 管道 C · 跨区搬运机会（检查 ${c.checked} 款，命中 ${c.opportunities} 条）`,
@@ -93,9 +88,9 @@ export async function main() {
   const dataDir = join(DATA_ROOT, today);
   await mkdir(dataDir, { recursive: true });
 
-  console.log(`[${today}] 管道 B：榜单快照 + 新上榜比对…`);
+  console.log(`[${today}] 管道 B：榜单快照 + 年轻 App 扫描 + 新上榜比对…`);
   const b = await runCharts(DATA_ROOT, today);
-  console.log(`  基线 ${b.prev_dir ?? "无（首日）"}：新面孔 ${b.entrant_count}，🆕≤30天 ${b.brand_new}，🔥≤90天 ${b.freshly_verified}`);
+  console.log(`  在榜年轻 App：≤30天 ${b.young_new} / 31-90天 ${b.young_count - b.young_new}；新面孔（对比 ${b.prev_dir ?? "无"}）${b.entrant_count}`);
 
   console.log(`[${today}] 管道 C：跨区搬运矩阵…`);
   const c = await runArbitrage(DATA_ROOT, today);

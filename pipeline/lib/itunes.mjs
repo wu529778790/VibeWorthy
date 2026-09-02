@@ -52,6 +52,20 @@ export async function fetchChart(cc, kind, limit = 200) {
   return entriesOf(j).map((e, i) => parseEntry(e, { rank: i + 1 }));
 }
 
+// Apple 新版官方榜单：每条自带 releaseDate（免历史快照直接算上架天数）；
+// 最多 100 条，无 top-grossing，无分类。限速沿用全局限速器。
+export async function fetchChartWithDates(cc, kind, limit = 100) {
+  const j = await fetchJson(`https://rss.applemarketingtools.com/api/v2/${cc}/apps/${kind}/${limit}/apps.json`);
+  return (j?.feed?.results ?? []).map((r, i) => ({
+    id: String(r.id),
+    name: r.name ?? null,
+    developer: r.artistName ?? null,
+    releaseDate: r.releaseDate ?? null,
+    url: r.url ?? null,
+    rank: i + 1,
+  }));
+}
+
 // 精确查询：区域无上架时 resultCount = 0（管道 C 的核心信号）
 export async function lookup(id, cc) {
   const j = await fetchJson(`https://itunes.apple.com/lookup?id=${id}&country=${cc}`);

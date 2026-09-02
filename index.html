@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VibeWorthy · Indie 情报站（验证期）</title>
+<style>
+  :root {
+    --bg: #0d1117; --card: #161b22; --border: #30363d; --text: #e6edf3;
+    --muted: #8b949e; --accent: #58a6ff; --fire: #f0883e; --new: #3fb950; --gold: #d29922;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font: 15px/1.6 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 80px; }
+  header h1 { font-size: 26px; letter-spacing: .5px; }
+  header h1 em { color: var(--accent); font-style: normal; }
+  header p { color: var(--muted); margin-top: 6px; font-size: 13px; }
+  .datebar { display: flex; align-items: center; gap: 12px; margin: 24px 0 8px; flex-wrap: wrap; }
+  .datebar select { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; font-size: 14px; }
+  .datebar .nav { display: flex; gap: 6px; }
+  .datebar button { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+  .datebar button:hover { border-color: var(--accent); }
+  .meta { color: var(--muted); font-size: 12px; }
+  section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin-top: 20px; }
+  section h2 { font-size: 17px; margin-bottom: 4px; }
+  section .sub { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+  .empty { color: var(--muted); font-style: italic; padding: 8px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; color: var(--muted); font-weight: 500; font-size: 12px; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td a { color: var(--accent); text-decoration: none; }
+  td a:hover { text-decoration: underline; }
+  .tag { display: inline-block; border-radius: 20px; padding: 1px 9px; font-size: 12px; margin-right: 4px; }
+  .tag.fire { background: #f0883e22; color: var(--fire); }
+  .tag.new { background: #3fb95022; color: var(--new); }
+  .tag.indie { background: #d2992222; color: var(--gold); }
+  .rank { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .hint { color: var(--fire); }
+  .hint.cn { color: var(--new); }
+  footer { margin-top: 36px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+  .err { color: var(--fire); padding: 20px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Vibe<em>Worthy</em> · Indie 情报站</h1>
+    <p>验证期数据展示 —— 每日新面孔 / 被验证的赚钱信号 / 跨区搬运机会。数据来自 Apple 官方榜单与 Search API。</p>
+  </header>
+
+  <div class="datebar">
+    <select id="dateSel" aria-label="选择日期"></select>
+    <div class="nav">
+      <button id="prevBtn" title="前一天">←</button>
+      <button id="nextBtn" title="后一天">→</button>
+    </div>
+    <span class="meta" id="meta"></span>
+  </div>
+
+  <main id="main"><div class="empty">加载中…</div></main>
+
+  <footer>
+    <p>⚠️ 口径说明：上榜 = 赚钱证据（榜单口径）；“疑似 indie” = 该开发者名下 App 数 ≤2（自动推断）；上架天数以 App Store releaseDate 计。</p>
+    <p>⚠️ 搬运机会仅为候选线索：目标区“未上架”≠ 没人做过（可能已下架/改名），动手前必须人工复核。</p>
+    <p>🆕 上架 ≤30 天冲榜 · 🔥 上架 ≤90 天进畅销/付费榜 · 数据每小时由 GitHub Actions 管道更新 · <a style="color:var(--accent)" href="https://github.com/wu529778790/VibeWorthy">GitHub 仓库</a></p>
+  </footer>
+</div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const storeUrl = (id, cc = "us") => `https://apps.apple.com/${cc}/app/id${id}`;
+const jf = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status} ${u}`); return r.json(); });
+
+let dates = [];
+let idx = -1;
+
+async function loadDates() {
+  dates = await jf("data/index.json");
+  const sel = $("#dateSel");
+  sel.innerHTML = dates.map((d) => `<option value="${d}">${d}</option>`).join("");
+  sel.value = dates.at(-1);
+  idx = dates.length - 1;
+  sel.addEventListener("change", () => { idx = dates.indexOf(sel.value); render(); });
+  $("#prevBtn").addEventListener("click", () => { if (idx > 0) { idx--; sel.value = dates[idx]; render(); } });
+  $("#nextBtn").addEventListener("click", () => { if (idx < dates.length - 1) { idx++; sel.value = dates[idx]; render(); } });
+  render();
+}
+
+function chartLabel(a) {
+  const cc = a.region?.toUpperCase() ?? "?";
+  const names = { grossing: "畅销榜", paid: "付费榜", free: "免费榜" };
+  return `${cc} ${names[a.chart] ?? a.chart} <span class="rank">#${a.rank ?? "?"}</span>`;
+}
+
+function ageTag(a) {
+  if (a.brand_new) return `<span class="tag new">🆕 ${a.age_days ?? "?"}天</span>`;
+  if (a.freshly_verified) return `<span class="tag fire">🔥 ${a.age_days ?? "?"}天</span>`;
+  return `<span class="rank">${a.age_days != null ? a.age_days + "天" : "?"}</span>`;
+}
+
+function indieTag(a) {
+  if (a.is_indie == null) return "";
+  return a.is_indie ? `<span class="tag indie">疑似 indie</span>` : "";
+}
+
+const headApp = `<tr><th>App</th><th>分类</th><th>开发者</th><th>榜位</th><th>上架</th></tr>`;
+const rowApp = (a) => `<tr>
+  <td><a href="${esc(a.url ?? storeUrl(a.id))}" target="_blank">${esc(a.name)}</a> ${indieTag(a)}</td>
+  <td>${esc(a.category ?? "-")}</td>
+  <td>${esc(a.developer ?? "-")}</td>
+  <td>${chartLabel(a)}</td>
+  <td>${ageTag(a)}</td>
+</tr>`;
+
+function table(headers, rows) {
+  if (!rows.length) return `<div class="empty">今日无。</div>`;
+  return `<table>${headers}${rows.join("")}</table>`;
+}
+
+async function render() {
+  const date = dates[idx];
+  if (!date) return;
+  $("#dateSel").value = date;
+  $("#main").innerHTML = `<div class="empty">加载 ${date} …</div>`;
+  try {
+    const [ne, arb] = await Promise.all([
+      jf(`data/${date}/new-entrants.json`),
+      jf(`data/${date}/arbitrage.json`).catch(() => ({ candidates: [] })),
+    ]);
+    const entrants = ne.new_entrants ?? [];
+    const brandNew = entrants.filter((a) => a.brand_new);
+    const fresh = entrants.filter((a) => a.freshly_verified && !a.brand_new);
+    const others = entrants.filter((a) => !a.brand_new && !a.freshly_verified);
+    const opps = (arb.candidates ?? []).filter((r) => r.arbitrage_hint);
+
+    $("#meta").textContent = `第 ${idx + 1} / ${dates.length} 天 · 对比基线 ${ne.compared_against ?? "无（首日）"}`;
+    $("#main").innerHTML = `
+      <section>
+        <h2>🆕 新 App 冲榜 <span style="color:var(--new)">${brandNew.length}</span></h2>
+        <p class="sub">上榜（付费/免费/畅销榜）且上架 ≤30 天的新 App —— 既新、又有人买单</p>
+        ${table(headApp, brandNew.map(rowApp))}
+      </section>
+      <section>
+        <h2>🔥 被验证的赚钱信号 <span style="color:var(--fire)">${fresh.length}</span></h2>
+        <p class="sub">榜单新面孔中上架 ≤90 天者 = 刚被市场验证（全部新面孔 ${entrants.length} 个${others.length ? `，其余 ${others.length} 个为老 App 名次波动，见 JSON` : ""}）</p>
+        ${table(headApp, fresh.map(rowApp))}
+      </section>
+      <section>
+        <h2>🌍 跨区搬运机会 <span style="color:var(--accent)">${opps.length}</span></h2>
+        <p class="sub">6 区上架矩阵（美/中/日/英/台/韩）：一个区在榜、另一个区空缺 = 候选线索，需人工复核</p>
+        ${opps.length ? `<table>
+          <tr><th>App</th><th>分类</th><th>信号</th><th>证据</th></tr>
+          ${opps.map((r) => `<tr>
+            <td><a href="${storeUrl(r.id)}" target="_blank">${esc(r.name)}</a></td>
+            <td>${esc(r.category ?? "-")}</td>
+            <td><span class="hint ${r.arbitrage_hint.includes("出海") ? "cn" : ""}">${esc(r.arbitrage_hint)}</span></td>
+            <td>${esc(r.regions.us?.evidence ?? r.regions.cn?.evidence ?? "-")}</td>
+          </tr>`).join("")}
+        </table>` : `<div class="empty">今日无跨区空缺命中。</div>`}
+      </section>`;
+  } catch (err) {
+    $("#main").innerHTML = `<div class="err">加载失败：${esc(err.message)}</div>`;
+  }
+}
+
+loadDates().catch((e) => { $("#main").innerHTML = `<div class="err">初始化失败：${esc(e.message)}（若本地预览请用 http 服务打开，勿直接 file://）</div>`; });
+</script>
+</body>
+</html>

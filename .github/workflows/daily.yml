@@ -1,0 +1,22 @@
+name: daily-intel
+
+on:
+  schedule:
+    - cron: "30 13 * * *" # UTC 13:30 = 北京时间 21:30，每天一次
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node pipeline/run-all.mjs
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "daily intel data"

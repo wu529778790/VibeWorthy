@@ -119,6 +119,11 @@ function table(headers, rows) {
   return `<table>${headers}${rows.join("")}</table>`;
 }
 
+function tableOrNote(headers, rows, note) {
+  if (!rows.length) return `<div class="empty">${esc(note)}</div>`;
+  return `<table>${headers}${rows.join("")}</table>`;
+}
+
 async function render() {
   const date = dates[idx];
   if (!date) return;
@@ -131,6 +136,8 @@ async function render() {
     ]);
     const entrants = ne.new_entrants ?? [];
     const young = ne.young_on_charts ?? [];
+    const hasYoungScan = young.length > 0;
+    const legacyNote = "该日为旧版管道数据，年轻 App 扫描未运行（09-03 起上线）——可忽略或手动回填";
     const youngIds = new Set(young.map((a) => `${a.region}:${a.id}`));
     const brandNew = young.filter((a) => a.brand_new);
     const fresh = [
@@ -145,12 +152,12 @@ async function render() {
       <section>
         <h2>🆕 新 App 冲榜 <span style="color:var(--new)">${brandNew.length}</span></h2>
         <p class="sub">当前在榜（付费/免费榜）且上架 ≤30 天的新 App —— 既新、又有人买单</p>
-        ${table(headApp, brandNew.map(rowApp))}
+        ${tableOrNote(headApp, brandNew.map(rowApp), hasYoungScan ? "今日无。" : legacyNote)}
       </section>
       <section>
         <h2>🔥 被验证的赚钱信号 <span style="color:var(--fire)">${fresh.length}</span></h2>
         <p class="sub">在榜且上架 31–90 天 = 上架三个月内就被用户用钱投票（另有 ${others.length} 个老 App 榜单新面孔，见 JSON）</p>
-        ${table(headApp, fresh.map(rowApp))}
+        ${tableOrNote(headApp, fresh, hasYoungScan ? "今日无。" : legacyNote)}
       </section>
       <section>
         <h2>🌍 跨区搬运机会 <span style="color:var(--accent)">${opps.length}</span></h2>

@@ -157,7 +157,7 @@ async function render() {
       <section>
         <h2>🔥 被验证的赚钱信号 <span style="color:var(--fire)">${fresh.length}</span></h2>
         <p class="sub">在榜且上架 31–90 天 = 上架三个月内就被用户用钱投票（另有 ${others.length} 个老 App 榜单新面孔，见 JSON）</p>
-        ${tableOrNote(headApp, fresh, hasYoungScan ? "今日无。" : legacyNote)}
+        ${tableOrNote(headApp, fresh.map(rowApp), hasYoungScan ? "今日无。" : legacyNote)}
       </section>
       <section>
         <h2>🌍 跨区搬运机会 <span style="color:var(--accent)">${opps.length}</span></h2>

@@ -1,7 +1,7 @@
 // VibeWorthy 官网数据逻辑：日期切换 + 分类切换 + 地区筛选 + 搜索
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const storeUrl = (a) => a.url || `https://apps.apple.com/us/app/id${a.id}`;
+const storeUrl = (a) => a.url || `https://apps.apple.com/${a.region || "us"}/app/id${a.id}`;
 const jf = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status} ${u}`); return r.json(); });
 
 const CHART_NAMES = { grossing: "畅销榜", paid: "付费榜", free: "免费榜" };
@@ -46,11 +46,17 @@ async function loadDay(date) {
     ...entrants.filter((x) => x.freshly_verified && !x.brand_new && !youngIds.has(`${x.region}:${x.id}`)),
   ]) items.push({ type: "fresh", ...a });
   for (const r of (arb.candidates ?? []).filter((x) => x.arbitrage_hint)) {
+    const src = r.source_region ?? (r.regions?.us?.available ? "us" : "cn");
+    // App 已上架的所有区域 → 一行可点的区域链接
+    const links = Object.entries(r.regions ?? {})
+      .filter(([, v]) => v.available === true)
+      .map(([cc]) => cc);
     items.push({
       type: "arb", id: r.id, name: r.name, developer: r.developer, category: r.category,
-      region: r.source_region ?? (r.regions?.us?.available ? "us" : "cn"), chart: "",
+      region: src, chart: "",
       rank: null, age_days: r.age_days, brand_new: false, freshly_verified: false,
-      hint: r.arbitrage_hint, evidence: r.regions?.[r.source_region ?? "us"]?.evidence ?? "",
+      hint: r.arbitrage_hint, evidence: r.regions?.[src]?.evidence ?? "",
+      links,
     });
   }
   return { items, hasYoungScan, entrantCount: entrants.length };
@@ -58,13 +64,16 @@ async function loadDay(date) {
 
 function rowHtml(a) {
   if (a.type === "arb") {
+    const regionLinks = (a.links ?? [])
+      .map((cc) => `<a class="region-link" href="https://apps.apple.com/${cc}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(REGION_MAP[cc]?.label ?? cc)}</a>`)
+      .join(" ");
     return `<div class="row">
-      <div class="c-app"><a href="https://apps.apple.com/us/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a></div>
+      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a></div>
       <div class="c-cat">${esc(a.category ?? "-")}</div>
       <div class="c-dev">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${esc(a.evidence)}</div>
       <div class="c-age"></div>
-      <div class="c-hint ${a.hint.includes("出海") ? "cn" : ""}">${esc(a.hint)}</div>
+      <div class="c-hint ${a.hint.includes("出海") ? "cn" : ""}">${esc(a.hint)}${regionLinks ? `<span class="region-links">已上架：${regionLinks}</span>` : ""}</div>
     </div>`;
   }
   return `<div class="row">

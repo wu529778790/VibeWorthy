@@ -60,17 +60,18 @@ async function writeReport(today, b, c) {
     : "_今日无。_");
   lines.push(
     "",
-    `## 🌍 管道 C · 跨区搬运机会（检查 ${c.checked} 款，命中 ${c.opportunities} 条）`,
+    `## 🌍 管道 C · 机会清单（检查 ${c.checked} 款，进国 ${c.results.filter((r) => r.direction === "in").length} / 出海 ${c.results.filter((r) => r.direction === "out").length} / 跨区 ${c.results.filter((r) => r.direction === "cross" && r.arbitrage_hint).length}，按可执行度降序）`,
     "",
   );
-  const opps = c.results.filter((r) => r.arbitrage_hint);
+  const opps = c.results.filter((r) => r.arbitrage_hint).sort((a, b) => (b.score ?? 0) - (a.score ?? 0));
   if (opps.length) {
-    lines.push("| App | 分类 | 信号 | 证据 |", "|---|---|---|---|");
+    lines.push("| 可执行度 | App | 分类 | 信号 | 证据 |", "|---|---|---|---|---|");
     lines.push(table(opps, [
-      (a) => `[${a.name}](https://apps.apple.com/us/app/id${a.id})`,
+      (a) => String(a.score ?? "-"),
+      (a) => `[${a.name}](https://apps.apple.com/${a.source_region}/app/id${a.id})`,
       (a) => a.category ?? "-",
       (a) => a.arbitrage_hint,
-      (a) => a.regions.us?.evidence ?? a.regions.cn?.evidence ?? "-",
+      (a) => a.regions[a.source_region]?.evidence ?? "-",
     ]));
   } else {
     lines.push("_今日无跨区空缺命中。_");

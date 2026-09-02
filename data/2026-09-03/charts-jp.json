@@ -51,16 +51,6 @@
    "rank": 5
   },
   {
-   "id": "443904275",
-   "bundleId": "jp.naver.line",
-   "name": "LINE",
-   "developer": "LINE Corporation",
-   "releaseDate": "2011-06-20T13:14:33-07:00",
-   "category": "ソーシャルネットワーキング",
-   "category_id": "6005",
-   "rank": 6
-  },
-  {
    "id": "951627670",
    "bundleId": "jp.co.bandainamcogames.BNGI0211",
    "name": "ドラゴンボールZ ドッカンバトル",
@@ -68,6 +58,16 @@
    "releaseDate": "2015-02-18T05:19:44-07:00",
    "category": "ゲーム",
    "category_id": "6014",
+   "rank": 6
+  },
+  {
+   "id": "443904275",
+   "bundleId": "jp.naver.line",
+   "name": "LINE",
+   "developer": "LINE Corporation",
+   "releaseDate": "2011-06-20T13:14:33-07:00",
+   "category": "ソーシャルネットワーキング",
+   "category_id": "6005",
    "rank": 7
   },
   {
@@ -191,6 +191,16 @@
    "rank": 19
   },
   {
+   "id": "6746180100",
+   "bundleId": "jp.konami.suikoden.starleap",
+   "name": "幻想水滸伝 STAR LEAP",
+   "developer": "KONAMI",
+   "releaseDate": "2026-08-05T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 20
+  },
+  {
    "id": "1074866833",
    "bundleId": "tv.abema.AbemaTV",
    "name": "ABEMA(アベマ) 新しい未来のTV",
@@ -198,7 +208,7 @@
    "releaseDate": "2016-02-29T05:28:41-07:00",
    "category": "エンターテインメント",
    "category_id": "6016",
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "6479970832",
@@ -206,16 +216,6 @@
    "name": "Pokémon TCG Pocket",
    "developer": "The Pokemon Company",
    "releaseDate": "2024-10-30T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 21
-  },
-  {
-   "id": "6448786147",
-   "bundleId": "com.lastwar.ios",
-   "name": "ラストウォー：サバイバル",
-   "developer": "FUNFLY PTE. LTD.",
-   "releaseDate": "2023-08-02T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 22
@@ -231,34 +231,14 @@
    "rank": 23
   },
   {
-   "id": "6746180100",
-   "bundleId": "jp.konami.suikoden.starleap",
-   "name": "幻想水滸伝 STAR LEAP",
-   "developer": "KONAMI",
-   "releaseDate": "2026-08-05T00:00:00-07:00",
+   "id": "6448786147",
+   "bundleId": "com.lastwar.ios",
+   "name": "ラストウォー：サバイバル",
+   "developer": "FUNFLY PTE. LTD.",
+   "releaseDate": "2023-08-02T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 24
-  },
-  {
-   "id": "1623318294",
-   "bundleId": "com.mergegame.icookie",
-   "name": "ゴシップハーバー：マージ & ストーリー",
-   "developer": "Microfun Limited",
-   "releaseDate": "2022-06-02T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 25
-  },
-  {
-   "id": "583376064",
-   "bundleId": "jp.eure.pairs",
-   "name": "マッチングアプリ Pairs(ペアーズ) 出会い・恋活・婚活",
-   "developer": "eureka,Inc.",
-   "releaseDate": "2013-02-23T13:14:39-07:00",
-   "category": "ソーシャルネットワーキング",
-   "category_id": "6005",
-   "rank": 26
   },
   {
    "id": "6447160980",
@@ -268,6 +248,26 @@
    "releaseDate": "2023-06-09T00:00:00-07:00",
    "category": "エンターテインメント",
    "category_id": "6016",
+   "rank": 25
+  },
+  {
+   "id": "1623318294",
+   "bundleId": "com.mergegame.icookie",
+   "name": "ゴシップハーバー：マージ & ストーリー",
+   "developer": "Microfun Limited",
+   "releaseDate": "2022-06-02T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 26
+  },
+  {
+   "id": "583376064",
+   "bundleId": "jp.eure.pairs",
+   "name": "マッチングアプリ Pairs(ペアーズ) 出会い・恋活・婚活",
+   "developer": "eureka,Inc.",
+   "releaseDate": "2013-02-23T13:14:39-07:00",
+   "category": "ソーシャルネットワーキング",
+   "category_id": "6005",
    "rank": 27
   },
   {
@@ -301,21 +301,21 @@
    "rank": 30
   },
   {
-   "id": "1599719154",
-   "bundleId": "com.HoYoverse.hkrpgoversea",
-   "name": "崩壊：スターレイル",
-   "developer": "COGNOSPHERE PTE. LTD.",
-   "releaseDate": "2023-04-22T00:00:00-07:00",
+   "id": "1032346221",
+   "bundleId": "com.Level5.YWP",
+   "name": "妖怪ウォッチ ぷにぷに",
+   "developer": "Level-5 Inc.",
+   "releaseDate": "2015-10-28T12:14:01-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 31
   },
   {
-   "id": "1176027022",
-   "bundleId": "net.peakgames.toonblast",
-   "name": "トゥーンブラスト",
-   "developer": "Peak Games",
-   "releaseDate": "2017-01-20T03:29:55-07:00",
+   "id": "1599719154",
+   "bundleId": "com.HoYoverse.hkrpgoversea",
+   "name": "崩壊：スターレイル",
+   "developer": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2023-04-22T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 32
@@ -331,11 +331,11 @@
    "rank": 33
   },
   {
-   "id": "1032346221",
-   "bundleId": "com.Level5.YWP",
-   "name": "妖怪ウォッチ ぷにぷに",
-   "developer": "Level-5 Inc.",
-   "releaseDate": "2015-10-28T12:14:01-07:00",
+   "id": "1176027022",
+   "bundleId": "net.peakgames.toonblast",
+   "name": "トゥーンブラスト",
+   "developer": "Peak Games",
+   "releaseDate": "2017-01-20T03:29:55-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 34
@@ -371,6 +371,16 @@
    "rank": 37
   },
   {
+   "id": "888615473",
+   "bundleId": "com.linecorp.LGPKPK",
+   "name": "LINE ポコポコ：3マッチパズルゲーム",
+   "developer": "LINE Corporation",
+   "releaseDate": "2014-09-02T19:31:35-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 38
+  },
+  {
    "id": "945241274",
    "bundleId": "jp.co.fujitv.fujitvondemandviewer",
    "name": "FOD ドラマやアニメなどテレビの動画が見放題！見逃し配信も",
@@ -378,7 +388,7 @@
    "releaseDate": "2015-01-08T00:22:43-07:00",
    "category": "エンターテインメント",
    "category_id": "6016",
-   "rank": 38
+   "rank": 39
   },
   {
    "id": "6739554056",
@@ -386,16 +396,6 @@
    "name": "キングショット",
    "developer": "Century Games Pte. Ltd.",
    "releaseDate": "2025-02-22T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 39
-  },
-  {
-   "id": "888615473",
-   "bundleId": "com.linecorp.LGPKPK",
-   "name": "LINE ポコポコ：3マッチパズルゲーム",
-   "developer": "LINE Corporation",
-   "releaseDate": "2014-09-02T19:31:35-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 40
@@ -411,16 +411,6 @@
    "rank": 41
   },
   {
-   "id": "549416492",
-   "bundleId": "jp.hulu.atv",
-   "name": "Hulu / フールー 人気ドラマや映画、アニメなどが見放題",
-   "developer": "HJ Holdings, Inc.",
-   "releaseDate": "2015-10-22T12:55:27-07:00",
-   "category": "エンターテインメント",
-   "category_id": "6016",
-   "rank": 42
-  },
-  {
    "id": "875750302",
    "bundleId": "com.access-company.ios.sh-jumpplus",
    "name": "少年ジャンプ＋ 人気漫画が読める雑誌アプリ",
@@ -428,77 +418,7 @@
    "releaseDate": "2014-09-22T08:59:32-07:00",
    "category": "ブック",
    "category_id": "6018",
-   "rank": 43
-  },
-  {
-   "id": "1517783697",
-   "bundleId": "com.miHoYo.GenshinImpact",
-   "name": "原神-スネージナヤ開幕",
-   "developer": "COGNOSPHERE PTE. LTD.",
-   "releaseDate": "2020-09-26T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 44
-  },
-  {
-   "id": "1229016807",
-   "bundleId": "com.supercell.laser",
-   "name": "ブロスタ",
-   "developer": "Supercell",
-   "releaseDate": "2018-12-12T00:27:45-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 45
-  },
-  {
-   "id": "6472019540",
-   "bundleId": "jp.co.cygames.ShadowverseWorldsBeyond",
-   "name": "Shadowverse: Worlds Beyond",
-   "developer": "Cygames, Inc.",
-   "releaseDate": "2025-06-15T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 46
-  },
-  {
-   "id": "6473753684",
-   "bundleId": "com.anthropic.claude",
-   "name": "Claude by Anthropic",
-   "developer": "Anthropic PBC",
-   "releaseDate": "2024-05-01T00:00:00-07:00",
-   "category": "仕事効率化",
-   "category_id": "6007",
-   "rank": 47
-  },
-  {
-   "id": "1579464667",
-   "bundleId": "jp.pokemon.pokemonsleep",
-   "name": "Pokémon Sleep",
-   "developer": "The Pokemon Company",
-   "releaseDate": "2023-07-19T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 48
-  },
-  {
-   "id": "547145938",
-   "bundleId": "jp.co.ponos.battlecats",
-   "name": "にゃんこ大戦争",
-   "developer": "ponos corporation",
-   "releaseDate": "2012-11-15T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 49
-  },
-  {
-   "id": "998542154",
-   "bundleId": "jp.co.kodansha.ios.magazinepocket",
-   "name": "マガポケ - 人気マンガが毎日楽しめるコミックアプリ",
-   "developer": "Kodansha Ltd.",
-   "releaseDate": "2015-07-30T07:02:54-07:00",
-   "category": "ブック",
-   "category_id": "6018",
-   "rank": 50
+   "rank": 42
   },
   {
    "id": "6471045672",
@@ -508,47 +428,67 @@
    "releaseDate": "2024-07-29T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 51
+   "rank": 43
   },
   {
-   "id": "510855668",
-   "bundleId": "com.amazon.mp3.AmazonCloudPlayer",
-   "name": "Amazon Music: 音楽やポッドキャスト",
-   "developer": "AMZN Mobile LLC",
-   "releaseDate": "2012-11-14T18:49:41-07:00",
-   "category": "ミュージック",
-   "category_id": "6011",
-   "rank": 52
-  },
-  {
-   "id": "985100673",
-   "bundleId": "com.dena.12020519",
-   "name": "逆転オセロニア",
-   "developer": "DeNA Co., Ltd.",
-   "releaseDate": "2016-02-03T19:45:33-07:00",
+   "id": "1229016807",
+   "bundleId": "com.supercell.laser",
+   "name": "ブロスタ",
+   "developer": "Supercell",
+   "releaseDate": "2018-12-12T00:27:45-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 53
+   "rank": 44
   },
   {
-   "id": "1105855019",
-   "bundleId": "com.playrix.gardenscapes-m3-ios",
-   "name": "ガーデンスケイプ (Gardenscapes)",
-   "developer": "Playrix",
-   "releaseDate": "2016-08-24T21:13:46-07:00",
+   "id": "1517783697",
+   "bundleId": "com.miHoYo.GenshinImpact",
+   "name": "原神-スネージナヤ開幕",
+   "developer": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2020-09-26T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 54
+   "rank": 45
   },
   {
-   "id": "1517980891",
-   "bundleId": "com.global.ztmslg.ios",
-   "name": "パズル&サバイバル",
-   "developer": "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",
-   "releaseDate": "2020-08-21T00:00:00-07:00",
+   "id": "549416492",
+   "bundleId": "jp.hulu.atv",
+   "name": "Hulu / フールー 人気ドラマや映画、アニメなどが見放題",
+   "developer": "HJ Holdings, Inc.",
+   "releaseDate": "2015-10-22T12:55:27-07:00",
+   "category": "エンターテインメント",
+   "category_id": "6016",
+   "rank": 46
+  },
+  {
+   "id": "6472019540",
+   "bundleId": "jp.co.cygames.ShadowverseWorldsBeyond",
+   "name": "Shadowverse: Worlds Beyond",
+   "developer": "Cygames, Inc.",
+   "releaseDate": "2025-06-15T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 55
+   "rank": 47
+  },
+  {
+   "id": "998542154",
+   "bundleId": "jp.co.kodansha.ios.magazinepocket",
+   "name": "マガポケ - 人気マンガが毎日楽しめるコミックアプリ",
+   "developer": "Kodansha Ltd.",
+   "releaseDate": "2015-07-30T07:02:54-07:00",
+   "category": "ブック",
+   "category_id": "6018",
+   "rank": 48
+  },
+  {
+   "id": "6473753684",
+   "bundleId": "com.anthropic.claude",
+   "name": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "releaseDate": "2024-05-01T00:00:00-07:00",
+   "category": "仕事効率化",
+   "category_id": "6007",
+   "rank": 49
   },
   {
    "id": "1494428618",
@@ -558,7 +498,47 @@
    "releaseDate": "2020-03-12T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 56
+   "rank": 50
+  },
+  {
+   "id": "1579464667",
+   "bundleId": "jp.pokemon.pokemonsleep",
+   "name": "Pokémon Sleep",
+   "developer": "The Pokemon Company",
+   "releaseDate": "2023-07-19T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 51
+  },
+  {
+   "id": "396855834",
+   "bundleId": "com.nikkei.dsiphone.TheNIKKEIforiPhone",
+   "name": "日本経済新聞 電子版 - ビジネス・政治・金融・経済ニュース",
+   "developer": "NIKKEI INC.",
+   "releaseDate": "2010-10-13T14:44:24-07:00",
+   "category": "ニュース",
+   "category_id": "6009",
+   "rank": 52
+  },
+  {
+   "id": "547145938",
+   "bundleId": "jp.co.ponos.battlecats",
+   "name": "にゃんこ大戦争",
+   "developer": "ponos corporation",
+   "releaseDate": "2012-11-15T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 53
+  },
+  {
+   "id": "510855668",
+   "bundleId": "com.amazon.mp3.AmazonCloudPlayer",
+   "name": "Amazon Music: 音楽やポッドキャスト",
+   "developer": "AMZN Mobile LLC",
+   "releaseDate": "2012-11-14T18:49:41-07:00",
+   "category": "ミュージック",
+   "category_id": "6011",
+   "rank": 54
   },
   {
    "id": "6446659989",
@@ -566,6 +546,26 @@
    "name": "学園アイドルマスター",
    "developer": "Bandai Namco Entertainment Inc.",
    "releaseDate": "2024-05-15T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 55
+  },
+  {
+   "id": "1105855019",
+   "bundleId": "com.playrix.gardenscapes-m3-ios",
+   "name": "ガーデンスケイプ (Gardenscapes)",
+   "developer": "Playrix",
+   "releaseDate": "2016-08-24T21:13:46-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 56
+  },
+  {
+   "id": "985100673",
+   "bundleId": "com.dena.12020519",
+   "name": "逆転オセロニア",
+   "developer": "DeNA Co., Ltd.",
+   "releaseDate": "2016-02-03T19:45:33-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 57
@@ -581,34 +581,14 @@
    "rank": 58
   },
   {
-   "id": "396855834",
-   "bundleId": "com.nikkei.dsiphone.TheNIKKEIforiPhone",
-   "name": "日本経済新聞 電子版 - ビジネス・政治・金融・経済ニュース",
-   "developer": "NIKKEI INC.",
-   "releaseDate": "2010-10-13T14:44:24-07:00",
-   "category": "ニュース",
-   "category_id": "6009",
-   "rank": 59
-  },
-  {
-   "id": "895687962",
-   "bundleId": "jp.colopl.wcat",
-   "name": "白猫プロジェクト",
-   "developer": "COLOPL, Inc.",
-   "releaseDate": "2014-07-25T02:34:43-07:00",
+   "id": "1517980891",
+   "bundleId": "com.global.ztmslg.ios",
+   "name": "パズル&サバイバル",
+   "developer": "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",
+   "releaseDate": "2020-08-21T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 60
-  },
-  {
-   "id": "1553045339",
-   "bundleId": "jp.cocone.livly",
-   "name": "リヴリーアイランド ペットと暮らす小さな箱庭サイズの島",
-   "developer": "ENSAPIA Corporation",
-   "releaseDate": "2021-07-15T00:00:00-07:00",
-   "category": "ソーシャルネットワーキング",
-   "category_id": "6005",
-   "rank": 61
+   "rank": 59
   },
   {
    "id": "1407165119",
@@ -618,6 +598,26 @@
    "releaseDate": "2019-07-26T00:00:00-07:00",
    "category": "ブック",
    "category_id": "6018",
+   "rank": 60
+  },
+  {
+   "id": "895687962",
+   "bundleId": "jp.colopl.wcat",
+   "name": "白猫プロジェクト",
+   "developer": "COLOPL, Inc.",
+   "releaseDate": "2014-07-25T02:34:43-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 61
+  },
+  {
+   "id": "6670324846",
+   "bundleId": "ai.x.GrokApp",
+   "name": "Grok 生成AI",
+   "developer": "X Corp.",
+   "releaseDate": "2025-01-18T00:00:00-07:00",
+   "category": "仕事効率化",
+   "category_id": "6007",
    "rank": 62
   },
   {
@@ -631,14 +631,24 @@
    "rank": 63
   },
   {
-   "id": "6670324846",
-   "bundleId": "ai.x.GrokApp",
-   "name": "Grok 生成AI",
-   "developer": "X Corp.",
-   "releaseDate": "2025-01-18T00:00:00-07:00",
-   "category": "仕事効率化",
-   "category_id": "6007",
+   "id": "6639605332",
+   "bundleId": "com.zigzagame.paranoize",
+   "name": "パラノイズ",
+   "developer": "ZigZaGame Inc.",
+   "releaseDate": "2026-03-26T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
    "rank": 64
+  },
+  {
+   "id": "1553045339",
+   "bundleId": "jp.cocone.livly",
+   "name": "リヴリーアイランド ペットと暮らす小さな箱庭サイズの島",
+   "developer": "ENSAPIA Corporation",
+   "releaseDate": "2021-07-15T00:00:00-07:00",
+   "category": "ソーシャルネットワーキング",
+   "category_id": "6005",
+   "rank": 65
   },
   {
    "id": "570060128",
@@ -648,7 +658,7 @@
    "releaseDate": "2012-11-13T00:00:00-07:00",
    "category": "教育",
    "category_id": "6017",
-   "rank": 65
+   "rank": 66
   },
   {
    "id": "6475757306",
@@ -658,37 +668,7 @@
    "releaseDate": "2025-04-17T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 66
-  },
-  {
-   "id": "852882903",
-   "bundleId": "jp.co.cygames.gbf",
-   "name": "グランブルーファンタジー",
-   "developer": "Cygames, Inc.",
-   "releaseDate": "2014-05-01T01:00:53-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
    "rank": 67
-  },
-  {
-   "id": "6473767344",
-   "bundleId": "com.mxdzz.jp.ios",
-   "name": "キノコ伝説：勇者と魔法のランプ",
-   "developer": "Joy Net Games",
-   "releaseDate": "2024-02-22T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 68
-  },
-  {
-   "id": "1446075923",
-   "bundleId": "com.disney.disneyplus",
-   "name": "Disney+",
-   "developer": "Disney",
-   "releaseDate": "2021-10-26T00:00:00-07:00",
-   "category": "エンターテインメント",
-   "category_id": "6016",
-   "rank": 69
   },
   {
    "id": "1585915174",
@@ -698,67 +678,7 @@
    "releaseDate": "2022-11-02T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 70
-  },
-  {
-   "id": "6754311241",
-   "bundleId": "jp.gree-ent.mushoku",
-   "name": "無職転生 〜異世界行ったら本気だす〜 【クロエコ】",
-   "developer": "GREE Entertainment, inc.",
-   "releaseDate": "2026-07-26T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 71
-  },
-  {
-   "id": "1500855883",
-   "bundleId": "com.lemon.lvoverseas",
-   "name": "CapCut：写真＆動画エディター",
-   "developer": "Bytedance Pte. Ltd",
-   "releaseDate": "2020-04-14T00:00:00-07:00",
-   "category": "写真／ビデオ",
-   "category_id": "6008",
-   "rank": 72
-  },
-  {
-   "id": "545519333",
-   "bundleId": "com.amazon.aiv.AIVApp",
-   "name": "Amazon Prime Video",
-   "developer": "AMZN Mobile LLC",
-   "releaseDate": "2017-12-06T03:28:23-07:00",
-   "category": "エンターテインメント",
-   "category_id": "6016",
-   "rank": 73
-  },
-  {
-   "id": "1164400646",
-   "bundleId": "com.nhnpa.cps",
-   "name": "#コンパス【戦闘摂理解析システム】",
-   "developer": "NHN PlayArt 株式会社",
-   "releaseDate": "2016-12-15T23:21:01-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 74
-  },
-  {
-   "id": "1442061397",
-   "bundleId": "com.dena.12026418",
-   "name": "Pokémon Masters EX",
-   "developer": "DeNA Co., Ltd.",
-   "releaseDate": "2019-08-28T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 75
-  },
-  {
-   "id": "6639605332",
-   "bundleId": "com.zigzagame.paranoize",
-   "name": "パラノイズ",
-   "developer": "ZigZaGame Inc.",
-   "releaseDate": "2026-03-26T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 76
+   "rank": 68
   },
   {
    "id": "1175969205",
@@ -768,7 +688,57 @@
    "releaseDate": "2016-12-25T19:00:22-07:00",
    "category": "ソーシャルネットワーキング",
    "category_id": "6005",
-   "rank": 77
+   "rank": 69
+  },
+  {
+   "id": "1164400646",
+   "bundleId": "com.nhnpa.cps",
+   "name": "#コンパス【戦闘摂理解析システム】",
+   "developer": "NHN PlayArt 株式会社",
+   "releaseDate": "2016-12-15T23:21:01-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 70
+  },
+  {
+   "id": "852882903",
+   "bundleId": "jp.co.cygames.gbf",
+   "name": "グランブルーファンタジー",
+   "developer": "Cygames, Inc.",
+   "releaseDate": "2014-05-01T01:00:53-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 71
+  },
+  {
+   "id": "6473767344",
+   "bundleId": "com.mxdzz.jp.ios",
+   "name": "キノコ伝説：勇者と魔法のランプ",
+   "developer": "Joy Net Games",
+   "releaseDate": "2024-02-22T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 72
+  },
+  {
+   "id": "1442061397",
+   "bundleId": "com.dena.12026418",
+   "name": "Pokémon Masters EX",
+   "developer": "DeNA Co., Ltd.",
+   "releaseDate": "2019-08-28T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 73
+  },
+  {
+   "id": "6754311241",
+   "bundleId": "jp.gree-ent.mushoku",
+   "name": "無職転生 〜異世界行ったら本気だす〜 【クロエコ】",
+   "developer": "GREE Entertainment, inc.",
+   "releaseDate": "2026-07-26T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 74
   },
   {
    "id": "6670430706",
@@ -778,17 +748,7 @@
    "releaseDate": "2024-10-02T00:00:00-07:00",
    "category": "エンターテインメント",
    "category_id": "6016",
-   "rank": 78
-  },
-  {
-   "id": "1489932710",
-   "bundleId": "com.sega.pjsekai",
-   "name": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
-   "developer": "SEGA CORPORATION",
-   "releaseDate": "2020-09-30T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 79
+   "rank": 75
   },
   {
    "id": "6504849169",
@@ -798,7 +758,17 @@
    "releaseDate": "2024-07-13T00:00:00-07:00",
    "category": "エンターテインメント",
    "category_id": "6016",
-   "rank": 80
+   "rank": 76
+  },
+  {
+   "id": "1446075923",
+   "bundleId": "com.disney.disneyplus",
+   "name": "Disney+",
+   "developer": "Disney",
+   "releaseDate": "2021-10-26T00:00:00-07:00",
+   "category": "エンターテインメント",
+   "category_id": "6016",
+   "rank": 77
   },
   {
    "id": "638689075",
@@ -808,7 +778,27 @@
    "releaseDate": "2013-10-23T06:38:15-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 81
+   "rank": 78
+  },
+  {
+   "id": "1500855883",
+   "bundleId": "com.lemon.lvoverseas",
+   "name": "CapCut：写真＆動画エディター",
+   "developer": "Bytedance Pte. Ltd",
+   "releaseDate": "2020-04-14T00:00:00-07:00",
+   "category": "写真／ビデオ",
+   "category_id": "6008",
+   "rank": 79
+  },
+  {
+   "id": "545519333",
+   "bundleId": "com.amazon.aiv.AIVApp",
+   "name": "Amazon Prime Video",
+   "developer": "AMZN Mobile LLC",
+   "releaseDate": "2017-12-06T03:28:23-07:00",
+   "category": "エンターテインメント",
+   "category_id": "6016",
+   "rank": 80
   },
   {
    "id": "824116884",
@@ -816,6 +806,16 @@
    "name": "ONE PIECE トレジャークルーズ",
    "developer": "Bandai Namco Entertainment Inc.",
    "releaseDate": "2014-05-11T20:46:54-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 81
+  },
+  {
+   "id": "1489932710",
+   "bundleId": "com.sega.pjsekai",
+   "name": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+   "developer": "SEGA CORPORATION",
+   "releaseDate": "2020-09-30T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 82
@@ -831,13 +831,13 @@
    "rank": 83
   },
   {
-   "id": "1017492454",
-   "bundleId": "com.google.ios.youtubemusic",
-   "name": "YouTube Music",
-   "developer": "Google",
-   "releaseDate": "2018-11-13T16:20:36-07:00",
-   "category": "ミュージック",
-   "category_id": "6011",
+   "id": "1195621598",
+   "bundleId": "com.playrix.gardenscapes-sweethome",
+   "name": "ホームスケイプ (Homescapes)",
+   "developer": "Playrix",
+   "releaseDate": "2017-09-19T03:45:36-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
    "rank": 84
   },
   {
@@ -851,23 +851,23 @@
    "rank": 85
   },
   {
-   "id": "1195621598",
-   "bundleId": "com.playrix.gardenscapes-sweethome",
-   "name": "ホームスケイプ (Homescapes)",
-   "developer": "Playrix",
-   "releaseDate": "2017-09-19T03:45:36-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
+   "id": "1235601864",
+   "bundleId": "com.ss.iphone.ugc.Ame",
+   "name": "TikTok ティックトック",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2017-05-30T18:35:48-07:00",
+   "category": "エンターテインメント",
+   "category_id": "6016",
    "rank": 86
   },
   {
-   "id": "6747736697",
-   "bundleId": "com.square-enix.dqsgj",
-   "name": "ドラゴンクエストスマッシュグロウ ドラクエローグライトRPG",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2026-04-19T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
+   "id": "1017492454",
+   "bundleId": "com.google.ios.youtubemusic",
+   "name": "YouTube Music",
+   "developer": "Google",
+   "releaseDate": "2018-11-13T16:20:36-07:00",
+   "category": "ミュージック",
+   "category_id": "6011",
    "rank": 87
   },
   {
@@ -891,44 +891,14 @@
    "rank": 89
   },
   {
-   "id": "1376515087",
-   "bundleId": "com.camelgames.aoz",
-   "name": "Age of Origins---ゾンビ・末日戦記",
-   "developer": "Hong Kong Ke Mo software Co., Limited",
-   "releaseDate": "2018-10-25T05:18:48-07:00",
+   "id": "6747736697",
+   "bundleId": "com.square-enix.dqsgj",
+   "name": "ドラゴンクエストスマッシュグロウ ドラクエローグライトRPG",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2026-04-19T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 90
-  },
-  {
-   "id": "333903271",
-   "bundleId": "com.atebits.Tweetie2",
-   "name": "X",
-   "developer": "X Corp.",
-   "releaseDate": "2009-10-09T12:50:00-07:00",
-   "category": "ニュース",
-   "category_id": "6009",
-   "rank": 91
-  },
-  {
-   "id": "1235601864",
-   "bundleId": "com.ss.iphone.ugc.Ame",
-   "name": "TikTok ティックトック",
-   "developer": "TikTok Ltd.",
-   "releaseDate": "2017-05-30T18:35:48-07:00",
-   "category": "エンターテインメント",
-   "category_id": "6016",
-   "rank": 92
-  },
-  {
-   "id": "6741567125",
-   "bundleId": "com.farlightgames.pgame.ios",
-   "name": "モンスターサバイバル",
-   "developer": "Farlight Games",
-   "releaseDate": "2026-07-30T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 93
   },
   {
    "id": "1358232022",
@@ -936,6 +906,36 @@
    "name": "ドラゴンボール レジェンズ",
    "developer": "Bandai Namco Entertainment Inc.",
    "releaseDate": "2018-05-31T02:06:50-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 91
+  },
+  {
+   "id": "6742937695",
+   "bundleId": "com.pgfight.ios.jp",
+   "name": "ペタペタペンギン団",
+   "developer": "MOREFUN (H.K.) LIMITED",
+   "releaseDate": "2025-04-27T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 92
+  },
+  {
+   "id": "1469186379",
+   "bundleId": "com.YoStarJP.MajSoul",
+   "name": "雀魂 -じゃんたま-",
+   "developer": "Yostar, Inc.",
+   "releaseDate": "2019-11-27T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 93
+  },
+  {
+   "id": "6741567125",
+   "bundleId": "com.farlightgames.pgame.ios",
+   "name": "モンスターサバイバル",
+   "developer": "Farlight Games",
+   "releaseDate": "2026-07-30T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 94
@@ -951,24 +951,14 @@
    "rank": 95
   },
   {
-   "id": "446747531",
-   "bundleId": "jp.furyu.sniphone.release",
-   "name": "ピクトリンク",
-   "developer": "FURYU Corporation",
-   "releaseDate": "2012-06-19T11:47:34-07:00",
-   "category": "写真／ビデオ",
-   "category_id": "6008",
-   "rank": 96
-  },
-  {
-   "id": "1469186379",
-   "bundleId": "com.YoStarJP.MajSoul",
-   "name": "雀魂 -じゃんたま-",
-   "developer": "Yostar, Inc.",
-   "releaseDate": "2019-11-27T00:00:00-07:00",
+   "id": "1376515087",
+   "bundleId": "com.camelgames.aoz",
+   "name": "Age of Origins---ゾンビ・末日戦記",
+   "developer": "Hong Kong Ke Mo software Co., Limited",
+   "releaseDate": "2018-10-25T05:18:48-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 97
+   "rank": 96
   },
   {
    "id": "1273064549",
@@ -978,6 +968,16 @@
    "releaseDate": "2017-10-29T21:22:03-07:00",
    "category": "ゲーム",
    "category_id": "6014",
+   "rank": 97
+  },
+  {
+   "id": "333903271",
+   "bundleId": "com.atebits.Tweetie2",
+   "name": "X",
+   "developer": "X Corp.",
+   "releaseDate": "2009-10-09T12:50:00-07:00",
+   "category": "ニュース",
+   "category_id": "6009",
    "rank": 98
   },
   {
@@ -991,11 +991,11 @@
    "rank": 99
   },
   {
-   "id": "6755509352",
-   "bundleId": "com.dmm.games.muvluvgg",
-   "name": "マブラヴ ガールズガーデン",
-   "developer": "EXNOA LLC",
-   "releaseDate": "2026-03-02T00:00:00-07:00",
+   "id": "6475892450",
+   "bundleId": "jp.rudel.pjshin",
+   "name": "キングダム 頂天",
+   "developer": "Rudel inc.",
+   "releaseDate": "2024-08-08T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 100
@@ -1053,16 +1053,6 @@
    "rank": 5
   },
   {
-   "id": "1179959829",
-   "bundleId": "com.pasoya.ios.orbispro",
-   "name": "オービスガイド - 移動式オービス・ネズミ捕り対応",
-   "developer": "Pasoya Co.,Ltd.",
-   "releaseDate": "2016-12-06T00:20:55-07:00",
-   "category": "ナビゲーション",
-   "category_id": "6010",
-   "rank": 6
-  },
-  {
    "id": "6762605506",
    "bundleId": "net.commseed.psvvv2",
    "name": "パチスロ 革命機ヴァルヴレイヴ2",
@@ -1070,6 +1060,16 @@
    "releaseDate": "2026-08-05T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
+   "rank": 6
+  },
+  {
+   "id": "1179959829",
+   "bundleId": "com.pasoya.ios.orbispro",
+   "name": "オービスガイド - 移動式オービス・ネズミ捕り対応",
+   "developer": "Pasoya Co.,Ltd.",
+   "releaseDate": "2016-12-06T00:20:55-07:00",
+   "category": "ナビゲーション",
+   "category_id": "6010",
    "rank": 7
   },
   {
@@ -1133,31 +1133,31 @@
    "rank": 13
   },
   {
-   "id": "6761354266",
-   "bundleId": "jp.sammynet.appstore.cp000a",
-   "name": "スマスロ 攻殻機動隊",
-   "developer": "Sammy Networks Co., Ltd.",
-   "releaseDate": "2026-08-14T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 14
-  },
-  {
-   "id": "1491530147",
-   "bundleId": "com.humblebundle.slaythespire",
-   "name": "Slay the Spire",
-   "developer": "Balor Games",
-   "releaseDate": "2020-06-13T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 15
-  },
-  {
    "id": "6761606472",
    "bundleId": "net.commseed.pssinoni3",
    "name": "スマスロ 新鬼武者3",
    "developer": "CommSeed Corporation",
    "releaseDate": "2026-07-13T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 14
+  },
+  {
+   "id": "6752765295",
+   "bundleId": "com.universal777.arz401",
+   "name": "スマスロ マギアレコード 魔法少女まどかマギカ外伝",
+   "developer": "Universal Entertainment Corporation",
+   "releaseDate": "2026-04-14T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 15
+  },
+  {
+   "id": "6761354266",
+   "bundleId": "jp.sammynet.appstore.cp000a",
+   "name": "スマスロ 攻殻機動隊",
+   "developer": "Sammy Networks Co., Ltd.",
+   "releaseDate": "2026-08-14T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 16
@@ -1173,11 +1173,11 @@
    "rank": 17
   },
   {
-   "id": "6752765295",
-   "bundleId": "com.universal777.arz401",
-   "name": "スマスロ マギアレコード 魔法少女まどかマギカ外伝",
-   "developer": "Universal Entertainment Corporation",
-   "releaseDate": "2026-04-14T00:00:00-07:00",
+   "id": "1491530147",
+   "bundleId": "com.humblebundle.slaythespire",
+   "name": "Slay the Spire",
+   "developer": "Balor Games",
+   "releaseDate": "2020-06-13T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 18
@@ -1193,11 +1193,11 @@
    "rank": 19
   },
   {
-   "id": "6547834967",
-   "bundleId": "com.nintendo.zasa",
-   "name": "どうぶつの森 ポケットキャンプ コンプリート",
-   "developer": "Nintendo Co., Ltd.",
-   "releaseDate": "2024-12-02T00:00:00-07:00",
+   "id": "1468034815",
+   "bundleId": "com.dmm.games.humanff",
+   "name": "ヒューマン フォール フラット",
+   "developer": "505 Games (US), Inc.",
+   "releaseDate": "2019-07-31T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 20
@@ -1213,14 +1213,24 @@
    "rank": 21
   },
   {
-   "id": "1406710800",
-   "bundleId": "com.chucklefish.stardewvalley",
-   "name": "Stardew Valley 「スターデューバレー」",
-   "developer": "ConcernedApe",
-   "releaseDate": "2018-10-23T08:26:39-07:00",
+   "id": "6547834967",
+   "bundleId": "com.nintendo.zasa",
+   "name": "どうぶつの森 ポケットキャンプ コンプリート",
+   "developer": "Nintendo Co., Ltd.",
+   "releaseDate": "2024-12-02T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 22
+  },
+  {
+   "id": "6760749740",
+   "bundleId": "com.paondp.simjsy",
+   "name": "[パチスロ]真打 吉宗",
+   "developer": "PAON DP Inc.",
+   "releaseDate": "2026-06-21T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 23
   },
   {
    "id": "793749059",
@@ -1230,24 +1240,14 @@
    "releaseDate": "2014-04-17T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 23
-  },
-  {
-   "id": "1496918059",
-   "bundleId": "com.square-enix.DQM2SPjp",
-   "name": "ドラゴンクエストモンスターズ2　イルとルカの不思議な鍵SP",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2020-08-05T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
    "rank": 24
   },
   {
-   "id": "1468034815",
-   "bundleId": "com.dmm.games.humanff",
-   "name": "ヒューマン フォール フラット",
-   "developer": "505 Games (US), Inc.",
-   "releaseDate": "2019-07-31T00:00:00-07:00",
+   "id": "1406710800",
+   "bundleId": "com.chucklefish.stardewvalley",
+   "name": "Stardew Valley 「スターデューバレー」",
+   "developer": "ConcernedApe",
+   "releaseDate": "2018-10-23T08:26:39-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 25
@@ -1263,14 +1263,24 @@
    "rank": 26
   },
   {
-   "id": "6760749740",
-   "bundleId": "com.paondp.simjsy",
-   "name": "[パチスロ]真打 吉宗",
-   "developer": "PAON DP Inc.",
-   "releaseDate": "2026-06-21T00:00:00-07:00",
+   "id": "6476544023",
+   "bundleId": "jp.dorasu.apps.monkeyturn5",
+   "name": "【激J slot】スマスロモンキーターンⅤ",
+   "developer": "DORASU CORPORATION",
+   "releaseDate": "2024-07-24T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 27
+  },
+  {
+   "id": "1496918059",
+   "bundleId": "com.square-enix.DQM2SPjp",
+   "name": "ドラゴンクエストモンスターズ2　イルとルカの不思議な鍵SP",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2020-08-05T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 28
   },
   {
    "id": "6747067433",
@@ -1280,24 +1290,14 @@
    "releaseDate": "2025-10-01T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 28
-  },
-  {
-   "id": "6801787689",
-   "bundleId": "com.tetubrah.breedclassic",
-   "name": "ブリードクラシック - 競馬ゲーム",
-   "developer": "TETSUSHI YUKI",
-   "releaseDate": "2026-08-19T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
    "rank": 29
   },
   {
-   "id": "6476544023",
-   "bundleId": "jp.dorasu.apps.monkeyturn5",
-   "name": "【激J slot】スマスロモンキーターンⅤ",
-   "developer": "DORASU CORPORATION",
-   "releaseDate": "2024-07-24T00:00:00-07:00",
+   "id": "6446021269",
+   "bundleId": "jp.co.capcom.rxdoff",
+   "name": "ロックマンX DiVE オフライン",
+   "developer": "CAPCOM",
+   "releaseDate": "2023-08-31T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 30
@@ -1313,41 +1313,41 @@
    "rank": 31
   },
   {
-   "id": "378503081",
-   "bundleId": "cz.acrobits.softphone.business",
-   "name": "Groundwire: VoIP SIP Softphone",
-   "developer": "Acrobits",
-   "releaseDate": "2010-08-17T18:22:30-07:00",
-   "category": "仕事効率化",
-   "category_id": "6007",
+   "id": "6741251510",
+   "bundleId": "net.commseed.psmhrise",
+   "name": "スマスロ モンスターハンターライズ",
+   "developer": "CommSeed Corporation",
+   "releaseDate": "2025-06-01T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
    "rank": 32
   },
   {
-   "id": "6446021269",
-   "bundleId": "jp.co.capcom.rxdoff",
-   "name": "ロックマンX DiVE オフライン",
-   "developer": "CAPCOM",
-   "releaseDate": "2023-08-31T00:00:00-07:00",
+   "id": "6759634099",
+   "bundleId": "jp.dorasu.apps.revuestarlight",
+   "name": "L 少女 歌劇 レヴュースタァライト -The SLOT-",
+   "developer": "DORASU CORPORATION",
+   "releaseDate": "2026-06-25T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 33
   },
   {
-   "id": "6760838876",
-   "bundleId": "com.seancho.Oldi",
-   "name": "オルディ Oldi - Phone Camera",
-   "developer": "Sean Cho",
-   "releaseDate": "2026-03-20T00:00:00-07:00",
-   "category": "写真／ビデオ",
-   "category_id": "6008",
+   "id": "6801787689",
+   "bundleId": "com.tetubrah.breedclassic",
+   "name": "ブリードクラシック - 競馬ゲーム",
+   "developer": "TETSUSHI YUKI",
+   "releaseDate": "2026-08-19T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
    "rank": 34
   },
   {
-   "id": "6749255805",
-   "bundleId": "jp.co.loxarc.surveil.prod",
-   "name": "日本事故物件監視協会 -JSP-",
-   "developer": "株式会社Loxarc",
-   "releaseDate": "2025-08-15T00:00:00-07:00",
+   "id": "793660476",
+   "bundleId": "jp.co.spike-chunsoft.terrariajp",
+   "name": "テラリア",
+   "developer": "Spike-Chunsoft CO, LTD.",
+   "releaseDate": "2014-05-27T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 35
@@ -1363,74 +1363,34 @@
    "rank": 36
   },
   {
-   "id": "949737947",
-   "bundleId": "com.square-enix.dq6j",
-   "name": "ドラゴンクエストVI 幻の大地",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2015-06-11T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
+   "id": "378503081",
+   "bundleId": "cz.acrobits.softphone.business",
+   "name": "Groundwire: VoIP SIP Softphone",
+   "developer": "Acrobits",
+   "releaseDate": "2010-08-17T18:22:30-07:00",
+   "category": "仕事効率化",
+   "category_id": "6007",
    "rank": 37
   },
   {
-   "id": "793660476",
-   "bundleId": "jp.co.spike-chunsoft.terrariajp",
-   "name": "テラリア",
-   "developer": "Spike-Chunsoft CO, LTD.",
-   "releaseDate": "2014-05-27T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
+   "id": "6760838876",
+   "bundleId": "com.seancho.Oldi",
+   "name": "オルディ Oldi - Phone Camera",
+   "developer": "Sean Cho",
+   "releaseDate": "2026-03-20T00:00:00-07:00",
+   "category": "写真／ビデオ",
+   "category_id": "6008",
    "rank": 38
   },
   {
-   "id": "1456547302",
-   "bundleId": "com.7thbeat.adofai",
-   "name": "A Dance of Fire and Ice",
-   "developer": "7th Beat Games S.A.C.",
-   "releaseDate": "2019-04-22T12:56:48-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
+   "id": "1164801111",
+   "bundleId": "com.tantsissa.AutoSleep",
+   "name": "AutoSleep 睡眠の追跡をWatchで",
+   "developer": "Tantsissa",
+   "releaseDate": "2016-12-19T20:18:30-07:00",
+   "category": "ヘルスケア／フィットネス",
+   "category_id": "6013",
    "rank": 39
-  },
-  {
-   "id": "6748751735",
-   "bundleId": "com.RustyLake.ServantOfTheLake",
-   "name": "Servant of the Lake",
-   "developer": "Rusty Lake",
-   "releaseDate": "2026-08-13T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 40
-  },
-  {
-   "id": "916366645",
-   "bundleId": "au.com.savageinteractive.procreate-pocket",
-   "name": "Procreate Pocket",
-   "developer": "Savage Interactive Pty Ltd",
-   "releaseDate": "2014-12-17T14:48:10-07:00",
-   "category": "グラフィック／デザイン",
-   "category_id": "6027",
-   "rank": 41
-  },
-  {
-   "id": "6572290447",
-   "bundleId": "com.playwithfurcifer.bpb.ios",
-   "name": "バックパック・バトル",
-   "developer": "Yaozuo Games Ltd",
-   "releaseDate": "2026-02-04T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 42
-  },
-  {
-   "id": "1356172905",
-   "bundleId": "com.Majorariatto.GOI",
-   "name": "Golfing Over It",
-   "developer": "Alvaro Mahillo Sanchez-Mateos",
-   "releaseDate": "2018-03-28T08:56:03-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 43
   },
   {
    "id": "1117998129",
@@ -1440,37 +1400,37 @@
    "releaseDate": "2016-07-27T22:17:20-07:00",
    "category": "メディカル",
    "category_id": "6020",
-   "rank": 44
+   "rank": 40
   },
   {
-   "id": "6741251510",
-   "bundleId": "net.commseed.psmhrise",
-   "name": "スマスロ モンスターハンターライズ",
-   "developer": "CommSeed Corporation",
-   "releaseDate": "2025-06-01T00:00:00-07:00",
+   "id": "6748751735",
+   "bundleId": "com.RustyLake.ServantOfTheLake",
+   "name": "Servant of the Lake",
+   "developer": "Rusty Lake",
+   "releaseDate": "2026-08-13T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 45
+   "rank": 41
   },
   {
-   "id": "730263398",
-   "bundleId": "com.square-enix.dq8j",
-   "name": "ドラゴンクエストVIII 空と海と大地と呪われし姫君",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2013-12-12T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 46
+   "id": "916366645",
+   "bundleId": "au.com.savageinteractive.procreate-pocket",
+   "name": "Procreate Pocket",
+   "developer": "Savage Interactive Pty Ltd",
+   "releaseDate": "2014-12-17T14:48:10-07:00",
+   "category": "グラフィック／デザイン",
+   "category_id": "6027",
+   "rank": 42
   },
   {
-   "id": "6789872736",
-   "bundleId": "com.honda.grayarchipelago",
-   "name": "灰環のアーキペラゴ",
-   "developer": "seiji honda",
-   "releaseDate": "2026-07-30T00:00:00-07:00",
+   "id": "1456547302",
+   "bundleId": "com.7thbeat.adofai",
+   "name": "A Dance of Fire and Ice",
+   "developer": "7th Beat Games S.A.C.",
+   "releaseDate": "2019-04-22T12:56:48-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 47
+   "rank": 43
   },
   {
    "id": "6799366732",
@@ -1480,14 +1440,54 @@
    "releaseDate": "2026-08-28T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
+   "rank": 44
+  },
+  {
+   "id": "6789872736",
+   "bundleId": "com.honda.grayarchipelago",
+   "name": "灰環のアーキペラゴ",
+   "developer": "seiji honda",
+   "releaseDate": "2026-07-30T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 45
+  },
+  {
+   "id": "949737947",
+   "bundleId": "com.square-enix.dq6j",
+   "name": "ドラゴンクエストVI 幻の大地",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2015-06-11T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 46
+  },
+  {
+   "id": "6572290447",
+   "bundleId": "com.playwithfurcifer.bpb.ios",
+   "name": "バックパック・バトル",
+   "developer": "Yaozuo Games Ltd",
+   "releaseDate": "2026-02-04T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 47
+  },
+  {
+   "id": "6749255805",
+   "bundleId": "jp.co.loxarc.surveil.prod",
+   "name": "日本事故物件監視協会 -JSP-",
+   "developer": "株式会社Loxarc",
+   "releaseDate": "2025-08-15T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
    "rank": 48
   },
   {
-   "id": "1573482724",
-   "bundleId": "com.sidelabs.Denver",
-   "name": "Coffee Inc 2",
-   "developer": "Side Labs LLC",
-   "releaseDate": "2021-11-29T00:00:00-07:00",
+   "id": "6761328517",
+   "bundleId": "com.GameCoaster.DungeonWithin",
+   "name": "ダンジョンウィズイン",
+   "developer": "GameCoaster",
+   "releaseDate": "2026-04-24T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 49
@@ -1503,84 +1503,14 @@
    "rank": 50
   },
   {
-   "id": "500676238",
-   "bundleId": "com.appmadang.BlackVideo",
-   "name": "ブラックビデオ (BlackVideo)",
-   "developer": "AppMadang",
-   "releaseDate": "2012-02-17T16:22:15-07:00",
-   "category": "写真／ビデオ",
-   "category_id": "6008",
+   "id": "1573482724",
+   "bundleId": "com.sidelabs.Denver",
+   "name": "Coffee Inc 2",
+   "developer": "Side Labs LLC",
+   "releaseDate": "2021-11-29T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
    "rank": 51
-  },
-  {
-   "id": "6759634099",
-   "bundleId": "jp.dorasu.apps.revuestarlight",
-   "name": "L 少女 歌劇 レヴュースタァライト -The SLOT-",
-   "developer": "DORASU CORPORATION",
-   "releaseDate": "2026-06-25T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 52
-  },
-  {
-   "id": "6761328517",
-   "bundleId": "com.GameCoaster.DungeonWithin",
-   "name": "ダンジョンウィズイン",
-   "developer": "GameCoaster",
-   "releaseDate": "2026-04-24T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 53
-  },
-  {
-   "id": "1164801111",
-   "bundleId": "com.tantsissa.AutoSleep",
-   "name": "AutoSleep 睡眠の追跡をWatchで",
-   "developer": "Tantsissa",
-   "releaseDate": "2016-12-19T20:18:30-07:00",
-   "category": "ヘルスケア／フィットネス",
-   "category_id": "6013",
-   "rank": 54
-  },
-  {
-   "id": "479428095",
-   "bundleId": "com.square-enix.chronotriggerjpn",
-   "name": "クロノ・トリガー （アップグレード版）",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2011-12-09T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 55
-  },
-  {
-   "id": "6786246807",
-   "bundleId": "net.kairosoft.iOS.fashion",
-   "name": "ファッションモール物語",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2026-07-03T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 56
-  },
-  {
-   "id": "6759147233",
-   "bundleId": "jp.sammynet.appstore.cp0006",
-   "name": "スマスロ 北斗の拳 転生の章2",
-   "developer": "Sammy Networks Co., Ltd.",
-   "releaseDate": "2026-06-15T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 57
-  },
-  {
-   "id": "6762803589",
-   "bundleId": "com.Friedemann.SlotsAndDaggers",
-   "name": "Slots & Daggers",
-   "developer": "Future Friends Games",
-   "releaseDate": "2026-08-17T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 58
   },
   {
    "id": "6463375487",
@@ -1590,37 +1520,67 @@
    "releaseDate": "2024-02-04T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 59
+   "rank": 52
   },
   {
-   "id": "1583472073",
-   "bundleId": "com.harusankaigo.CareWorkerExamPro",
-   "name": "介護福祉士 過去問(完全版)",
-   "developer": "SOCIAL NOTE CO., LTD.",
-   "releaseDate": "2021-08-30T00:00:00-07:00",
-   "category": "教育",
-   "category_id": "6017",
-   "rank": 60
-  },
-  {
-   "id": "1239299402",
-   "bundleId": "jp.co.capcom.sf4cewd",
-   "name": "ストリートファイターIV CHAMPION EDITION",
-   "developer": "CAPCOM",
-   "releaseDate": "2017-07-11T21:31:31-07:00",
+   "id": "730263398",
+   "bundleId": "com.square-enix.dq8j",
+   "name": "ドラゴンクエストVIII 空と海と大地と呪われし姫君",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2013-12-12T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 61
+   "rank": 53
   },
   {
-   "id": "6746705608",
-   "bundleId": "com.tantsissa.AutoSnore",
-   "name": "AutoSnore: いびきレコーダー",
-   "developer": "Tantsissa",
-   "releaseDate": "2025-11-02T00:00:00-07:00",
-   "category": "メディカル",
-   "category_id": "6020",
-   "rank": 62
+   "id": "1356172905",
+   "bundleId": "com.Majorariatto.GOI",
+   "name": "Golfing Over It",
+   "developer": "Alvaro Mahillo Sanchez-Mateos",
+   "releaseDate": "2018-03-28T08:56:03-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 54
+  },
+  {
+   "id": "6759147233",
+   "bundleId": "jp.sammynet.appstore.cp0006",
+   "name": "スマスロ 北斗の拳 転生の章2",
+   "developer": "Sammy Networks Co., Ltd.",
+   "releaseDate": "2026-06-15T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 55
+  },
+  {
+   "id": "479428095",
+   "bundleId": "com.square-enix.chronotriggerjpn",
+   "name": "クロノ・トリガー （アップグレード版）",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2011-12-09T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 56
+  },
+  {
+   "id": "500676238",
+   "bundleId": "com.appmadang.BlackVideo",
+   "name": "ブラックビデオ (BlackVideo)",
+   "developer": "AppMadang",
+   "releaseDate": "2012-02-17T16:22:15-07:00",
+   "category": "写真／ビデオ",
+   "category_id": "6008",
+   "rank": 57
+  },
+  {
+   "id": "6786246807",
+   "bundleId": "net.kairosoft.iOS.fashion",
+   "name": "ファッションモール物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2026-07-03T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 58
   },
   {
    "id": "6755099956",
@@ -1630,17 +1590,17 @@
    "releaseDate": "2025-12-02T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 63
+   "rank": 59
   },
   {
-   "id": "6749560544",
-   "bundleId": "net.kairosoft.iOS.demoncastle",
-   "name": "魔王城ものがたり",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2025-08-06T00:00:00-07:00",
+   "id": "6762803589",
+   "bundleId": "com.Friedemann.SlotsAndDaggers",
+   "name": "Slots & Daggers",
+   "developer": "Future Friends Games",
+   "releaseDate": "2026-08-17T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 64
+   "rank": 60
   },
   {
    "id": "1583706593",
@@ -1650,57 +1610,27 @@
    "releaseDate": "2021-08-31T00:00:00-07:00",
    "category": "教育",
    "category_id": "6017",
-   "rank": 65
+   "rank": 61
   },
   {
-   "id": "6755809787",
-   "bundleId": "jp.co.loxarc.jsp2.prod",
-   "name": "日本事故物件監視協会2 -JSP2-",
-   "developer": "株式会社Loxarc",
-   "releaseDate": "2025-12-24T00:00:00-07:00",
+   "id": "1239299402",
+   "bundleId": "jp.co.capcom.sf4cewd",
+   "name": "ストリートファイターIV CHAMPION EDITION",
+   "developer": "CAPCOM",
+   "releaseDate": "2017-07-11T21:31:31-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 66
+   "rank": 62
   },
   {
-   "id": "1372670435",
-   "bundleId": "com.square-enix.DQMTerryjp",
-   "name": "ドラゴンクエストモンスターズ　テリーのワンダーランドSP",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2018-11-06T11:53:28-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 67
-  },
-  {
-   "id": "6742085982",
-   "bundleId": "com.PLAYISM.GNOSIA",
-   "name": "グノーシア",
-   "developer": "ACTIVE GAMING MEDIA Inc.",
-   "releaseDate": "2026-03-15T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 68
-  },
-  {
-   "id": "1034159412",
-   "bundleId": "com.square-enix.dq7j",
-   "name": "ドラゴンクエストVII エデンの戦士たち",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2015-09-17T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 69
-  },
-  {
-   "id": "763692274",
-   "bundleId": "com.rockstargames.gta3sa",
-   "name": "Grand Theft Auto: San Andreas",
-   "developer": "Rockstar Games",
-   "releaseDate": "2013-12-12T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 70
+   "id": "6746705608",
+   "bundleId": "com.tantsissa.AutoSnore",
+   "name": "AutoSnore: いびきレコーダー",
+   "developer": "Tantsissa",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "category": "メディカル",
+   "category_id": "6020",
+   "rank": 63
   },
   {
    "id": "1522407890",
@@ -1710,187 +1640,17 @@
    "releaseDate": "2022-02-16T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 71
+   "rank": 64
   },
   {
-   "id": "6758579274",
-   "bundleId": "com.yurugames.sanposhin",
-   "name": "さんぽ神｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-   "developer": "Qdan Inc.",
-   "releaseDate": "2026-03-30T00:00:00-07:00",
-   "category": "エンターテインメント",
-   "category_id": "6016",
-   "rank": 72
-  },
-  {
-   "id": "6754688764",
-   "bundleId": "jp.co.spikechunsoft.ShirenTheWanderer6Plus.ww",
-   "name": "不思議のダンジョン 風来のシレン6plus",
-   "developer": "Spike-Chunsoft CO, LTD.",
-   "releaseDate": "2026-02-04T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 73
-  },
-  {
-   "id": "6758508981",
-   "bundleId": "jp.sammynet.appstore.cp0008",
-   "name": "スマスロ 化物語",
-   "developer": "Sammy Networks Co., Ltd.",
-   "releaseDate": "2026-03-11T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 74
-  },
-  {
-   "id": "6758328352",
-   "bundleId": "com.fundayfactory.scritchyscratchy",
-   "name": "Scritchy Scratchy",
-   "developer": "Funday Games ApS",
-   "releaseDate": "2026-03-18T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 75
-  },
-  {
-   "id": "1449584007",
-   "bundleId": "com.elf-audio.koala",
-   "name": "Koala Sampler • Beat Maker",
-   "developer": "Mazbox Limited",
-   "releaseDate": "2019-02-28T10:02:40-07:00",
-   "category": "ミュージック",
-   "category_id": "6011",
-   "rank": 76
-  },
-  {
-   "id": "6738670095",
-   "bundleId": "com.gmodecorp.atamaoshiri",
-   "name": "あたまおしりゲーム",
-   "developer": "G-MODE Corporation",
-   "releaseDate": "2024-12-31T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 77
-  },
-  {
-   "id": "6755508035",
-   "bundleId": "jp.sammynet.appstore.cp0007",
-   "name": "スマスロ 東京リベンジャーズ",
-   "developer": "Sammy Networks Co., Ltd.",
-   "releaseDate": "2026-02-09T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 78
-  },
-  {
-   "id": "6670434812",
-   "bundleId": "net.commseed.pskarakuricircus",
-   "name": "パチスロ からくりサーカス",
-   "developer": "CommSeed Corporation",
-   "releaseDate": "2024-11-05T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 79
-  },
-  {
-   "id": "1575192531",
-   "bundleId": "net.kairosoft.iOS.themepark",
-   "name": "ゆうえんち夢物語",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2021-07-08T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 80
-  },
-  {
-   "id": "1432582444",
-   "bundleId": "com.bilingirl.travel",
-   "name": "旅行英会話 - Help me Travel",
-   "developer": "バイリンガール",
-   "releaseDate": "2018-09-27T08:58:56-07:00",
-   "category": "旅行",
-   "category_id": "6003",
-   "rank": 81
-  },
-  {
-   "id": "6756707224",
-   "bundleId": "com.shueisha-games.umdc",
-   "name": "都市伝説解体センター",
-   "developer": "SHUEISHA GAMES",
-   "releaseDate": "2026-03-17T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 82
-  },
-  {
-   "id": "6502453075",
-   "bundleId": "com.playstack.balatropremium",
-   "name": "Balatro",
-   "developer": "Playstack Ltd",
-   "releaseDate": "2024-09-26T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 83
-  },
-  {
-   "id": "1094038347",
-   "bundleId": "com.omolgamestudio.TheElevator",
-   "name": "君しかいない",
-   "developer": "Danil Malinov",
-   "releaseDate": "2016-10-05T14:20:42-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 84
-  },
-  {
-   "id": "6473873659",
-   "bundleId": "jp.co.sundenshi.toaru2p",
-   "name": "Pとある魔術の禁書目録２",
-   "developer": "SUNSOFT",
-   "releaseDate": "2024-01-31T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 85
-  },
-  {
-   "id": "504102949",
-   "bundleId": "com.studyapp.pukogyo2",
-   "name": "パブロフ簿記２級工業簿記",
-   "developer": "Atsuko Yoseda",
-   "releaseDate": "2012-03-02T17:37:48-07:00",
+   "id": "1583472073",
+   "bundleId": "com.harusankaigo.CareWorkerExamPro",
+   "name": "介護福祉士 過去問(完全版)",
+   "developer": "SOCIAL NOTE CO., LTD.",
+   "releaseDate": "2021-08-30T00:00:00-07:00",
    "category": "教育",
    "category_id": "6017",
-   "rank": 86
-  },
-  {
-   "id": "465136874",
-   "bundleId": "com.pubrof.pubrofboki301",
-   "name": "パブロフ簿記３級",
-   "developer": "yudai yoseda",
-   "releaseDate": "2011-09-20T20:11:49-07:00",
-   "category": "教育",
-   "category_id": "6017",
-   "rank": 87
-  },
-  {
-   "id": "6763737180",
-   "bundleId": "com.seesun.ophoto",
-   "name": "YoungPhoto - エモい構図カメラ",
-   "developer": "Seungyun Kim",
-   "releaseDate": "2026-06-26T00:00:00-07:00",
-   "category": "写真／ビデオ",
-   "category_id": "6008",
-   "rank": 88
-  },
-  {
-   "id": "1291427111",
-   "bundleId": "com.playdigious.evoland2",
-   "name": "Evoland 2",
-   "developer": "Playdigious",
-   "releaseDate": "2018-02-27T23:54:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 89
+   "rank": 65
   },
   {
    "id": "469342624",
@@ -1900,57 +1660,187 @@
    "releaseDate": "2011-12-21T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 90
+   "rank": 66
   },
   {
-   "id": "6751231357",
-   "bundleId": "net.commseed.karakuri2maou",
-   "name": "eフィーバーからくりサーカス2 魔王Ver.",
-   "developer": "CommSeed Corporation",
-   "releaseDate": "2025-12-15T00:00:00-07:00",
+   "id": "6758579274",
+   "bundleId": "com.yurugames.sanposhin",
+   "name": "さんぽ神｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
+   "developer": "Qdan Inc.",
+   "releaseDate": "2026-03-30T00:00:00-07:00",
+   "category": "エンターテインメント",
+   "category_id": "6016",
+   "rank": 67
+  },
+  {
+   "id": "6755809787",
+   "bundleId": "jp.co.loxarc.jsp2.prod",
+   "name": "日本事故物件監視協会2 -JSP2-",
+   "developer": "株式会社Loxarc",
+   "releaseDate": "2025-12-24T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 91
+   "rank": 68
   },
   {
-   "id": "6759912958",
-   "bundleId": "com.takasa-works.genkoplanner",
-   "name": "原稿プランナー",
-   "developer": "TAKASA WORKS",
-   "releaseDate": "2026-03-15T00:00:00-07:00",
-   "category": "ライフスタイル",
-   "category_id": "6012",
-   "rank": 92
-  },
-  {
-   "id": "6755903573",
-   "bundleId": "com.rumahsaku.sonpo-daigaku",
-   "name": "損保大学課程　試験対策",
-   "developer": "RUMAHSAKU CORP.",
-   "releaseDate": "2025-12-01T00:00:00-07:00",
-   "category": "教育",
-   "category_id": "6017",
-   "rank": 93
-  },
-  {
-   "id": "6670190133",
-   "bundleId": "net.kairosoft.iOS.dorayaki",
-   "name": "ドラえもんのどら焼き屋さん物語",
+   "id": "6749560544",
+   "bundleId": "net.kairosoft.iOS.demoncastle",
+   "name": "魔王城ものがたり",
    "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2024-09-22T00:00:00-07:00",
+   "releaseDate": "2025-08-06T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 94
+   "rank": 69
   },
   {
-   "id": "6499201223",
-   "bundleId": "broad-connect.net.CalCs",
-   "name": "CalCs - Calendar Complications",
-   "developer": "Akihiro Usui",
-   "releaseDate": "2024-04-24T00:00:00-07:00",
-   "category": "ユーティリティ",
-   "category_id": "6002",
-   "rank": 95
+   "id": "1372670435",
+   "bundleId": "com.square-enix.DQMTerryjp",
+   "name": "ドラゴンクエストモンスターズ　テリーのワンダーランドSP",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2018-11-06T11:53:28-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 70
+  },
+  {
+   "id": "1548403918",
+   "bundleId": "jp.co.kitadenshi.sfunkyjuggler2",
+   "name": "Sファンキージャグラー2",
+   "developer": "Kita Denshi Corporation",
+   "releaseDate": "2022-02-16T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 71
+  },
+  {
+   "id": "6758508981",
+   "bundleId": "jp.sammynet.appstore.cp0008",
+   "name": "スマスロ 化物語",
+   "developer": "Sammy Networks Co., Ltd.",
+   "releaseDate": "2026-03-11T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 72
+  },
+  {
+   "id": "763692274",
+   "bundleId": "com.rockstargames.gta3sa",
+   "name": "Grand Theft Auto: San Andreas",
+   "developer": "Rockstar Games",
+   "releaseDate": "2013-12-12T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 73
+  },
+  {
+   "id": "6742085982",
+   "bundleId": "com.PLAYISM.GNOSIA",
+   "name": "グノーシア",
+   "developer": "ACTIVE GAMING MEDIA Inc.",
+   "releaseDate": "2026-03-15T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 74
+  },
+  {
+   "id": "6756707224",
+   "bundleId": "com.shueisha-games.umdc",
+   "name": "都市伝説解体センター",
+   "developer": "SHUEISHA GAMES",
+   "releaseDate": "2026-03-17T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 75
+  },
+  {
+   "id": "1034159412",
+   "bundleId": "com.square-enix.dq7j",
+   "name": "ドラゴンクエストVII エデンの戦士たち",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2015-09-17T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 76
+  },
+  {
+   "id": "6754688764",
+   "bundleId": "jp.co.spikechunsoft.ShirenTheWanderer6Plus.ww",
+   "name": "不思議のダンジョン 風来のシレン6plus",
+   "developer": "Spike-Chunsoft CO, LTD.",
+   "releaseDate": "2026-02-04T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 77
+  },
+  {
+   "id": "6502453075",
+   "bundleId": "com.playstack.balatropremium",
+   "name": "Balatro",
+   "developer": "Playstack Ltd",
+   "releaseDate": "2024-09-26T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 78
+  },
+  {
+   "id": "1449584007",
+   "bundleId": "com.elf-audio.koala",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "releaseDate": "2019-02-28T10:02:40-07:00",
+   "category": "ミュージック",
+   "category_id": "6011",
+   "rank": 79
+  },
+  {
+   "id": "6473873659",
+   "bundleId": "jp.co.sundenshi.toaru2p",
+   "name": "Pとある魔術の禁書目録２",
+   "developer": "SUNSOFT",
+   "releaseDate": "2024-01-31T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 80
+  },
+  {
+   "id": "6670434812",
+   "bundleId": "net.commseed.pskarakuricircus",
+   "name": "パチスロ からくりサーカス",
+   "developer": "CommSeed Corporation",
+   "releaseDate": "2024-11-05T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 81
+  },
+  {
+   "id": "1432582444",
+   "bundleId": "com.bilingirl.travel",
+   "name": "旅行英会話 - Help me Travel",
+   "developer": "バイリンガール",
+   "releaseDate": "2018-09-27T08:58:56-07:00",
+   "category": "旅行",
+   "category_id": "6003",
+   "rank": 82
+  },
+  {
+   "id": "6739317717",
+   "bundleId": "jp.sammynet.appstore.cp0001",
+   "name": "パチスロ甲鉄城のカバネリ",
+   "developer": "Sammy Networks Co., Ltd.",
+   "releaseDate": "2025-01-16T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 83
+  },
+  {
+   "id": "6763737180",
+   "bundleId": "com.seesun.ophoto",
+   "name": "YoungPhoto - エモい構図カメラ",
+   "developer": "Seungyun Kim",
+   "releaseDate": "2026-06-26T00:00:00-07:00",
+   "category": "写真／ビデオ",
+   "category_id": "6008",
+   "rank": 84
   },
   {
    "id": "1319618742",
@@ -1960,27 +1850,147 @@
    "releaseDate": "2017-12-06T11:27:16-07:00",
    "category": "ゲーム",
    "category_id": "6014",
+   "rank": 85
+  },
+  {
+   "id": "6758328352",
+   "bundleId": "com.fundayfactory.scritchyscratchy",
+   "name": "Scritchy Scratchy",
+   "developer": "Funday Games ApS",
+   "releaseDate": "2026-03-18T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 86
+  },
+  {
+   "id": "1094038347",
+   "bundleId": "com.omolgamestudio.TheElevator",
+   "name": "君しかいない",
+   "developer": "Danil Malinov",
+   "releaseDate": "2016-10-05T14:20:42-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 87
+  },
+  {
+   "id": "6751231357",
+   "bundleId": "net.commseed.karakuri2maou",
+   "name": "eフィーバーからくりサーカス2 魔王Ver.",
+   "developer": "CommSeed Corporation",
+   "releaseDate": "2025-12-15T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 88
+  },
+  {
+   "id": "504102949",
+   "bundleId": "com.studyapp.pukogyo2",
+   "name": "パブロフ簿記２級工業簿記",
+   "developer": "Atsuko Yoseda",
+   "releaseDate": "2012-03-02T17:37:48-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 89
+  },
+  {
+   "id": "1350400235",
+   "bundleId": "com.Level5.LT1RJP",
+   "name": "レイトン教授と不思議な町 EXHD for スマートフォン",
+   "developer": "Level-5 Inc.",
+   "releaseDate": "2018-07-04T17:09:44-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 90
+  },
+  {
+   "id": "6755508035",
+   "bundleId": "jp.sammynet.appstore.cp0007",
+   "name": "スマスロ 東京リベンジャーズ",
+   "developer": "Sammy Networks Co., Ltd.",
+   "releaseDate": "2026-02-09T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 91
+  },
+  {
+   "id": "1492041539",
+   "bundleId": "com.square-enix.FFPR6",
+   "name": "FINAL FANTASY VI",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2022-02-23T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 92
+  },
+  {
+   "id": "1575192531",
+   "bundleId": "net.kairosoft.iOS.themepark",
+   "name": "ゆうえんち夢物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2021-07-08T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 93
+  },
+  {
+   "id": "6738670095",
+   "bundleId": "com.gmodecorp.atamaoshiri",
+   "name": "あたまおしりゲーム",
+   "developer": "G-MODE Corporation",
+   "releaseDate": "2024-12-31T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 94
+  },
+  {
+   "id": "6755903573",
+   "bundleId": "com.rumahsaku.sonpo-daigaku",
+   "name": "損保大学課程　試験対策",
+   "developer": "RUMAHSAKU CORP.",
+   "releaseDate": "2025-12-01T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 95
+  },
+  {
+   "id": "6670190133",
+   "bundleId": "net.kairosoft.iOS.dorayaki",
+   "name": "ドラえもんのどら焼き屋さん物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2024-09-22T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
    "rank": 96
   },
   {
-   "id": "1313164055",
-   "bundleId": "com.968v.EE35FilmCamera",
-   "name": "EE35 フィルムカメラ",
-   "developer": "EIGHTIVE DESIGN, Inc.",
-   "releaseDate": "2017-11-15T04:46:26-07:00",
-   "category": "写真／ビデオ",
-   "category_id": "6008",
+   "id": "465136874",
+   "bundleId": "com.pubrof.pubrofboki301",
+   "name": "パブロフ簿記３級",
+   "developer": "yudai yoseda",
+   "releaseDate": "2011-09-20T20:11:49-07:00",
+   "category": "教育",
+   "category_id": "6017",
    "rank": 97
   },
   {
-   "id": "1492041611",
-   "bundleId": "com.square-enix.FFPR5",
-   "name": "FINAL FANTASY V",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2021-11-10T00:00:00-07:00",
+   "id": "6499201223",
+   "bundleId": "broad-connect.net.CalCs",
+   "name": "CalCs - Calendar Complications",
+   "developer": "Akihiro Usui",
+   "releaseDate": "2024-04-24T00:00:00-07:00",
+   "category": "ユーティリティ",
+   "category_id": "6002",
+   "rank": 98
+  },
+  {
+   "id": "336577502",
+   "bundleId": "com.yourcompany.imJugglerEX",
+   "name": "アイムジャグラーＥＸ",
+   "developer": "Kita Denshi Corporation",
+   "releaseDate": "2009-11-11T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
-   "rank": 98
+   "rank": 99
   },
   {
    "id": "6759427578",
@@ -1988,16 +1998,6 @@
    "name": "Dungeon Antiqua 2",
    "developer": "合同会社しろもふファクトリー",
    "releaseDate": "2026-03-06T00:00:00-07:00",
-   "category": "ゲーム",
-   "category_id": "6014",
-   "rank": 99
-  },
-  {
-   "id": "6739317717",
-   "bundleId": "jp.sammynet.appstore.cp0001",
-   "name": "パチスロ甲鉄城のカバネリ",
-   "developer": "Sammy Networks Co., Ltd.",
-   "releaseDate": "2025-01-16T00:00:00-07:00",
    "category": "ゲーム",
    "category_id": "6014",
    "rank": 100

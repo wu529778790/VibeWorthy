@@ -214,6 +214,11 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .tag.fresh { background: var(--tag-fresh-bg); color: var(--fresh); }
 .tag.indie { background: var(--tag-indie-bg); color: var(--accent); }
 .tag.game { background: var(--panel-2); color: var(--muted); }
+.score-chip {
+  display: inline-block; margin-left: 6px; padding: 1px 9px; vertical-align: 1px;
+  border: 1px solid color-mix(in srgb, var(--fresh) 45%, transparent);
+  border-radius: 999px; color: var(--fresh); font-size: 11.5px; font-variant-numeric: tabular-nums;
+}
 .day-note { color: var(--muted); font-size: 13px; margin: 4px 0 2px; }
 .empty-block { color: var(--muted); font-size: 14px; padding: 18px 4px; }
 .list-head { display: flex; align-items: baseline; gap: 10px; margin: 18px 0 2px; }

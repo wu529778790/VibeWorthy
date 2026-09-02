@@ -40,6 +40,9 @@
    "developer": "Netflix, Inc.",
    "category": "Entertainment",
    "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
    "source_region": "us",
    "releaseDate": "2010-04-01T20:41:34Z",
    "age_days": 5997,
@@ -88,6 +91,9 @@
    "developer": "Univision Communications Inc.",
    "category": "Entertainment",
    "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
    "source_region": "us",
    "releaseDate": "2021-02-28T08:00:00Z",
    "age_days": 2012,
@@ -136,6 +142,9 @@
    "developer": "PicsArt, Inc.",
    "category": "Photo & Video",
    "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
    "source_region": "us",
    "releaseDate": "2013-01-02T22:14:40Z",
    "age_days": 4990,
@@ -184,6 +193,9 @@
    "developer": "Google",
    "category": "Health & Fitness",
    "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
    "source_region": "us",
    "releaseDate": "2011-10-18T04:18:41Z",
    "age_days": 5433,
@@ -227,11 +239,466 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2280,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5608,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "490179405",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-01-06T19:59:32Z",
+   "age_days": 5352,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "jp": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "kr": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "tw": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "hk": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "gb": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "de": {
+     "available": true,
+     "name": "Okta Verify"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "535509415",
+   "name": "Costco",
+   "developer": "Costco Wholesale Corporation",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-07-06T15:08:48Z",
+   "age_days": 5171,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "638323895",
+   "name": "BURGER KING® App",
+   "developer": "Burger King Corporation",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-05-08T07:00:00Z",
+   "age_days": 4865,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497716362",
+   "name": "TonalEnergy Tuner & Metronome",
+   "developer": "TonalEnergy, Inc",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-02-17T16:24:35-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #13（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "TonalEnergy 调音器—节拍器"
+    },
+    "jp": {
+     "available": true,
+     "name": "TonalEnergyチューナーとメトロノーム"
+    },
+    "kr": {
+     "available": true,
+     "name": "TonalEnergy Tuner & Metronome"
+    },
+    "tw": {
+     "available": true,
+     "name": "TonalEnergy 調音器—節拍器"
+    },
+    "hk": {
+     "available": true,
+     "name": "TonalEnergy 調音器—節拍器"
+    },
+    "gb": {
+     "available": true,
+     "name": "TonalEnergy Tuner & Metronome"
+    },
+    "de": {
+     "available": true,
+     "name": "TonalEnergy Stimmgerät & Metro"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "916366645",
+   "name": "Procreate Pocket",
+   "developer": "Savage Interactive Pty Ltd",
+   "category": "Graphics & Design",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-12-17T14:48:10-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #16（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "jp": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "kr": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "tw": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "hk": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "gb": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "de": {
+     "available": true,
+     "name": "Procreate Pocket"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6800616114",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-08-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #20（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "play_music_theory"
+    },
+    "jp": {
+     "available": true,
+     "name": "play_music_theory"
+    },
+    "kr": {
+     "available": null,
+     "error": "fetch failed"
+    },
+    "tw": {
+     "available": null,
+     "error": "fetch failed"
+    },
+    "hk": {
+     "available": null,
+     "error": "fetch failed"
+    },
+    "gb": {
+     "available": null,
+     "error": "fetch failed"
+    },
+    "de": {
+     "available": null,
+     "error": "fetch failed"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1303222868",
+   "name": "Paprika Recipe Manager 3",
+   "developer": "Hindsight Labs LLC",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-11-15T03:55:29-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #25（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Paprika食谱管理3"
+    },
+    "jp": {
+     "available": true,
+     "name": "Paprika レシピ・マネージャー３"
+    },
+    "kr": {
+     "available": true,
+     "name": "Paprika Recipe Manager 3"
+    },
+    "tw": {
+     "available": true,
+     "name": "Paprika Recipe Manager 3"
+    },
+    "hk": {
+     "available": true,
+     "name": "Paprika Recipe Manager 3"
+    },
+    "gb": {
+     "available": true,
+     "name": "Paprika Recipe Manager 3"
+    },
+    "de": {
+     "available": true,
+     "name": "Paprika Rezept-Manager 3"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "6711336814",
    "name": "美职篮全明星",
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "category": "Games",
    "is_game": true,
+   "is_indie": null,
+   "score": 2,
+   "direction": "out",
    "source_region": "cn",
    "releaseDate": "2025-03-24T07:00:00Z",
    "age_days": 527,
@@ -275,142 +742,49 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "6502453075",
-   "name": "Balatro",
-   "developer": "Playstack Ltd",
+   "id": "6740698426",
+   "name": "帝国传奇：像素英雄",
+   "developer": "Hangzhou Qingyou Network Co., Ltd.",
    "category": "Games",
    "is_game": true,
-   "source_region": "us",
-   "releaseDate": "2024-09-26T00:00:00-07:00",
-   "age_days": null,
+   "is_indie": null,
+   "score": 0,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-03-26T07:00:00Z",
+   "age_days": 160,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #11（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Balatro"
-    },
-    "kr": {
-     "available": true,
-     "name": "Balatro"
-    },
-    "tw": {
-     "available": true,
-     "name": "Balatro"
-    },
-    "hk": {
-     "available": true,
-     "name": "Balatro"
-    },
-    "gb": {
-     "available": true,
-     "name": "Balatro"
-    },
-    "de": {
-     "available": true,
-     "name": "Balatro"
-    }
-   },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "763692274",
-   "name": "Grand Theft Auto: San Andreas",
-   "developer": "Rockstar Games",
-   "category": "Games",
-   "is_game": true,
-   "source_region": "us",
-   "releaseDate": "2013-12-12T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #12（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Grand Theft Auto: San Andreas"
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": true,
-     "name": "Grand Theft Auto: San Andreas"
-    },
-    "hk": {
-     "available": true,
-     "name": "Grand Theft Auto: San Andreas"
-    },
-    "gb": {
-     "available": true,
-     "name": "Grand Theft Auto: San Andreas"
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国/韩国/德国",
-   "missing_regions": [
-    "cn",
-    "kr",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "497716362",
-   "name": "TonalEnergy Tuner & Metronome",
-   "developer": "TonalEnergy, Inc",
-   "category": "Music",
-   "is_game": false,
-   "source_region": "us",
-   "releaseDate": "2012-02-17T16:24:35-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #13（美国）"
+     "name": "Empires Game"
     },
     "cn": {
      "available": true,
-     "name": "TonalEnergy 调音器—节拍器"
+     "evidence": "paid 榜 #95（中国）"
     },
     "jp": {
      "available": true,
-     "name": "TonalEnergyチューナーとメトロノーム"
+     "name": "Empires Game"
     },
     "kr": {
      "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
+     "name": "Empires Game"
     },
     "tw": {
      "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
+     "name": "Empires Game"
     },
     "hk": {
      "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
+     "name": "Empires Game"
     },
     "gb": {
      "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
+     "name": "Empires Game"
     },
     "de": {
      "available": true,
-     "name": "TonalEnergy Stimmgerät & Metro"
+     "name": "Empires Game"
     }
    },
    "arbitrage_hint": null,

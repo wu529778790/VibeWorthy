@@ -59,6 +59,9 @@ async function loadDay(date) {
       hint: r.arbitrage_hint, evidence: r.regions?.[src]?.evidence ?? "",
       links,
       is_game: r.is_game ?? null,
+      is_indie: r.is_indie ?? null,
+      direction: r.direction ?? "cross",
+      score: r.score ?? 0,
     });
   }
   return { items, hasYoungScan, entrantCount: entrants.length };
@@ -70,7 +73,7 @@ function rowHtml(a) {
       .map((cc) => `<a class="region-link" href="https://apps.apple.com/${cc}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(REGION_MAP[cc]?.label ?? cc)}</a>`)
       .join(" ");
     return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
-      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a></div>
+      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${indieHtml(a)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${a.score ?? "-"}</span></div>
       <div class="c-cat">${esc(a.category ?? "-")}</div>
       <div class="c-dev">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${esc(a.evidence)}</div>
@@ -92,24 +95,32 @@ const gameTag = (a) => (a.is_game === true ? `<span class="tag game">游戏</spa
 function filtered(type) {
   if (!dayData) return [];
   const q = query.trim().toLowerCase();
+  const matchType = (a) => {
+    if (type === "in" || type === "out") return a.type === "arb" && a.direction === type;
+    return a.type === type;
+  };
   return dayData.items
-    .filter((a) => (type === "all" || a.type === type))
+    .filter(matchType)
     .filter((a) => region === "all" || a.region === region)
     .filter((a) => cat === "all" || (cat === "game" ? a.is_game === true : a.is_game === false))
     .filter((a) => !q || [a.name, a.developer, a.category].some((f) => (f || "").toLowerCase().includes(q)))
-    .sort((x, y) => (x.type === y.type || type !== "all" ? ageOf(x) - ageOf(y) : 0));
+    .sort((x, y) => {
+      if (type === "in" || type === "out") return (y.score ?? 0) - (x.score ?? 0); // 机会按可执行度排
+      return ageOf(x) - ageOf(y);
+    });
 }
 
 const TYPE_META = {
-  new: { title: "新 App 冲榜", cls: "n-new", desc: "在榜且上架 ≤30 天", empty: "今日无" },
-  fresh: { title: "赚钱信号", cls: "n-fresh", desc: "在榜且上架 31-90 天，三个月内被用户用钱投票", empty: "今日无" },
-  arb: { title: "搬运机会", cls: "n-arb", desc: "一个区在榜、另一个区空缺，需人工复核", empty: "今日无命中" },
+  new: { title: "今日动态 · 新 App 冲榜", cls: "n-new", desc: "在榜且上架 ≤30 天", empty: "今日无" },
+  fresh: { title: "被验证的信号", cls: "n-fresh", desc: "在榜且上架 31-90 天，三个月内被用户用钱投票", empty: "今日无" },
+  in: { title: "搬进中国", cls: "n-arb", desc: "其他区在榜、中国区空缺，按可执行度排序，动手前需人工复核", empty: "今日无命中" },
+  out: { title: "搬出海", cls: "n-new", desc: "中国区在榜、海外空缺，按可执行度排序，动手前需人工复核", empty: "今日无命中" },
 };
 
 function renderList() {
   const el = $("#list");
   if (!dayData) { el.innerHTML = `<div class="loading-note">加载中…</div>`; return; }
-  const groups = tab === "all" ? ["new", "fresh", "arb"] : [tab];
+  const groups = tab === "all" ? ["new", "fresh", "in", "out"] : [tab];
   let html = "";
   if (!dayData.hasYoungScan) {
     html += `<div class="day-note">该日为旧版管道数据，年轻 App 扫描未运行（09-03 起上线），仅显示搬运机会。</div>`;
@@ -118,6 +129,9 @@ function renderList() {
     const rows = filtered(t);
     const meta = TYPE_META[t];
     html += `<div class="list-head"><b class="${meta.cls}">${meta.title}</b><span>${meta.desc} · ${rows.length}</span></div>`;
+    if (t === "in" && cat === "app") {
+      html += `<div class="day-note">已默认只看应用：游戏进国需要版号，难度完全不同。点上方「游戏」筛选可切换。</div>`;
+    }
     html += rows.length ? rows.map(rowHtml).join("") : `<div class="empty-block">${meta.empty}</div>`;
   }
   el.innerHTML = html;
@@ -134,7 +148,8 @@ function renderHeroAndStats() {
   const n = (t) => dayData.items.filter((a) => a.type === t).length;
   $("#statNew").textContent = n("new");
   $("#statFresh").textContent = n("fresh");
-  $("#statArb").textContent = n("arb");
+  $("#statIn").textContent = dayData.items.filter((a) => a.type === "arb" && a.direction === "in").length;
+  $("#statOut").textContent = dayData.items.filter((a) => a.type === "arb" && a.direction === "out").length;
 
   const panel = $("#heroPanel");
   const focus = filtered("new").slice(0, 3);
@@ -177,6 +192,11 @@ async function init() {  const cfg = await jf("data/index.json");
   $("#tabs").addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     tab = b.dataset.tab;
+    // 搬进中国视图：默认隐藏游戏（需版号），用户可手动切回
+    if (tab === "in" && cat === "all") {
+      cat = "app";
+      document.querySelectorAll("#catChips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === "app"));
+    }
     document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x === b));
     renderList();
   });

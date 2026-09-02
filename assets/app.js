@@ -67,7 +67,7 @@ function rowHtml(a) {
     const regionLinks = (a.links ?? [])
       .map((cc) => `<a class="region-link" href="https://apps.apple.com/${cc}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(REGION_MAP[cc]?.label ?? cc)}</a>`)
       .join(" ");
-    return `<div class="row">
+    return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
       <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a></div>
       <div class="c-cat">${esc(a.category ?? "-")}</div>
       <div class="c-dev">${esc(a.developer ?? "-")}</div>
@@ -76,7 +76,7 @@ function rowHtml(a) {
       <div class="c-hint ${a.hint.includes("出海") ? "cn" : ""}">${esc(a.hint)}${regionLinks ? `<span class="region-links">已上架：${regionLinks}</span>` : ""}</div>
     </div>`;
   }
-  return `<div class="row">
+  return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
     <div class="c-app"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a> ${indieHtml(a)}</div>
     <div class="c-cat">${esc(a.category ?? "-")}</div>
     <div class="c-dev">${esc(a.developer ?? "-")}</div>
@@ -155,8 +155,7 @@ async function selectDay(i) {
   renderList();
 }
 
-async function init() {
-  const cfg = await jf("data/index.json");
+async function init() {  const cfg = await jf("data/index.json");
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; }
   for (const r of regions) REGION_MAP[r.cc] = r;
   // 区域筛选 chip 动态生成（与管道配置一致）
@@ -184,7 +183,89 @@ async function init() {
   });
   $("#search").addEventListener("input", (e) => { query = e.target.value; renderList(); });
 
+  // 行内点击 App 名 → 站内详情弹窗（绕开 App Store 的区域劫持）
+  $("#list").addEventListener("click", (e) => {
+    const a = e.target.closest(".c-app a");
+    if (!a || !a.href.includes("apps.apple.com")) return;
+    const row = a.closest(".row");
+    const id = row?.dataset.id, region = row?.dataset.region;
+    if (!id) return;
+    e.preventDefault();
+    openDetail(id, region || "us");
+  });
+
+  const modal = $("#modal");
+  const close = () => { modal.hidden = true; $("#modalBody").innerHTML = `<div class="loading-note">加载详情…</div>`; };
+  $("#modalClose").addEventListener("click", close);
+  $("#modalBackdrop").addEventListener("click", close);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
+
   await selectDay(dates.length - 1);
 }
 
 init().catch((err) => { $("#list").innerHTML = `<div class="empty-block">初始化失败：${esc(err.message)}（本地预览请用 http 服务打开）</div>`; });
+
+// ===== 站内详情弹窗：数据实时取自 iTunes 官方接口（支持浏览器跨域），绕开 App Store 的区域跳转 =====
+const fmtNum = (n) => (n == null ? "-" : Number(n).toLocaleString("en-US"));
+
+function detailShell(m, region) {
+  const icon = (m.artworkUrl512 || m.artworkUrl100 || "").replace(/\/\d+x\d+/, "/512x512");
+  const shots = (m.screenshotUrls || []).slice(0, 6)
+    .map((u) => `<img src="${esc(u)}" alt="${esc(m.trackName ?? "")} 截图" loading="lazy">`).join("");
+  const label = REGION_MAP[region]?.label ?? region.toUpperCase();
+  return `
+  <div class="d-head">
+    <img src="${esc(icon)}" alt="${esc(m.trackName ?? "")} 图标">
+    <div class="d-title">
+      <h3>${esc(m.trackName ?? "-")}</h3>
+      <div class="d-dev">${esc(m.sellerName ?? m.artistName ?? "-")}</div>
+      <div class="d-meta">
+        <span>分类 <b>${esc((m.genres ?? []).join(" / ") || "-")}</b></span>
+        <span>价格 <b>${esc(m.formattedPrice ?? "-")}</b></span>
+        <span>评分 <b>${m.averageUserRating != null ? Number(m.averageUserRating).toFixed(2) : "-"} (${fmtNum(m.userRatingCount)})</b></span>
+      </div>
+    </div>
+  </div>
+  <div class="d-section">
+    <h4>各区域上架情况</h4>
+    <div class="d-regions" id="dRegions">
+      <a class="d-region ok" href="https://apps.apple.com/${esc(region)}/app/id${esc(String(m.trackId))}" target="_blank" rel="noopener">${esc(label)}（当前）</a>
+    </div>
+  </div>
+  ${shots ? `<div class="d-section"><h4>预览截图</h4><div class="d-shots">${shots}</div></div>` : ""}
+  <div class="d-section"><h4>介绍</h4><div class="d-desc">${esc(m.description ?? "无")}</div></div>
+  <div class="d-note">详情实时读取自 Apple iTunes 官方接口。区域按钮指向对应商店网页；若与你 Apple ID 区域不同，手机上可能提示不可用，建议在浏览器中查看网页版。</div>`;
+}
+
+async function openDetail(id, region) {
+  const body = $("#modalBody");
+  $("#modal").hidden = false;
+  body.innerHTML = `<div class="d-loading">正在从 App Store 读取详情…</div>`;
+  let m;
+  try {
+    m = (await jf(`https://itunes.apple.com/lookup?id=${id}&country=${region}`)).results?.[0];
+  } catch { m = null; }
+  if (!m) { body.innerHTML = `<div class="d-loading">未找到该 App（可能已下架或该区域无数据）。</div>`; return; }
+  body.innerHTML = detailShell(m, region);
+
+  // 其余区域可用性并行查询，逐个补进列表
+  const holder = $("#dRegions");
+  const others = regions.filter((r) => r.cc !== region);
+  for (const r of others) {
+    const span = document.createElement("span");
+    span.className = "d-region no";
+    span.textContent = `${r.label} 查询中`;
+    holder.appendChild(span);
+    jf(`https://itunes.apple.com/lookup?id=${id}&country=${r.cc}`)
+      .then((j) => {
+        const ok = (j.results?.length ?? 0) > 0;
+        if (ok) {
+          span.className = "d-region ok";
+          span.innerHTML = `<a href="https://apps.apple.com/${esc(r.cc)}/app/id${esc(String(id))}" target="_blank" rel="noopener">${esc(r.label)}</a>`;
+        } else {
+          span.textContent = `${r.label} 未上架`;
+        }
+      })
+      .catch(() => { span.textContent = `${r.label} 查询失败`; });
+  }
+}

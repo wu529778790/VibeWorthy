@@ -7,6 +7,7 @@
    "developer": "Beijing Douyin Technology Co., Ltd.",
    "releaseDate": "2016-09-25T20:28:56-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 1
   },
   {
@@ -16,6 +17,7 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2015-10-27T20:44:09-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 2
   },
   {
@@ -25,6 +27,7 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2018-02-08T12:27:45-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 3
   },
   {
@@ -34,6 +37,7 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2011-09-08T19:02:04-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 4
   },
   {
@@ -43,6 +47,7 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2011-03-10T16:22:15-07:00",
    "category": "音乐",
+   "category_id": "6011",
    "rank": 5
   },
   {
@@ -52,6 +57,7 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2021-08-25T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 6
   },
   {
@@ -61,6 +67,7 @@
    "developer": "深圳市脸萌科技有限公司",
    "releaseDate": "2019-05-21T14:14:56-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 7
   },
   {
@@ -70,16 +77,8 @@
    "developer": "北京华品博睿网络技术有限公司",
    "releaseDate": "2014-07-12T21:03:01-07:00",
    "category": "商务",
+   "category_id": "6000",
    "rank": 8
-  },
-  {
-   "id": "590338362",
-   "bundleId": "com.netease.cloudmusic",
-   "name": "网易云音乐-数亿音乐畅听",
-   "developer": "杭州网易云音乐科技有限公司",
-   "releaseDate": "2013-01-24T04:22:25-07:00",
-   "category": "音乐",
-   "rank": 9
   },
   {
    "id": "1642894547",
@@ -88,6 +87,17 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2024-09-25T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 9
+  },
+  {
+   "id": "590338362",
+   "bundleId": "com.netease.cloudmusic",
+   "name": "网易云音乐-数亿音乐畅听",
+   "developer": "杭州网易云音乐科技有限公司",
+   "releaseDate": "2013-01-24T04:22:25-07:00",
+   "category": "音乐",
+   "category_id": "6011",
    "rank": 10
   },
   {
@@ -97,16 +107,8 @@
    "developer": "Beijing Duyou Science and Technology Co.,Ltd.",
    "releaseDate": "2012-09-18T06:49:49-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 11
-  },
-  {
-   "id": "6478492012",
-   "bundleId": "com.gof.china",
-   "name": "无尽冬日",
-   "developer": "Shanghai Qingdi Technology Company Limited",
-   "releaseDate": "2024-05-30T00:00:00-07:00",
-   "category": "游戏",
-   "rank": 12
   },
   {
    "id": "6535673811",
@@ -115,6 +117,17 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2025-08-18T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 12
+  },
+  {
+   "id": "6478492012",
+   "bundleId": "com.gof.china",
+   "name": "无尽冬日",
+   "developer": "Shanghai Qingdi Technology Company Limited",
+   "releaseDate": "2024-05-30T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 13
   },
   {
@@ -124,6 +137,7 @@
    "developer": "Beijing Douyin Technology Co., Ltd.",
    "releaseDate": "2022-03-03T00:00:00-07:00",
    "category": "音乐",
+   "category_id": "6011",
    "rank": 14
   },
   {
@@ -133,16 +147,8 @@
    "developer": "Guangzhou KuGou Technology CO. , LTD",
    "releaseDate": "2011-11-01T03:56:19-07:00",
    "category": "音乐",
+   "category_id": "6011",
    "rank": 15
-  },
-  {
-   "id": "393765873",
-   "bundleId": "com.qiyi.iphone",
-   "name": "爱奇艺-《醒来》高情感浓度谍战",
-   "developer": "Beijing Qiyi Century Science & Technology Co.,LTD.",
-   "releaseDate": "2010-09-25T19:20:43-07:00",
-   "category": "娱乐",
-   "rank": 16
   },
   {
    "id": "940547441",
@@ -151,7 +157,8 @@
    "developer": "网易移动游戏",
    "releaseDate": "2015-03-25T03:14:10-07:00",
    "category": "游戏",
-   "rank": 17
+   "category_id": "6014",
+   "rank": 16
   },
   {
    "id": "736536022",
@@ -160,7 +167,8 @@
    "developer": "bilibili",
    "releaseDate": "2013-11-09T13:17:14-07:00",
    "category": "娱乐",
-   "rank": 18
+   "category_id": "6016",
+   "rank": 17
   },
   {
    "id": "791532221",
@@ -169,16 +177,18 @@
    "developer": "乐元素",
    "releaseDate": "2014-02-26T18:59:38-07:00",
    "category": "游戏",
-   "rank": 19
+   "category_id": "6014",
+   "rank": 18
   },
   {
-   "id": "6753859465",
-   "bundleId": "com.hypergryph.endfield",
-   "name": "明日方舟：终末地",
-   "developer": "Shanghai Hypergryph Talos Network Technology Co.,Ltd.",
-   "releaseDate": "2026-01-19T00:00:00-07:00",
-   "category": "游戏",
-   "rank": 20
+   "id": "393765873",
+   "bundleId": "com.qiyi.iphone",
+   "name": "爱奇艺-《醒来》高情感浓度谍战",
+   "developer": "Beijing Qiyi Century Science & Technology Co.,LTD.",
+   "releaseDate": "2010-09-25T19:20:43-07:00",
+   "category": "娱乐",
+   "category_id": "6016",
+   "rank": 19
   },
   {
    "id": "414478124",
@@ -187,6 +197,17 @@
    "developer": "WeChat",
    "releaseDate": "2011-01-20T17:32:15-07:00",
    "category": "社交",
+   "category_id": "6005",
+   "rank": 20
+  },
+  {
+   "id": "6753859465",
+   "bundleId": "com.hypergryph.endfield",
+   "name": "明日方舟：终末地",
+   "developer": "Shanghai Hypergryph Talos Network Technology Co.,Ltd.",
+   "releaseDate": "2026-01-19T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 21
   },
   {
@@ -196,6 +217,7 @@
    "developer": "深圳市脸萌科技有限公司",
    "releaseDate": "2020-03-03T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 22
   },
   {
@@ -205,6 +227,7 @@
    "developer": "Meitu Technology Co., Ltd.",
    "releaseDate": "2011-02-14T18:52:45-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 23
   },
   {
@@ -214,6 +237,7 @@
    "developer": "miHoYo Games",
    "releaseDate": "2020-09-24T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 24
   },
   {
@@ -223,6 +247,7 @@
    "developer": "Tuyoo Online HK Limited",
    "releaseDate": "2020-08-22T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 25
   },
   {
@@ -232,16 +257,8 @@
    "developer": "广州市动悦信息技术有限公司",
    "releaseDate": "2016-11-01T06:32:16-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 26
-  },
-  {
-   "id": "6752632961",
-   "bundleId": "com.tomato.ios.ssbhc",
-   "name": "时尚百货城",
-   "developer": "深圳市爱的番茄科技有限公司",
-   "releaseDate": "2026-01-28T00:00:00-07:00",
-   "category": "游戏",
-   "rank": 27
   },
   {
    "id": "440948110",
@@ -250,7 +267,8 @@
    "developer": "Beijing Kwai Technology Co., Ltd.",
    "releaseDate": "2011-07-01T12:59:30-07:00",
    "category": "摄影与录像",
-   "rank": 28
+   "category_id": "6008",
+   "rank": 27
   },
   {
    "id": "955396648",
@@ -259,6 +277,17 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2016-01-06T20:06:08-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 28
+  },
+  {
+   "id": "6752632961",
+   "bundleId": "com.tomato.ios.ssbhc",
+   "name": "时尚百货城",
+   "developer": "深圳市爱的番茄科技有限公司",
+   "releaseDate": "2026-01-28T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 29
   },
   {
@@ -268,25 +297,8 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2021-10-07T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 30
-  },
-  {
-   "id": "446324234",
-   "bundleId": "com.tencent.ioshlddz",
-   "name": "腾讯欢乐斗地主",
-   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-   "releaseDate": "2013-08-07T17:38:34-07:00",
-   "category": "游戏",
-   "rank": 31
-  },
-  {
-   "id": "6474293468",
-   "bundleId": "com.tv.xjskpios.hnsc",
-   "name": "向僵尸开炮-尸潮来袭",
-   "developer": "Hainan Shengchang Network Technology Co., Ltd.",
-   "releaseDate": "2024-01-18T00:00:00-07:00",
-   "category": "游戏",
-   "rank": 32
   },
   {
    "id": "539988420",
@@ -295,7 +307,18 @@
    "developer": "Hubei Haibao Taqu Entertainment Technology Co., Ltd",
    "releaseDate": "2012-08-04T01:06:49-07:00",
    "category": "社交",
-   "rank": 33
+   "category_id": "6005",
+   "rank": 31
+  },
+  {
+   "id": "446324234",
+   "bundleId": "com.tencent.ioshlddz",
+   "name": "腾讯欢乐斗地主",
+   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+   "releaseDate": "2013-08-07T17:38:34-07:00",
+   "category": "游戏",
+   "category_id": "6014",
+   "rank": 32
   },
   {
    "id": "1505445106",
@@ -304,6 +327,17 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2022-07-12T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 33
+  },
+  {
+   "id": "6474293468",
+   "bundleId": "com.tv.xjskpios.hnsc",
+   "name": "向僵尸开炮-尸潮来袭",
+   "developer": "Hainan Shengchang Network Technology Co., Ltd.",
+   "releaseDate": "2024-01-18T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 34
   },
   {
@@ -313,6 +347,7 @@
    "developer": "Xingin",
    "releaseDate": "2013-12-04T16:31:23-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 35
   },
   {
@@ -322,6 +357,7 @@
    "developer": "Youku.com Inc.",
    "releaseDate": "2010-03-13T04:54:13-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 36
   },
   {
@@ -331,15 +367,17 @@
    "developer": "厦门麟贝互娱科技有限公司",
    "releaseDate": "2025-08-05T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 37
   },
   {
-   "id": "586871187",
-   "bundleId": "com.ucweb.iphone.lowversion",
-   "name": "UC浏览器-随心搜·畅快看",
-   "developer": "UCWeb Mobile Private Limited",
-   "releaseDate": "2013-01-04T23:45:24-07:00",
-   "category": "工具",
+   "id": "1305599559",
+   "bundleId": "com.tencent.fifamobile",
+   "name": "FC足球世界-Next",
+   "developer": "Tencent Mobile Games",
+   "releaseDate": "2018-05-26T01:20:25-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 38
   },
   {
@@ -349,16 +387,8 @@
    "developer": "Xi Da (Shanghai) Network Technology Co., Ltd.",
    "releaseDate": "2015-03-21T22:44:17-07:00",
    "category": "图书",
+   "category_id": "6018",
    "rank": 39
-  },
-  {
-   "id": "1305599559",
-   "bundleId": "com.tencent.fifamobile",
-   "name": "FC足球世界-Next",
-   "developer": "Tencent Mobile Games",
-   "releaseDate": "2018-05-26T01:20:25-07:00",
-   "category": "游戏",
-   "rank": 40
   },
   {
    "id": "820847275",
@@ -367,15 +397,27 @@
    "developer": "Beijing Pengqu Technology Co.,Ltd.",
    "releaseDate": "2014-10-14T00:35:25-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 40
+  },
+  {
+   "id": "586871187",
+   "bundleId": "com.ucweb.iphone.lowversion",
+   "name": "UC浏览器-随心搜·畅快看",
+   "developer": "UCWeb Mobile Private Limited",
+   "releaseDate": "2013-01-04T23:45:24-07:00",
+   "category": "工具",
+   "category_id": "6002",
    "rank": 41
   },
   {
-   "id": "1219233424",
-   "bundleId": "com.tencent.qqx5",
-   "name": "QQ炫舞",
-   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-   "releaseDate": "2018-03-13T09:27:33-07:00",
-   "category": "游戏",
+   "id": "1477031443",
+   "bundleId": "com.ss.iphone.ugc.aweme.lite",
+   "name": "抖音极速版",
+   "developer": "Beijing Douyin Technology Co., Ltd.",
+   "releaseDate": "2020-05-22T00:00:00-07:00",
+   "category": "娱乐",
+   "category_id": "6016",
    "rank": 42
   },
   {
@@ -385,7 +427,18 @@
    "developer": "Shenzhen Zen-Game Technology CO.,LTD",
    "releaseDate": "2015-08-05T09:05:55-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 43
+  },
+  {
+   "id": "1219233424",
+   "bundleId": "com.tencent.qqx5",
+   "name": "QQ炫舞",
+   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+   "releaseDate": "2018-03-13T09:27:33-07:00",
+   "category": "游戏",
+   "category_id": "6014",
+   "rank": 44
   },
   {
    "id": "1347776121",
@@ -394,7 +447,8 @@
    "developer": "网易移动游戏",
    "releaseDate": "2018-07-25T08:05:34-07:00",
    "category": "游戏",
-   "rank": 44
+   "category_id": "6014",
+   "rank": 45
   },
   {
    "id": "1561105019",
@@ -403,7 +457,8 @@
    "developer": "游酷盛世科技(北京)有限公司",
    "releaseDate": "2022-02-15T00:00:00-07:00",
    "category": "游戏",
-   "rank": 45
+   "category_id": "6014",
+   "rank": 46
   },
   {
    "id": "6748527570",
@@ -412,7 +467,8 @@
    "developer": "Fuzhou Dian Dian Song He Technology Co., Ltd",
    "releaseDate": "2025-09-07T00:00:00-07:00",
    "category": "游戏",
-   "rank": 46
+   "category_id": "6014",
+   "rank": 47
   },
   {
    "id": "350962117",
@@ -421,34 +477,8 @@
    "developer": "SINA Corporation",
    "releaseDate": "2010-01-27T12:51:55-07:00",
    "category": "社交",
-   "rank": 47
-  },
-  {
-   "id": "1477031443",
-   "bundleId": "com.ss.iphone.ugc.aweme.lite",
-   "name": "抖音极速版",
-   "developer": "Beijing Douyin Technology Co., Ltd.",
-   "releaseDate": "2020-05-22T00:00:00-07:00",
-   "category": "娱乐",
+   "category_id": "6005",
    "rank": 48
-  },
-  {
-   "id": "444934666",
-   "bundleId": "com.tencent.mqq",
-   "name": "QQ",
-   "developer": "Tencent Technology (Shenzhen) Company Limited",
-   "releaseDate": "2011-06-22T20:33:55-07:00",
-   "category": "社交",
-   "rank": 49
-  },
-  {
-   "id": "599852710",
-   "bundleId": "com.kingsoft.www.office.wpsoffice",
-   "name": "WPS Office - 智能AI办公助手",
-   "developer": "金山办公软件",
-   "releaseDate": "2013-02-25T08:05:36-07:00",
-   "category": "效率",
-   "rank": 50
   },
   {
    "id": "1093423753",
@@ -457,25 +487,18 @@
    "developer": "雷速体育",
    "releaseDate": "2016-06-23T13:46:49-07:00",
    "category": "体育",
-   "rank": 51
+   "category_id": "6004",
+   "rank": 49
   },
   {
-   "id": "6459478672",
-   "bundleId": "com.bot.doubao",
-   "name": "豆包 - 随时帮忙的 AI 助手",
-   "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
-   "releaseDate": "2023-08-24T00:00:00-07:00",
-   "category": "效率",
-   "rank": 52
-  },
-  {
-   "id": "1570790378",
-   "bundleId": "ios.tysg.fishue4.xxby",
-   "name": "途游休闲捕鱼-百万倍街机王者大作战",
-   "developer": "TYSG Games",
-   "releaseDate": "2022-01-09T00:00:00-07:00",
-   "category": "游戏",
-   "rank": 53
+   "id": "444934666",
+   "bundleId": "com.tencent.mqq",
+   "name": "QQ",
+   "developer": "Tencent Technology (Shenzhen) Company Limited",
+   "releaseDate": "2011-06-22T20:33:55-07:00",
+   "category": "社交",
+   "category_id": "6005",
+   "rank": 50
   },
   {
    "id": "1474572440",
@@ -484,24 +507,57 @@
    "developer": "Lingxi Games Inc.",
    "releaseDate": "2019-09-19T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 51
+  },
+  {
+   "id": "599852710",
+   "bundleId": "com.kingsoft.www.office.wpsoffice",
+   "name": "WPS Office - 智能AI办公助手",
+   "developer": "金山办公软件",
+   "releaseDate": "2013-02-25T08:05:36-07:00",
+   "category": "效率",
+   "category_id": "6007",
+   "rank": 52
+  },
+  {
+   "id": "6459478672",
+   "bundleId": "com.bot.doubao",
+   "name": "豆包 - 随时帮忙的 AI 助手",
+   "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+   "releaseDate": "2023-08-24T00:00:00-07:00",
+   "category": "效率",
+   "category_id": "6007",
+   "rank": 53
+  },
+  {
+   "id": "1570790378",
+   "bundleId": "ios.tysg.fishue4.xxby",
+   "name": "途游休闲捕鱼-百万倍街机王者大作战",
+   "developer": "TYSG Games",
+   "releaseDate": "2022-01-09T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 54
   },
   {
-   "id": "432274380",
-   "bundleId": "com.zhihu.ios",
-   "name": "知乎",
-   "developer": "Beijing Zhizhetianxia Technology Co., Ltd.",
-   "releaseDate": "2011-09-01T20:25:19-07:00",
+   "id": "1032287195",
+   "bundleId": "com.soulapp.cn",
+   "name": "Soul-年轻人的社交元宇宙",
+   "developer": "Shanghai Soul Gate Technology Limited Corporation",
+   "releaseDate": "2015-09-14T13:47:21-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 55
   },
   {
-   "id": "1552333447",
-   "bundleId": "com.zulong.yslzm.ios",
-   "name": "以闪亮之名",
-   "developer": "祖龙游戏",
-   "releaseDate": "2023-03-23T00:00:00-07:00",
+   "id": "6544797261",
+   "bundleId": "com.pi.czrxdfirstly",
+   "name": "超自然行动组-登录送高泰明",
+   "developer": "巨人网络科技有限公司",
+   "releaseDate": "2024-07-16T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 56
   },
   {
@@ -511,16 +567,8 @@
    "developer": "网易移动游戏",
    "releaseDate": "2016-08-31T18:48:54-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 57
-  },
-  {
-   "id": "6544797261",
-   "bundleId": "com.pi.czrxdfirstly",
-   "name": "超自然行动组-登录送高泰明",
-   "developer": "巨人网络科技有限公司",
-   "releaseDate": "2024-07-16T00:00:00-07:00",
-   "category": "游戏",
-   "rank": 58
   },
   {
    "id": "1544884479",
@@ -529,24 +577,37 @@
    "developer": "网易移动游戏",
    "releaseDate": "2022-05-25T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 58
+  },
+  {
+   "id": "432274380",
+   "bundleId": "com.zhihu.ios",
+   "name": "知乎",
+   "developer": "Beijing Zhizhetianxia Technology Co., Ltd.",
+   "releaseDate": "2011-09-01T20:25:19-07:00",
+   "category": "社交",
+   "category_id": "6005",
    "rank": 59
   },
   {
-   "id": "1032287195",
-   "bundleId": "com.soulapp.cn",
-   "name": "Soul-年轻人的社交元宇宙",
-   "developer": "Shanghai Soul Gate Technology Limited Corporation",
-   "releaseDate": "2015-09-14T13:47:21-07:00",
-   "category": "社交",
+   "id": "570060128",
+   "bundleId": "com.duolingo.DuolingoMobile",
+   "name": "多邻国Duolingo英语日语法语",
+   "developer": "Duolingo",
+   "releaseDate": "2012-11-13T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
    "rank": 60
   },
   {
-   "id": "6502348074",
-   "bundleId": "com.yydwlxq.cyios",
-   "name": "永远的蔚蓝星球-周杰伦代言",
-   "developer": "Songyue Joy",
-   "releaseDate": "2025-05-27T00:00:00-07:00",
+   "id": "1552333447",
+   "bundleId": "com.zulong.yslzm.ios",
+   "name": "以闪亮之名",
+   "developer": "祖龙游戏",
+   "releaseDate": "2023-03-23T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 61
   },
   {
@@ -556,24 +617,27 @@
    "developer": "网易移动游戏",
    "releaseDate": "2015-10-20T16:55:21-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 62
   },
   {
-   "id": "6756961871",
-   "bundleId": "com.gmzz.tzyz.ios",
-   "name": "诡秘之主",
-   "developer": "杭州弹指宇宙网络有限公司",
-   "releaseDate": "2026-08-18T00:00:00-07:00",
+   "id": "6502348074",
+   "bundleId": "com.yydwlxq.cyios",
+   "name": "永远的蔚蓝星球-周杰伦代言",
+   "developer": "Songyue Joy",
+   "releaseDate": "2025-05-27T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 63
   },
   {
-   "id": "570060128",
-   "bundleId": "com.duolingo.DuolingoMobile",
-   "name": "多邻国Duolingo英语日语法语",
-   "developer": "Duolingo",
-   "releaseDate": "2012-11-13T00:00:00-07:00",
-   "category": "教育",
+   "id": "1529851592",
+   "bundleId": "com.tencent.cdnf",
+   "name": "地下城与勇士：起源",
+   "developer": "Tencent Mobile Games",
+   "releaseDate": "2024-05-19T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 64
   },
   {
@@ -583,24 +647,27 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2015-12-02T20:14:05-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 65
   },
   {
-   "id": "1529851592",
-   "bundleId": "com.tencent.cdnf",
-   "name": "地下城与勇士：起源",
-   "developer": "Tencent Mobile Games",
-   "releaseDate": "2024-05-19T00:00:00-07:00",
+   "id": "6756961871",
+   "bundleId": "com.gmzz.tzyz.ios",
+   "name": "诡秘之主",
+   "developer": "杭州弹指宇宙网络有限公司",
+   "releaseDate": "2026-08-18T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 66
   },
   {
-   "id": "388627783",
-   "bundleId": "com.intsig.CamScannerLite",
-   "name": "扫描全能王-手机扫描仪 & PDF图片转文字",
-   "developer": "INTSIG Information Co., Ltd",
-   "releaseDate": "2010-08-27T23:03:21-07:00",
-   "category": "效率",
+   "id": "1532699610",
+   "bundleId": "com.galasports.legendaryfootball.cn",
+   "name": "最佳球会-全新赛季版本",
+   "developer": "Gala Sports Technology Limited",
+   "releaseDate": "2022-07-13T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 67
   },
   {
@@ -610,6 +677,7 @@
    "developer": "CoolPlus Software (HongKong) Limited",
    "releaseDate": "2023-01-30T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 68
   },
   {
@@ -619,15 +687,17 @@
    "developer": "Shanghai Hypergryph Talos Network Technology Co.,Ltd.",
    "releaseDate": "2026-07-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 69
   },
   {
-   "id": "1532699610",
-   "bundleId": "com.galasports.legendaryfootball.cn",
-   "name": "最佳球会-全新赛季版本",
-   "developer": "Gala Sports Technology Limited",
-   "releaseDate": "2022-07-13T00:00:00-07:00",
-   "category": "游戏",
+   "id": "388627783",
+   "bundleId": "com.intsig.CamScannerLite",
+   "name": "扫描全能王-手机扫描仪 & PDF图片转文字",
+   "developer": "INTSIG Information Co., Ltd",
+   "releaseDate": "2010-08-27T23:03:21-07:00",
+   "category": "效率",
+   "category_id": "6007",
    "rank": 70
   },
   {
@@ -637,6 +707,7 @@
    "developer": "Tencent Mobile Games",
    "releaseDate": "2012-03-20T17:24:22-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 71
   },
   {
@@ -646,6 +717,7 @@
    "developer": "深圳市脸萌科技有限公司",
    "releaseDate": "2024-08-05T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 72
   },
   {
@@ -655,6 +727,7 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2022-02-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 73
   },
   {
@@ -664,16 +737,8 @@
    "developer": "网易移动游戏",
    "releaseDate": "2018-03-31T16:29:03-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 74
-  },
-  {
-   "id": "629774477",
-   "bundleId": "com.hunantv.imgotv",
-   "name": "芒果TV",
-   "developer": "快乐阳光",
-   "releaseDate": "2013-04-06T12:50:48-07:00",
-   "category": "娱乐",
-   "rank": 75
   },
   {
    "id": "1501314785",
@@ -682,6 +747,17 @@
    "developer": "Tuyoo Online HK Limited",
    "releaseDate": "2020-04-02T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 75
+  },
+  {
+   "id": "1570403558",
+   "bundleId": "com.plrx.gardenscapes-cn",
+   "name": "梦幻花园 - Gardenscapes",
+   "developer": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd",
+   "releaseDate": "2022-03-25T00:00:00-07:00",
+   "category": "游戏",
+   "category_id": "6014",
    "rank": 76
   },
   {
@@ -691,6 +767,7 @@
    "developer": "Tencent Technology (Shanghai) Company Limited",
    "releaseDate": "2014-09-09T14:43:31-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 77
   },
   {
@@ -700,15 +777,17 @@
    "developer": "Sohoo Limited",
    "releaseDate": "2019-04-23T20:07:14-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 78
   },
   {
-   "id": "1570403558",
-   "bundleId": "com.plrx.gardenscapes-cn",
-   "name": "梦幻花园 - Gardenscapes",
-   "developer": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd",
-   "releaseDate": "2022-03-25T00:00:00-07:00",
-   "category": "游戏",
+   "id": "629774477",
+   "bundleId": "com.hunantv.imgotv",
+   "name": "芒果TV",
+   "developer": "快乐阳光",
+   "releaseDate": "2013-04-06T12:50:48-07:00",
+   "category": "娱乐",
+   "category_id": "6016",
    "rank": 79
   },
   {
@@ -718,6 +797,7 @@
    "developer": "益世界网络科技(上海)有限公司",
    "releaseDate": "2026-01-21T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 80
   },
   {
@@ -727,6 +807,7 @@
    "developer": "miHoYo Games",
    "releaseDate": "2023-04-22T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 81
   },
   {
@@ -736,6 +817,7 @@
    "developer": "EVISTA PTE. LTD.",
    "releaseDate": "2024-11-27T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 82
   },
   {
@@ -745,7 +827,18 @@
    "developer": "起点中文网",
    "releaseDate": "2012-08-22T10:19:20-07:00",
    "category": "图书",
+   "category_id": "6018",
    "rank": 83
+  },
+  {
+   "id": "1102305688",
+   "bundleId": "com.tencent.smobagamehelper",
+   "name": "王者营地",
+   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+   "releaseDate": "2016-07-03T23:31:40-07:00",
+   "category": "工具",
+   "category_id": "6002",
+   "rank": 84
   },
   {
    "id": "1618911882",
@@ -754,15 +847,7 @@
    "developer": "Paper Games",
    "releaseDate": "2024-01-15T00:00:00-07:00",
    "category": "游戏",
-   "rank": 84
-  },
-  {
-   "id": "787130974",
-   "bundleId": "com.wondertek.hecmccmobile",
-   "name": "咪咕视频-上咪咕看英超",
-   "developer": "咪咕视讯科技有限公司",
-   "releaseDate": "2014-01-15T11:01:06-07:00",
-   "category": "娱乐",
+   "category_id": "6014",
    "rank": 85
   },
   {
@@ -772,25 +857,18 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2015-08-27T00:37:23-07:00",
    "category": "图书",
+   "category_id": "6018",
    "rank": 86
   },
   {
-   "id": "1102305688",
-   "bundleId": "com.tencent.smobagamehelper",
-   "name": "王者营地",
-   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-   "releaseDate": "2016-07-03T23:31:40-07:00",
-   "category": "工具",
+   "id": "787130974",
+   "bundleId": "com.wondertek.hecmccmobile",
+   "name": "咪咕视频-上咪咕看英超",
+   "developer": "咪咕视讯科技有限公司",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "category": "娱乐",
+   "category_id": "6016",
    "rank": 87
-  },
-  {
-   "id": "957323480",
-   "bundleId": "com.xiaomi.mihome",
-   "name": "米家",
-   "developer": "Beijing Xiaomi Co., Ltd",
-   "releaseDate": "2015-01-27T10:32:39-07:00",
-   "category": "生活",
-   "rank": 88
   },
   {
    "id": "407413403",
@@ -799,7 +877,8 @@
    "developer": "杭州游卡网络技术有限公司",
    "releaseDate": "2010-12-13T09:39:08-07:00",
    "category": "游戏",
-   "rank": 89
+   "category_id": "6014",
+   "rank": 88
   },
   {
    "id": "6444670359",
@@ -808,16 +887,18 @@
    "developer": "网易移动游戏",
    "releaseDate": "2023-02-28T00:00:00-07:00",
    "category": "游戏",
-   "rank": 90
+   "category_id": "6014",
+   "rank": 89
   },
   {
-   "id": "1468454200",
-   "bundleId": "com.dragon.read",
-   "name": "番茄小说 - 热门短剧全本小说电子书阅读器",
-   "developer": "Beijing Zhending Technology Co., Ltd.",
-   "releaseDate": "2019-07-03T21:25:53-07:00",
-   "category": "图书",
-   "rank": 91
+   "id": "957323480",
+   "bundleId": "com.xiaomi.mihome",
+   "name": "米家",
+   "developer": "Beijing Xiaomi Co., Ltd",
+   "releaseDate": "2015-01-27T10:32:39-07:00",
+   "category": "生活",
+   "category_id": "6012",
+   "rank": 90
   },
   {
    "id": "472885640",
@@ -826,7 +907,8 @@
    "developer": "JJWorld(Beijing) Network Technology Company Limited",
    "releaseDate": "2012-02-29T12:33:56-07:00",
    "category": "游戏",
-   "rank": 92
+   "category_id": "6014",
+   "rank": 91
   },
   {
    "id": "1235504705",
@@ -835,15 +917,27 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2017-12-26T19:29:51-07:00",
    "category": "游戏",
+   "category_id": "6014",
+   "rank": 92
+  },
+  {
+   "id": "1468454200",
+   "bundleId": "com.dragon.read",
+   "name": "番茄小说 - 热门短剧全本小说电子书阅读器",
+   "developer": "Beijing Zhending Technology Co., Ltd.",
+   "releaseDate": "2019-07-03T21:25:53-07:00",
+   "category": "图书",
+   "category_id": "6018",
    "rank": 93
   },
   {
-   "id": "1594288016",
-   "bundleId": "com.meitu.wink",
-   "name": "Wink - 视频&Live超清美颜",
-   "developer": "Meitu Technology Co., Ltd.",
-   "releaseDate": "2021-12-17T00:00:00-07:00",
-   "category": "摄影与录像",
+   "id": "1516567721",
+   "bundleId": "com.netease.moyi",
+   "name": "心遇",
+   "developer": "杭州网易云音乐科技有限公司",
+   "releaseDate": "2020-07-07T00:00:00-07:00",
+   "category": "社交",
+   "category_id": "6005",
    "rank": 94
   },
   {
@@ -853,16 +947,8 @@
    "developer": "Guangzhou NetEase Computer System Co.Ltd",
    "releaseDate": "2026-08-18T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 95
-  },
-  {
-   "id": "1516567721",
-   "bundleId": "com.netease.moyi",
-   "name": "心遇",
-   "developer": "杭州网易云音乐科技有限公司",
-   "releaseDate": "2020-07-07T00:00:00-07:00",
-   "category": "社交",
-   "rank": 96
   },
   {
    "id": "6451407032",
@@ -871,6 +957,17 @@
    "developer": "Beijing Bimo Liuxiang Technology Co., Ltd.",
    "releaseDate": "2023-08-13T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
+   "rank": 96
+  },
+  {
+   "id": "1594288016",
+   "bundleId": "com.meitu.wink",
+   "name": "Wink - 视频&Live超清美颜",
+   "developer": "Meitu Technology Co., Ltd.",
+   "releaseDate": "2021-12-17T00:00:00-07:00",
+   "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 97
   },
   {
@@ -880,6 +977,7 @@
    "developer": "网易移动游戏",
    "releaseDate": "2016-05-11T17:27:39-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 98
   },
   {
@@ -889,15 +987,17 @@
    "developer": "网易移动游戏",
    "releaseDate": "2025-01-07T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 99
   },
   {
-   "id": "1541570980",
-   "bundleId": "com.netease.nshm",
-   "name": "逆水寒",
-   "developer": "网易移动游戏",
-   "releaseDate": "2023-06-25T00:00:00-07:00",
+   "id": "6711336814",
+   "bundleId": "com.tencent.allstar",
+   "name": "美职篮全明星",
+   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+   "releaseDate": "2025-03-24T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 100
   }
  ],
@@ -909,6 +1009,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2026-02-06T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 1
   },
   {
@@ -918,6 +1019,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2018-12-12T12:01:43-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 2
   },
   {
@@ -927,6 +1029,7 @@
    "developer": "Shenzhen Tencent Tianyou Technology Ltd",
    "releaseDate": "2025-09-08T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 3
   },
   {
@@ -936,6 +1039,7 @@
    "developer": "East2west Network Tech. Co. Ltd.",
    "releaseDate": "2025-09-25T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 4
   },
   {
@@ -945,6 +1049,7 @@
    "developer": "Seungyun Kim",
    "releaseDate": "2025-02-27T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 5
   },
   {
@@ -954,6 +1059,7 @@
    "developer": "Linguan Data",
    "releaseDate": "2010-08-27T12:01:23-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 6
   },
   {
@@ -963,6 +1069,7 @@
    "developer": "Guangzhou Dahuang Network Technology Co., Ltd.",
    "releaseDate": "2024-12-21T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 7
   },
   {
@@ -972,6 +1079,7 @@
    "developer": "燕芳 罗",
    "releaseDate": "2025-01-09T00:00:00-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 8
   },
   {
@@ -981,6 +1089,7 @@
    "developer": "Shanghai Hode Information Technology Co.,Ltd.",
    "releaseDate": "2021-02-03T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 9
   },
   {
@@ -990,6 +1099,7 @@
    "developer": "Zhejiang Royalflush Cloud Software Co., Ltd.",
    "releaseDate": "2015-01-14T00:59:43-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 10
   },
   {
@@ -999,6 +1109,7 @@
    "developer": "China Travelsky Technology Limited",
    "releaseDate": "2013-12-18T21:09:10-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 11
   },
   {
@@ -1008,6 +1119,7 @@
    "developer": "DIVASKY LIMITED",
    "releaseDate": "2026-07-16T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 12
   },
   {
@@ -1017,6 +1129,7 @@
    "developer": "Shanghai Hode Information Technology Co.,Ltd.",
    "releaseDate": "2023-03-08T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 13
   },
   {
@@ -1026,6 +1139,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2024-09-20T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 14
   },
   {
@@ -1035,6 +1149,7 @@
    "developer": "清远炭炭科技有限公司",
    "releaseDate": "2021-12-24T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 15
   },
   {
@@ -1044,6 +1159,7 @@
    "developer": "Baoding Lehuo Network Technology Co., Ltd.",
    "releaseDate": "2017-07-28T21:20:20-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 16
   },
   {
@@ -1053,6 +1169,7 @@
    "developer": "Ironhide S.A.",
    "releaseDate": "2013-06-05T14:45:55-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 17
   },
   {
@@ -1062,6 +1179,7 @@
    "developer": "Chengdu Yimoxuan Network Technology Co., Ltd",
    "releaseDate": "2025-08-27T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 18
   },
   {
@@ -1071,6 +1189,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2020-12-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 19
   },
   {
@@ -1080,6 +1199,7 @@
    "developer": "COTTONGAME Network Technology Co., Ltd.",
    "releaseDate": "2016-09-08T00:29:09-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 20
   },
   {
@@ -1089,6 +1209,7 @@
    "developer": "GUANGZHOU CHIYE CO., LIMITED",
    "releaseDate": "2021-05-19T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 21
   },
   {
@@ -1098,6 +1219,7 @@
    "developer": "兴 罗",
    "releaseDate": "2026-05-08T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 22
   },
   {
@@ -1107,6 +1229,7 @@
    "developer": "BD Games",
    "releaseDate": "2026-08-22T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 23
   },
   {
@@ -1116,6 +1239,7 @@
    "developer": "East2west Network Tech. Co. Ltd.",
    "releaseDate": "2021-02-01T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 24
   },
   {
@@ -1125,6 +1249,7 @@
    "developer": "Savage Interactive Pty Ltd",
    "releaseDate": "2014-12-17T14:48:10-07:00",
    "category": "图形与设计",
+   "category_id": "6027",
    "rank": 25
   },
   {
@@ -1134,6 +1259,7 @@
    "developer": "霞 王",
    "releaseDate": "2018-10-25T01:14:41-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 26
   },
   {
@@ -1143,6 +1269,7 @@
    "developer": "ustwo games",
    "releaseDate": "2017-05-30T13:25:08-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 27
   },
   {
@@ -1152,6 +1279,7 @@
    "developer": "Xiamen Stickgame Technology Co.,Ltd.",
    "releaseDate": "2016-06-15T19:27:59-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 28
   },
   {
@@ -1161,6 +1289,7 @@
    "developer": "peropero",
    "releaseDate": "2018-06-14T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 29
   },
   {
@@ -1170,6 +1299,7 @@
    "developer": "Guangzhou Chuangxiang Information Technology Co., Ltd.",
    "releaseDate": "2021-03-07T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 30
   },
   {
@@ -1179,6 +1309,7 @@
    "developer": "厦门快爆游网络科技有限公司",
    "releaseDate": "2025-11-27T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 31
   },
   {
@@ -1188,6 +1319,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2025-11-19T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 32
   },
   {
@@ -1197,6 +1329,7 @@
    "developer": "Shanghai Hode Information Technology Co.,Ltd.",
    "releaseDate": "2025-12-22T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 33
   },
   {
@@ -1206,6 +1339,7 @@
    "developer": "承远 李",
    "releaseDate": "2023-05-13T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 34
   },
   {
@@ -1215,6 +1349,7 @@
    "developer": "AvalonGames",
    "releaseDate": "2017-04-27T23:48:08-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 35
   },
   {
@@ -1224,6 +1359,7 @@
    "developer": "Hong Kong Leyuan Interactive Entertainment Technology Company Limited",
    "releaseDate": "2026-03-20T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 36
   },
   {
@@ -1233,6 +1369,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2025-01-16T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 37
   },
   {
@@ -1242,6 +1379,7 @@
    "developer": "鹏 郑",
    "releaseDate": "2016-04-08T18:32:28-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 38
   },
   {
@@ -1251,6 +1389,7 @@
    "developer": "Tantsissa",
    "releaseDate": "2016-12-19T20:18:30-07:00",
    "category": "健康健美",
+   "category_id": "6013",
    "rank": 39
   },
   {
@@ -1260,6 +1399,7 @@
    "developer": "AIRGO LIMITED",
    "releaseDate": "2023-03-14T00:00:00-07:00",
    "category": "体育",
+   "category_id": "6004",
    "rank": 40
   },
   {
@@ -1269,6 +1409,7 @@
    "developer": "So Far So Good",
    "releaseDate": "2021-01-06T00:00:00-07:00",
    "category": "音乐",
+   "category_id": "6011",
    "rank": 41
   },
   {
@@ -1278,6 +1419,7 @@
    "developer": "THIX LLC",
    "releaseDate": "2019-05-11T14:45:18-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 42
   },
   {
@@ -1287,6 +1429,7 @@
    "developer": "QianYan Network",
    "releaseDate": "2019-06-16T04:03:45-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 43
   },
   {
@@ -1296,6 +1439,7 @@
    "developer": "Guangzhou Fenglin Information Technology Co., Ltd.",
    "releaseDate": "2021-07-27T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 44
   },
   {
@@ -1305,6 +1449,7 @@
    "developer": "Yanyue Games",
    "releaseDate": "2020-10-27T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 45
   },
   {
@@ -1314,6 +1459,7 @@
    "developer": "奕鑫 史",
    "releaseDate": "2017-04-06T11:53:16-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 46
   },
   {
@@ -1323,6 +1469,7 @@
    "developer": "XIAMEN TAOJIN INTERACTIVE NETWORK CO.,LTD",
    "releaseDate": "2016-08-17T19:29:41-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 47
   },
   {
@@ -1332,6 +1479,7 @@
    "developer": "栋旗 申",
    "releaseDate": "2026-07-23T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 48
   },
   {
@@ -1341,6 +1489,7 @@
    "developer": "East2west Network Tech. Co. Ltd.",
    "releaseDate": "2023-03-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 49
   },
   {
@@ -1350,6 +1499,7 @@
    "developer": "Oleksandr Hamlii",
    "releaseDate": "2023-03-15T00:00:00-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 50
   },
   {
@@ -1359,6 +1509,7 @@
    "developer": "HNQYGAME",
    "releaseDate": "2026-01-22T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 51
   },
   {
@@ -1368,6 +1519,7 @@
    "developer": "厦门快爆游网络科技有限公司",
    "releaseDate": "2025-10-17T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 52
   },
   {
@@ -1377,6 +1529,7 @@
    "developer": "山杰 韩",
    "releaseDate": "2026-03-17T00:00:00-07:00",
    "category": "参考资料",
+   "category_id": "6006",
    "rank": 53
   },
   {
@@ -1386,6 +1539,7 @@
    "developer": "文华 肖",
    "releaseDate": "2019-04-19T00:54:59-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 54
   },
   {
@@ -1395,6 +1549,7 @@
    "developer": "Giant Global",
    "releaseDate": "2020-01-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 55
   },
   {
@@ -1404,6 +1559,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2023-03-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 56
   },
   {
@@ -1413,6 +1569,7 @@
    "developer": "Kingdee",
    "releaseDate": "2010-05-25T10:40:31-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 57
   },
   {
@@ -1422,6 +1579,7 @@
    "developer": "厦门快爆游网络科技有限公司",
    "releaseDate": "2026-02-06T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 58
   },
   {
@@ -1431,6 +1589,7 @@
    "developer": "广州云莺科技有限公司",
    "releaseDate": "2026-07-15T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 59
   },
   {
@@ -1440,6 +1599,7 @@
    "developer": "Lux Optics Incorporated",
    "releaseDate": "2024-05-29T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 60
   },
   {
@@ -1449,6 +1609,7 @@
    "developer": "East2west Network Tech. Co. Ltd.",
    "releaseDate": "2022-01-28T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 61
   },
   {
@@ -1458,6 +1619,7 @@
    "developer": "Guangzhou Jinshi Information and Technology Co., Ltd.",
    "releaseDate": "2017-03-27T18:42:58-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 62
   },
   {
@@ -1467,6 +1629,7 @@
    "developer": "GUANGZHOU XIAOYOU CONTENT INTERACTIVE ENTERTAINMENT CO., LTD.",
    "releaseDate": "2024-08-02T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 63
   },
   {
@@ -1476,6 +1639,7 @@
    "developer": "北京上下四方文化有限公司",
    "releaseDate": "2014-02-14T00:09:45-07:00",
    "category": "图书",
+   "category_id": "6018",
    "rank": 64
   },
   {
@@ -1485,6 +1649,7 @@
    "developer": "太彬 郭",
    "releaseDate": "2026-07-24T00:00:00-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 65
   },
   {
@@ -1494,6 +1659,7 @@
    "developer": "广西拓米网络科技有限公司",
    "releaseDate": "2023-04-03T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 66
   },
   {
@@ -1503,6 +1669,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2017-10-19T15:11:30-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 67
   },
   {
@@ -1512,6 +1679,7 @@
    "developer": "路遥 刘",
    "releaseDate": "2026-08-25T00:00:00-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 68
   },
   {
@@ -1521,6 +1689,7 @@
    "developer": "Funsora LIMITED",
    "releaseDate": "2021-07-28T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 69
   },
   {
@@ -1530,6 +1699,7 @@
    "developer": "黑骑士游戏工作室",
    "releaseDate": "2017-08-31T22:56:17-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 70
   },
   {
@@ -1539,6 +1709,7 @@
    "developer": "道博 杨",
    "releaseDate": "2026-07-22T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 71
   },
   {
@@ -1548,6 +1719,7 @@
    "developer": "东方财富信息股份有限公司",
    "releaseDate": "2012-07-19T21:21:44-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 72
   },
   {
@@ -1557,6 +1729,7 @@
    "developer": "EUSOFT",
    "releaseDate": "2015-07-24T02:58:20-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 73
   },
   {
@@ -1566,6 +1739,7 @@
    "developer": "XIAMEN TAOJIN INTERACTIVE NETWORK CO.,LTD",
    "releaseDate": "2014-09-28T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 74
   },
   {
@@ -1575,6 +1749,7 @@
    "developer": "Global Mobile Games",
    "releaseDate": "2018-01-28T16:56:44-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 75
   },
   {
@@ -1584,6 +1759,7 @@
    "developer": "Anki Software, LLC",
    "releaseDate": "2010-05-26T21:04:06-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 76
   },
   {
@@ -1593,6 +1769,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2020-05-02T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 77
   },
   {
@@ -1602,6 +1779,7 @@
    "developer": "EUSOFT",
    "releaseDate": "2015-07-20T19:59:35-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 78
   },
   {
@@ -1611,6 +1789,7 @@
    "developer": "波 曲",
    "releaseDate": "2023-08-16T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 79
   },
   {
@@ -1620,6 +1799,7 @@
    "developer": "秋驰 张",
    "releaseDate": "2015-07-06T18:31:12-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 80
   },
   {
@@ -1629,6 +1809,7 @@
    "developer": "Suzhou Xinda thinking Software Technology Co. Ltd.",
    "releaseDate": "2015-03-06T16:41:20-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 81
   },
   {
@@ -1638,6 +1819,7 @@
    "developer": "心伟 罗",
    "releaseDate": "2023-08-04T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 82
   },
   {
@@ -1647,6 +1829,7 @@
    "developer": "White Star Technology (guangzhou) Co., Ltd",
    "releaseDate": "2026-08-20T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 83
   },
   {
@@ -1656,6 +1839,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2016-02-17T14:56:41-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 84
   },
   {
@@ -1665,6 +1849,7 @@
    "developer": "厦门快爆游网络科技有限公司",
    "releaseDate": "2026-01-29T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 85
   },
   {
@@ -1674,6 +1859,7 @@
    "developer": "梦佳 周",
    "releaseDate": "2026-07-06T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 86
   },
   {
@@ -1683,6 +1869,7 @@
    "developer": "Black Pearl Games Limited",
    "releaseDate": "2024-11-28T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 87
   },
   {
@@ -1692,6 +1879,7 @@
    "developer": "轻时空(济南)信息科技有限公司",
    "releaseDate": "2025-03-04T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 88
   },
   {
@@ -1701,6 +1889,7 @@
    "developer": "Fabled Game Limited",
    "releaseDate": "2021-05-21T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 89
   },
   {
@@ -1710,6 +1899,7 @@
    "developer": "FEEYO.COM E-COMMERCE CORP.",
    "releaseDate": "2011-10-05T16:08:30-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 90
   },
   {
@@ -1719,6 +1909,7 @@
    "developer": "Victory Games GZ",
    "releaseDate": "2022-01-21T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 91
   },
   {
@@ -1728,6 +1919,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2023-03-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 92
   },
   {
@@ -1737,6 +1929,7 @@
    "developer": "East2west Network Tech. Co. Ltd.",
    "releaseDate": "2023-03-15T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 93
   },
   {
@@ -1746,6 +1939,7 @@
    "developer": "翔 谢",
    "releaseDate": "2017-07-06T21:19:10-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 94
   },
   {
@@ -1755,6 +1949,7 @@
    "developer": "莉 李",
    "releaseDate": "2025-11-19T00:00:00-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 95
   },
   {
@@ -1764,6 +1959,7 @@
    "developer": "X.D. Network Inc.",
    "releaseDate": "2024-06-14T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 96
   },
   {
@@ -1773,6 +1969,7 @@
    "developer": "FYGame",
    "releaseDate": "2026-03-16T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 97
   },
   {
@@ -1782,6 +1979,7 @@
    "developer": "Noodlecake",
    "releaseDate": "2023-04-26T00:00:00-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 98
   },
   {
@@ -1791,6 +1989,7 @@
    "developer": "chengdu longyuan Network Technology Co. Ltd.",
    "releaseDate": "2015-04-08T08:33:21-07:00",
    "category": "游戏",
+   "category_id": "6014",
    "rank": 99
   },
   {
@@ -1800,6 +1999,7 @@
    "developer": "Tantsissa",
    "releaseDate": "2015-12-07T13:15:05-07:00",
    "category": "健康健美",
+   "category_id": "6013",
    "rank": 100
   }
  ],
@@ -1811,6 +2011,7 @@
    "developer": "Beijing Douyin Technology Co., Ltd.",
    "releaseDate": "2019-11-08T00:00:00-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 1
   },
   {
@@ -1820,6 +2021,7 @@
    "developer": "Beijing Bimo Liuxiang Technology Co., Ltd.",
    "releaseDate": "2023-08-13T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 2
   },
   {
@@ -1829,6 +2031,7 @@
    "developer": "Beijing Douyin Technology Co., Ltd.",
    "releaseDate": "2026-02-10T00:00:00-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 3
   },
   {
@@ -1838,6 +2041,7 @@
    "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
    "releaseDate": "2023-08-24T00:00:00-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 4
   },
   {
@@ -1847,6 +2051,7 @@
    "developer": "Hainan Yuyue Technology Co., Ltd.",
    "releaseDate": "2025-12-08T00:00:00-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 5
   },
   {
@@ -1856,6 +2061,7 @@
    "developer": "中华人民共和国公安部",
    "releaseDate": "2023-06-27T00:00:00-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 6
   },
   {
@@ -1865,6 +2071,7 @@
    "developer": "中移在线",
    "releaseDate": "2012-12-20T14:43:13-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 7
   },
   {
@@ -1874,6 +2081,7 @@
    "developer": "北京校萌科技有限公司",
    "releaseDate": "2020-09-01T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 8
   },
   {
@@ -1883,6 +2091,7 @@
    "developer": "Ant Yikang (Guangzhou) Information Technology Co., Ltd.",
    "releaseDate": "2025-07-16T00:00:00-07:00",
    "category": "医疗",
+   "category_id": "6020",
    "rank": 9
   },
   {
@@ -1892,6 +2101,7 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2016-04-17T18:39:49-07:00",
    "category": "商务",
+   "category_id": "6000",
    "rank": 10
   },
   {
@@ -1901,6 +2111,7 @@
    "developer": "Beijing Douyin Technology Co., Ltd.",
    "releaseDate": "2022-03-03T00:00:00-07:00",
    "category": "音乐",
+   "category_id": "6011",
    "rank": 11
   },
   {
@@ -1910,6 +2121,7 @@
    "developer": "中国农业银行",
    "releaseDate": "2012-04-11T10:30:19-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 12
   },
   {
@@ -1919,6 +2131,7 @@
    "developer": "上海合煦信息科技有限公司",
    "releaseDate": "2015-08-20T02:00:45-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 13
   },
   {
@@ -1928,6 +2141,7 @@
    "developer": "DingTalk Technology Co., Ltd.",
    "releaseDate": "2014-12-02T04:08:44-07:00",
    "category": "商务",
+   "category_id": "6000",
    "rank": 14
   },
   {
@@ -1937,6 +2151,7 @@
    "developer": "Shanghai Zhixin Puhui Technology Co., Ltd.",
    "releaseDate": "2023-10-31T00:00:00-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 15
   },
   {
@@ -1946,6 +2161,7 @@
    "developer": "Beijing Chaoxing Digital Library Information Technology Co., Ltd.",
    "releaseDate": "2016-01-17T18:58:45-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 16
   },
   {
@@ -1955,6 +2171,7 @@
    "developer": "中国银联",
    "releaseDate": "2013-03-05T15:39:49-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 17
   },
   {
@@ -1964,6 +2181,7 @@
    "developer": "浙江阿里巴巴闲鱼网络科技有限公司",
    "releaseDate": "2012-04-13T14:46:13-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 18
   },
   {
@@ -1973,6 +2191,7 @@
    "developer": "中国建设银行",
    "releaseDate": "2010-10-17T20:17:34-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 19
   },
   {
@@ -1982,6 +2201,7 @@
    "developer": "State Administration of Taxation",
    "releaseDate": "2024-04-27T00:00:00-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 20
   },
   {
@@ -1991,6 +2211,7 @@
    "developer": "CHINA TELECOM Corporation Ltd.",
    "releaseDate": "2012-07-17T02:15:45-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 21
   },
   {
@@ -2000,6 +2221,7 @@
    "developer": "Industrial and Commercial Bank of China",
    "releaseDate": "2011-03-25T00:00:00-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 22
   },
   {
@@ -2009,6 +2231,7 @@
    "developer": "北京华品博睿网络技术有限公司",
    "releaseDate": "2014-07-12T21:03:01-07:00",
    "category": "商务",
+   "category_id": "6000",
    "rank": 23
   },
   {
@@ -2018,6 +2241,7 @@
    "developer": "中国铁道科学研究院集团有限公司",
    "releaseDate": "2013-09-30T00:00:00-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 24
   },
   {
@@ -2027,6 +2251,7 @@
    "developer": "Xiamen Truesight Technology Co., Ltd",
    "releaseDate": "2025-07-13T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 25
   },
   {
@@ -2036,6 +2261,7 @@
    "developer": "China United Network Communications Corporation Limited",
    "releaseDate": "2011-03-14T20:50:40-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 26
   },
   {
@@ -2045,6 +2271,7 @@
    "developer": "Tencent Technology (Shanghai) Company Limited",
    "releaseDate": "2019-12-23T00:00:00-07:00",
    "category": "商务",
+   "category_id": "6000",
    "rank": 27
   },
   {
@@ -2054,6 +2281,7 @@
    "developer": "Youku.com Inc.",
    "releaseDate": "2010-03-13T04:54:13-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 28
   },
   {
@@ -2063,6 +2291,7 @@
    "developer": "公安部交通管理科学研究所",
    "releaseDate": "2016-01-24T00:16:34-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 29
   },
   {
@@ -2072,6 +2301,7 @@
    "developer": "广州市动悦信息技术有限公司",
    "releaseDate": "2016-11-01T06:32:16-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 30
   },
   {
@@ -2081,6 +2311,7 @@
    "developer": "Beijing Jingdong Century Trading Co., Ltd.",
    "releaseDate": "2011-01-31T15:28:47-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 31
   },
   {
@@ -2090,6 +2321,7 @@
    "developer": "中国银行股份有限公司",
    "releaseDate": "2010-11-03T09:14:25-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 32
   },
   {
@@ -2099,6 +2331,7 @@
    "developer": "北京小嘿科技有限责任公司",
    "releaseDate": "2017-12-07T19:42:01-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 33
   },
   {
@@ -2108,6 +2341,7 @@
    "developer": "深圳市迅雷网络技术有限公司",
    "releaseDate": "2020-06-22T00:00:00-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 34
   },
   {
@@ -2117,6 +2351,7 @@
    "developer": "Beijing Zhending Technology Co., Ltd.",
    "releaseDate": "2019-07-03T21:25:53-07:00",
    "category": "图书",
+   "category_id": "6018",
    "rank": 35
   },
   {
@@ -2126,6 +2361,7 @@
    "developer": "AutoNavi Information Technology Co. Ltd.",
    "releaseDate": "2011-09-08T15:19:39-07:00",
    "category": "导航",
+   "category_id": "6010",
    "rank": 36
   },
   {
@@ -2135,6 +2371,7 @@
    "developer": "Beijing Duyou Science and Technology Co.,Ltd.",
    "releaseDate": "2012-09-18T06:49:49-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 37
   },
   {
@@ -2144,6 +2381,7 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2011-10-24T14:14:57-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 38
   },
   {
@@ -2153,6 +2391,7 @@
    "developer": "中国高等教育学生信息网(学信网)",
    "releaseDate": "2019-11-28T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 39
   },
   {
@@ -2162,6 +2401,7 @@
    "developer": "INTSIG Information Co., Ltd",
    "releaseDate": "2010-08-27T23:03:21-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 40
   },
   {
@@ -2171,6 +2411,7 @@
    "developer": "Zhuanzhuan Co.,Ltd.",
    "releaseDate": "2015-10-12T22:04:22-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 41
   },
   {
@@ -2180,6 +2421,7 @@
    "developer": "美团",
    "releaseDate": "2011-03-12T22:37:26-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 42
   },
   {
@@ -2189,6 +2431,7 @@
    "developer": "深圳市脸萌科技有限公司",
    "releaseDate": "2019-05-21T14:14:56-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 43
   },
   {
@@ -2198,6 +2441,7 @@
    "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
    "releaseDate": "2009-10-15T16:00:27-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 44
   },
   {
@@ -2207,6 +2451,7 @@
    "developer": "浙江淘宝网络有限公司",
    "releaseDate": "2010-09-03T20:48:51-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 45
   },
   {
@@ -2216,6 +2461,7 @@
    "developer": "bilibili",
    "releaseDate": "2013-11-09T13:17:14-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 46
   },
   {
@@ -2225,6 +2471,7 @@
    "developer": "Xingin",
    "releaseDate": "2013-12-04T16:31:23-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 47
   },
   {
@@ -2234,6 +2481,7 @@
    "developer": "广州市动悦信息技术有限公司",
    "releaseDate": "2026-02-05T00:00:00-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 48
   },
   {
@@ -2243,6 +2491,7 @@
    "developer": "金山办公软件",
    "releaseDate": "2013-02-25T08:05:36-07:00",
    "category": "效率",
+   "category_id": "6007",
    "rank": 49
   },
   {
@@ -2252,6 +2501,7 @@
    "developer": "Beijing Waiyan Online Digital Technology Co., Ltd.",
    "releaseDate": "2019-09-27T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 50
   },
   {
@@ -2261,6 +2511,7 @@
    "developer": "Shanghai Dewu Information Group Co., Ltd.",
    "releaseDate": "2015-07-24T04:00:28-07:00",
    "category": "体育",
+   "category_id": "6004",
    "rank": 51
   },
   {
@@ -2270,6 +2521,7 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2011-06-22T20:33:55-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 52
   },
   {
@@ -2279,6 +2531,7 @@
    "developer": "UCWeb Mobile Private Limited",
    "releaseDate": "2013-01-04T23:45:24-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 53
   },
   {
@@ -2288,6 +2541,7 @@
    "developer": "Hanhai Information Technology (Shanghai) Co.Ltd",
    "releaseDate": "2010-01-20T14:56:19-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 54
   },
   {
@@ -2297,6 +2551,7 @@
    "developer": "上海寻梦信息技术有限公司",
    "releaseDate": "2015-10-29T03:11:54-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 55
   },
   {
@@ -2306,6 +2561,7 @@
    "developer": "深圳市脸萌科技有限公司",
    "releaseDate": "2020-03-03T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 56
   },
   {
@@ -2315,6 +2571,7 @@
    "developer": "Beijing Damai Cultural Media Development Co., Ltd.",
    "releaseDate": "2012-04-03T11:46:09-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 57
   },
   {
@@ -2324,6 +2581,7 @@
    "developer": "招商银行",
    "releaseDate": "2010-10-06T23:57:02-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 58
   },
   {
@@ -2333,6 +2591,7 @@
    "developer": "杭州阿里巴巴广告有限公司",
    "releaseDate": "2012-03-08T17:11:22-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 59
   },
   {
@@ -2342,6 +2601,7 @@
    "developer": "Beijing Jingdong Financial Technology Holdings Co., Ltd.",
    "releaseDate": "2014-07-14T20:37:14-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 60
   },
   {
@@ -2351,6 +2611,7 @@
    "developer": "Guangzhou Shirui Electronics Co., Ltd.",
    "releaseDate": "2015-05-22T03:41:36-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 61
   },
   {
@@ -2360,6 +2621,7 @@
    "developer": "Tencent Technology (Shanghai) Company Limited",
    "releaseDate": "2026-05-20T00:00:00-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 62
   },
   {
@@ -2369,6 +2631,7 @@
    "developer": "滴滴出行(北京)网络平台技术有限公司",
    "releaseDate": "2012-10-02T10:08:37-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 63
   },
   {
@@ -2378,6 +2641,7 @@
    "developer": "北京城市网邻信息技术有限公司",
    "releaseDate": "2011-12-06T19:42:55-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 64
   },
   {
@@ -2387,6 +2651,7 @@
    "developer": "中国邮政储蓄银行",
    "releaseDate": "2012-01-29T06:10:54-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 65
   },
   {
@@ -2396,6 +2661,7 @@
    "developer": "Duolingo",
    "releaseDate": "2012-11-13T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 66
   },
   {
@@ -2405,6 +2671,7 @@
    "developer": "Beijing Feishu Technology Co., Ltd.",
    "releaseDate": "2018-07-29T20:30:51-07:00",
    "category": "商务",
+   "category_id": "6000",
    "rank": 67
   },
   {
@@ -2414,6 +2681,7 @@
    "developer": "Beijing Kwai Technology Co., Ltd.",
    "releaseDate": "2011-07-01T12:59:30-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 68
   },
   {
@@ -2423,6 +2691,7 @@
    "developer": "Tongcheng Network Technology Co., Ltd.",
    "releaseDate": "2011-11-04T02:24:22-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 69
   },
   {
@@ -2432,6 +2701,7 @@
    "developer": "沃尔玛(中国)投资有限公司",
    "releaseDate": "2014-02-17T13:15:30-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 70
   },
   {
@@ -2441,6 +2711,7 @@
    "developer": "Yadea Technology Group co.ltd",
    "releaseDate": "2018-07-26T13:53:12-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 71
   },
   {
@@ -2450,6 +2721,7 @@
    "developer": "State Administration of Taxation",
    "releaseDate": "2018-10-24T07:46:05-07:00",
    "category": "财务",
+   "category_id": "6015",
    "rank": 72
   },
   {
@@ -2459,6 +2731,7 @@
    "developer": "Beijing Xiaomi Co., Ltd",
    "releaseDate": "2015-01-27T10:32:39-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 73
   },
   {
@@ -2468,6 +2741,7 @@
    "developer": "Beijing Douyin Technology Co., Ltd.",
    "releaseDate": "2016-09-25T20:28:56-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 74
   },
   {
@@ -2477,6 +2751,7 @@
    "developer": "DJI",
    "releaseDate": "2018-12-11T16:14:32-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 75
   },
   {
@@ -2486,6 +2761,7 @@
    "developer": "Beijing Douyin Technology Co., Ltd.",
    "releaseDate": "2018-10-06T13:32:39-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 76
   },
   {
@@ -2495,6 +2771,7 @@
    "developer": "Meitu Technology Co., Ltd.",
    "releaseDate": "2011-02-14T18:52:45-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 77
   },
   {
@@ -2504,6 +2781,7 @@
    "developer": "华艺汇龙",
    "releaseDate": "2019-08-16T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 78
   },
   {
@@ -2513,6 +2791,7 @@
    "developer": "Beijing Xiaomi Co., Ltd",
    "releaseDate": "2020-04-27T00:00:00-07:00",
    "category": "健康健美",
+   "category_id": "6013",
    "rank": 79
   },
   {
@@ -2522,6 +2801,7 @@
    "developer": "Beijing Qunar Information Technology Company Limit",
    "releaseDate": "2010-10-12T03:49:36-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 80
   },
   {
@@ -2531,6 +2811,7 @@
    "developer": "Shanghai Ctrip Commerce Co.,Ltd",
    "releaseDate": "2010-07-08T22:10:45-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 81
   },
   {
@@ -2540,6 +2821,7 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2010-06-16T14:10:53-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 82
   },
   {
@@ -2549,6 +2831,7 @@
    "developer": "China Travelsky Technology Limited",
    "releaseDate": "2011-12-09T04:42:08-07:00",
    "category": "旅游",
+   "category_id": "6003",
    "rank": 83
   },
   {
@@ -2558,6 +2841,7 @@
    "developer": "WeChat",
    "releaseDate": "2011-01-20T17:32:15-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 84
   },
   {
@@ -2567,6 +2851,7 @@
    "developer": "Guangzhou Vipshop E-Commerce Co.,Ltd.",
    "releaseDate": "2011-04-03T19:23:32-07:00",
    "category": "购物",
+   "category_id": "6024",
    "rank": 85
   },
   {
@@ -2576,6 +2861,7 @@
    "developer": "Shanghai Heli Network Technical Service Co., Ltd.",
    "releaseDate": "2016-01-06T00:45:08-07:00",
    "category": "美食佳饮",
+   "category_id": "6023",
    "rank": 86
   },
   {
@@ -2585,6 +2871,7 @@
    "developer": "杭州菜鸟物流信息科技有限公司",
    "releaseDate": "2015-01-04T02:36:24-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 87
   },
   {
@@ -2594,6 +2881,7 @@
    "developer": "Nanjing LinkWiFi Network Technology Co., Ltd.",
    "releaseDate": "2024-10-22T00:00:00-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 88
   },
   {
@@ -2603,6 +2891,7 @@
    "developer": "Anjuke Inc.",
    "releaseDate": "2011-02-10T22:17:16-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 89
   },
   {
@@ -2612,6 +2901,7 @@
    "developer": "国家电网有限公司客户服务中心",
    "releaseDate": "2018-12-31T15:31:24-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 90
   },
   {
@@ -2621,6 +2911,7 @@
    "developer": "杭州网易云音乐科技有限公司",
    "releaseDate": "2013-01-24T04:22:25-07:00",
    "category": "音乐",
+   "category_id": "6011",
    "rank": 91
   },
   {
@@ -2630,6 +2921,7 @@
    "developer": "SINA Corporation",
    "releaseDate": "2010-01-27T12:51:55-07:00",
    "category": "社交",
+   "category_id": "6005",
    "rank": 92
   },
   {
@@ -2639,6 +2931,7 @@
    "developer": "Tencent Technology (Shenzhen) Company Limited",
    "releaseDate": "2011-03-10T16:22:15-07:00",
    "category": "音乐",
+   "category_id": "6011",
    "rank": 93
   },
   {
@@ -2648,6 +2941,7 @@
    "developer": "Guangzhou Polar Future Culture Technology Co., Ltd",
    "releaseDate": "2014-03-18T17:28:30-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 94
   },
   {
@@ -2657,6 +2951,7 @@
    "developer": "Huawei Software Technologies Co., Ltd.",
    "releaseDate": "2018-03-21T23:38:49-07:00",
    "category": "健康健美",
+   "category_id": "6013",
    "rank": 95
   },
   {
@@ -2666,6 +2961,7 @@
    "developer": "杭州企鹅科技有限公司",
    "releaseDate": "2022-05-08T00:00:00-07:00",
    "category": "教育",
+   "category_id": "6017",
    "rank": 96
   },
   {
@@ -2675,6 +2971,7 @@
    "developer": "Beijing Baidu Netcom Science & Technology Co.,Ltd",
    "releaseDate": "2010-08-29T23:00:25-07:00",
    "category": "工具",
+   "category_id": "6002",
    "rank": 97
   },
   {
@@ -2684,6 +2981,7 @@
    "developer": "NS SQUARE GRADNJA DOO",
    "releaseDate": "2026-06-02T00:00:00-07:00",
    "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 98
   },
   {
@@ -2693,6 +2991,7 @@
    "developer": "Tianjin Xiaowu Information technology co., Ltd.",
    "releaseDate": "2018-02-28T19:32:07-07:00",
    "category": "生活",
+   "category_id": "6012",
    "rank": 99
   },
   {
@@ -2702,6 +3001,7 @@
    "developer": "Beijing Qiyi Century Science & Technology Co.,LTD.",
    "releaseDate": "2010-09-25T19:20:43-07:00",
    "category": "娱乐",
+   "category_id": "6016",
    "rank": 100
   }
  ]

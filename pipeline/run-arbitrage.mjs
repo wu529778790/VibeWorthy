@@ -3,7 +3,7 @@
 // 注意：查不到 ≠ 没人搬运过（可能下架/改名），产出为候选线索，需人工复核。
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { lookup } from "./lib/itunes.mjs";
+import { lookup, isGameGenre } from "./lib/itunes.mjs";
 import { REGIONS, REGION_CCS, REGION_LABELS } from "./regions.mjs";
 
 export async function runArbitrage(dataRoot, today, { maxCandidates = 8 } = {}) {
@@ -20,7 +20,12 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 8 } = {}) 
     const pool = [...(charts.paid ?? []).filter((a) => a.rank > 10), ...(charts.grossing ?? [])];
     for (const app of pool) {
       if (candidates.length >= maxCandidates) break;
-      if (!candidates.some((c) => c.id === app.id)) candidates.push({ ...app, region: "us", chart: "paid" });
+      if (!candidates.some((c) => c.id === app.id)) {
+        candidates.push({
+          ...app, region: "us", chart: "paid",
+          is_game: isGameGenre(app.category_id ?? null),
+        });
+      }
     }
   } catch { /* 无文件 */ }
   const picked = candidates.slice(0, maxCandidates);
@@ -44,9 +49,11 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 8 } = {}) 
     const inUS = matrix.us?.available === true;
     const inCN = matrix.cn?.available === true;
     const missingNames = missing.map((r) => r.label).join("/");
+    // 游戏进国需要版号，执行难度远高于普通应用，单独标注避免误判为可执行机会
+    const gameNote = app.is_game === true && matrix.cn?.available === false ? "（游戏进国需版号，难度高）" : "";
     let hint = null;
     if (missing.length) {
-      if (inUS && matrix.cn?.available === false) hint = `进国候选：美区在榜，未上架：${missingNames}`;
+      if (inUS && matrix.cn?.available === false) hint = `进国候选${gameNote}：美区在榜，未上架：${missingNames}`;
       else if (inCN && matrix.us?.available === false) hint = `出海候选：中国区在榜，未上架：${missingNames}`;
       else hint = `跨区机会：${REGION_LABELS[app.region] ?? app.region}区在榜，未上架：${missingNames}`;
     }
@@ -55,6 +62,7 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 8 } = {}) 
       name: app.name,
       developer: app.developer,
       category: app.category,
+      is_game: app.is_game ?? null,
       source_region: app.region,
       releaseDate: app.releaseDate ?? null,
       age_days: app.age_days ?? null,

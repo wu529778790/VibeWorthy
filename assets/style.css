@@ -213,6 +213,7 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .tag.new { background: var(--tag-new-bg); color: var(--new); }
 .tag.fresh { background: var(--tag-fresh-bg); color: var(--fresh); }
 .tag.indie { background: var(--tag-indie-bg); color: var(--accent); }
+.tag.game { background: var(--panel-2); color: var(--muted); }
 .day-note { color: var(--muted); font-size: 13px; margin: 4px 0 2px; }
 .empty-block { color: var(--muted); font-size: 14px; padding: 18px 4px; }
 .list-head { display: flex; align-items: baseline; gap: 10px; margin: 18px 0 2px; }

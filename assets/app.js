@@ -24,6 +24,7 @@ let idx = -1;
 let dayData = null; // { items, hasYoungScan, entrantCount }
 let tab = "all";
 let region = "all";
+let cat = "all"; // all | app | game
 let query = "";
 const REGION_MAP = {};
 
@@ -57,6 +58,7 @@ async function loadDay(date) {
       rank: null, age_days: r.age_days, brand_new: false, freshly_verified: false,
       hint: r.arbitrage_hint, evidence: r.regions?.[src]?.evidence ?? "",
       links,
+      is_game: r.is_game ?? null,
     });
   }
   return { items, hasYoungScan, entrantCount: entrants.length };
@@ -77,7 +79,7 @@ function rowHtml(a) {
     </div>`;
   }
   return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
-    <div class="c-app"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a> ${indieHtml(a)}</div>
+    <div class="c-app"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${indieHtml(a)}</div>
     <div class="c-cat">${esc(a.category ?? "-")}</div>
     <div class="c-dev">${esc(a.developer ?? "-")}</div>
     <div class="c-rank">${esc(rankText(a))}</div>
@@ -85,12 +87,15 @@ function rowHtml(a) {
   </div>`;
 }
 
+const gameTag = (a) => (a.is_game === true ? `<span class="tag game">游戏</span>` : "");
+
 function filtered(type) {
   if (!dayData) return [];
   const q = query.trim().toLowerCase();
   return dayData.items
     .filter((a) => (type === "all" || a.type === type))
     .filter((a) => region === "all" || a.region === region)
+    .filter((a) => cat === "all" || (cat === "game" ? a.is_game === true : a.is_game === false))
     .filter((a) => !q || [a.name, a.developer, a.category].some((f) => (f || "").toLowerCase().includes(q)))
     .sort((x, y) => (x.type === y.type || type !== "all" ? ageOf(x) - ageOf(y) : 0));
 }
@@ -179,6 +184,12 @@ async function init() {  const cfg = await jf("data/index.json");
     const b = e.target.closest("button"); if (!b) return;
     region = b.dataset.region;
     document.querySelectorAll("#regionChips button").forEach((x) => x.classList.toggle("on", x === b));
+    renderList(); renderHeroAndStats();
+  });
+  $("#catChips").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    cat = b.dataset.cat;
+    document.querySelectorAll("#catChips button").forEach((x) => x.classList.toggle("on", x === b));
     renderList(); renderHeroAndStats();
   });
   $("#search").addEventListener("input", (e) => { query = e.target.value; renderList(); });

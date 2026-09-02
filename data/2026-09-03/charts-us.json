@@ -7,6 +7,7 @@
    "developer": "OpenAI OpCo, LLC",
    "releaseDate": "2023-05-18T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 1
   },
   {
@@ -16,16 +17,8 @@
    "developer": "Google",
    "releaseDate": "2012-09-11T00:23:19-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 2
-  },
-  {
-   "id": "835599320",
-   "bundleId": "com.zhiliaoapp.musically",
-   "name": "TikTok - Videos, Shop & LIVE",
-   "developer": "TikTok Ltd.",
-   "releaseDate": "2014-04-02T15:44:45-07:00",
-   "category": "Entertainment",
-   "rank": 3
   },
   {
    "id": "1508186374",
@@ -34,16 +27,18 @@
    "developer": "Peacock TV LLC",
    "releaseDate": "2020-07-14T00:00:00-07:00",
    "category": "Entertainment",
-   "rank": 4
+   "category_id": "6016",
+   "rank": 3
   },
   {
-   "id": "447188370",
-   "bundleId": "com.toyopagroup.picaboo",
-   "name": "Snapchat",
-   "developer": "Snap, Inc.",
-   "releaseDate": "2011-07-13T16:51:40-07:00",
-   "category": "Photo & Video",
-   "rank": 5
+   "id": "835599320",
+   "bundleId": "com.zhiliaoapp.musically",
+   "name": "TikTok - Videos, Shop & LIVE",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2014-04-02T15:44:45-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 4
   },
   {
    "id": "530168168",
@@ -52,16 +47,18 @@
    "developer": "CBS Interactive",
    "releaseDate": "2013-03-14T00:41:45-07:00",
    "category": "Entertainment",
-   "rank": 6
+   "category_id": "6016",
+   "rank": 5
   },
   {
-   "id": "1094591345",
-   "bundleId": "com.nianticlabs.pokemongo",
-   "name": "Pokémon GO",
-   "developer": "Scopely Explore, Inc.",
-   "releaseDate": "2016-07-06T17:39:49-07:00",
-   "category": "Games",
-   "rank": 7
+   "id": "447188370",
+   "bundleId": "com.toyopagroup.picaboo",
+   "name": "Snapchat",
+   "developer": "Snap, Inc.",
+   "releaseDate": "2011-07-13T16:51:40-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 6
   },
   {
    "id": "6473753684",
@@ -70,6 +67,17 @@
    "developer": "Anthropic PBC",
    "releaseDate": "2024-05-01T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
+   "rank": 7
+  },
+  {
+   "id": "1094591345",
+   "bundleId": "com.nianticlabs.pokemongo",
+   "name": "Pokémon GO",
+   "developer": "Scopely Explore, Inc.",
+   "releaseDate": "2016-07-06T17:39:49-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 8
   },
   {
@@ -79,34 +87,8 @@
    "developer": "WarnerMedia Global Digital Services, LLC",
    "releaseDate": "2023-05-22T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 9
-  },
-  {
-   "id": "329913454",
-   "bundleId": "com.crunchyroll.iphone",
-   "name": "Crunchyroll",
-   "developer": "Crunchyroll, LLC",
-   "releaseDate": "2009-12-20T16:15:50-07:00",
-   "category": "Entertainment",
-   "rank": 10
-  },
-  {
-   "id": "288429040",
-   "bundleId": "com.linkedin.LinkedIn",
-   "name": "LinkedIn: Community & Network",
-   "developer": "LinkedIn Corporation",
-   "releaseDate": "2019-02-03T00:00:00-07:00",
-   "category": "Business",
-   "rank": 11
-  },
-  {
-   "id": "1482155847",
-   "bundleId": "com.dreamgames.royalmatch",
-   "name": "Royal Match",
-   "developer": "Dream Games",
-   "releaseDate": "2021-02-25T00:00:00-07:00",
-   "category": "Games",
-   "rank": 12
   },
   {
    "id": "1621328561",
@@ -115,6 +97,37 @@
    "developer": "Scopely, Inc.",
    "releaseDate": "2023-04-11T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
+   "rank": 10
+  },
+  {
+   "id": "329913454",
+   "bundleId": "com.crunchyroll.iphone",
+   "name": "Crunchyroll",
+   "developer": "Crunchyroll, LLC",
+   "releaseDate": "2009-12-20T16:15:50-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 11
+  },
+  {
+   "id": "288429040",
+   "bundleId": "com.linkedin.LinkedIn",
+   "name": "LinkedIn: Community & Network",
+   "developer": "LinkedIn Corporation",
+   "releaseDate": "2019-02-03T00:00:00-07:00",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 12
+  },
+  {
+   "id": "1446075923",
+   "bundleId": "com.disney.disneyplus",
+   "name": "Disney+",
+   "developer": "Disney",
+   "releaseDate": "2019-11-11T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 13
   },
   {
@@ -124,25 +137,18 @@
    "developer": "Google",
    "releaseDate": "2015-11-12T07:56:43-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 14
   },
   {
-   "id": "1446075923",
-   "bundleId": "com.disney.disneyplus",
-   "name": "Disney+",
-   "developer": "Disney",
-   "releaseDate": "2019-11-11T00:00:00-07:00",
-   "category": "Entertainment",
-   "rank": 15
-  },
-  {
-   "id": "553834731",
-   "bundleId": "com.midasplayer.apps.candycrushsaga",
-   "name": "Candy Crush Saga",
-   "developer": "King",
-   "releaseDate": "2012-11-14T06:41:32-07:00",
+   "id": "1482155847",
+   "bundleId": "com.dreamgames.royalmatch",
+   "name": "Royal Match",
+   "developer": "Dream Games",
+   "releaseDate": "2021-02-25T00:00:00-07:00",
    "category": "Games",
-   "rank": 16
+   "category_id": "6014",
+   "rank": 15
   },
   {
    "id": "384830320",
@@ -151,7 +157,8 @@
    "developer": "Life360",
    "releaseDate": "2010-08-10T00:00:00-07:00",
    "category": "Social Networking",
-   "rank": 17
+   "category_id": "6005",
+   "rank": 16
   },
   {
    "id": "284035177",
@@ -160,6 +167,17 @@
    "developer": "Pandora Media, LLC",
    "releaseDate": "2019-02-01T00:00:00-07:00",
    "category": "Music",
+   "category_id": "6011",
+   "rank": 17
+  },
+  {
+   "id": "553834731",
+   "bundleId": "com.midasplayer.apps.candycrushsaga",
+   "name": "Candy Crush Saga",
+   "developer": "King",
+   "releaseDate": "2012-11-14T06:41:32-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 18
   },
   {
@@ -169,16 +187,8 @@
    "developer": "Bytedance Pte. Ltd",
    "releaseDate": "2020-04-14T00:00:00-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 19
-  },
-  {
-   "id": "1623318294",
-   "bundleId": "com.mergegame.icookie",
-   "name": "Gossip Harbor®: Merge & Story",
-   "developer": "Microfun Limited",
-   "releaseDate": "2022-07-07T00:00:00-07:00",
-   "category": "Games",
-   "rank": 20
   },
   {
    "id": "6670324846",
@@ -187,6 +197,17 @@
    "developer": "X Corp.",
    "releaseDate": "2025-01-08T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
+   "rank": 20
+  },
+  {
+   "id": "1623318294",
+   "bundleId": "com.mergegame.icookie",
+   "name": "Gossip Harbor®: Merge & Story",
+   "developer": "Microfun Limited",
+   "releaseDate": "2022-07-07T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 21
   },
   {
@@ -196,6 +217,7 @@
    "developer": "Duolingo",
    "releaseDate": "2012-11-13T00:00:00-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 22
   },
   {
@@ -205,6 +227,7 @@
    "developer": "Tinder LLC",
    "releaseDate": "2012-08-02T18:43:39-07:00",
    "category": "Lifestyle",
+   "category_id": "6012",
    "rank": 23
   },
   {
@@ -214,6 +237,7 @@
    "developer": "Canva",
    "releaseDate": "2014-10-15T03:23:37-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 24
   },
   {
@@ -223,6 +247,7 @@
    "developer": "Audible, Inc.",
    "releaseDate": "2010-07-10T12:50:29-07:00",
    "category": "Books",
+   "category_id": "6018",
    "rank": 25
   },
   {
@@ -232,16 +257,8 @@
    "developer": "Dream Games",
    "releaseDate": "2024-11-21T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 26
-  },
-  {
-   "id": "6739554056",
-   "bundleId": "com.run.tower.defense",
-   "name": "Kingshot",
-   "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2025-02-22T00:00:00-07:00",
-   "category": "Games",
-   "rank": 27
   },
   {
    "id": "529479190",
@@ -250,15 +267,27 @@
    "developer": "Supercell",
    "releaseDate": "2012-08-02T01:24:58-07:00",
    "category": "Games",
+   "category_id": "6014",
+   "rank": 27
+  },
+  {
+   "id": "376510438",
+   "bundleId": "com.hulu.plus",
+   "name": "Hulu: Stream TV shows & movies",
+   "developer": "Hulu, LLC",
+   "releaseDate": "2010-06-29T11:39:25-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 28
   },
   {
-   "id": "6443575749",
-   "bundleId": "com.gof.global",
-   "name": "Whiteout Survival",
+   "id": "6739554056",
+   "bundleId": "com.run.tower.defense",
+   "name": "Kingshot",
    "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2023-02-12T00:00:00-07:00",
+   "releaseDate": "2025-02-22T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 29
   },
   {
@@ -268,16 +297,8 @@
    "developer": "Dropbox, Inc.",
    "releaseDate": "2009-09-29T13:44:23-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 30
-  },
-  {
-   "id": "376510438",
-   "bundleId": "com.hulu.plus",
-   "name": "Hulu: Stream TV shows & movies",
-   "developer": "Hulu, LLC",
-   "releaseDate": "2010-06-29T11:39:25-07:00",
-   "category": "Entertainment",
-   "rank": 31
   },
   {
    "id": "319881193",
@@ -286,7 +307,8 @@
    "developer": "Grindr LLC",
    "releaseDate": "2009-06-24T18:15:02-07:00",
    "category": "Social Networking",
-   "rank": 32
+   "category_id": "6005",
+   "rank": 31
   },
   {
    "id": "341232718",
@@ -295,25 +317,18 @@
    "developer": "MyFitnessPal, Inc.",
    "releaseDate": "2009-12-07T18:04:45-07:00",
    "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 32
+  },
+  {
+   "id": "6443575749",
+   "bundleId": "com.gof.global",
+   "name": "Whiteout Survival",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2023-02-12T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 33
-  },
-  {
-   "id": "6448786147",
-   "bundleId": "com.lastwar.ios",
-   "name": "Last War:Survival",
-   "developer": "FUNFLY PTE. LTD.",
-   "releaseDate": "2023-08-02T00:00:00-07:00",
-   "category": "Games",
-   "rank": 34
-  },
-  {
-   "id": "1176027022",
-   "bundleId": "net.peakgames.toonblast",
-   "name": "Toon Blast",
-   "developer": "Peak Games",
-   "releaseDate": "2017-08-15T01:15:03-07:00",
-   "category": "Games",
-   "rank": 35
   },
   {
    "id": "545519333",
@@ -322,34 +337,8 @@
    "developer": "AMZN Mobile LLC",
    "releaseDate": "2012-07-31T00:00:00-07:00",
    "category": "Entertainment",
-   "rank": 36
-  },
-  {
-   "id": "672902340",
-   "bundleId": "com.mtmapping.onxhunt",
-   "name": "onX Hunt: GPS Hunting Maps",
-   "developer": "onXmaps, Inc.",
-   "releaseDate": "2013-08-07T15:24:16-07:00",
-   "category": "Navigation",
-   "rank": 37
-  },
-  {
-   "id": "595287172",
-   "bundleId": "co.hinge.mobile.ios",
-   "name": "Hinge Dating App: Match & Date",
-   "developer": "Hinge, Inc.",
-   "releaseDate": "2013-02-05T22:50:22-07:00",
-   "category": "Lifestyle",
-   "rank": 38
-  },
-  {
-   "id": "686449807",
-   "bundleId": "ph.telegra.Telegraph",
-   "name": "Telegram Messenger",
-   "developer": "Telegram FZ-LLC",
-   "releaseDate": "2013-08-14T00:00:00-07:00",
-   "category": "Social Networking",
-   "rank": 39
+   "category_id": "6016",
+   "rank": 34
   },
   {
    "id": "317469184",
@@ -358,16 +347,48 @@
    "developer": "Disney",
    "releaseDate": "2009-06-01T23:42:49-07:00",
    "category": "Sports",
-   "rank": 40
+   "category_id": "6004",
+   "rank": 35
   },
   {
-   "id": "6503272652",
-   "bundleId": "com.readygo.barrel.ios",
-   "name": "Last Z: Survival Shooter",
-   "developer": "Omnilojo Pte Ltd",
-   "releaseDate": "2025-04-24T00:00:00-07:00",
+   "id": "672902340",
+   "bundleId": "com.mtmapping.onxhunt",
+   "name": "onX Hunt: GPS Hunting Maps",
+   "developer": "onXmaps, Inc.",
+   "releaseDate": "2013-08-07T15:24:16-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 36
+  },
+  {
+   "id": "6448786147",
+   "bundleId": "com.lastwar.ios",
+   "name": "Last War:Survival",
+   "developer": "FUNFLY PTE. LTD.",
+   "releaseDate": "2023-08-02T00:00:00-07:00",
    "category": "Games",
-   "rank": 41
+   "category_id": "6014",
+   "rank": 37
+  },
+  {
+   "id": "1176027022",
+   "bundleId": "net.peakgames.toonblast",
+   "name": "Toon Blast",
+   "developer": "Peak Games",
+   "releaseDate": "2017-08-15T01:15:03-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 38
+  },
+  {
+   "id": "595287172",
+   "bundleId": "co.hinge.mobile.ios",
+   "name": "Hinge Dating App: Match & Date",
+   "developer": "Hinge, Inc.",
+   "releaseDate": "2013-02-05T22:50:22-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "rank": 39
   },
   {
    "id": "510855668",
@@ -376,16 +397,28 @@
    "developer": "AMZN Mobile LLC",
    "releaseDate": "2012-06-11T19:53:05-07:00",
    "category": "Music",
-   "rank": 42
+   "category_id": "6011",
+   "rank": 40
   },
   {
-   "id": "638689075",
-   "bundleId": "com.playrix.township-ios",
-   "name": "Township",
-   "developer": "Playrix",
-   "releaseDate": "2013-10-23T18:11:48-07:00",
+   "id": "686449807",
+   "bundleId": "ph.telegra.Telegraph",
+   "name": "Telegram Messenger",
+   "developer": "Telegram FZ-LLC",
+   "releaseDate": "2013-08-14T00:00:00-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 41
+  },
+  {
+   "id": "6503272652",
+   "bundleId": "com.readygo.barrel.ios",
+   "name": "Last Z: Survival Shooter",
+   "developer": "Omnilojo Pte Ltd",
+   "releaseDate": "2025-04-24T00:00:00-07:00",
    "category": "Games",
-   "rank": 43
+   "category_id": "6014",
+   "rank": 42
   },
   {
    "id": "1149994032",
@@ -394,7 +427,8 @@
    "developer": "Lightricks Ltd.",
    "releaseDate": "2016-11-24T15:31:38-07:00",
    "category": "Photo & Video",
-   "rank": 44
+   "category_id": "6008",
+   "rank": 43
   },
   {
    "id": "6471045672",
@@ -403,25 +437,28 @@
    "developer": "Century Games Pte. Ltd.",
    "releaseDate": "2024-04-11T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
+   "rank": 44
+  },
+  {
+   "id": "638689075",
+   "bundleId": "com.playrix.township-ios",
+   "name": "Township",
+   "developer": "Playrix",
+   "releaseDate": "2013-10-23T18:11:48-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 45
   },
   {
-   "id": "1510944943",
-   "bundleId": "com.codeway.cleanerplus",
-   "name": "Cleanup: Phone Storage Cleaner",
-   "developer": "DEEP FLOW SOFTWARE SERVICES",
-   "releaseDate": "2020-12-05T00:00:00-07:00",
-   "category": "Utilities",
+   "id": "552602056",
+   "bundleId": "com.ClassDojo",
+   "name": "ClassDojo",
+   "developer": "ClassDojo, Inc.",
+   "releaseDate": "2012-09-10T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
    "rank": 46
-  },
-  {
-   "id": "307569751",
-   "bundleId": "com.magmic.NYTCrosswords09",
-   "name": "NYT Games: Wordle & Crossword",
-   "developer": "The New York Times Company",
-   "releaseDate": "2009-03-26T19:01:58-07:00",
-   "category": "Games",
-   "rank": 47
   },
   {
    "id": "333903271",
@@ -430,6 +467,17 @@
    "developer": "X Corp.",
    "releaseDate": "2009-10-09T12:50:00-07:00",
    "category": "News",
+   "category_id": "6009",
+   "rank": 47
+  },
+  {
+   "id": "1510944943",
+   "bundleId": "com.codeway.cleanerplus",
+   "name": "Cleanup: Phone Storage Cleaner",
+   "developer": "DEEP FLOW SOFTWARE SERVICES",
+   "releaseDate": "2020-12-05T00:00:00-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
    "rank": 48
   },
   {
@@ -439,24 +487,27 @@
    "developer": "Ladder Technologies, Inc.",
    "releaseDate": "2020-06-23T00:00:00-07:00",
    "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 49
   },
   {
-   "id": "552602056",
-   "bundleId": "com.ClassDojo",
-   "name": "ClassDojo",
-   "developer": "ClassDojo, Inc.",
-   "releaseDate": "2012-09-10T00:00:00-07:00",
-   "category": "Education",
+   "id": "307569751",
+   "bundleId": "com.magmic.NYTCrosswords09",
+   "name": "NYT Games: Wordle & Crossword",
+   "developer": "The New York Times Company",
+   "releaseDate": "2009-03-26T19:01:58-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 50
   },
   {
-   "id": "1300146617",
-   "bundleId": "com.dts.freefireth",
-   "name": "Free Fire: 9th Anniversary",
-   "developer": "GARENA INTERNATIONAL I PRIVATE LIMITED",
-   "releaseDate": "2017-12-07T19:42:29-07:00",
-   "category": "Games",
+   "id": "1308415878",
+   "bundleId": "com.gc.teammanager",
+   "name": "GameChanger",
+   "developer": "GameChanger Media, Inc.",
+   "releaseDate": "2017-11-15T03:42:12-07:00",
+   "category": "Sports",
+   "category_id": "6004",
    "rank": 51
   },
   {
@@ -466,7 +517,18 @@
    "developer": "Strava, Inc.",
    "releaseDate": "2011-03-23T23:41:32-07:00",
    "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 52
+  },
+  {
+   "id": "1300146617",
+   "bundleId": "com.dts.freefireth",
+   "name": "Free Fire: 9th Anniversary",
+   "developer": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+   "releaseDate": "2017-12-07T19:42:29-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 53
   },
   {
    "id": "6449094229",
@@ -475,15 +537,7 @@
    "developer": "Peak Games",
    "releaseDate": "2023-11-01T00:00:00-07:00",
    "category": "Games",
-   "rank": 53
-  },
-  {
-   "id": "1308415878",
-   "bundleId": "com.gc.teammanager",
-   "name": "GameChanger",
-   "developer": "GameChanger Media, Inc.",
-   "releaseDate": "2017-11-15T03:42:12-07:00",
-   "category": "Sports",
+   "category_id": "6014",
    "rank": 54
   },
   {
@@ -493,6 +547,7 @@
    "developer": "Playrix",
    "releaseDate": "2016-08-24T21:13:46-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 55
   },
   {
@@ -502,6 +557,7 @@
    "developer": "Glority Global Group Ltd.",
    "releaseDate": "2017-07-20T03:21:00-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 56
   },
   {
@@ -511,6 +567,7 @@
    "developer": "Discord Inc.",
    "releaseDate": "2015-05-21T00:08:40-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 57
   },
   {
@@ -520,52 +577,8 @@
    "developer": "Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi",
    "releaseDate": "2025-08-17T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 58
-  },
-  {
-   "id": "6572296119",
-   "bundleId": "chat.beta.tipsy",
-   "name": "Tipsy Chat: Live Your Story",
-   "developer": "LIGHTSPEED INTELLIGENCE LTD",
-   "releaseDate": "2024-08-15T00:00:00-07:00",
-   "category": "Entertainment",
-   "rank": 59
-  },
-  {
-   "id": "506627515",
-   "bundleId": "com.supercell.soil",
-   "name": "Hay Day",
-   "developer": "Supercell",
-   "releaseDate": "2012-06-21T01:10:22-07:00",
-   "category": "Games",
-   "rank": 60
-  },
-  {
-   "id": "406889139",
-   "bundleId": "com.mobile-softing.coinmaster",
-   "name": "Coin Master",
-   "developer": "Moon Active",
-   "releaseDate": "2010-12-11T11:19:07-07:00",
-   "category": "Games",
-   "rank": 61
-  },
-  {
-   "id": "336353151",
-   "bundleId": "com.soundcloud.TouchApp",
-   "name": "SoundCloud: The Music You Love",
-   "developer": "SoundCloud Global Limited & Co KG",
-   "releaseDate": "2009-11-03T10:42:46-07:00",
-   "category": "Music",
-   "rank": 62
-  },
-  {
-   "id": "1636235979",
-   "bundleId": "com.newleaf.app.ios.vic",
-   "name": "ReelShort - Stream Drama & TV",
-   "developer": "NewLeaf Publishing",
-   "releaseDate": "2022-08-24T00:00:00-07:00",
-   "category": "Entertainment",
-   "rank": 63
   },
   {
    "id": "1288415553",
@@ -574,16 +587,38 @@
    "developer": "Wyze Labs",
    "releaseDate": "2017-10-13T21:50:55-07:00",
    "category": "Lifestyle",
-   "rank": 64
+   "category_id": "6012",
+   "rank": 59
   },
   {
-   "id": "1098157959",
-   "bundleId": "com.topgamesinc.evony",
-   "name": "Evony",
-   "developer": "TOP GAMES INC.",
-   "releaseDate": "2016-04-26T19:06:23-07:00",
+   "id": "336353151",
+   "bundleId": "com.soundcloud.TouchApp",
+   "name": "SoundCloud: The Music You Love",
+   "developer": "SoundCloud Global Limited & Co KG",
+   "releaseDate": "2009-11-03T10:42:46-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 60
+  },
+  {
+   "id": "6572296119",
+   "bundleId": "chat.beta.tipsy",
+   "name": "Tipsy Chat: Live Your Story",
+   "developer": "LIGHTSPEED INTELLIGENCE LTD",
+   "releaseDate": "2024-08-15T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 61
+  },
+  {
+   "id": "406889139",
+   "bundleId": "com.mobile-softing.coinmaster",
+   "name": "Coin Master",
+   "developer": "Moon Active",
+   "releaseDate": "2010-12-11T11:19:07-07:00",
    "category": "Games",
-   "rank": 65
+   "category_id": "6014",
+   "rank": 62
   },
   {
    "id": "1180884341",
@@ -592,43 +627,28 @@
    "developer": "FaceApp Technology Limited",
    "releaseDate": "2017-01-24T06:13:07-07:00",
    "category": "Photo & Video",
-   "rank": 66
+   "category_id": "6008",
+   "rank": 63
   },
   {
-   "id": "6752672568",
-   "bundleId": "com.grandgames.catblockjam",
-   "name": "Block Out! - Color Sort Puzzle",
-   "developer": "Grand Games A.Ş.",
-   "releaseDate": "2025-10-31T00:00:00-07:00",
+   "id": "506627515",
+   "bundleId": "com.supercell.soil",
+   "name": "Hay Day",
+   "developer": "Supercell",
+   "releaseDate": "2012-06-21T01:10:22-07:00",
    "category": "Games",
-   "rank": 67
+   "category_id": "6014",
+   "rank": 64
   },
   {
-   "id": "1522122685",
-   "bundleId": "com.newsclapper.video",
-   "name": "Clapper: Video, Live, Chat",
-   "developer": "CLAPPER MEDIA GROUP INC.",
-   "releaseDate": "2020-07-10T00:00:00-07:00",
-   "category": "Social Networking",
-   "rank": 68
-  },
-  {
-   "id": "951627425",
-   "bundleId": "jp.co.bandainamcogames.BNGI0221",
-   "name": "DRAGON BALL Z DOKKAN BATTLE",
-   "developer": "Bandai Namco Entertainment Inc.",
-   "releaseDate": "2015-07-15T19:59:25-07:00",
-   "category": "Games",
-   "rank": 69
-  },
-  {
-   "id": "284862083",
-   "bundleId": "com.nytimes.NYTimes",
-   "name": "NYTimes: US and Global News",
-   "developer": "The New York Times Company",
-   "releaseDate": "2019-01-31T00:00:00-07:00",
-   "category": "News",
-   "rank": 70
+   "id": "1636235979",
+   "bundleId": "com.newleaf.app.ios.vic",
+   "name": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "releaseDate": "2022-08-24T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 65
   },
   {
    "id": "930441707",
@@ -637,25 +657,18 @@
    "developer": "Bumble Holding Limited",
    "releaseDate": "2014-11-18T18:18:55-07:00",
    "category": "Lifestyle",
-   "rank": 71
+   "category_id": "6012",
+   "rank": 66
   },
   {
-   "id": "664575829",
-   "bundleId": "com.playrix.fishdom-freeplay",
-   "name": "Fishdom",
-   "developer": "Playrix",
-   "releaseDate": "2015-12-09T19:20:41-07:00",
+   "id": "1098157959",
+   "bundleId": "com.topgamesinc.evony",
+   "name": "Evony",
+   "developer": "TOP GAMES INC.",
+   "releaseDate": "2016-04-26T19:06:23-07:00",
    "category": "Games",
-   "rank": 72
-  },
-  {
-   "id": "405075943",
-   "bundleId": "com.alltrails.AllTrails",
-   "name": "AllTrails: Hike, Bike & Run",
-   "developer": "AllTrails, Inc.",
-   "releaseDate": "2010-12-17T15:35:17-07:00",
-   "category": "Health & Fitness",
-   "rank": 73
+   "category_id": "6014",
+   "rank": 67
   },
   {
    "id": "1668000334",
@@ -664,7 +677,28 @@
    "developer": "Perplexity AI, Inc.",
    "releaseDate": "2023-03-27T00:00:00-07:00",
    "category": "Productivity",
-   "rank": 74
+   "category_id": "6007",
+   "rank": 68
+  },
+  {
+   "id": "284862083",
+   "bundleId": "com.nytimes.NYTimes",
+   "name": "NYTimes: US and Global News",
+   "developer": "The New York Times Company",
+   "releaseDate": "2019-01-31T00:00:00-07:00",
+   "category": "News",
+   "category_id": "6009",
+   "rank": 69
+  },
+  {
+   "id": "6752672568",
+   "bundleId": "com.grandgames.catblockjam",
+   "name": "Block Out! - Color Sort Puzzle",
+   "developer": "Grand Games A.Ş.",
+   "releaseDate": "2025-10-31T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 70
   },
   {
    "id": "6445905219",
@@ -673,25 +707,8 @@
    "developer": "STORYMATRIX PTE. LTD.",
    "releaseDate": "2023-04-18T00:00:00-07:00",
    "category": "Entertainment",
-   "rank": 75
-  },
-  {
-   "id": "469337564",
-   "bundleId": "com.adobe.Adobe-Reader",
-   "name": "Acrobat Reader: PDF Editor",
-   "developer": "Adobe Inc.",
-   "releaseDate": "2011-10-17T00:00:00-07:00",
-   "category": "Business",
-   "rank": 76
-  },
-  {
-   "id": "6478287397",
-   "bundleId": "com.codeway.aitutor",
-   "name": "Learna: Speak & Learn English",
-   "developer": "DEEP FLOW SOFTWARE SERVICES",
-   "releaseDate": "2024-09-25T00:00:00-07:00",
-   "category": "Education",
-   "rank": 77
+   "category_id": "6016",
+   "rank": 71
   },
   {
    "id": "1399446592",
@@ -700,16 +717,68 @@
    "developer": "The Zeus Networks",
    "releaseDate": "2018-07-30T10:35:33-07:00",
    "category": "Entertainment",
-   "rank": 78
+   "category_id": "6016",
+   "rank": 72
   },
   {
-   "id": "1243005112",
-   "bundleId": "com.productmadness.lightninglink",
-   "name": "Lightning Link Casino Slots",
-   "developer": "Product Madness",
-   "releaseDate": "2018-05-22T12:03:04-07:00",
+   "id": "469337564",
+   "bundleId": "com.adobe.Adobe-Reader",
+   "name": "Acrobat Reader: PDF Editor",
+   "developer": "Adobe Inc.",
+   "releaseDate": "2011-10-17T00:00:00-07:00",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 73
+  },
+  {
+   "id": "664575829",
+   "bundleId": "com.playrix.fishdom-freeplay",
+   "name": "Fishdom",
+   "developer": "Playrix",
+   "releaseDate": "2015-12-09T19:20:41-07:00",
    "category": "Games",
-   "rank": 79
+   "category_id": "6014",
+   "rank": 74
+  },
+  {
+   "id": "405075943",
+   "bundleId": "com.alltrails.AllTrails",
+   "name": "AllTrails: Hike, Bike & Run",
+   "developer": "AllTrails, Inc.",
+   "releaseDate": "2010-12-17T15:35:17-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 75
+  },
+  {
+   "id": "1522122685",
+   "bundleId": "com.newsclapper.video",
+   "name": "Clapper: Video, Live, Chat",
+   "developer": "CLAPPER MEDIA GROUP INC.",
+   "releaseDate": "2020-07-10T00:00:00-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 76
+  },
+  {
+   "id": "951627425",
+   "bundleId": "jp.co.bandainamcogames.BNGI0221",
+   "name": "DRAGON BALL Z DOKKAN BATTLE",
+   "developer": "Bandai Namco Entertainment Inc.",
+   "releaseDate": "2015-07-15T19:59:25-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 77
+  },
+  {
+   "id": "6478287397",
+   "bundleId": "com.codeway.aitutor",
+   "name": "Learna: Speak & Learn English",
+   "developer": "DEEP FLOW SOFTWARE SERVICES",
+   "releaseDate": "2024-09-25T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 78
   },
   {
    "id": "493619333",
@@ -718,7 +787,8 @@
    "developer": "MLB",
    "releaseDate": "2012-02-29T04:29:04-07:00",
    "category": "Sports",
-   "rank": 80
+   "category_id": "6004",
+   "rank": 79
   },
   {
    "id": "1195621598",
@@ -727,43 +797,18 @@
    "developer": "Playrix",
    "releaseDate": "2017-09-19T03:45:36-07:00",
    "category": "Games",
+   "category_id": "6014",
+   "rank": 80
+  },
+  {
+   "id": "1243005112",
+   "bundleId": "com.productmadness.lightninglink",
+   "name": "Lightning Link Casino Slots",
+   "developer": "Product Madness",
+   "releaseDate": "2018-05-22T12:03:04-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 81
-  },
-  {
-   "id": "6756058501",
-   "bundleId": "com.moonactive.jellybusters",
-   "name": "Jelly Busters: Puzzle Game",
-   "developer": "Moon Active",
-   "releaseDate": "2026-01-26T00:00:00-07:00",
-   "category": "Games",
-   "rank": 82
-  },
-  {
-   "id": "1643509748",
-   "bundleId": "com.merge.cooking.theme.restaurant.food",
-   "name": "Merge Cooking®",
-   "developer": "Happibits",
-   "releaseDate": "2022-09-19T00:00:00-07:00",
-   "category": "Games",
-   "rank": 83
-  },
-  {
-   "id": "6479970832",
-   "bundleId": "jp.pokemon.pokemontcgp",
-   "name": "Pokémon TCG Pocket",
-   "developer": "The Pokemon Company",
-   "releaseDate": "2024-10-30T00:00:00-07:00",
-   "category": "Games",
-   "rank": 84
-  },
-  {
-   "id": "1038369065",
-   "bundleId": "org.iggymedia.periodtracker",
-   "name": "Flo Cycle & Period Tracker",
-   "developer": "FLO HEALTH UK LIMITED",
-   "releaseDate": "2015-10-03T15:28:36-07:00",
-   "category": "Health & Fitness",
-   "rank": 85
   },
   {
    "id": "1438779037",
@@ -772,16 +817,38 @@
    "developer": "Skylight Frame",
    "releaseDate": "2018-10-15T02:35:15-07:00",
    "category": "Photo & Video",
-   "rank": 86
+   "category_id": "6008",
+   "rank": 82
   },
   {
-   "id": "6740043080",
-   "bundleId": "com.dino.screwdom",
-   "name": "Screwdom",
-   "developer": "Zego Global Pte Ltd",
-   "releaseDate": "2025-01-02T00:00:00-07:00",
+   "id": "6756058501",
+   "bundleId": "com.moonactive.jellybusters",
+   "name": "Jelly Busters: Puzzle Game",
+   "developer": "Moon Active",
+   "releaseDate": "2026-01-26T00:00:00-07:00",
    "category": "Games",
-   "rank": 87
+   "category_id": "6014",
+   "rank": 83
+  },
+  {
+   "id": "1038369065",
+   "bundleId": "org.iggymedia.periodtracker",
+   "name": "Flo Cycle & Period Tracker",
+   "developer": "FLO HEALTH UK LIMITED",
+   "releaseDate": "2015-10-03T15:28:36-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 84
+  },
+  {
+   "id": "6479970832",
+   "bundleId": "jp.pokemon.pokemontcgp",
+   "name": "Pokémon TCG Pocket",
+   "developer": "The Pokemon Company",
+   "releaseDate": "2024-10-30T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 85
   },
   {
    "id": "957215308",
@@ -790,34 +857,18 @@
    "developer": "Raya App Inc",
    "releaseDate": "2015-02-25T12:38:44-07:00",
    "category": "Lifestyle",
-   "rank": 88
+   "category_id": "6012",
+   "rank": 86
   },
   {
-   "id": "6499209744",
-   "bundleId": "com.grandgames.magicsort",
-   "name": "Magic Sort!",
-   "developer": "Grand Games A.Ş.",
-   "releaseDate": "2024-05-28T00:00:00-07:00",
+   "id": "1643509748",
+   "bundleId": "com.merge.cooking.theme.restaurant.food",
+   "name": "Merge Cooking®",
+   "developer": "Happibits",
+   "releaseDate": "2022-09-19T00:00:00-07:00",
    "category": "Games",
-   "rank": 89
-  },
-  {
-   "id": "6670430706",
-   "bundleId": "com.dramabuzz.app",
-   "name": "DramaWave - Dramas & Reels",
-   "developer": "SKYWORK AI PTE LTD",
-   "releaseDate": "2024-09-23T00:00:00-07:00",
-   "category": "Entertainment",
-   "rank": 90
-  },
-  {
-   "id": "6464002625",
-   "bundleId": "live.shorttv.ios",
-   "name": "ShortMax - Short Dramas & TV",
-   "developer": "SHORTTV LIMITED",
-   "releaseDate": "2023-09-11T00:00:00-07:00",
-   "category": "Entertainment",
-   "rank": 91
+   "category_id": "6014",
+   "rank": 87
   },
   {
    "id": "550221096",
@@ -826,7 +877,28 @@
    "developer": "Starz Entertainment, LLC",
    "releaseDate": "2012-10-01T00:00:00-07:00",
    "category": "Entertainment",
-   "rank": 92
+   "category_id": "6016",
+   "rank": 88
+  },
+  {
+   "id": "6670430706",
+   "bundleId": "com.dramabuzz.app",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "releaseDate": "2024-09-23T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 89
+  },
+  {
+   "id": "6464002625",
+   "bundleId": "live.shorttv.ios",
+   "name": "ShortMax - Short Dramas & TV",
+   "developer": "SHORTTV LIMITED",
+   "releaseDate": "2023-09-11T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 90
   },
   {
    "id": "389781154",
@@ -835,25 +907,28 @@
    "developer": "NFL Enterprises LLC",
    "releaseDate": "2010-09-09T19:13:00-07:00",
    "category": "Sports",
-   "rank": 93
+   "category_id": "6004",
+   "rank": 91
   },
   {
-   "id": "575980917",
-   "bundleId": "com.williamsinteractive.jackpotparty",
-   "name": "Jackpot Party - Casino Slots",
-   "developer": "Phantom EFX, Inc.",
-   "releaseDate": "2012-12-12T15:33:11-07:00",
+   "id": "6740043080",
+   "bundleId": "com.dino.screwdom",
+   "name": "Screwdom",
+   "developer": "Zego Global Pte Ltd",
+   "releaseDate": "2025-01-02T00:00:00-07:00",
    "category": "Games",
-   "rank": 94
+   "category_id": "6014",
+   "rank": 92
   },
   {
-   "id": "1077137248",
-   "bundleId": "sg.bigo.live",
-   "name": "BIGO LIVE-Live Stream, Go Live",
-   "developer": "BIGO TECHNOLOGY PTE. LTD.",
-   "releaseDate": "2016-03-11T16:35:29-07:00",
-   "category": "Social Networking",
-   "rank": 95
+   "id": "6499209744",
+   "bundleId": "com.grandgames.magicsort",
+   "name": "Magic Sort!",
+   "developer": "Grand Games A.Ş.",
+   "releaseDate": "2024-05-28T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 93
   },
   {
    "id": "887914690",
@@ -862,16 +937,48 @@
    "developer": "Feeld Ltd",
    "releaseDate": "2014-06-28T22:07:31-07:00",
    "category": "Lifestyle",
+   "category_id": "6012",
+   "rank": 94
+  },
+  {
+   "id": "363590051",
+   "bundleId": "com.netflix.Netflix",
+   "name": "Netflix",
+   "developer": "Netflix, Inc.",
+   "releaseDate": "2010-04-01T13:41:34-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 95
+  },
+  {
+   "id": "1531467766",
+   "bundleId": "com.univision.prendetv",
+   "name": "ViX: TV, Sports and News",
+   "developer": "Univision Communications Inc.",
+   "releaseDate": "2021-02-28T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 96
   },
   {
-   "id": "1123582513",
-   "bundleId": "com.productmadness.mrcashmancasino",
-   "name": "Cashman Casino Slots Games",
-   "developer": "Product Madness",
-   "releaseDate": "2017-07-14T11:24:56-07:00",
+   "id": "575980917",
+   "bundleId": "com.williamsinteractive.jackpotparty",
+   "name": "Jackpot Party - Casino Slots",
+   "developer": "Phantom EFX, Inc.",
+   "releaseDate": "2012-12-12T15:33:11-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 97
+  },
+  {
+   "id": "587366035",
+   "bundleId": "com.picsart.studio",
+   "name": "Picsart AI Photo Editor, Video",
+   "developer": "PicsArt, Inc.",
+   "releaseDate": "2013-01-02T14:14:40-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 98
   },
   {
    "id": "364387007",
@@ -880,24 +987,17 @@
    "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
    "releaseDate": "2010-04-01T14:02:20-07:00",
    "category": "News",
-   "rank": 98
-  },
-  {
-   "id": "6618142292",
-   "bundleId": "com.mf.cola",
-   "name": "Flambé®: Merge and Cook",
-   "developer": "Microfun Limited",
-   "releaseDate": "2025-05-08T00:00:00-07:00",
-   "category": "Games",
+   "category_id": "6009",
    "rank": 99
   },
   {
-   "id": "6670441558",
-   "bundleId": "com.readygo.dark.nbios",
-   "name": "Dark War:Survival",
-   "developer": "Omnilojo Pte Ltd",
-   "releaseDate": "2024-09-11T00:00:00-07:00",
-   "category": "Games",
+   "id": "462638897",
+   "bundleId": "com.fitbit.FitbitMobile",
+   "name": "Google Health (Fitbit)",
+   "developer": "Google",
+   "releaseDate": "2011-10-17T21:18:41-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 100
   }
  ],
@@ -909,6 +1009,7 @@
    "developer": "Mojang",
    "releaseDate": "2011-11-17T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 1
   },
   {
@@ -918,6 +1019,7 @@
    "developer": "Shadow Launch Technology Limited",
    "releaseDate": "2015-04-13T19:09:18-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 2
   },
   {
@@ -927,6 +1029,7 @@
    "developer": "HotSchedules",
    "releaseDate": "2008-10-30T22:30:52-07:00",
    "category": "Business",
+   "category_id": "6000",
    "rank": 3
   },
   {
@@ -936,6 +1039,7 @@
    "developer": "Ndemic Creations",
    "releaseDate": "2012-05-25T17:54:37-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 4
   },
   {
@@ -945,6 +1049,7 @@
    "developer": "Warner Bros.",
    "releaseDate": "2013-05-02T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 5
   },
   {
@@ -954,6 +1059,7 @@
    "developer": "Anki Software, LLC",
    "releaseDate": "2010-05-26T21:04:06-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 6
   },
   {
@@ -963,6 +1069,7 @@
    "developer": "RobTop Games AB",
    "releaseDate": "2013-08-13T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 7
   },
   {
@@ -972,6 +1079,7 @@
    "developer": "Rovio Entertainment Oyj",
    "releaseDate": "2022-03-31T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 8
   },
   {
@@ -981,6 +1089,7 @@
    "developer": "Ninja Kiwi",
    "releaseDate": "2018-06-14T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 9
   },
   {
@@ -990,6 +1099,7 @@
    "developer": "ConcernedApe",
    "releaseDate": "2018-10-24T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 10
   },
   {
@@ -999,6 +1109,7 @@
    "developer": "Playstack Ltd",
    "releaseDate": "2024-09-26T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 11
   },
   {
@@ -1008,6 +1119,7 @@
    "developer": "Rockstar Games",
    "releaseDate": "2013-12-12T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 12
   },
   {
@@ -1017,6 +1129,7 @@
    "developer": "TonalEnergy, Inc",
    "releaseDate": "2012-02-17T16:24:35-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 13
   },
   {
@@ -1026,6 +1139,7 @@
    "developer": "Marmalade Game Studio",
    "releaseDate": "2019-12-04T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 14
   },
   {
@@ -1035,6 +1149,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2014-02-26T15:08:16-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 15
   },
   {
@@ -1044,6 +1159,7 @@
    "developer": "Savage Interactive Pty Ltd",
    "releaseDate": "2014-12-17T14:48:10-07:00",
    "category": "Graphics & Design",
+   "category_id": "6027",
    "rank": 16
   },
   {
@@ -1053,6 +1169,7 @@
    "developer": "Future Friends Games",
    "releaseDate": "2026-08-17T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 17
   },
   {
@@ -1062,6 +1179,7 @@
    "developer": "Semyon Popov",
    "releaseDate": "2019-05-17T15:03:24-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 18
   },
   {
@@ -1071,6 +1189,7 @@
    "developer": "Funday Games ApS",
    "releaseDate": "2026-03-18T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 19
   },
   {
@@ -1080,6 +1199,7 @@
    "developer": "TALA RAE SCHLOSSBERG",
    "releaseDate": "2026-08-19T00:00:00-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 20
   },
   {
@@ -1089,6 +1209,7 @@
    "developer": "505 Games (US), Inc.",
    "releaseDate": "2013-08-28T18:48:49-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 21
   },
   {
@@ -1098,6 +1219,7 @@
    "developer": "Balor Games",
    "releaseDate": "2020-06-13T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 22
   },
   {
@@ -1107,6 +1229,7 @@
    "developer": "Zakeh Limited",
    "releaseDate": "2012-11-26T11:41:27-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 23
   },
   {
@@ -1116,6 +1239,7 @@
    "developer": "So Far So Good",
    "releaseDate": "2016-03-27T11:02:38-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 24
   },
   {
@@ -1125,6 +1249,7 @@
    "developer": "Butterscotch Shenanigans, Inc.",
    "releaseDate": "2026-07-30T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 25
   },
   {
@@ -1134,6 +1259,7 @@
    "developer": "Oleh Chernykh",
    "releaseDate": "2024-12-06T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 26
   },
   {
@@ -1143,6 +1269,7 @@
    "developer": "CLICKTEAM LLC USA",
    "releaseDate": "2014-09-11T11:53:09-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 27
   },
   {
@@ -1152,6 +1279,7 @@
    "developer": "Rusty Lake",
    "releaseDate": "2026-08-13T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 28
   },
   {
@@ -1161,6 +1289,7 @@
    "developer": "Hindsight Labs LLC",
    "releaseDate": "2017-11-15T03:55:29-07:00",
    "category": "Food & Drink",
+   "category_id": "6023",
    "rank": 29
   },
   {
@@ -1170,6 +1299,7 @@
    "developer": "Future Friends Games",
    "releaseDate": "2025-12-17T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 30
   },
   {
@@ -1179,6 +1309,7 @@
    "developer": "Portable Moose LLC",
    "releaseDate": "2026-08-16T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 31
   },
   {
@@ -1188,6 +1319,7 @@
    "developer": "Terminal Eleven LLC",
    "releaseDate": "2010-12-10T14:27:03-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 32
   },
   {
@@ -1197,6 +1329,7 @@
    "developer": "CLICKTEAM LLC USA",
    "releaseDate": "2014-11-19T21:08:48-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 33
   },
   {
@@ -1206,6 +1339,7 @@
    "developer": "Not Doppler",
    "releaseDate": "2014-11-20T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 34
   },
   {
@@ -1215,6 +1349,7 @@
    "developer": "Image Line Software",
    "releaseDate": "2011-06-21T00:00:00-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 35
   },
   {
@@ -1224,6 +1359,7 @@
    "developer": "Cascode Labs Pty Ltd",
    "releaseDate": "2010-12-01T15:24:59-07:00",
    "category": "Navigation",
+   "category_id": "6010",
    "rank": 36
   },
   {
@@ -1233,6 +1369,7 @@
    "developer": "Ninja Kiwi",
    "releaseDate": "2012-11-15T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 37
   },
   {
@@ -1242,6 +1379,7 @@
    "developer": "Visual Vertigo Software Technologies GmbH",
    "releaseDate": "2016-09-10T18:25:04-07:00",
    "category": "Sports",
+   "category_id": "6004",
    "rank": 38
   },
   {
@@ -1251,6 +1389,7 @@
    "developer": "Monash University",
    "releaseDate": "2012-12-17T10:43:36-07:00",
    "category": "Medical",
+   "category_id": "6020",
    "rank": 39
   },
   {
@@ -1260,6 +1399,7 @@
    "developer": "Ndemic Creations",
    "releaseDate": "2024-11-26T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 40
   },
   {
@@ -1269,6 +1409,7 @@
    "developer": "Bret Hardman",
    "releaseDate": "2015-07-28T09:04:32-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 41
   },
   {
@@ -1278,6 +1419,7 @@
    "developer": "D'Adamo Personalized Nutrition®",
    "releaseDate": "2010-07-06T15:43:41-07:00",
    "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 42
   },
   {
@@ -1287,6 +1429,7 @@
    "developer": "Stray Fawn Studio",
    "releaseDate": "2024-11-21T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 43
   },
   {
@@ -1296,6 +1439,7 @@
    "developer": "Crunchy Bagel",
    "releaseDate": "2015-05-31T19:53:36-07:00",
    "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 44
   },
   {
@@ -1305,6 +1449,7 @@
    "developer": "Tantsissa",
    "releaseDate": "2016-12-19T20:18:30-07:00",
    "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 45
   },
   {
@@ -1314,6 +1459,7 @@
    "developer": "GIANTS Software GmbH",
    "releaseDate": "2026-05-19T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 46
   },
   {
@@ -1323,6 +1469,7 @@
    "developer": "PeakFinder GmbH",
    "releaseDate": "2010-03-12T00:00:00-07:00",
    "category": "Travel",
+   "category_id": "6003",
    "rank": 47
   },
   {
@@ -1332,6 +1479,7 @@
    "developer": "Jaxon Gallegos Garcia",
    "releaseDate": "2025-08-11T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 48
   },
   {
@@ -1341,6 +1489,7 @@
    "developer": "Base Velocity, LLC",
    "releaseDate": "2019-02-12T00:00:00-07:00",
    "category": "Weather",
+   "category_id": "6001",
    "rank": 49
   },
   {
@@ -1350,6 +1499,7 @@
    "developer": "Kaylee Calderolla",
    "releaseDate": "2024-11-12T00:00:00-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 50
   },
   {
@@ -1359,6 +1509,7 @@
    "developer": "Skyhook",
    "releaseDate": "2023-05-31T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 51
   },
   {
@@ -1368,6 +1519,7 @@
    "developer": "Rockstar Games",
    "releaseDate": "2012-12-06T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 52
   },
   {
@@ -1377,6 +1529,7 @@
    "developer": "infinity pocket",
    "releaseDate": "2011-10-14T19:50:37-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 53
   },
   {
@@ -1386,6 +1539,7 @@
    "developer": "Dinosaur Polo Club",
    "releaseDate": "2015-12-25T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 54
   },
   {
@@ -1395,6 +1549,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2018-08-02T09:15:03-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 55
   },
   {
@@ -1404,6 +1559,7 @@
    "developer": "Bolt Creative",
    "releaseDate": "2009-01-09T13:49:21-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 56
   },
   {
@@ -1413,6 +1569,7 @@
    "developer": "ASA",
    "releaseDate": "2009-11-24T12:24:32-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 57
   },
   {
@@ -1422,6 +1579,7 @@
    "developer": "Muhammad Abdullah Jakhar",
    "releaseDate": "2023-07-31T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 58
   },
   {
@@ -1431,6 +1589,7 @@
    "developer": "musictheory.net",
    "releaseDate": "2011-08-30T13:12:52-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 59
   },
   {
@@ -1440,6 +1599,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2020-04-21T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 60
   },
   {
@@ -1449,6 +1609,7 @@
    "developer": "Baby Penguin",
    "releaseDate": "2018-09-02T00:29:35-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 61
   },
   {
@@ -1458,6 +1619,7 @@
    "developer": "Dave Pascoe",
    "releaseDate": "2009-06-09T14:22:59-07:00",
    "category": "Travel",
+   "category_id": "6003",
    "rank": 62
   },
   {
@@ -1467,6 +1629,7 @@
    "developer": "Cultured Code GmbH & Co. KG",
    "releaseDate": "2017-05-18T08:10:30-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 63
   },
   {
@@ -1476,6 +1639,7 @@
    "developer": "Civi Corp",
    "releaseDate": "2012-12-09T07:12:33-07:00",
    "category": "Navigation",
+   "category_id": "6010",
    "rank": 64
   },
   {
@@ -1485,6 +1649,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2019-02-23T13:40:11-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 65
   },
   {
@@ -1494,6 +1659,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2021-03-01T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 66
   },
   {
@@ -1503,6 +1669,7 @@
    "developer": "Nintendo Co., Ltd.",
    "releaseDate": "2024-12-02T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 67
   },
   {
@@ -1512,6 +1679,7 @@
    "developer": "Threema GmbH",
    "releaseDate": "2012-12-28T03:53:33-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 68
   },
   {
@@ -1521,6 +1689,7 @@
    "developer": "Nekki Limited",
    "releaseDate": "2012-10-20T16:21:27-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 69
   },
   {
@@ -1530,6 +1699,7 @@
    "developer": "Dealer Bust Time LLC",
    "releaseDate": "2010-09-23T17:44:05-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 70
   },
   {
@@ -1539,6 +1709,7 @@
    "developer": "Raffaele D'Amato",
    "releaseDate": "2019-12-18T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 71
   },
   {
@@ -1548,6 +1719,7 @@
    "developer": "Jeffrey Kuiken",
    "releaseDate": "2021-09-20T00:00:00-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 72
   },
   {
@@ -1557,6 +1729,7 @@
    "developer": "Blackfox Media LLC",
    "releaseDate": "2026-07-13T00:00:00-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 73
   },
   {
@@ -1566,6 +1739,7 @@
    "developer": "Technimo LLC",
    "releaseDate": "2008-12-02T15:51:38-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 74
   },
   {
@@ -1575,6 +1749,7 @@
    "developer": "CLICKTEAM LLC USA",
    "releaseDate": "2015-08-03T14:19:58-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 75
   },
   {
@@ -1584,6 +1759,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2013-02-21T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 76
   },
   {
@@ -1593,6 +1769,7 @@
    "developer": "Wild In Art Ltd.",
    "releaseDate": "2026-08-06T00:00:00-07:00",
    "category": "Graphics & Design",
+   "category_id": "6027",
    "rank": 77
   },
   {
@@ -1602,6 +1779,7 @@
    "developer": "Moment Inc.",
    "releaseDate": "2025-11-14T00:00:00-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 78
   },
   {
@@ -1611,6 +1789,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2014-11-13T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 79
   },
   {
@@ -1620,6 +1799,7 @@
    "developer": "STASH NETWORKS LIMITED",
    "releaseDate": "2021-12-10T00:00:00-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 80
   },
   {
@@ -1629,6 +1809,7 @@
    "developer": "Aleksei Savin",
    "releaseDate": "2014-11-02T15:26:12-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 81
   },
   {
@@ -1638,6 +1819,7 @@
    "developer": "Flipline Studios",
    "releaseDate": "2015-09-14T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 82
   },
   {
@@ -1647,6 +1829,7 @@
    "developer": "Marmalade Game Studio",
    "releaseDate": "2020-07-15T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 83
   },
   {
@@ -1656,6 +1839,7 @@
    "developer": "Stray Fawn Studio",
    "releaseDate": "2026-05-01T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 84
   },
   {
@@ -1665,6 +1849,7 @@
    "developer": "3909",
    "releaseDate": "2014-12-12T00:55:29-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 85
   },
   {
@@ -1674,6 +1859,7 @@
    "developer": "Astral Ride",
    "releaseDate": "2026-04-14T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 86
   },
   {
@@ -1683,6 +1869,7 @@
    "developer": "Bob Lepp",
    "releaseDate": "2026-08-13T00:00:00-07:00",
    "category": "Lifestyle",
+   "category_id": "6012",
    "rank": 87
   },
   {
@@ -1692,6 +1879,7 @@
    "developer": "Playground Productions LLC",
    "releaseDate": "2025-07-08T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 88
   },
   {
@@ -1701,6 +1889,7 @@
    "developer": "Classical Conversations",
    "releaseDate": "2012-02-15T13:08:26-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 89
   },
   {
@@ -1710,6 +1899,7 @@
    "developer": "Mazbox Limited",
    "releaseDate": "2019-02-28T10:02:40-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 90
   },
   {
@@ -1719,6 +1909,7 @@
    "developer": "Tim Fagan",
    "releaseDate": "2025-07-22T00:00:00-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 91
   },
   {
@@ -1728,6 +1919,7 @@
    "developer": "Marmalade Game Studio",
    "releaseDate": "2023-12-12T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 92
   },
   {
@@ -1737,6 +1929,7 @@
    "developer": "Disney",
    "releaseDate": "2011-09-21T21:15:11-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 93
   },
   {
@@ -1746,6 +1939,7 @@
    "developer": "Robrick Evans",
    "releaseDate": "2021-06-18T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 94
   },
   {
@@ -1755,6 +1949,7 @@
    "developer": "CAPCOM",
    "releaseDate": "2023-08-31T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 95
   },
   {
@@ -1764,6 +1959,7 @@
    "developer": "True Axis",
    "releaseDate": "2012-10-18T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 96
   },
   {
@@ -1773,6 +1969,7 @@
    "developer": "Secret Mode",
    "releaseDate": "2025-03-06T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 97
   },
   {
@@ -1782,6 +1979,7 @@
    "developer": "left brain / right brain, LLC",
    "releaseDate": "2009-10-28T22:13:08-07:00",
    "category": "Lifestyle",
+   "category_id": "6012",
    "rank": 98
   },
   {
@@ -1791,6 +1989,7 @@
    "developer": "ustwo games",
    "releaseDate": "2014-04-03T00:00:00-07:00",
    "category": "Games",
+   "category_id": "6014",
    "rank": 99
   }
  ],
@@ -1802,6 +2001,7 @@
    "developer": "MapQuest Holdings LLC",
    "releaseDate": "2009-06-11T00:00:00-07:00",
    "category": "Navigation",
+   "category_id": "6010",
    "rank": 1
   },
   {
@@ -1811,6 +2011,7 @@
    "developer": "OpenAI OpCo, LLC",
    "releaseDate": "2023-05-18T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 2
   },
   {
@@ -1820,6 +2021,7 @@
    "developer": "Vinted Limited",
    "releaseDate": "2013-04-11T10:12:20-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 3
   },
   {
@@ -1829,6 +2031,7 @@
    "developer": "TikTok Ltd.",
    "releaseDate": "2026-06-03T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 4
   },
   {
@@ -1838,6 +2041,7 @@
    "developer": "Disney",
    "releaseDate": "2012-09-04T18:06:38-07:00",
    "category": "Sports",
+   "category_id": "6004",
    "rank": 5
   },
   {
@@ -1847,6 +2051,7 @@
    "developer": "Anthropic PBC",
    "releaseDate": "2024-05-01T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 6
   },
   {
@@ -1856,6 +2061,7 @@
    "developer": "Google",
    "releaseDate": "2024-11-13T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 7
   },
   {
@@ -1865,6 +2071,7 @@
    "developer": "Brew Culture, LLC",
    "releaseDate": "2026-08-11T00:00:00-07:00",
    "category": "Food & Drink",
+   "category_id": "6023",
    "rank": 8
   },
   {
@@ -1874,6 +2081,7 @@
    "developer": "TikTok Ltd.",
    "releaseDate": "2025-12-23T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 9
   },
   {
@@ -1883,6 +2091,7 @@
    "developer": "Instagram, Inc.",
    "releaseDate": "2023-07-05T00:00:00-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 10
   },
   {
@@ -1892,6 +2101,7 @@
    "developer": "Google",
    "releaseDate": "2019-02-12T00:00:00-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 11
   },
   {
@@ -1901,6 +2111,7 @@
    "developer": "Microsoft Corporation",
    "releaseDate": "2015-05-30T02:25:44-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 12
   },
   {
@@ -1910,6 +2121,7 @@
    "developer": "WhatsApp Inc.",
    "releaseDate": "2009-05-03T19:43:49-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 13
   },
   {
@@ -1919,6 +2131,7 @@
    "developer": "Depop Ltd",
    "releaseDate": "2012-08-01T03:07:14-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 14
   },
   {
@@ -1928,6 +2141,7 @@
    "developer": "Capital One",
    "releaseDate": "2010-12-13T00:00:00-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 15
   },
   {
@@ -1937,6 +2151,7 @@
    "developer": "Bytedance Pte. Ltd",
    "releaseDate": "2020-04-14T00:00:00-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 16
   },
   {
@@ -1946,6 +2161,7 @@
    "developer": "Google",
    "releaseDate": "2011-11-02T10:13:30-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 17
   },
   {
@@ -1955,6 +2171,7 @@
    "developer": "Microsoft Corporation",
    "releaseDate": "2016-11-02T14:19:53-07:00",
    "category": "Business",
+   "category_id": "6000",
    "rank": 18
   },
   {
@@ -1964,6 +2181,7 @@
    "developer": "Blitz Studios",
    "releaseDate": "2015-05-01T08:19:26-07:00",
    "category": "Sports",
+   "category_id": "6004",
    "rank": 19
   },
   {
@@ -1973,6 +2191,7 @@
    "developer": "Google",
    "releaseDate": "2012-12-12T20:21:00-07:00",
    "category": "Navigation",
+   "category_id": "6010",
    "rank": 20
   },
   {
@@ -1982,6 +2201,7 @@
    "developer": "ParentSquare",
    "releaseDate": "2014-08-20T19:41:59-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 21
   },
   {
@@ -1991,6 +2211,7 @@
    "developer": "Meta Platforms, Inc.",
    "releaseDate": "2019-02-05T00:00:00-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 22
   },
   {
@@ -2000,6 +2221,7 @@
    "developer": "Temu",
    "releaseDate": "2022-08-31T00:00:00-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 23
   },
   {
@@ -2009,6 +2231,7 @@
    "developer": "Shopify Inc.",
    "releaseDate": "2017-11-15T20:26:51-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 24
   },
   {
@@ -2018,6 +2241,7 @@
    "developer": "Google",
    "releaseDate": "2012-06-28T12:57:38-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 25
   },
   {
@@ -2027,6 +2251,7 @@
    "developer": "Rahat Social Media Marketing co",
    "releaseDate": "2025-07-30T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 26
   },
   {
@@ -2036,6 +2261,7 @@
    "developer": "X Corp.",
    "releaseDate": "2009-10-09T12:50:00-07:00",
    "category": "News",
+   "category_id": "6009",
    "rank": 27
   },
   {
@@ -2045,6 +2271,7 @@
    "developer": "Playful Rewards",
    "releaseDate": "2023-09-26T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 28
   },
   {
@@ -2054,6 +2281,7 @@
    "developer": "TikTok Ltd.",
    "releaseDate": "2014-04-02T15:44:45-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 29
   },
   {
@@ -2063,6 +2291,7 @@
    "developer": "Walmart",
    "releaseDate": "2009-11-02T00:00:00-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 30
   },
   {
@@ -2072,6 +2301,7 @@
    "developer": "Microsoft Corporation",
    "releaseDate": "2015-01-28T21:22:59-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 31
   },
   {
@@ -2081,6 +2311,7 @@
    "developer": "Indeed Inc.",
    "releaseDate": "2009-06-07T21:59:49-07:00",
    "category": "Business",
+   "category_id": "6000",
    "rank": 32
   },
   {
@@ -2090,6 +2321,7 @@
    "developer": "Whatnot Inc.",
    "releaseDate": "2019-12-06T00:00:00-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 33
   },
   {
@@ -2099,6 +2331,7 @@
    "developer": "Netflix, Inc.",
    "releaseDate": "2023-08-07T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 34
   },
   {
@@ -2108,6 +2341,7 @@
    "developer": "Telegram FZ-LLC",
    "releaseDate": "2013-08-14T00:00:00-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 35
   },
   {
@@ -2117,6 +2351,7 @@
    "developer": "FIS",
    "releaseDate": "2025-12-05T00:00:00-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 36
   },
   {
@@ -2126,6 +2361,7 @@
    "developer": "Meta Platforms, Inc.",
    "releaseDate": "2021-09-09T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 37
   },
   {
@@ -2135,6 +2371,7 @@
    "developer": "Instagram, Inc.",
    "releaseDate": "2010-10-06T01:12:41-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 38
   },
   {
@@ -2144,6 +2381,7 @@
    "developer": "Instructure Inc.",
    "releaseDate": "2011-12-08T09:41:59-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 39
   },
   {
@@ -2153,6 +2391,7 @@
    "developer": "Skype Communications S.a.r.l",
    "releaseDate": "2010-09-25T16:16:39-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 40
   },
   {
@@ -2162,6 +2401,7 @@
    "developer": "Equinox Enterprises‌ Technology Limited",
    "releaseDate": "2026-04-08T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 41
   },
   {
@@ -2171,6 +2411,7 @@
    "developer": "Spotify",
    "releaseDate": "2011-07-14T04:22:37-07:00",
    "category": "Music",
+   "category_id": "6011",
    "rank": 42
   },
   {
@@ -2180,6 +2421,7 @@
    "developer": "Uber Technologies, Inc.",
    "releaseDate": "2010-05-20T20:11:23-07:00",
    "category": "Travel",
+   "category_id": "6003",
    "rank": 43
   },
   {
@@ -2189,6 +2431,7 @@
    "developer": "Life360",
    "releaseDate": "2010-08-10T00:00:00-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 44
   },
   {
@@ -2198,6 +2441,7 @@
    "developer": "ClassDojo, Inc.",
    "releaseDate": "2012-09-10T00:00:00-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 45
   },
   {
@@ -2207,6 +2451,7 @@
    "developer": "PayPal, Inc.",
    "releaseDate": "2019-02-03T00:00:00-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 46
   },
   {
@@ -2216,6 +2461,7 @@
    "developer": "X Corp.",
    "releaseDate": "2025-01-08T00:00:00-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 47
   },
   {
@@ -2225,6 +2471,7 @@
    "developer": "DoorDash, Inc.",
    "releaseDate": "2013-10-10T12:46:20-07:00",
    "category": "Food & Drink",
+   "category_id": "6023",
    "rank": 48
   },
   {
@@ -2234,6 +2481,7 @@
    "developer": "Ticketmaster",
    "releaseDate": "2012-02-22T18:09:55-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 49
   },
   {
@@ -2243,6 +2491,7 @@
    "developer": "UKG INC.",
    "releaseDate": "2023-10-02T00:00:00-07:00",
    "category": "Business",
+   "category_id": "6000",
    "rank": 50
   },
   {
@@ -2252,6 +2501,7 @@
    "developer": "Mobile Jump Pte Ltd",
    "releaseDate": "2018-05-15T04:50:11-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 51
   },
   {
@@ -2261,6 +2511,7 @@
    "developer": "Block, Inc.",
    "releaseDate": "2013-10-16T00:51:06-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 52
   },
   {
@@ -2270,6 +2521,7 @@
    "developer": "Freecash - Get Paid Real Money",
    "releaseDate": "2024-04-01T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 53
   },
   {
@@ -2279,6 +2531,7 @@
    "developer": "Google",
    "releaseDate": "2012-06-28T10:40:50-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 54
   },
   {
@@ -2288,6 +2541,7 @@
    "developer": "Discord Inc.",
    "releaseDate": "2015-05-21T00:08:40-07:00",
    "category": "Social Networking",
+   "category_id": "6005",
    "rank": 55
   },
   {
@@ -2297,6 +2551,7 @@
    "developer": "AMZN Mobile LLC",
    "releaseDate": "2008-12-03T00:00:00-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 56
   },
   {
@@ -2306,6 +2561,7 @@
    "developer": "Pinterest, Inc.",
    "releaseDate": "2011-04-28T08:51:13-07:00",
    "category": "Lifestyle",
+   "category_id": "6012",
    "rank": 57
   },
   {
@@ -2315,6 +2571,7 @@
    "developer": "Google",
    "releaseDate": "2014-04-30T09:02:23-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 58
   },
   {
@@ -2324,6 +2581,7 @@
    "developer": "Epic",
    "releaseDate": "2010-09-14T01:14:14-07:00",
    "category": "Medical",
+   "category_id": "6020",
    "rank": 59
   },
   {
@@ -2333,6 +2591,7 @@
    "developer": "Wikibuy, LLC",
    "releaseDate": "2016-09-04T12:21:36-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 60
   },
   {
@@ -2342,6 +2601,7 @@
    "developer": "SKYWORK AI PTE LTD",
    "releaseDate": "2024-09-23T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 61
   },
   {
@@ -2351,6 +2611,7 @@
    "developer": "Triumph Arcade",
    "releaseDate": "2025-10-22T00:00:00-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 62
   },
   {
@@ -2360,6 +2621,7 @@
    "developer": "Venmo",
    "releaseDate": "2010-04-02T22:41:47-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 63
   },
   {
@@ -2369,6 +2631,7 @@
    "developer": "T-Mobile",
    "releaseDate": "2016-06-06T12:50:53-07:00",
    "category": "Lifestyle",
+   "category_id": "6012",
    "rank": 64
   },
   {
@@ -2378,6 +2641,7 @@
    "developer": "Duolingo",
    "releaseDate": "2012-11-13T00:00:00-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 65
   },
   {
@@ -2387,6 +2651,7 @@
    "developer": "STORYMATRIX PTE. LTD.",
    "releaseDate": "2023-04-18T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 66
   },
   {
@@ -2396,6 +2661,7 @@
    "developer": "Strava, Inc.",
    "releaseDate": "2011-03-23T23:41:32-07:00",
    "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 67
   },
   {
@@ -2405,6 +2671,7 @@
    "developer": "2K",
    "releaseDate": "2026-08-21T00:00:00-07:00",
    "category": "Sports",
+   "category_id": "6004",
    "rank": 68
   },
   {
@@ -2414,6 +2681,7 @@
    "developer": "Zoom Communications, Inc.",
    "releaseDate": "2012-08-15T00:00:00-07:00",
    "category": "Business",
+   "category_id": "6000",
    "rank": 69
   },
   {
@@ -2423,6 +2691,7 @@
    "developer": "Canva",
    "releaseDate": "2014-10-15T03:23:37-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 70
   },
   {
@@ -2432,6 +2701,7 @@
    "developer": "Google",
    "releaseDate": "2012-09-11T00:23:19-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 71
   },
   {
@@ -2441,6 +2711,7 @@
    "developer": "LinkedIn Corporation",
    "releaseDate": "2019-02-03T00:00:00-07:00",
    "category": "Business",
+   "category_id": "6000",
    "rank": 72
   },
   {
@@ -2450,6 +2721,7 @@
    "developer": "KalshiEX LLC",
    "releaseDate": "2022-09-16T00:00:00-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 73
   },
   {
@@ -2459,6 +2731,7 @@
    "developer": "Google",
    "releaseDate": "2010-09-20T00:29:36-07:00",
    "category": "Utilities",
+   "category_id": "6002",
    "rank": 74
   },
   {
@@ -2468,6 +2741,7 @@
    "developer": "Google",
    "releaseDate": "2014-04-30T09:04:38-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 75
   },
   {
@@ -2477,6 +2751,7 @@
    "developer": "Snap, Inc.",
    "releaseDate": "2011-07-13T16:51:40-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 76
   },
   {
@@ -2486,6 +2761,7 @@
    "developer": "ROADGET BUSINESS PTE. LTD.",
    "releaseDate": "2014-05-19T20:45:36-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 77
   },
   {
@@ -2495,6 +2771,7 @@
    "developer": "Airbnb, Inc.",
    "releaseDate": "2010-11-10T12:28:11-07:00",
    "category": "Travel",
+   "category_id": "6003",
    "rank": 78
   },
   {
@@ -2504,6 +2781,7 @@
    "developer": "Netflix, Inc.",
    "releaseDate": "2010-04-01T13:41:34-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 79
   },
   {
@@ -2513,6 +2791,7 @@
    "developer": "McDonald's USA",
    "releaseDate": "2014-10-24T19:15:04-07:00",
    "category": "Food & Drink",
+   "category_id": "6023",
    "rank": 80
   },
   {
@@ -2522,6 +2801,7 @@
    "developer": "Google",
    "releaseDate": "2015-03-10T09:50:41-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 81
   },
   {
@@ -2531,6 +2811,7 @@
    "developer": "NewLeaf Publishing",
    "releaseDate": "2022-08-24T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 82
   },
   {
@@ -2540,6 +2821,7 @@
    "developer": "Yahoo",
    "releaseDate": "2009-09-07T20:58:33-07:00",
    "category": "Sports",
+   "category_id": "6004",
    "rank": 83
   },
   {
@@ -2549,6 +2831,7 @@
    "developer": "NETSTORY PTE. LTD.",
    "releaseDate": "2024-07-12T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 84
   },
   {
@@ -2558,6 +2841,7 @@
    "developer": "DealSeek LLC",
    "releaseDate": "2025-06-19T00:00:00-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 85
   },
   {
@@ -2567,6 +2851,7 @@
    "developer": "Alibaba",
    "releaseDate": "2011-05-26T19:51:53-07:00",
    "category": "Shopping",
+   "category_id": "6024",
    "rank": 86
   },
   {
@@ -2576,6 +2861,7 @@
    "developer": "Instagram, Inc.",
    "releaseDate": "2025-04-22T00:00:00-07:00",
    "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 87
   },
   {
@@ -2585,6 +2871,7 @@
    "developer": "REDDIT, INC.",
    "releaseDate": "2016-04-07T01:12:27-07:00",
    "category": "News",
+   "category_id": "6009",
    "rank": 88
   },
   {
@@ -2594,6 +2881,7 @@
    "developer": "Polymarket",
    "releaseDate": "2024-09-24T00:00:00-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 89
   },
   {
@@ -2603,6 +2891,7 @@
    "developer": "Flexible Finance, Inc.",
    "releaseDate": "2019-05-21T07:26:16-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 90
   },
   {
@@ -2612,6 +2901,7 @@
    "developer": "Google",
    "releaseDate": "2015-01-13T00:00:00-07:00",
    "category": "Education",
+   "category_id": "6017",
    "rank": 91
   },
   {
@@ -2621,6 +2911,7 @@
    "developer": "Lyft, Inc.",
    "releaseDate": "2012-05-30T17:43:05-07:00",
    "category": "Travel",
+   "category_id": "6003",
    "rank": 92
   },
   {
@@ -2630,6 +2921,7 @@
    "developer": "JPMorgan Chase & Co.",
    "releaseDate": "2008-12-15T00:00:00-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 93
   },
   {
@@ -2639,6 +2931,7 @@
    "developer": "Chime Financial, Inc.",
    "releaseDate": "2014-03-15T22:21:25-07:00",
    "category": "Finance",
+   "category_id": "6015",
    "rank": 94
   },
   {
@@ -2648,6 +2941,7 @@
    "developer": "ROKU INC",
    "releaseDate": "2011-12-15T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 95
   },
   {
@@ -2657,6 +2951,7 @@
    "developer": "Starbucks Coffee Company",
    "releaseDate": "2009-09-22T22:33:59-07:00",
    "category": "Food & Drink",
+   "category_id": "6023",
    "rank": 96
   },
   {
@@ -2666,6 +2961,7 @@
    "developer": "ADP, Inc",
    "releaseDate": "2011-07-13T07:01:08-07:00",
    "category": "Business",
+   "category_id": "6000",
    "rank": 97
   },
   {
@@ -2675,6 +2971,7 @@
    "developer": "Tubi, Inc",
    "releaseDate": "2014-07-23T17:00:41-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 98
   },
   {
@@ -2684,6 +2981,7 @@
    "developer": "Microsoft Corporation",
    "releaseDate": "2014-03-27T12:38:37-07:00",
    "category": "Productivity",
+   "category_id": "6007",
    "rank": 99
   },
   {
@@ -2693,6 +2991,7 @@
    "developer": "AMZN Mobile LLC",
    "releaseDate": "2012-07-31T00:00:00-07:00",
    "category": "Entertainment",
+   "category_id": "6016",
    "rank": 100
   }
  ]

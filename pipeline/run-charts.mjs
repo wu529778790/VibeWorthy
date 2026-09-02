@@ -4,7 +4,7 @@
 // 管道 A 改由“榜单新面孔中上架≤30天的 App”承担——数量少但信号强。
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { fetchChart, fetchChartWithDates, lookup, searchDeveloperApps, daysSince } from "./lib/itunes.mjs";
+import { fetchChart, fetchChartWithDates, lookup, searchDeveloperApps, daysSince, isGameGenre } from "./lib/itunes.mjs";
 import { REGIONS, REGION_CCS } from "./regions.mjs";
 
 const KINDS = [
@@ -38,10 +38,16 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
   // 免历史的“年轻 App”扫描：新版官方榜单每条自带 releaseDate，
   // 当天榜单上 age ≤90 天的 App 直接就是“新 App 被市场买单”的证据，不依赖差集。
   const youngOnCharts = [];
+  const pushYoung = (entry) => {
+    if (youngOnCharts.some((x) => x.region === entry.region && x.id === entry.id)) return;
+    youngOnCharts.push(entry);
+  };
   for (const cc of REGION_CCS) {
     const catById = new Map();
     for (const key of KINDS.map(([, k]) => k))
-      for (const a of charts[cc][key]) if (a.category) catById.set(a.id, a.category);
+      for (const a of charts[cc][key]) if (a.category) catById.set(a.id, { category: a.category, category_id: a.category_id });
+
+    // 源 A：新版官方榜单（每条自带 ISO releaseDate）。注意它与经典榜仅约四成重合，两源必须都扫。
     for (const key of ["free", "paid"]) {
       let dated;
       try {
@@ -50,15 +56,47 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
       for (const d of dated) {
         const age = daysSince(d.releaseDate);
         if (age == null || age > 90) continue;
-        youngOnCharts.push({
+        const cat = catById.get(d.id) ?? {};
+        pushYoung({
           id: d.id, name: d.name, developer: d.developer, url: d.url,
-          category: catById.get(d.id) ?? null,
+          category: cat.category ?? null,
+          category_id: cat.category_id ?? null,
+          is_game: isGameGenre(cat.category_id ?? null),
           releaseDate: d.releaseDate, age_days: age,
           brand_new: age <= 30, freshly_verified: true,
           region: cc, chart: key, rank: d.rank,
         });
       }
     }
+    // 源 B：经典榜单 RSS（releaseDate 为英文格式，Date 可解析；分类内联，无需兜底查询）
+    for (const key of ["paid", "free"]) {
+      for (const a of charts[cc][key]) {
+        const age = daysSince(a.releaseDate);
+        if (age == null || age > 90) continue;
+        pushYoung({
+          id: a.id, name: a.name, developer: a.developer, url: null,
+          category: a.category ?? null,
+          category_id: a.category_id ?? null,
+          is_game: isGameGenre(a.category_id ?? null),
+          releaseDate: a.releaseDate, age_days: age,
+          brand_new: age <= 30, freshly_verified: true,
+          region: cc, chart: key, rank: a.rank,
+        });
+      }
+    }
+  }
+  // 旧榜单没有覆盖到的年轻 App（两源名单约有四成差），用 lookup 补分类。
+  // 限额需覆盖全部未知项：94 个年轻 App 时约 40 个未知 ≈ 2 分钟额外请求。
+  const unknownCat = youngOnCharts.filter((a) => a.is_game === null).slice(0, 60);
+  for (const app of unknownCat) {
+    try {
+      const full = await lookup(app.id, app.region);
+      if (full?.primaryGenreId != null) {
+        app.category = full.primaryGenreName ?? app.category;
+        app.category_id = String(full.primaryGenreId);
+        app.is_game = isGameGenre(app.category_id);
+      }
+    } catch { /* 单条失败不影响整体 */ }
   }
   // 独立开发者识别：优先最新面孔
   for (const app of youngOnCharts.sort((a, b) => a.age_days - b.age_days).slice(0, youngScanMax)) {
@@ -107,6 +145,11 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
         app.age_days = daysSince(full.releaseDate);
         app.freshly_verified = app.age_days !== null && app.age_days <= 90;
         app.brand_new = app.age_days !== null && app.age_days <= 30;
+        if (full.primaryGenreId != null) {
+          app.category = full.primaryGenreName ?? app.category;
+          app.category_id = String(full.primaryGenreId);
+          app.is_game = isGameGenre(app.category_id);
+        }
       }
     } catch { /* 单条失败不影响整体 */ }
   }

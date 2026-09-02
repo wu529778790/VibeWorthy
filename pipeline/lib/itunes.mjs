@@ -38,11 +38,16 @@ export function parseEntry(e, { rank = null } = {}) {
     developer: e?.["im:artist"]?.label ?? null,
     releaseDate: e?.["im:releaseDate"]?.label ?? null, // ISO，如 2026-07-03T00:00:00-07:00
     category: e?.category?.attributes?.label ?? null,
+    category_id: e?.category?.attributes?.["im:id"] ?? null, // 全区统一，6014=游戏
     price: e?.["im:price"]?.attributes?.label ?? null,
     url: e?.link?.attributes?.href ?? null,
     ...(rank !== null ? { rank } : {}),
   };
 }
+
+// 官方分类体系里“游戏”的统一分类 ID（跨区域一致）
+export const GAME_GENRE_ID = "6014";
+export const isGameGenre = (categoryId) => (categoryId == null ? null : Number(categoryId) === Number(GAME_GENRE_ID));
 
 // 榜单快照（畅销/付费/免费）。注：newapplications 新上架 RSS 已于 2026-09 实测失效（全区内容卡死在 7 月初），
 // “新 App”信号改由榜单新面孔 + 上架天数推导，见 run-charts.mjs。
@@ -88,5 +93,6 @@ export function daysSince(isoDate) {
   if (!isoDate) return null;
   const then = new Date(isoDate).getTime();
   if (Number.isNaN(then)) return null;
-  return Math.floor((Date.now() - then) / 86_400_000);
+  // 预售/时区原因 releaseDate 可能晚于当前时刻，钳为 0（刚上架）
+  return Math.max(0, Math.floor((Date.now() - then) / 86_400_000));
 }

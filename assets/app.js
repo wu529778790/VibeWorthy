@@ -195,7 +195,7 @@ async function init() {  const cfg = await jf("data/index.json");
   });
 
   const modal = $("#modal");
-  const close = () => { modal.hidden = true; $("#modalBody").innerHTML = `<div class="loading-note">加载详情…</div>`; };
+  const close = () => { modal.hidden = true; document.body.classList.remove("modal-open"); $("#modalBody").innerHTML = `<div class="loading-note">加载详情…</div>`; };
   $("#modalClose").addEventListener("click", close);
   $("#modalBackdrop").addEventListener("click", close);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
@@ -240,6 +240,7 @@ function detailShell(m, region) {
 async function openDetail(id, region) {
   const body = $("#modalBody");
   $("#modal").hidden = false;
+  document.body.classList.add("modal-open");
   body.innerHTML = `<div class="d-loading">正在从 App Store 读取详情…</div>`;
   let m;
   try {

@@ -13,9 +13,9 @@ node pipeline/run-all.mjs 2026-09-03   # 指定日期
 
 ## 产出
 
-- `data/<日期>/charts-{us,cn}.json` — 每日榜单快照：畅销/付费/免费 × 美区/中国区（比对依赖历史，从第一天开始积累）
-- `data/<日期>/new-entrants.json` — 榜单新面孔（对比上一快照日，含上架天数、≤90天 🔥 / ≤30天 🆕、疑似 indie 标记）
-- `data/<日期>/arbitrage.json` — 管道 C：跨区上架矩阵 + 搬运机会候选
+- `data/<日期>/charts-{区域}.json` — 每日榜单快照：畅销/付费/免费 × 8 个热门区域（美/中/日/韩/台/港/英/德，区域配置在 `pipeline/regions.mjs`，比对依赖历史，从第一天开始积累）
+- `data/<日期>/new-entrants.json` — 榜单新面孔（对比上一快照日）+ 全区域年轻 App 扫描（含上架天数、≤90天 🔥 / ≤30天 🆕、疑似 indie 标记）
+- `data/<日期>/arbitrage.json` — 管道 C：8 区上架矩阵 + 搬运机会候选（进国/出海/跨区机会）
 - `data/<日期>/report.md` — 当日人肉审阅报告
 
 > ⚠️ brief 里的 `newapplications`（新上架 App）RSS 已失效：2026-09-03 实测美区/中国区等全部内容卡死在 7 月初。

@@ -1,16 +1,51 @@
 {
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
  "candidates": [
   {
    "id": "6502453075",
    "name": "Balatro",
    "developer": "Playstack Ltd",
    "category": "Games",
+   "source_region": "us",
    "releaseDate": "2024-09-26T00:00:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #11（US）"
+     "evidence": "paid 榜 #11（美国）"
     },
     "cn": {
      "available": false
@@ -19,7 +54,7 @@
      "available": true,
      "name": "Balatro"
     },
-    "gb": {
+    "kr": {
      "available": true,
      "name": "Balatro"
     },
@@ -27,12 +62,23 @@
      "available": true,
      "name": "Balatro"
     },
-    "kr": {
+    "hk": {
+     "available": true,
+     "name": "Balatro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Balatro"
+    },
+    "de": {
      "available": true,
      "name": "Balatro"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，中国区未上架",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -40,12 +86,13 @@
    "name": "Grand Theft Auto: San Andreas",
    "developer": "Rockstar Games",
    "category": "Games",
+   "source_region": "us",
    "releaseDate": "2013-12-12T00:00:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #12（US）"
+     "evidence": "paid 榜 #12（美国）"
     },
     "cn": {
      "available": false
@@ -54,19 +101,31 @@
      "available": true,
      "name": "Grand Theft Auto: San Andreas"
     },
-    "gb": {
-     "available": true,
-     "name": "Grand Theft Auto: San Andreas"
+    "kr": {
+     "available": false
     },
     "tw": {
      "available": true,
      "name": "Grand Theft Auto: San Andreas"
     },
-    "kr": {
+    "hk": {
+     "available": true,
+     "name": "Grand Theft Auto: San Andreas"
+    },
+    "gb": {
+     "available": true,
+     "name": "Grand Theft Auto: San Andreas"
+    },
+    "de": {
      "available": false
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，中国区未上架",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/德国",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "de"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -74,12 +133,13 @@
    "name": "TonalEnergy Tuner & Metronome",
    "developer": "TonalEnergy, Inc",
    "category": "Music",
+   "source_region": "us",
    "releaseDate": "2012-02-17T16:24:35-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #13（US）"
+     "evidence": "paid 榜 #13（美国）"
     },
     "cn": {
      "available": true,
@@ -89,7 +149,7 @@
      "available": true,
      "name": "TonalEnergyチューナーとメトロノーム"
     },
-    "gb": {
+    "kr": {
      "available": true,
      "name": "TonalEnergy Tuner & Metronome"
     },
@@ -97,12 +157,21 @@
      "available": true,
      "name": "TonalEnergy 調音器—節拍器"
     },
-    "kr": {
+    "hk": {
+     "available": true,
+     "name": "TonalEnergy 調音器—節拍器"
+    },
+    "gb": {
      "available": true,
      "name": "TonalEnergy Tuner & Metronome"
+    },
+    "de": {
+     "available": true,
+     "name": "TonalEnergy Stimmgerät & Metro"
     }
    },
    "arbitrage_hint": null,
+   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -110,12 +179,13 @@
    "name": "MONOPOLY: The Board Game",
    "developer": "Marmalade Game Studio",
    "category": "Games",
+   "source_region": "us",
    "releaseDate": "2019-12-04T00:00:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #14（US）"
+     "evidence": "paid 榜 #14（美国）"
     },
     "cn": {
      "available": false
@@ -124,20 +194,31 @@
      "available": true,
      "name": "モノポリー (MONOPOLY)"
     },
-    "gb": {
+    "kr": {
      "available": true,
-     "name": "MONOPOLY"
+     "name": "모노폴리 (MONOPOLY)"
     },
     "tw": {
      "available": true,
      "name": "MONOPOLY"
     },
-    "kr": {
+    "hk": {
      "available": true,
-     "name": "모노폴리 (MONOPOLY)"
+     "name": "MONOPOLY"
+    },
+    "gb": {
+     "available": true,
+     "name": "MONOPOLY"
+    },
+    "de": {
+     "available": true,
+     "name": "MONOPOLY"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，中国区未上架",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -145,12 +226,13 @@
    "name": "Papa's Freezeria To Go!",
    "developer": "Flipline Studios",
    "category": "Games",
+   "source_region": "us",
    "releaseDate": "2014-02-26T15:08:16-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #15（US）"
+     "evidence": "paid 榜 #15（美国）"
     },
     "cn": {
      "available": false
@@ -159,7 +241,7 @@
      "available": true,
      "name": "Papa's Freezeria To Go!"
     },
-    "gb": {
+    "kr": {
      "available": true,
      "name": "Papa's Freezeria To Go!"
     },
@@ -167,12 +249,23 @@
      "available": true,
      "name": "Papa's Freezeria To Go!"
     },
-    "kr": {
+    "hk": {
+     "available": true,
+     "name": "Papa's Freezeria To Go!"
+    },
+    "gb": {
+     "available": true,
+     "name": "Papa's Freezeria To Go!"
+    },
+    "de": {
      "available": true,
      "name": "Papa's Freezeria To Go!"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，中国区未上架",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -180,12 +273,13 @@
    "name": "Procreate Pocket",
    "developer": "Savage Interactive Pty Ltd",
    "category": "Graphics & Design",
+   "source_region": "us",
    "releaseDate": "2014-12-17T14:48:10-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #16（US）"
+     "evidence": "paid 榜 #16（美国）"
     },
     "cn": {
      "available": true,
@@ -195,7 +289,7 @@
      "available": true,
      "name": "Procreate Pocket"
     },
-    "gb": {
+    "kr": {
      "available": true,
      "name": "Procreate Pocket"
     },
@@ -203,12 +297,21 @@
      "available": true,
      "name": "Procreate Pocket"
     },
-    "kr": {
+    "hk": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "gb": {
+     "available": true,
+     "name": "Procreate Pocket"
+    },
+    "de": {
      "available": true,
      "name": "Procreate Pocket"
     }
    },
    "arbitrage_hint": null,
+   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -216,12 +319,13 @@
    "name": "Slots & Daggers",
    "developer": "Future Friends Games",
    "category": "Games",
+   "source_region": "us",
    "releaseDate": "2026-08-17T00:00:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #17（US）"
+     "evidence": "paid 榜 #17（美国）"
     },
     "cn": {
      "available": false
@@ -230,7 +334,7 @@
      "available": true,
      "name": "Slots & Daggers"
     },
-    "gb": {
+    "kr": {
      "available": true,
      "name": "Slots & Daggers"
     },
@@ -238,12 +342,23 @@
      "available": true,
      "name": "Slots & Daggers"
     },
-    "kr": {
+    "hk": {
+     "available": true,
+     "name": "Slots & Daggers"
+    },
+    "gb": {
+     "available": true,
+     "name": "Slots & Daggers"
+    },
+    "de": {
      "available": true,
      "name": "Slots & Daggers"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，中国区未上架",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -251,12 +366,13 @@
    "name": "Purple Place - Classic Games",
    "developer": "Semyon Popov",
    "category": "Games",
+   "source_region": "us",
    "releaseDate": "2019-05-17T15:03:24-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #18（US）"
+     "evidence": "paid 榜 #18（美国）"
     },
     "cn": {
      "available": false
@@ -265,7 +381,7 @@
      "available": true,
      "name": "Purple Place - Classic Games"
     },
-    "gb": {
+    "kr": {
      "available": true,
      "name": "Purple Place - Classic Games"
     },
@@ -273,12 +389,23 @@
      "available": true,
      "name": "Purple Place - Classic Games"
     },
-    "kr": {
+    "hk": {
+     "available": true,
+     "name": "Purple Place - Classic Games"
+    },
+    "gb": {
+     "available": true,
+     "name": "Purple Place - Classic Games"
+    },
+    "de": {
      "available": true,
      "name": "Purple Place - Classic Games"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，中国区未上架",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

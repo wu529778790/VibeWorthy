@@ -5,7 +5,10 @@ const storeUrl = (a) => a.url || `https://apps.apple.com/us/app/id${a.id}`;
 const jf = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status} ${u}`); return r.json(); });
 
 const CHART_NAMES = { grossing: "畅销榜", paid: "付费榜", free: "免费榜" };
-const rankText = (a) => `${(a.region || "").toUpperCase()} ${CHART_NAMES[a.chart] || a.chart || ""} #${a.rank ?? "?"}`.trim();
+const rankText = (a) => {
+  const label = REGION_MAP[a.region]?.label ?? (a.region || "").toUpperCase();
+  return `${label} ${CHART_NAMES[a.chart] || a.chart || ""} #${a.rank ?? "?"}`.trim();
+};
 
 function ageHtml(a) {
   if (a.age_days == null) return "";
@@ -16,11 +19,13 @@ function ageHtml(a) {
 const indieHtml = (a) => (a.is_indie ? `<span class="tag indie">疑似 indie</span>` : "");
 
 let dates = [];
+let regions = []; // [{cc, label}]，来自 data/index.json
 let idx = -1;
-let dayData = null; // { new:[], fresh:[], arb:[] }
+let dayData = null; // { items, hasYoungScan, entrantCount }
 let tab = "all";
 let region = "all";
 let query = "";
+const REGION_MAP = {};
 
 function ageOf(a) { return a.age_days ?? 9999; }
 
@@ -43,10 +48,9 @@ async function loadDay(date) {
   for (const r of (arb.candidates ?? []).filter((x) => x.arbitrage_hint)) {
     items.push({
       type: "arb", id: r.id, name: r.name, developer: r.developer, category: r.category,
-      region: r.regions.us?.available ? "us" : "cn", chart: r.regions.us?.evidence ? "grossing" : "",
-      rank: (r.regions.us?.evidence ?? r.regions.cn?.evidence ?? "").match(/#(\d+)/)?.[1] ?? null,
-      age_days: r.age_days, brand_new: false, freshly_verified: false,
-      hint: r.arbitrage_hint, evidence: r.regions.us?.evidence ?? r.regions.cn?.evidence ?? "",
+      region: r.source_region ?? (r.regions?.us?.available ? "us" : "cn"), chart: "",
+      rank: null, age_days: r.age_days, brand_new: false, freshly_verified: false,
+      hint: r.arbitrage_hint, evidence: r.regions?.[r.source_region ?? "us"]?.evidence ?? "",
     });
   }
   return { items, hasYoungScan, entrantCount: entrants.length };
@@ -143,7 +147,13 @@ async function selectDay(i) {
 }
 
 async function init() {
-  dates = await jf("data/index.json");
+  const cfg = await jf("data/index.json");
+  if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; }
+  for (const r of regions) REGION_MAP[r.cc] = r;
+  // 区域筛选 chip 动态生成（与管道配置一致）
+  $("#regionChips").innerHTML =
+    `<button data-region="all" class="on">全部地区</button>` +
+    regions.map((r) => `<button data-region="${r.cc}">${r.label}</button>`).join("");
   const sel = $("#dateSel");
   sel.innerHTML = dates.map((d) => `<option value="${d}">${d}</option>`).join("");
   sel.value = dates.at(-1);

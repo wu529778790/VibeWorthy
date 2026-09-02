@@ -1,10 +1,11 @@
-// 管道 B：榜单快照（free/paid/grossing × us/cn）+ 与上一快照日比对，找出“新上榜者”
+// 管道 B：全部热门区域的榜单快照（free/paid/grossing）+ 年轻 App 扫描 + 与上一快照日比对
 // 🔥 上架 ≤90 天即上榜 = 最强“刚被市场验证”信号；🆕 上架 ≤30 天的新 App = 管道 A 产出
 // 注：newapplications RSS 已失效（2026-09-03 实测全区卡在 7 月初），
 // 管道 A 改由“榜单新面孔中上架≤30天的 App”承担——数量少但信号强。
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fetchChart, fetchChartWithDates, lookup, searchDeveloperApps, daysSince } from "./lib/itunes.mjs";
+import { REGIONS, REGION_CCS } from "./regions.mjs";
 
 const KINDS = [
   ["topgrossingapplications", "grossing"],
@@ -25,7 +26,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
   await mkdir(dataDir, { recursive: true });
 
   const charts = {};
-  for (const cc of ["us", "cn"]) {
+  for (const cc of REGION_CCS) {
     charts[cc] = {};
     for (const [apiKind, key] of KINDS) {
       const list = await fetchChart(cc, apiKind);
@@ -37,7 +38,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
   // 免历史的“年轻 App”扫描：新版官方榜单每条自带 releaseDate，
   // 当天榜单上 age ≤90 天的 App 直接就是“新 App 被市场买单”的证据，不依赖差集。
   const youngOnCharts = [];
-  for (const cc of ["us", "cn"]) {
+  for (const cc of REGION_CCS) {
     const catById = new Map();
     for (const key of KINDS.map(([, k]) => k))
       for (const a of charts[cc][key]) if (a.category) catById.set(a.id, a.category);
@@ -72,11 +73,11 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
   }
   youngOnCharts.sort((a, b) => a.age_days - b.age_days);
 
-  // 与上一个快照日比对
+  // 与上一个快照日比对（全部区域）
   const prevDir = await findPrevSnapshot(dataRoot, today);
   const prev = {};
   if (prevDir) {
-    for (const cc of ["us", "cn"]) {
+    for (const cc of REGION_CCS) {
       try {
         prev[cc] = JSON.parse(await readFile(join(dataRoot, prevDir, `charts-${cc}.json`), "utf8"));
       } catch { /* 缺文件则该区无对比 */ }
@@ -85,7 +86,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
 
   const seen = new Set();
   const newEntrants = [];
-  for (const cc of ["us", "cn"]) {
+  for (const cc of REGION_CCS) {
     if (!prev[cc]) continue;
     for (const [, key] of KINDS) {
       const prevIds = new Set((prev[cc]?.[key] ?? []).map((a) => a.id));
@@ -125,6 +126,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
 
   await writeFile(join(dataDir, "new-entrants.json"), JSON.stringify({
     compared_against: prevDir,
+    regions: REGIONS,
     new_entrants: newEntrants,
     young_on_charts: youngOnCharts,
   }, null, 1));

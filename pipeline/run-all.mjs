@@ -4,6 +4,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { runCharts } from "./run-charts.mjs";
 import { runArbitrage } from "./run-arbitrage.mjs";
+import { REGIONS } from "./regions.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_ROOT = join(ROOT, "data");
@@ -97,12 +98,12 @@ export async function main() {
   console.log(`  检查 ${c.checked} 款，命中 ${c.opportunities} 条搬运机会`);
 
   await writeReport(today, b, c);
-  // 更新日期清单（静态站用它发现可用数据，无需目录列举）
+  // 更新日期与区域清单（前端从这里发现可用数据与区域列表）
   const dates = (await readdir(DATA_ROOT, { withFileTypes: true }))
     .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(d.name))
     .map((d) => d.name)
     .sort();
-  await writeFile(join(DATA_ROOT, "index.json"), JSON.stringify(dates, null, 1));
+  await writeFile(join(DATA_ROOT, "index.json"), JSON.stringify({ dates, regions: REGIONS }, null, 1));
   console.log(`[${today}] 完成 → data/${today}/report.md（已归档 ${dates.length} 天）`);
 }
 

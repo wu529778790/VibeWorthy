@@ -33,9 +33,11 @@ const REGION_MAP = {};
 function ageOf(a) { return a.age_days ?? 9999; }
 
 async function loadDay(date) {
-  const [ne, arb] = await Promise.all([
+  const [ne, arb, hn, tm] = await Promise.all([
     jf(`data/${date}/new-entrants.json`),
     jf(`data/${date}/arbitrage.json`).catch(() => ({ candidates: [] })),
+    jf(`data/${date}/show-hn.json`).catch(() => null), // 09-03 起才有该文件
+    jf(`data/${date}/trustmrr.json`).catch(() => null),
   ]);
   const entrants = ne.new_entrants ?? [];
   const young = ne.young_on_charts ?? [];
@@ -69,7 +71,28 @@ async function loadDay(date) {
       score: r.score ?? 0,
     });
   }
-  return { items, hasYoungScan, entrantCount: entrants.length };
+  // Web 源：Show HN（管道 A 的 Web 半边）与 TrustMRR（管道 B 的 Web 半边）
+  // region 固定 "web"：只在「全部地区」下出现，不参与区域筛选（诚实口径：它们无区域属性）
+  const daysAgo = (iso) => (iso ? Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / 86_400_000)) : null);
+  for (const h of hn?.items ?? []) {
+    items.push({
+      type: "showhn", id: `hn-${h.id}`, name: h.name,
+      developer: h.author ? `@${h.author}` : null,
+      category: "Web", region: "web", url: h.url,
+      points: h.points, comments: h.comments, hn_url: h.hn_url,
+      age_days: daysAgo(h.created_at),
+    });
+  }
+  const tmItem = (s) => ({
+    type: "webrev", id: `tm-${s.slug}`, name: s.name,
+    developer: null, category: s.category ?? "Web 产品", region: "web", url: s.url,
+    revenue_last30d: s.revenue_last30d, on_sale: s.on_sale ?? false,
+    revenue_delta: s.revenue_delta ?? null,
+    prev_revenue_last30d: s.prev_revenue_last30d ?? null,
+  });
+  for (const s of tm?.signals?.new_faces ?? []) items.push(tmItem(s));
+  for (const s of tm?.signals?.revenue_movers ?? []) items.push(tmItem(s));
+  return { items, hasYoungScan, entrantCount: entrants.length, hasWeb: !!(hn || tm) };
 }
 
 const homeLabel = () => REGION_MAP[home]?.label ?? home.toUpperCase();
@@ -112,6 +135,28 @@ function hintOf(a, dir) {
 }
 
 function rowHtml(a) {
+  if (a.type === "showhn") {
+    return `<div class="row" data-region="web">
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="tag hn">Show HN</span></div>
+      <div class="c-cat">Web</div>
+      <div class="c-dev">${esc(a.developer ?? "-")}</div>
+      <div class="c-rank">${a.points ?? 0} 分 · ${a.comments ?? 0} 评</div>
+      <div class="c-age">${ageHtml(a)}</div>
+    </div>`;
+  }
+  if (a.type === "webrev") {
+    const rev = a.revenue_last30d != null ? `$${Math.round(a.revenue_last30d).toLocaleString("en-US")}` : "-";
+    const move = a.revenue_delta != null
+      ? `<span class="tag ${a.revenue_delta >= 0 ? "fresh" : "game"}">${a.revenue_delta >= 0 ? "+" : ""}${Math.round(a.revenue_delta * 100)}%</span>`
+      : "";
+    return `<div class="row" data-region="web">
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>${move}<span class="tag verified">✔ 验证收入</span>${a.on_sale ? `<span class="tag game">出售中</span>` : ""}</div>
+      <div class="c-cat">${esc(a.category ?? "Web 产品")}</div>
+      <div class="c-dev">TrustMRR</div>
+      <div class="c-rank">近30天 ${rev}</div>
+      <div class="c-age"></div>
+    </div>`;
+  }
   if (a.type === "arb") {
     const dir = directionOf(a);
     const score = scoreOf(a, dir);
@@ -152,6 +197,8 @@ function filtered(type) {
     .filter((a) => !q || [a.name, a.developer, a.category].some((f) => (f || "").toLowerCase().includes(q)))
     .sort((x, y) => {
       if (type === "in" || type === "out") return scoreOf(y, type) - scoreOf(x, type); // 机会按可执行度排
+      if (type === "showhn") return (y.points ?? 0) - (x.points ?? 0); // 热度排
+      if (type === "webrev") return (y.revenue_last30d ?? -1) - (x.revenue_last30d ?? -1); // 收入排
       return ageOf(x) - ageOf(y);
     });
 }
@@ -160,6 +207,8 @@ function typeMeta(t) {
   const hl = homeLabel();
   if (t === "new") return { title: "今日动态 · 新 App 冲榜", cls: "n-new", desc: "在榜且上架 ≤30 天", empty: "今日无" };
   if (t === "fresh") return { title: "被验证的信号", cls: "n-fresh", desc: "在榜且上架 31-90 天，三个月内被用户用钱投票", empty: "今日无" };
+  if (t === "showhn") return { title: "Show HN · 新发布", cls: "n-new", desc: "最近 24h Hacker News 新产品，按热度排（社区自荐，热度 ≠ 收入）", empty: "当日未抓取或无" };
+  if (t === "webrev") return { title: "Web 收入 · TrustMRR", cls: "n-fresh", desc: "收入经支付渠道验证，摘要引用自 TrustMRR，按近30天收入排", empty: "当日未抓取或无" };
   if (t === "in") return { title: `搬进${hl}`, cls: "n-arb", desc: `其他区在榜、${hl}区空缺，按可执行度排序，动手前需人工复核`, empty: "今日无命中" };
   return { title: `搬出${hl}`, cls: "n-new", desc: `${hl}区在榜、海外空缺，按可执行度排序，动手前需人工复核`, empty: "今日无命中" };
 }
@@ -167,10 +216,12 @@ function typeMeta(t) {
 function renderList() {
   const el = $("#list");
   if (!dayData) { el.innerHTML = `<div class="loading-note">加载中…</div>`; return; }
-  const groups = tab === "all" ? ["new", "fresh", "in", "out"] : [tab];
+  const groups = tab === "all" ? ["new", "fresh", "showhn", "webrev", "in", "out"] : [tab];
   let html = "";
   if (!dayData.hasYoungScan) {
     html += `<div class="day-note">该日为旧版管道数据，年轻 App 扫描未运行（09-03 起上线），仅显示搬运机会。</div>`;
+  } else if (!dayData.hasWeb) {
+    html += `<div class="day-note">该日未抓取 Show HN / TrustMRR（09-03 起上线），仅显示 App Store 数据。</div>`;
   }
   for (const t of groups) {
     const rows = filtered(t);

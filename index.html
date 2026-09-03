@@ -67,6 +67,8 @@
         <button data-tab="all" class="on">全部</button>
         <button data-tab="new">今日动态</button>
         <button data-tab="fresh">被验证的信号</button>
+        <button data-tab="showhn">Show HN</button>
+        <button data-tab="webrev">Web 收入</button>
         <button data-tab="in">搬进中国</button>
         <button data-tab="out">搬出海</button>
       </div>
@@ -95,11 +97,11 @@
     <div class="method-grid">
       <div class="m-card m-new">
         <div class="m-head">新 App 冲榜</div>
-        <p>上架 30 天内就挤进免费榜或付费榜的产品。数量少，但每一个都同时满足「刚上线」和「有人买单」。</p>
+        <p>上架 30 天内就挤进免费榜或付费榜的产品。数量少，但每一个都同时满足「刚上线」和「有人买单」。Show HN 新发布也在此列。</p>
       </div>
       <div class="m-card m-fresh">
         <div class="m-head">赚钱信号</div>
-        <p>上架三个月内就站稳畅销榜或付费榜的 App。上榜即证据：用户已经用钱投过票了。</p>
+        <p>上架三个月内就站稳畅销榜或付费榜的 App。上榜即证据：用户已经用钱投过票了。Web 端补充 TrustMRR 的支付渠道验证收入。</p>
       </div>
       <div class="m-card m-arb">
         <div class="m-head">跨区搬运机会</div>
@@ -114,8 +116,9 @@
       <li><b>上榜即赚钱证据</b>：付费榜看直接收入，畅销榜看内购流水，免费榜只代表下载量。三种榜单在数据里分别标注。</li>
       <li><b>「疑似 indie」</b>：开发者名下 App 数 ≤2 即打标，是自动推断（重名会误判），供筛选参考而非事实认定。</li>
       <li><b>搬运候选需人工复核</b>：目标区「未上架」不等于没人做过，可能已下架或改名。</li>
+      <li><b>Web 收入口径</b>：TrustMRR 条目的收入经 Stripe / RevenueCat 等支付渠道验证，为摘要式引用并链回原站；Show HN 是社区自荐，热度高不等于赚钱。</li>
       <li><b>链接与区域</b>：每条链接指向该 App 上架区域的商店页面。若与你的 Apple ID 区域不同，手机上可能提示不可用，用浏览器打开网页版即可查看完整详情。</li>
-      <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API，每天 21:30 自动抓取并归档，全部原始数据在 GitHub 仓库开放。</li>
+      <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR，每天 21:30 自动抓取并归档，全部原始数据在 GitHub 仓库开放。</li>
     </ul>
   </section>
 </main>
@@ -123,8 +126,13 @@
 <footer class="footer">
   <div class="footer-inner">
     <span class="wordmark small">Vibe<span>Worthy</span></span>
-    <span>数据来自 Apple 公开渠道，每天定时更新</span>
-    <a href="https://github.com/wu529778790/VibeWorthy" target="_blank" rel="noopener">GitHub 仓库</a>
+    <span>数据来自 Apple / Hacker News / TrustMRR 公开渠道，每天定时更新</span>
+    <span class="footer-right">
+      <a href="new.xml">RSS·新动态</a>
+      <a href="signals.xml">RSS·赚钱信号</a>
+      <a href="arbitrage.xml">RSS·搬运机会</a>
+      <a href="https://github.com/wu529778790/VibeWorthy" target="_blank" rel="noopener">GitHub 仓库</a>
+    </span>
   </div>
 </footer>
 
@@ -136,6 +144,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=8"></script>
+<script src="assets/app.js?v=9"></script>
 </body>
 </html>

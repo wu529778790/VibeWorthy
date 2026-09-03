@@ -36,6 +36,22 @@
  ],
  "new_entrants": [
   {
+   "id": "1531467766",
+   "bundleId": "com.univision.prendetv",
+   "name": "ViX: TV, Sports and News",
+   "developer": "Univision Communications Inc.",
+   "releaseDate": "2021-02-28T08:00:00Z",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 89,
+   "region": "us",
+   "chart": "grossing",
+   "age_days": 2012,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
    "id": "363590051",
    "bundleId": "com.netflix.Netflix",
    "name": "Netflix",
@@ -46,23 +62,7 @@
    "rank": 95,
    "region": "us",
    "chart": "grossing",
-   "age_days": 5997,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "1531467766",
-   "bundleId": "com.univision.prendetv",
-   "name": "ViX: TV, Sports and News",
-   "developer": "Univision Communications Inc.",
-   "releaseDate": "2021-02-28T08:00:00Z",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 96,
-   "region": "us",
-   "chart": "grossing",
-   "age_days": 2012,
+   "age_days": 5998,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -75,13 +75,29 @@
    "releaseDate": "2013-01-02T22:14:40Z",
    "category": "Photo & Video",
    "category_id": "6008",
-   "rank": 98,
+   "rank": 97,
    "region": "us",
    "chart": "grossing",
-   "age_days": 4990,
+   "age_days": 4991,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
+  },
+  {
+   "id": "1274132545",
+   "bundleId": "com.totalbattle",
+   "name": "Total Battle: War Strategy",
+   "developer": "Scorewarrior",
+   "releaseDate": "2018-10-20T15:45:58Z",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 98,
+   "region": "us",
+   "chart": "grossing",
+   "age_days": 2874,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": true
   },
   {
    "id": "462638897",
@@ -91,7 +107,7 @@
    "releaseDate": "2011-10-18T04:18:41Z",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 100,
+   "rank": 99,
    "region": "us",
    "chart": "grossing",
    "age_days": 5433,
@@ -107,10 +123,26 @@
    "releaseDate": "2020-06-05T07:00:00Z",
    "category": "Medical",
    "category_id": "6020",
-   "rank": 89,
+   "rank": 66,
    "region": "us",
    "chart": "paid",
    "age_days": 2280,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "6760485985",
+   "bundleId": "com.jozo.govvy",
+   "name": "Govvy: US Politicians",
+   "developer": "Jordan Gillispie",
+   "releaseDate": "2026-03-19T07:00:00Z",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 77,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 167,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -123,10 +155,90 @@
    "releaseDate": "2011-04-26T17:07:48Z",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 93,
+   "rank": 80,
    "region": "us",
    "chart": "paid",
    "age_days": 5608,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "1569922923",
+   "bundleId": "com.patricksmith.USAF-PT-Calculator",
+   "name": "Air & Space Fitness Calculator",
+   "developer": "Patrick Smith",
+   "releaseDate": "2021-05-30T07:00:00Z",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 96,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 1921,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "894811756",
+   "bundleId": "com.belleautechnologies.promptsmart",
+   "name": "PromptSmart Pro - Teleprompter",
+   "developer": "PromptSmart",
+   "releaseDate": "2014-08-14T01:27:37Z",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 97,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 4403,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "327963391",
+   "bundleId": "com.qxmd.pedsGuide",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "category": "Medical",
+   "category_id": "6020",
+   "rank": 98,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 6213,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "525299323",
+   "bundleId": "com.gammonapps.landnav",
+   "name": "Land Nav Assistant",
+   "developer": "Gammon Applications, LLC",
+   "releaseDate": "2012-05-18T16:59:25Z",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 99,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 5220,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "6767364919",
+   "bundleId": "gov.trumpaccounts.release.GoldenEagle",
+   "name": "Trump Accounts: Official App",
+   "developer": "U.S. Department of the Treasury",
+   "releaseDate": "2026-05-27T07:00:00Z",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 61,
+   "region": "us",
+   "chart": "free",
+   "age_days": 98,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -139,10 +251,10 @@
    "releaseDate": "2012-01-06T19:59:32Z",
    "category": "Business",
    "category_id": "6000",
-   "rank": 90,
+   "rank": 85,
    "region": "us",
    "chart": "free",
-   "age_days": 5352,
+   "age_days": 5353,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -155,7 +267,7 @@
    "releaseDate": "2012-07-06T15:08:48Z",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 95,
+   "rank": 88,
    "region": "us",
    "chart": "free",
    "age_days": 5171,
@@ -171,7 +283,7 @@
    "releaseDate": "2013-05-08T07:00:00Z",
    "category": "Food & Drink",
    "category_id": "6023",
-   "rank": 100,
+   "rank": 90,
    "region": "us",
    "chart": "free",
    "age_days": 4865,
@@ -180,17 +292,33 @@
    "is_game": false
   },
   {
-   "id": "6711336814",
-   "bundleId": "com.tencent.allstar",
-   "name": "美职篮全明星",
-   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-   "releaseDate": "2025-03-24T07:00:00Z",
+   "id": "327228455",
+   "bundleId": "com.chipotle.Chipotle",
+   "name": "Chipotle",
+   "developer": "Chipotle Mexican Grill",
+   "releaseDate": "2009-08-25T02:35:35Z",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 96,
+   "region": "us",
+   "chart": "free",
+   "age_days": 6217,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "1489278985",
+   "bundleId": "com.youkushengshi.lelebuyu",
+   "name": "乐乐捕鱼-经典高爆真人打鱼游戏",
+   "developer": "CoolPlus Software (HongKong) Limited",
+   "releaseDate": "2020-01-28T08:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 100,
+   "rank": 98,
    "region": "cn",
    "chart": "grossing",
-   "age_days": 527,
+   "age_days": 2409,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": true
@@ -203,13 +331,41 @@
    "releaseDate": "2026-03-26T07:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 95,
+   "rank": 98,
    "region": "cn",
    "chart": "paid",
    "age_days": 160,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": true
+  },
+  {
+   "id": "6744356917",
+   "bundleId": "com.hx.interactive",
+   "name": "开局五个亿-超现实模拟经营真人互动影游",
+   "developer": "TIANJIN KUNYU TECHNOLOGY CO LTD",
+   "releaseDate": "2025-08-07T07:00:00Z",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 99,
+   "region": "cn",
+   "chart": "paid",
+   "age_days": 391,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "6746705608",
+   "bundleId": "com.tantsissa.AutoSnore",
+   "name": "AutoSnore: 鼾声记录器",
+   "developer": "Tantsissa",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "category": "医疗",
+   "category_id": "6020",
+   "rank": 100,
+   "region": "cn",
+   "chart": "paid"
   }
  ],
  "young_on_charts": [
@@ -228,26 +384,8 @@
    "region": "jp",
    "chart": "paid",
    "rank": 1,
-   "developer_app_count": 49,
+   "developer_app_count": 45,
    "is_indie": false
-  },
-  {
-   "id": "6783349160",
-   "name": "Exercise Snack",
-   "developer": "Joel Puta",
-   "url": "https://apps.apple.com/de/app/exercise-snack/id6783349160",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "is_game": false,
-   "releaseDate": "2026-09-02",
-   "age_days": 0,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "de",
-   "chart": "paid",
-   "rank": 96,
-   "developer_app_count": 1,
-   "is_indie": true
   },
   {
    "id": "6759667009",
@@ -268,6 +406,42 @@
    "is_indie": true
   },
   {
+   "id": "6783349160",
+   "name": "Exercise Snack",
+   "developer": "Joel Puta",
+   "url": "https://apps.apple.com/de/app/exercise-snack/id6783349160",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "is_game": false,
+   "releaseDate": "2026-09-02",
+   "age_days": 1,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "de",
+   "chart": "paid",
+   "rank": 84,
+   "developer_app_count": 1,
+   "is_indie": true
+  },
+  {
+   "id": "6803101080",
+   "name": "GreenTake Golf",
+   "developer": "ShouHeng Liu",
+   "url": "https://apps.apple.com/tw/app/greentake-golf/id6803101080",
+   "category": "Sports",
+   "category_id": "6004",
+   "is_game": false,
+   "releaseDate": "2026-09-01",
+   "age_days": 2,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 45,
+   "developer_app_count": 3,
+   "is_indie": false
+  },
+  {
    "id": "6805735960",
    "name": "Masami Sensei",
    "developer": "Chuan-Yi Liu",
@@ -276,12 +450,12 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-09-01",
-   "age_days": 1,
+   "age_days": 2,
    "brand_new": true,
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 70,
+   "rank": 75,
    "developer_app_count": 37,
    "is_indie": false
   },
@@ -294,31 +468,13 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-09-01",
-   "age_days": 1,
+   "age_days": 2,
    "brand_new": true,
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 71,
+   "rank": 76,
    "developer_app_count": 3,
-   "is_indie": false
-  },
-  {
-   "id": "6802648928",
-   "name": "淡墨 墨水屏瀏覽器·電子書小說閱讀器·護眼極簡黑白·待機時鐘",
-   "developer": "鹏帆 张",
-   "url": "https://apps.apple.com/hk/app/%E6%B7%A1%E5%A2%A8-%E5%A2%A8%E6%B0%B4%E5%B1%8F%E7%80%8F%E8%A6%BD%E5%99%A8-%E9%9B%BB%E5%AD%90%E6%9B%B8%E5%B0%8F%E8%AA%AA%E9%96%B1%E8%AE%80%E5%99%A8-%E8%AD%B7%E7%9C%BC%E6%A5%B5%E7%B0%A1%E9%BB%91%E7%99%BD-%E5%BE%85%E6%A9%9F%E6%99%82%E9%90%98/id6802648928",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-09-01",
-   "age_days": 1,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 92,
-   "developer_app_count": 6,
    "is_indie": false
   },
   {
@@ -330,32 +486,14 @@
    "category_id": "6012",
    "is_game": false,
    "releaseDate": "2026-09-01",
-   "age_days": 1,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 85,
-   "developer_app_count": 4,
-   "is_indie": false
-  },
-  {
-   "id": "6761682033",
-   "name": "Pocket Kitchen: Cozy Cafe",
-   "developer": "Loredana Lania",
-   "url": null,
-   "category": "Games",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-08-31T00:00:00-07:00",
    "age_days": 2,
    "brand_new": true,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 82,
-   "developer_app_count": 5,
-   "is_indie": false
+   "rank": 46,
+   "developer_app_count": 2,
+   "is_indie": true
   },
   {
    "id": "6799366732",
@@ -371,7 +509,9 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 44
+   "rank": 50,
+   "developer_app_count": 6,
+   "is_indie": false
   },
   {
    "id": "6801989232",
@@ -382,7 +522,7 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-08-28",
-   "age_days": 5,
+   "age_days": 6,
    "brand_new": true,
    "freshly_verified": true,
    "region": "hk",
@@ -398,28 +538,12 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-08-27",
-   "age_days": 6,
+   "age_days": 7,
    "brand_new": true,
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 87
-  },
-  {
-   "id": "6802565793",
-   "name": "我不想当班主任-班主任工作台&教师工作台&班级管理",
-   "developer": "路遥 刘",
-   "url": "https://apps.apple.com/cn/app/%E6%88%91%E4%B8%8D%E6%83%B3%E5%BD%93%E7%8F%AD%E4%B8%BB%E4%BB%BB-%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E6%95%99%E5%B8%88%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E7%8F%AD%E7%BA%A7%E7%AE%A1%E7%90%86/id6802565793",
-   "category": "工具",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-08-25",
-   "age_days": 8,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "cn",
-   "chart": "paid",
-   "rank": 31
+   "rank": 65
   },
   {
    "id": "6802250148",
@@ -435,7 +559,23 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 39
+   "rank": 40
+  },
+  {
+   "id": "6802565793",
+   "name": "我不想当班主任-班主任工作台&教师工作台&班级管理",
+   "developer": "路遥 刘",
+   "url": "https://apps.apple.com/cn/app/%E6%88%91%E4%B8%8D%E6%83%B3%E5%BD%93%E7%8F%AD%E4%B8%BB%E4%BB%BB-%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E6%95%99%E5%B8%88%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E7%8F%AD%E7%BA%A7%E7%AE%A1%E7%90%86/id6802565793",
+   "category": "工具",
+   "category_id": "6002",
+   "is_game": false,
+   "releaseDate": "2026-08-25",
+   "age_days": 9,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "cn",
+   "chart": "paid",
+   "rank": 34
   },
   {
    "id": "6804184566",
@@ -446,12 +586,28 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-08-25",
-   "age_days": 8,
+   "age_days": 9,
    "brand_new": true,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 60
+   "rank": 80
+  },
+  {
+   "id": "6785125841",
+   "name": "PuffDays 紀念日倒數日",
+   "developer": "Chuang Yi Ting",
+   "url": "https://apps.apple.com/tw/app/puffdays-%E7%B4%80%E5%BF%B5%E6%97%A5%E5%80%92%E6%95%B8%E6%97%A5/id6785125841",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-08-24",
+   "age_days": 10,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 69
   },
   {
    "id": "6760122905",
@@ -483,7 +639,23 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 73
+   "rank": 86
+  },
+  {
+   "id": "6801659619",
+   "name": "20 Shot",
+   "developer": "Andrew Horsley",
+   "url": "https://apps.apple.com/gb/app/20-shot/id6801659619",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-08-23",
+   "age_days": 11,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "gb",
+   "chart": "paid",
+   "rank": 96
   },
   {
    "id": "6745190566",
@@ -494,44 +666,12 @@
    "category_id": "6004",
    "is_game": false,
    "releaseDate": "2026-08-21",
-   "age_days": 12,
+   "age_days": 13,
    "brand_new": true,
    "freshly_verified": true,
    "region": "us",
    "chart": "free",
-   "rank": 77
-  },
-  {
-   "id": "6801799964",
-   "name": "iY2K",
-   "developer": "SANGSANGLYEOG",
-   "url": "https://apps.apple.com/kr/app/iy2k/id6801799964",
-   "category": "사진 및 비디오",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-08-21",
-   "age_days": 12,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "kr",
-   "chart": "paid",
-   "rank": 1
-  },
-  {
-   "id": "6802547078",
-   "name": "社署投考全攻略 SWDReady",
-   "developer": "SUET MUI NG",
-   "url": "https://apps.apple.com/hk/app/%E7%A4%BE%E7%BD%B2%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5-swdready/id6802547078",
-   "category": "教育",
-   "category_id": "6017",
-   "is_game": false,
-   "releaseDate": "2026-08-21",
-   "age_days": 12,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 26
+   "rank": 80
   },
   {
    "id": "6759154440",
@@ -550,6 +690,22 @@
    "rank": 80
   },
   {
+   "id": "6801799964",
+   "name": "iY2K",
+   "developer": "SANGSANGLYEOG",
+   "url": "https://apps.apple.com/kr/app/iy2k/id6801799964",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-08-21",
+   "age_days": 13,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 1
+  },
+  {
    "id": "6802031722",
    "name": "프로게임단 키우기",
    "developer": "sol kim",
@@ -563,7 +719,23 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 48
+   "rank": 43
+  },
+  {
+   "id": "6802547078",
+   "name": "社署投考全攻略 SWDReady",
+   "developer": "SUET MUI NG",
+   "url": "https://apps.apple.com/hk/app/%E7%A4%BE%E7%BD%B2%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5-swdready/id6802547078",
+   "category": "教育",
+   "category_id": "6017",
+   "is_game": false,
+   "releaseDate": "2026-08-21",
+   "age_days": 13,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 28
   },
   {
    "id": "6764310415",
@@ -579,39 +751,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 55
-  },
-  {
-   "id": "6754172711",
-   "name": "Flugs – Zeiterfassung",
-   "developer": "Malte Kirchner",
-   "url": "https://apps.apple.com/de/app/flugs-zeiterfassung/id6754172711",
-   "category": "Produktivität",
-   "category_id": "6007",
-   "is_game": false,
-   "releaseDate": "2026-08-20",
-   "age_days": 13,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "de",
-   "chart": "paid",
-   "rank": 13
-  },
-  {
-   "id": "6799527183",
-   "name": "Fotografenwetter",
-   "developer": "Frank Deubert",
-   "url": "https://apps.apple.com/de/app/fotografenwetter/id6799527183",
-   "category": "Foto und Video",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-08-20",
-   "age_days": 13,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "de",
-   "chart": "paid",
-   "rank": 20
+   "rank": 42
   },
   {
    "id": "6764310415",
@@ -627,39 +767,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 25
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "url": "https://apps.apple.com/us/app/play-music-theory/id6800616114",
-   "category": "Music",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-08-19",
-   "age_days": 14,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "us",
-   "chart": "paid",
-   "rank": 6
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "url": "https://apps.apple.com/jp/app/play-music-theory/id6800616114",
-   "category": "Music",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-08-19",
-   "age_days": 14,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "jp",
-   "chart": "paid",
-   "rank": 43
+   "rank": 22
   },
   {
    "id": "6760401505",
@@ -691,39 +799,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 34
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "url": "https://apps.apple.com/kr/app/play-music-theory/id6800616114",
-   "category": "Music",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-08-19",
-   "age_days": 14,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "kr",
-   "chart": "paid",
-   "rank": 65
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "url": "https://apps.apple.com/tw/app/play-music-theory/id6800616114",
-   "category": "Music",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-08-19",
-   "age_days": 14,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "tw",
-   "chart": "paid",
-   "rank": 49
+   "rank": 40
   },
   {
    "id": "6760401505",
@@ -742,22 +818,6 @@
    "rank": 5
   },
   {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "url": "https://apps.apple.com/hk/app/play-music-theory/id6800616114",
-   "category": "Music",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-08-19",
-   "age_days": 14,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 93
-  },
-  {
    "id": "6760401505",
    "name": "奇幻生活ｉ",
    "developer": "Level-5 Inc.",
@@ -771,39 +831,87 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 10
+   "rank": 16
   },
   {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "url": "https://apps.apple.com/gb/app/play-music-theory/id6800616114",
-   "category": "Music",
-   "category_id": "6011",
+   "id": "6754172711",
+   "name": "Flugs – Zeiterfassung",
+   "developer": "Malte Kirchner",
+   "url": "https://apps.apple.com/de/app/flugs-zeiterfassung/id6754172711",
+   "category": "Produktivität",
+   "category_id": "6007",
    "is_game": false,
-   "releaseDate": "2026-08-19",
-   "age_days": 14,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 20
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "url": "https://apps.apple.com/de/app/play-music-theory/id6800616114",
-   "category": "Musik",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-08-19",
+   "releaseDate": "2026-08-20",
    "age_days": 14,
    "brand_new": true,
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 40
+   "rank": 11
+  },
+  {
+   "id": "6799527183",
+   "name": "Fotografenwetter",
+   "developer": "Frank Deubert",
+   "url": "https://apps.apple.com/de/app/fotografenwetter/id6799527183",
+   "category": "Foto und Video",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-08-20",
+   "age_days": 14,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "de",
+   "chart": "paid",
+   "rank": 22
+  },
+  {
+   "id": "6800616114",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "url": "https://apps.apple.com/us/app/play-music-theory/id6800616114",
+   "category": "Music",
+   "category_id": "6011",
+   "is_game": false,
+   "releaseDate": "2026-08-19",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 6
+  },
+  {
+   "id": "6800616114",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "url": "https://apps.apple.com/jp/app/play-music-theory/id6800616114",
+   "category": "Music",
+   "category_id": "6011",
+   "is_game": false,
+   "releaseDate": "2026-08-19",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "jp",
+   "chart": "paid",
+   "rank": 53
+  },
+  {
+   "id": "6783288687",
+   "name": "Legends of Amberland - RPG",
+   "developer": "Bartlomiej Mamzer",
+   "url": null,
+   "category": "ゲーム",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-08-18T00:00:00-07:00",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "jp",
+   "chart": "paid",
+   "rank": 38
   },
   {
    "id": "6800700930",
@@ -819,7 +927,71 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 50
+   "rank": 53
+  },
+  {
+   "id": "6800616114",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "url": "https://apps.apple.com/kr/app/play-music-theory/id6800616114",
+   "category": "Music",
+   "category_id": "6011",
+   "is_game": false,
+   "releaseDate": "2026-08-19",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 70
+  },
+  {
+   "id": "6800616114",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "url": "https://apps.apple.com/tw/app/play-music-theory/id6800616114",
+   "category": "Music",
+   "category_id": "6011",
+   "is_game": false,
+   "releaseDate": "2026-08-19",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 52
+  },
+  {
+   "id": "6800616114",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "url": "https://apps.apple.com/gb/app/play-music-theory/id6800616114",
+   "category": "Music",
+   "category_id": "6011",
+   "is_game": false,
+   "releaseDate": "2026-08-19",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "gb",
+   "chart": "paid",
+   "rank": 18
+  },
+  {
+   "id": "6800616114",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "url": "https://apps.apple.com/de/app/play-music-theory/id6800616114",
+   "category": "Musik",
+   "category_id": "6011",
+   "is_game": false,
+   "releaseDate": "2026-08-19",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "de",
+   "chart": "paid",
+   "rank": 27
   },
   {
    "id": "6762803589",
@@ -851,7 +1023,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 60
+   "rank": 56
   },
   {
    "id": "6801980968",
@@ -883,7 +1055,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 62
+   "rank": 68
   },
   {
    "id": "6762803589",
@@ -899,7 +1071,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 51
+   "rank": 56
   },
   {
    "id": "6762803589",
@@ -915,7 +1087,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 54
+   "rank": 53
   },
   {
    "id": "6762803589",
@@ -947,7 +1119,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 30
+   "rank": 33
   },
   {
    "id": "6757541297",
@@ -963,23 +1135,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 75
-  },
-  {
-   "id": "6791698395",
-   "name": "Memora X 大学受験英単語",
-   "developer": "Issei Sato",
-   "url": "https://apps.apple.com/jp/app/memora-x-%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E8%8B%B1%E5%8D%98%E8%AA%9E/id6791698395",
-   "category": "教育",
-   "category_id": "6017",
-   "is_game": false,
-   "releaseDate": "2026-08-15",
-   "age_days": 18,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "jp",
-   "chart": "free",
-   "rank": 91
+   "rank": 60
   },
   {
    "id": "6761354266",
@@ -996,54 +1152,6 @@
    "region": "jp",
    "chart": "paid",
    "rank": 16
-  },
-  {
-   "id": "6794272967",
-   "name": "ZRcamera - 스냅,색감,무음셔터",
-   "developer": "jaekeun park",
-   "url": "https://apps.apple.com/kr/app/zrcamera-%EC%8A%A4%EB%83%85-%EC%83%89%EA%B0%90-%EB%AC%B4%EC%9D%8C%EC%85%94%ED%84%B0/id6794272967",
-   "category": "사진 및 비디오",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-08-14",
-   "age_days": 19,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "kr",
-   "chart": "paid",
-   "rank": 26
-  },
-  {
-   "id": "6794107437",
-   "name": "Cruiseman's Garage - The App",
-   "developer": "Bob Lepp",
-   "url": "https://apps.apple.com/us/app/cruisemans-garage-the-app/id6794107437",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "is_game": false,
-   "releaseDate": "2026-08-13",
-   "age_days": 20,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "us",
-   "chart": "paid",
-   "rank": 39
-  },
-  {
-   "id": "6797274503",
-   "name": "Gridiron 2026 College Football",
-   "developer": "Tom Klimek",
-   "url": "https://apps.apple.com/us/app/gridiron-2026-college-football/id6797274503",
-   "category": "Sports",
-   "category_id": "6004",
-   "is_game": false,
-   "releaseDate": "2026-08-13",
-   "age_days": 20,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "us",
-   "chart": "paid",
-   "rank": 80
   },
   {
    "id": "6748751735",
@@ -1078,6 +1186,22 @@
    "rank": 41
   },
   {
+   "id": "6794272967",
+   "name": "ZRcamera - 스냅,색감,무음셔터",
+   "developer": "jaekeun park",
+   "url": "https://apps.apple.com/kr/app/zrcamera-%EC%8A%A4%EB%83%85-%EC%83%89%EA%B0%90-%EB%AC%B4%EC%9D%8C%EC%85%94%ED%84%B0/id6794272967",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-08-14",
+   "age_days": 20,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 26
+  },
+  {
    "id": "6748751735",
    "name": "Servant of the Lake",
    "developer": "Rusty Lake",
@@ -1091,7 +1215,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 11
+   "rank": 10
   },
   {
    "id": "6748751735",
@@ -1107,7 +1231,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 7
+   "rank": 8
   },
   {
    "id": "6748751735",
@@ -1123,7 +1247,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "6748751735",
@@ -1139,7 +1263,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 33
+   "rank": 38
   },
   {
    "id": "6748751735",
@@ -1155,7 +1279,55 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 32
+   "rank": 29
+  },
+  {
+   "id": "6794107437",
+   "name": "Cruiseman's Garage - The App",
+   "developer": "Bob Lepp",
+   "url": "https://apps.apple.com/us/app/cruisemans-garage-the-app/id6794107437",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-08-13",
+   "age_days": 21,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 47
+  },
+  {
+   "id": "6797274503",
+   "name": "Gridiron 2026 College Football",
+   "developer": "Tom Klimek",
+   "url": "https://apps.apple.com/us/app/gridiron-2026-college-football/id6797274503",
+   "category": "Sports",
+   "category_id": "6004",
+   "is_game": false,
+   "releaseDate": "2026-08-13",
+   "age_days": 21,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 81
+  },
+  {
+   "id": "6762286865",
+   "name": "Reigns: Beyond™",
+   "developer": "Devolver",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-08-11T00:00:00-07:00",
+   "age_days": 22,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 74
   },
   {
    "id": "6762023973",
@@ -1166,7 +1338,7 @@
    "category_id": "6023",
    "is_game": false,
    "releaseDate": "2026-08-11",
-   "age_days": 22,
+   "age_days": 23,
    "brand_new": true,
    "freshly_verified": true,
    "region": "us",
@@ -1175,35 +1347,19 @@
   },
   {
    "id": "6793950109",
-   "name": "Receipt Roll レシートカメラ",
+   "name": "Receipt Roll - 영수증 감성 카메라",
    "developer": "studio hevv",
-   "url": "https://apps.apple.com/jp/app/receipt-roll-%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%A1%E3%83%A9/id6793950109",
+   "url": "https://apps.apple.com/kr/app/receipt-roll-%EC%98%81%EC%88%98%EC%A6%9D-%EA%B0%90%EC%84%B1-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6793950109",
    "category": "Photo & Video",
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-08-11",
-   "age_days": 22,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "jp",
-   "chart": "paid",
-   "rank": 88
-  },
-  {
-   "id": "6793950109",
-   "name": "Receipt Roll - 영수증 감성 카메라",
-   "developer": "studio hevv",
-   "url": "https://apps.apple.com/kr/app/receipt-roll-%EC%98%81%EC%88%98%EC%A6%9D-%EA%B0%90%EC%84%B1-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6793950109",
-   "category": "사진 및 비디오",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-08-11",
-   "age_days": 22,
+   "age_days": 23,
    "brand_new": true,
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 37
+   "rank": 38
   },
   {
    "id": "6793950109",
@@ -1214,28 +1370,12 @@
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-08-11",
-   "age_days": 22,
+   "age_days": 23,
    "brand_new": true,
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 17
-  },
-  {
-   "id": "6797827645",
-   "name": "爬楼助手 - 支持watch手表爬楼梯打卡",
-   "developer": "小燕 陈",
-   "url": "https://apps.apple.com/cn/app/%E7%88%AC%E6%A5%BC%E5%8A%A9%E6%89%8B-%E6%94%AF%E6%8C%81watch%E6%89%8B%E8%A1%A8%E7%88%AC%E6%A5%BC%E6%A2%AF%E6%89%93%E5%8D%A1/id6797827645",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "is_game": false,
-   "releaseDate": "2026-08-07",
-   "age_days": 26,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "cn",
-   "chart": "paid",
-   "rank": 88
+   "rank": 16
   },
   {
    "id": "6768917844",
@@ -1254,6 +1394,22 @@
    "rank": 11
   },
   {
+   "id": "6797827645",
+   "name": "爬楼助手 - 支持watch手表爬楼梯打卡",
+   "developer": "小燕 陈",
+   "url": "https://apps.apple.com/cn/app/%E7%88%AC%E6%A5%BC%E5%8A%A9%E6%89%8B-%E6%94%AF%E6%8C%81watch%E6%89%8B%E8%A1%A8%E7%88%AC%E6%A5%BC%E6%A2%AF%E6%89%93%E5%8D%A1/id6797827645",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "is_game": false,
+   "releaseDate": "2026-08-07",
+   "age_days": 27,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "cn",
+   "chart": "paid",
+   "rank": 79
+  },
+  {
    "id": "6786316806",
    "name": "Wildwood: Follow the Crows",
    "developer": "Wild In Art Ltd.",
@@ -1262,12 +1418,12 @@
    "category_id": "6027",
    "is_game": false,
    "releaseDate": "2026-08-06",
-   "age_days": 27,
+   "age_days": 28,
    "brand_new": true,
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 34
+   "rank": 33
   },
   {
    "id": "6762605506",
@@ -1294,7 +1450,7 @@
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-08-05",
-   "age_days": 28,
+   "age_days": 29,
    "brand_new": true,
    "freshly_verified": true,
    "region": "tw",
@@ -1310,12 +1466,12 @@
    "category_id": "6012",
    "is_game": false,
    "releaseDate": "2026-08-05",
-   "age_days": 28,
+   "age_days": 29,
    "brand_new": true,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 62
+   "rank": 59
   },
   {
    "id": "6760777178",
@@ -1326,12 +1482,28 @@
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-08-04",
-   "age_days": 29,
+   "age_days": 30,
    "brand_new": true,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 45
+   "rank": 49
+  },
+  {
+   "id": "6760777178",
+   "name": "Film Light",
+   "developer": "胡宇晨 高",
+   "url": "https://apps.apple.com/hk/app/film-light/id6760777178",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-08-04",
+   "age_days": 30,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 47
   },
   {
    "id": "6792431474",
@@ -1342,8 +1514,8 @@
    "category_id": "6012",
    "is_game": false,
    "releaseDate": "2026-08-03",
-   "age_days": 30,
-   "brand_new": true,
+   "age_days": 31,
+   "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
@@ -1358,12 +1530,12 @@
    "category_id": "6024",
    "is_game": false,
    "releaseDate": "2026-08-03",
-   "age_days": 30,
-   "brand_new": true,
+   "age_days": 31,
+   "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 79
+   "rank": 83
   },
   {
    "id": "6793052963",
@@ -1374,12 +1546,12 @@
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-08-02",
-   "age_days": 31,
+   "age_days": 32,
    "brand_new": false,
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 92
+   "rank": 99
   },
   {
    "id": "6794754217",
@@ -1395,7 +1567,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 10
+   "rank": 9
   },
   {
    "id": "6753077755",
@@ -1411,7 +1583,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 24
+   "rank": 25
   },
   {
    "id": "6789872736",
@@ -1427,7 +1599,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 45
+   "rank": 46
   },
   {
    "id": "6787897705",
@@ -1443,7 +1615,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 43
+   "rank": 39
   },
   {
    "id": "6753077755",
@@ -1459,7 +1631,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 34
+   "rank": 40
   },
   {
    "id": "6787897705",
@@ -1475,23 +1647,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 37
-  },
-  {
-   "id": "6753077755",
-   "name": "How Many Dudes?",
-   "developer": "Butterscotch Shenanigans, Inc.",
-   "url": null,
-   "category": "Games",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-07-30T00:00:00-07:00",
-   "age_days": 34,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 80
+   "rank": 42
   },
   {
    "id": "6753077755",
@@ -1507,7 +1663,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 71
+   "rank": 46
   },
   {
    "id": "6793892368",
@@ -1518,7 +1674,7 @@
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-07-29",
-   "age_days": 35,
+   "age_days": 36,
    "brand_new": false,
    "freshly_verified": true,
    "region": "tw",
@@ -1534,12 +1690,12 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-07-29",
-   "age_days": 35,
+   "age_days": 36,
    "brand_new": false,
    "freshly_verified": true,
    "region": "gb",
    "chart": "free",
-   "rank": 87
+   "rank": 96
   },
   {
    "id": "6792072690",
@@ -1550,7 +1706,7 @@
    "category_id": "6007",
    "is_game": false,
    "releaseDate": "2026-07-24",
-   "age_days": 40,
+   "age_days": 41,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
@@ -1582,12 +1738,12 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-07-22",
-   "age_days": 42,
+   "age_days": 43,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 33
+   "rank": 35
   },
   {
    "id": "6792708146",
@@ -1598,44 +1754,12 @@
    "category_id": "6010",
    "is_game": false,
    "releaseDate": "2026-07-22",
-   "age_days": 42,
+   "age_days": 43,
    "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 76
-  },
-  {
-   "id": "6791820112",
-   "name": "花光马斯克的钱",
-   "developer": "景荣 姚",
-   "url": "https://apps.apple.com/tw/app/%E8%8A%B1%E5%85%89%E9%A9%AC%E6%96%AF%E5%85%8B%E7%9A%84%E9%92%B1/id6791820112",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "is_game": false,
-   "releaseDate": "2026-07-22",
-   "age_days": 42,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "tw",
-   "chart": "paid",
-   "rank": 59
-  },
-  {
-   "id": "6791302558",
-   "name": "Foldic",
-   "developer": "Jiayan Lin",
-   "url": "https://apps.apple.com/tw/app/foldic/id6791302558",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-07-22",
-   "age_days": 42,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "tw",
-   "chart": "paid",
-   "rank": 64
+   "rank": 78
   },
   {
    "id": "6474194438",
@@ -1651,7 +1775,39 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 53
+   "rank": 54
+  },
+  {
+   "id": "6791820112",
+   "name": "花光马斯克的钱",
+   "developer": "景荣 姚",
+   "url": "https://apps.apple.com/tw/app/%E8%8A%B1%E5%85%89%E9%A9%AC%E6%96%AF%E5%85%8B%E7%9A%84%E9%92%B1/id6791820112",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "is_game": false,
+   "releaseDate": "2026-07-22",
+   "age_days": 43,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 62
+  },
+  {
+   "id": "6791302558",
+   "name": "Foldic",
+   "developer": "Jiayan Lin",
+   "url": "https://apps.apple.com/tw/app/foldic/id6791302558",
+   "category": "Utilities",
+   "category_id": "6002",
+   "is_game": false,
+   "releaseDate": "2026-07-22",
+   "age_days": 43,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 68
   },
   {
    "id": "6474194438",
@@ -1667,7 +1823,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 37
+   "rank": 40
   },
   {
    "id": "6474194438",
@@ -1683,7 +1839,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 67
+   "rank": 34
   },
   {
    "id": "6787737491",
@@ -1694,44 +1850,12 @@
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-07-20",
-   "age_days": 44,
+   "age_days": 45,
    "brand_new": false,
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 50
-  },
-  {
-   "id": "6778423230",
-   "name": "Lions on the Loose",
-   "developer": "Wild In Art Ltd.",
-   "url": "https://apps.apple.com/gb/app/lions-on-the-loose/id6778423230",
-   "category": "Graphics & Design",
-   "category_id": "6027",
-   "is_game": false,
-   "releaseDate": "2026-07-20",
-   "age_days": 44,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 84
-  },
-  {
-   "id": "6790190192",
-   "name": "Studio Field",
-   "developer": "Lithium ehf",
-   "url": "https://apps.apple.com/gb/app/studio-field/id6790190192",
-   "category": "Music",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-07-20",
-   "age_days": 44,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 93
+   "rank": 58
   },
   {
    "id": "6762959682",
@@ -1742,12 +1866,12 @@
    "category_id": "6016",
    "is_game": false,
    "releaseDate": "2026-07-19",
-   "age_days": 45,
+   "age_days": 46,
    "brand_new": false,
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "6762959682",
@@ -1758,7 +1882,7 @@
    "category_id": "6016",
    "is_game": false,
    "releaseDate": "2026-07-19",
-   "age_days": 45,
+   "age_days": 46,
    "brand_new": false,
    "freshly_verified": true,
    "region": "hk",
@@ -1782,54 +1906,6 @@
    "rank": 12
   },
   {
-   "id": "6790482210",
-   "name": "香港海關投考攻略 CustomsReady",
-   "developer": "SUET MUI NG",
-   "url": "https://apps.apple.com/hk/app/%E9%A6%99%E6%B8%AF%E6%B5%B7%E9%97%9C%E6%8A%95%E8%80%83%E6%94%BB%E7%95%A5-customsready/id6790482210",
-   "category": "Education",
-   "category_id": "6017",
-   "is_game": false,
-   "releaseDate": "2026-07-16",
-   "age_days": 48,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 41
-  },
-  {
-   "id": "6779987526",
-   "name": "Parchment: Agenda & Daily Note",
-   "developer": "Chris Lawley",
-   "url": "https://apps.apple.com/us/app/parchment-agenda-daily-note/id6779987526",
-   "category": "Productivity",
-   "category_id": "6007",
-   "is_game": false,
-   "releaseDate": "2026-07-15",
-   "age_days": 49,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "us",
-   "chart": "paid",
-   "rank": 57
-  },
-  {
-   "id": "6772103820",
-   "name": "情感反诈模拟器",
-   "developer": "广州云莺科技有限公司",
-   "url": "https://apps.apple.com/cn/app/%E6%83%85%E6%84%9F%E5%8F%8D%E8%AF%88%E6%A8%A1%E6%8B%9F%E5%99%A8/id6772103820",
-   "category": "娱乐",
-   "category_id": "6016",
-   "is_game": false,
-   "releaseDate": "2026-07-15",
-   "age_days": 49,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "cn",
-   "chart": "paid",
-   "rank": 21
-  },
-  {
    "id": "6473898665",
    "name": "The Rise of the Golden Idol",
    "developer": "Playstack Ltd",
@@ -1843,7 +1919,71 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 75
+   "rank": 78
+  },
+  {
+   "id": "6790482210",
+   "name": "香港海關投考攻略 CustomsReady",
+   "developer": "SUET MUI NG",
+   "url": "https://apps.apple.com/hk/app/%E9%A6%99%E6%B8%AF%E6%B5%B7%E9%97%9C%E6%8A%95%E8%80%83%E6%94%BB%E7%95%A5-customsready/id6790482210",
+   "category": "Education",
+   "category_id": "6017",
+   "is_game": false,
+   "releaseDate": "2026-07-16",
+   "age_days": 49,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 49
+  },
+  {
+   "id": "6786115854",
+   "name": "No More Slimes!!: Idle Action",
+   "developer": "Minimum Studio Corp.",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-07-15T00:00:00-07:00",
+   "age_days": 49,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 62
+  },
+  {
+   "id": "6779987526",
+   "name": "Parchment: Agenda & Daily Note",
+   "developer": "Chris Lawley",
+   "url": "https://apps.apple.com/us/app/parchment-agenda-daily-note/id6779987526",
+   "category": "Productivity",
+   "category_id": "6007",
+   "is_game": false,
+   "releaseDate": "2026-07-15",
+   "age_days": 50,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 69
+  },
+  {
+   "id": "6772103820",
+   "name": "情感反诈模拟器",
+   "developer": "广州云莺科技有限公司",
+   "url": "https://apps.apple.com/cn/app/%E6%83%85%E6%84%9F%E5%8F%8D%E8%AF%88%E6%A8%A1%E6%8B%9F%E5%99%A8/id6772103820",
+   "category": "娱乐",
+   "category_id": "6016",
+   "is_game": false,
+   "releaseDate": "2026-07-15",
+   "age_days": 50,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "cn",
+   "chart": "paid",
+   "rank": 20
   },
   {
    "id": "6780478751",
@@ -1854,12 +1994,12 @@
    "category_id": "6027",
    "is_game": false,
    "releaseDate": "2026-07-15",
-   "age_days": 49,
+   "age_days": 50,
    "brand_new": false,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 42
+   "rank": 52
   },
   {
    "id": "6785557805",
@@ -1870,60 +2010,12 @@
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-07-14",
-   "age_days": 50,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "us",
-   "chart": "paid",
-   "rank": 86
-  },
-  {
-   "id": "6785557805",
-   "name": "Antizuck Smart Glasses Scanner",
-   "developer": "Albert Pariente Cohen",
-   "url": "https://apps.apple.com/de/app/antizuck-smart-glasses-scanner/id6785557805",
-   "category": "Dienst­programme",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-07-14",
-   "age_days": 50,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "de",
-   "chart": "paid",
-   "rank": 55
-  },
-  {
-   "id": "6787942323",
-   "name": "Watch Tower Pro",
-   "developer": "Blackfox Media LLC",
-   "url": "https://apps.apple.com/us/app/watch-tower-pro/id6787942323",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-07-13",
    "age_days": 51,
    "brand_new": false,
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 32
-  },
-  {
-   "id": "6790034925",
-   "name": "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
-   "developer": "株式会社キイロ乃カモ",
-   "url": "https://apps.apple.com/jp/app/%E6%90%8D%E4%BF%9D%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B-%E7%A8%8E%E5%8B%99%E5%8D%98%E4%BD%8D-%E5%95%8F%E9%A1%8C%E9%9B%86-%E6%90%8D%E5%AE%B3%E4%BF%9D%E9%99%BA%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B%E5%B0%82%E9%96%80%E3%82%B3%E3%83%BC%E3%82%B9/id6790034925",
-   "category": "Education",
-   "category_id": "6017",
-   "is_game": false,
-   "releaseDate": "2026-07-13",
-   "age_days": 51,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "jp",
-   "chart": "paid",
-   "rank": 45
+   "rank": 80
   },
   {
    "id": "6761606472",
@@ -1939,23 +2031,55 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 14
+   "rank": 17
+  },
+  {
+   "id": "6785557805",
+   "name": "Antizuck Smart Glasses Scanner",
+   "developer": "Albert Pariente Cohen",
+   "url": "https://apps.apple.com/de/app/antizuck-smart-glasses-scanner/id6785557805",
+   "category": "Utilities",
+   "category_id": "6002",
+   "is_game": false,
+   "releaseDate": "2026-07-14",
+   "age_days": 51,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "de",
+   "chart": "paid",
+   "rank": 73
   },
   {
    "id": "6787942323",
    "name": "Watch Tower Pro",
    "developer": "Blackfox Media LLC",
-   "url": "https://apps.apple.com/gb/app/watch-tower-pro/id6787942323",
+   "url": "https://apps.apple.com/us/app/watch-tower-pro/id6787942323",
    "category": "Utilities",
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-07-13",
-   "age_days": 51,
+   "age_days": 52,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "gb",
+   "region": "us",
    "chart": "paid",
-   "rank": 40
+   "rank": 37
+  },
+  {
+   "id": "6790034925",
+   "name": "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+   "developer": "株式会社キイロ乃カモ",
+   "url": "https://apps.apple.com/jp/app/%E6%90%8D%E4%BF%9D%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B-%E7%A8%8E%E5%8B%99%E5%8D%98%E4%BD%8D-%E5%95%8F%E9%A1%8C%E9%9B%86-%E6%90%8D%E5%AE%B3%E4%BF%9D%E9%99%BA%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B%E5%B0%82%E9%96%80%E3%82%B3%E3%83%BC%E3%82%B9/id6790034925",
+   "category": "Education",
+   "category_id": "6017",
+   "is_game": false,
+   "releaseDate": "2026-07-13",
+   "age_days": 52,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "jp",
+   "chart": "paid",
+   "rank": 41
   },
   {
    "id": "6774624118",
@@ -1966,28 +2090,28 @@
    "category_id": "6027",
    "is_game": false,
    "releaseDate": "2026-07-13",
-   "age_days": 51,
+   "age_days": 52,
    "brand_new": false,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 52
+   "rank": 50
   },
   {
    "id": "6787942323",
    "name": "Watch Tower Pro",
    "developer": "Blackfox Media LLC",
-   "url": "https://apps.apple.com/de/app/watch-tower-pro/id6787942323",
+   "url": "https://apps.apple.com/gb/app/watch-tower-pro/id6787942323",
    "category": "Utilities",
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-07-13",
-   "age_days": 51,
+   "age_days": 52,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "de",
+   "region": "gb",
    "chart": "paid",
-   "rank": 95
+   "rank": 53
   },
   {
    "id": "6781998623",
@@ -1998,7 +2122,7 @@
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-07-10",
-   "age_days": 54,
+   "age_days": 55,
    "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
@@ -2014,12 +2138,12 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-07-10",
-   "age_days": 54,
+   "age_days": 55,
    "brand_new": false,
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 15
+   "rank": 17
   },
   {
    "id": "6777216049",
@@ -2030,12 +2154,12 @@
    "category_id": "6016",
    "is_game": false,
    "releaseDate": "2026-07-08",
-   "age_days": 56,
+   "age_days": 57,
    "brand_new": false,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 70
+   "rank": 76
   },
   {
    "id": "6785533800",
@@ -2046,44 +2170,12 @@
    "category_id": "6013",
    "is_game": false,
    "releaseDate": "2026-07-07",
-   "age_days": 57,
+   "age_days": 58,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 70
-  },
-  {
-   "id": "6785550835",
-   "name": "LomoHi 菲林相機",
-   "developer": "Tsz Chung Chau",
-   "url": "https://apps.apple.com/hk/app/lomohi-%E8%8F%B2%E6%9E%97%E7%9B%B8%E6%A9%9F/id6785550835",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-07-07",
-   "age_days": 57,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 59
-  },
-  {
-   "id": "6776153321",
-   "name": "Trunks across the Thames",
-   "developer": "Wild In Art Ltd.",
-   "url": "https://apps.apple.com/gb/app/trunks-across-the-thames/id6776153321",
-   "category": "Graphics & Design",
-   "category_id": "6027",
-   "is_game": false,
-   "releaseDate": "2026-07-07",
-   "age_days": 57,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 45
+   "rank": 73
   },
   {
    "id": "6783653484",
@@ -2099,7 +2191,39 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 92
+   "rank": 88
+  },
+  {
+   "id": "6785550835",
+   "name": "LomoHi 菲林相機",
+   "developer": "Tsz Chung Chau",
+   "url": "https://apps.apple.com/hk/app/lomohi-%E8%8F%B2%E6%9E%97%E7%9B%B8%E6%A9%9F/id6785550835",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-07-07",
+   "age_days": 58,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 70
+  },
+  {
+   "id": "6776153321",
+   "name": "Trunks across the Thames",
+   "developer": "Wild In Art Ltd.",
+   "url": "https://apps.apple.com/gb/app/trunks-across-the-thames/id6776153321",
+   "category": "Graphics & Design",
+   "category_id": "6027",
+   "is_game": false,
+   "releaseDate": "2026-07-07",
+   "age_days": 58,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "gb",
+   "chart": "paid",
+   "rank": 56
   },
   {
    "id": "6786246807",
@@ -2115,7 +2239,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 58
+   "rank": 64
   },
   {
    "id": "6766455615",
@@ -2126,12 +2250,12 @@
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-07-02",
-   "age_days": 62,
+   "age_days": 63,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 46
+   "rank": 47
   },
   {
    "id": "6779939767",
@@ -2142,12 +2266,12 @@
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-07-02",
-   "age_days": 62,
+   "age_days": 63,
    "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 15
+   "rank": 14
   },
   {
    "id": "6785542417",
@@ -2158,12 +2282,12 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-07-02",
-   "age_days": 62,
+   "age_days": 63,
    "brand_new": false,
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 46
+   "rank": 54
   },
   {
    "id": "6762812850",
@@ -2174,12 +2298,12 @@
    "category_id": "6027",
    "is_game": false,
    "releaseDate": "2026-07-02",
-   "age_days": 62,
+   "age_days": 63,
    "brand_new": false,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 32
+   "rank": 39
   },
   {
    "id": "6784084452",
@@ -2190,28 +2314,12 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-07-01",
-   "age_days": 63,
+   "age_days": 64,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 83
-  },
-  {
-   "id": "6785353699",
-   "name": "營建工程管理日報表",
-   "developer": "SHENG-CHIH YU",
-   "url": "https://apps.apple.com/tw/app/%E7%87%9F%E5%BB%BA%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86%E6%97%A5%E5%A0%B1%E8%A1%A8/id6785353699",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-07-01",
-   "age_days": 63,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "tw",
-   "chart": "paid",
-   "rank": 98
+   "rank": 77
   },
   {
    "id": "6783366739",
@@ -2222,12 +2330,12 @@
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-06-29",
-   "age_days": 65,
+   "age_days": 66,
    "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 22
+   "rank": 23
   },
   {
    "id": "6761046326",
@@ -2238,12 +2346,28 @@
    "category_id": "6024",
    "is_game": false,
    "releaseDate": "2026-06-29",
-   "age_days": 65,
+   "age_days": 66,
    "brand_new": false,
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
    "rank": 4
+  },
+  {
+   "id": "6757693216",
+   "name": "ネコピペ",
+   "developer": "Erabit Studios",
+   "url": null,
+   "category": "ゲーム",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-06-26T00:00:00-07:00",
+   "age_days": 68,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "jp",
+   "chart": "paid",
+   "rank": 32
   },
   {
    "id": "6763737180",
@@ -2254,60 +2378,12 @@
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-06-26",
-   "age_days": 68,
+   "age_days": 69,
    "brand_new": false,
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 18
-  },
-  {
-   "id": "6763737180",
-   "name": "영뽀또 - 감성 구도 카메라",
-   "developer": "Seungyun Kim",
-   "url": "https://apps.apple.com/kr/app/%EC%98%81%EB%BD%80%EB%98%90-%EA%B0%90%EC%84%B1-%EA%B5%AC%EB%8F%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6763737180",
-   "category": "사진 및 비디오",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-06-26",
-   "age_days": 68,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "kr",
-   "chart": "paid",
-   "rank": 9
-  },
-  {
-   "id": "6763737180",
-   "name": "YoungPhoto - 質感構圖相機",
-   "developer": "Seungyun Kim",
-   "url": "https://apps.apple.com/tw/app/youngphoto-%E8%B3%AA%E6%84%9F%E6%A7%8B%E5%9C%96%E7%9B%B8%E6%A9%9F/id6763737180",
-   "category": "照片和影片",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-06-26",
-   "age_days": 68,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "tw",
-   "chart": "paid",
-   "rank": 20
-  },
-  {
-   "id": "6763737180",
-   "name": "YoungPhoto - 質感構圖相機",
-   "developer": "Seungyun Kim",
-   "url": "https://apps.apple.com/hk/app/youngphoto-%E8%B3%AA%E6%84%9F%E6%A7%8B%E5%9C%96%E7%9B%B8%E6%A9%9F/id6763737180",
-   "category": "相片與影片",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-06-26",
-   "age_days": 68,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 12
+   "rank": 16
   },
   {
    "id": "6759634099",
@@ -2323,7 +2399,55 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 33
+   "rank": 37
+  },
+  {
+   "id": "6763737180",
+   "name": "영뽀또 - 감성 구도 카메라",
+   "developer": "Seungyun Kim",
+   "url": "https://apps.apple.com/kr/app/%EC%98%81%EB%BD%80%EB%98%90-%EA%B0%90%EC%84%B1-%EA%B5%AC%EB%8F%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6763737180",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-06-26",
+   "age_days": 69,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 10
+  },
+  {
+   "id": "6763737180",
+   "name": "YoungPhoto - 質感構圖相機",
+   "developer": "Seungyun Kim",
+   "url": "https://apps.apple.com/tw/app/youngphoto-%E8%B3%AA%E6%84%9F%E6%A7%8B%E5%9C%96%E7%9B%B8%E6%A9%9F/id6763737180",
+   "category": "照片和影片",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-06-26",
+   "age_days": 69,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 21
+  },
+  {
+   "id": "6763737180",
+   "name": "YoungPhoto - 質感構圖相機",
+   "developer": "Seungyun Kim",
+   "url": "https://apps.apple.com/hk/app/youngphoto-%E8%B3%AA%E6%84%9F%E6%A7%8B%E5%9C%96%E7%9B%B8%E6%A9%9F/id6763737180",
+   "category": "相片與影片",
+   "category_id": "6008",
+   "is_game": false,
+   "releaseDate": "2026-06-26",
+   "age_days": 69,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 12
   },
   {
    "id": "6760087198",
@@ -2334,12 +2458,12 @@
    "category_id": "6015",
    "is_game": false,
    "releaseDate": "2026-06-25",
-   "age_days": 69,
+   "age_days": 70,
    "brand_new": false,
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 95
+   "rank": 100
   },
   {
    "id": "6782311773",
@@ -2350,12 +2474,12 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-06-25",
-   "age_days": 69,
+   "age_days": 70,
    "brand_new": false,
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 88
+   "rank": 90
   },
   {
    "id": "6754467968",
@@ -2366,28 +2490,12 @@
    "category_id": "6001",
    "is_game": false,
    "releaseDate": "2026-06-22",
-   "age_days": 72,
+   "age_days": 73,
    "brand_new": false,
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 50
-  },
-  {
-   "id": "6782480285",
-   "name": "한국실용글쓰기검정 2급 | 2026년 대비 문제",
-   "developer": "Masaki Kobayashi",
-   "url": "https://apps.apple.com/kr/app/%ED%95%9C%EA%B5%AD%EC%8B%A4%EC%9A%A9%EA%B8%80%EC%93%B0%EA%B8%B0%EA%B2%80%EC%A0%95-2%EA%B8%89-2026%EB%85%84-%EB%8C%80%EB%B9%84-%EB%AC%B8%EC%A0%9C/id6782480285",
-   "category": "Education",
-   "category_id": "6017",
-   "is_game": false,
-   "releaseDate": "2026-06-22",
-   "age_days": 72,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "kr",
-   "chart": "paid",
-   "rank": 54
+   "rank": 55
   },
   {
    "id": "6760749740",
@@ -2403,7 +2511,23 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 23
+   "rank": 27
+  },
+  {
+   "id": "6782480285",
+   "name": "한국실용글쓰기검정 2급 | 2026년 대비 문제",
+   "developer": "Masaki Kobayashi",
+   "url": "https://apps.apple.com/kr/app/%ED%95%9C%EA%B5%AD%EC%8B%A4%EC%9A%A9%EA%B8%80%EC%93%B0%EA%B8%B0%EA%B2%80%EC%A0%95-2%EA%B8%89-2026%EB%85%84-%EB%8C%80%EB%B9%84-%EB%AC%B8%EC%A0%9C/id6782480285",
+   "category": "Education",
+   "category_id": "6017",
+   "is_game": false,
+   "releaseDate": "2026-06-22",
+   "age_days": 73,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 58
   },
   {
    "id": "6782350300",
@@ -2414,12 +2538,12 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-06-21",
-   "age_days": 73,
+   "age_days": 74,
    "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 60
+   "rank": 65
   },
   {
    "id": "6782047379",
@@ -2430,12 +2554,12 @@
    "category_id": "6012",
    "is_game": false,
    "releaseDate": "2026-06-21",
-   "age_days": 73,
+   "age_days": 74,
    "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 69
+   "rank": 74
   },
   {
    "id": "6781875729",
@@ -2446,76 +2570,28 @@
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-06-19",
-   "age_days": 75,
+   "age_days": 76,
    "brand_new": false,
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 59
+   "rank": 64
   },
   {
-   "id": "6776477513",
-   "name": "PetMira-貓語翻譯器，寵物養護助手",
-   "developer": "PAWNESE HK LIMITED",
-   "url": "https://apps.apple.com/tw/app/petmira-%E8%B2%93%E8%AA%9E%E7%BF%BB%E8%AD%AF%E5%99%A8-%E5%AF%B5%E7%89%A9%E9%A4%8A%E8%AD%B7%E5%8A%A9%E6%89%8B/id6776477513",
-   "category": "生活風格",
-   "category_id": "6012",
-   "is_game": false,
-   "releaseDate": "2026-06-16",
-   "age_days": 78,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "tw",
-   "chart": "free",
-   "rank": 30
-  },
-  {
-   "id": "6776477513",
-   "name": "PetMira-貓語翻譯器，寵物養護助手",
-   "developer": "PAWNESE HK LIMITED",
-   "url": "https://apps.apple.com/hk/app/petmira-%E8%B2%93%E8%AA%9E%E7%BF%BB%E8%AD%AF%E5%99%A8-%E5%AF%B5%E7%89%A9%E9%A4%8A%E8%AD%B7%E5%8A%A9%E6%89%8B/id6776477513",
-   "category": "生活風格",
-   "category_id": "6012",
-   "is_game": false,
-   "releaseDate": "2026-06-16",
-   "age_days": 78,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "free",
-   "rank": 82
-  },
-  {
-   "id": "6779676299",
-   "name": "警務處投考全攻略",
-   "developer": "SUET MUI NG",
-   "url": "https://apps.apple.com/hk/app/%E8%AD%A6%E5%8B%99%E8%99%95%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5/id6779676299",
-   "category": "教育",
-   "category_id": "6017",
-   "is_game": false,
-   "releaseDate": "2026-06-16",
-   "age_days": 78,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 15
-  },
-  {
-   "id": "6772577448",
-   "name": "Var课程表-优雅，简洁，干净的课程表",
-   "developer": "泽坤 周",
-   "url": "https://apps.apple.com/cn/app/var%E8%AF%BE%E7%A8%8B%E8%A1%A8-%E4%BC%98%E9%9B%85-%E7%AE%80%E6%B4%81-%E5%B9%B2%E5%87%80%E7%9A%84%E8%AF%BE%E7%A8%8B%E8%A1%A8/id6772577448",
-   "category": "Utilities",
+   "id": "6780166484",
+   "name": "SIMKit",
+   "developer": "文杰 茅",
+   "url": "https://apps.apple.com/hk/app/simkit/id6780166484",
+   "category": "工具程式",
    "category_id": "6002",
    "is_game": false,
-   "releaseDate": "2026-06-15",
-   "age_days": 79,
+   "releaseDate": "2026-06-18",
+   "age_days": 77,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "cn",
+   "region": "hk",
    "chart": "paid",
-   "rank": 97
+   "rank": 34
   },
   {
    "id": "6759147233",
@@ -2531,7 +2607,71 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 55
+   "rank": 60
+  },
+  {
+   "id": "6776477513",
+   "name": "PetMira-貓語翻譯器，寵物養護助手",
+   "developer": "PAWNESE HK LIMITED",
+   "url": "https://apps.apple.com/tw/app/petmira-%E8%B2%93%E8%AA%9E%E7%BF%BB%E8%AD%AF%E5%99%A8-%E5%AF%B5%E7%89%A9%E9%A4%8A%E8%AD%B7%E5%8A%A9%E6%89%8B/id6776477513",
+   "category": "生活風格",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-06-16",
+   "age_days": 79,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "free",
+   "rank": 29
+  },
+  {
+   "id": "6776477513",
+   "name": "PetMira-貓語翻譯器，寵物養護助手",
+   "developer": "PAWNESE HK LIMITED",
+   "url": "https://apps.apple.com/hk/app/petmira-%E8%B2%93%E8%AA%9E%E7%BF%BB%E8%AD%AF%E5%99%A8-%E5%AF%B5%E7%89%A9%E9%A4%8A%E8%AD%B7%E5%8A%A9%E6%89%8B/id6776477513",
+   "category": "生活風格",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-06-16",
+   "age_days": 79,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "free",
+   "rank": 86
+  },
+  {
+   "id": "6779676299",
+   "name": "警務處投考全攻略",
+   "developer": "SUET MUI NG",
+   "url": "https://apps.apple.com/hk/app/%E8%AD%A6%E5%8B%99%E8%99%95%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5/id6779676299",
+   "category": "教育",
+   "category_id": "6017",
+   "is_game": false,
+   "releaseDate": "2026-06-16",
+   "age_days": 79,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 18
+  },
+  {
+   "id": "6772577448",
+   "name": "Var课程表-优雅，简洁，干净的课程表",
+   "developer": "泽坤 周",
+   "url": "https://apps.apple.com/cn/app/var%E8%AF%BE%E7%A8%8B%E8%A1%A8-%E4%BC%98%E9%9B%85-%E7%AE%80%E6%B4%81-%E5%B9%B2%E5%87%80%E7%9A%84%E8%AF%BE%E7%A8%8B%E8%A1%A8/id6772577448",
+   "category": "Utilities",
+   "category_id": "6002",
+   "is_game": false,
+   "releaseDate": "2026-06-15",
+   "age_days": 80,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "cn",
+   "chart": "paid",
+   "rank": 89
   },
   {
    "id": "6761920228",
@@ -2542,12 +2682,12 @@
    "category_id": "6018",
    "is_game": false,
    "releaseDate": "2026-06-12",
-   "age_days": 82,
+   "age_days": 83,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 58
+   "rank": 56
   },
   {
    "id": "6756371706",
@@ -2558,12 +2698,12 @@
    "category_id": "6016",
    "is_game": false,
    "releaseDate": "2026-06-12",
-   "age_days": 82,
+   "age_days": 83,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 77
+   "rank": 70
   },
   {
    "id": "6761360838",
@@ -2574,12 +2714,12 @@
    "category_id": "6016",
    "is_game": false,
    "releaseDate": "2026-06-11",
-   "age_days": 83,
+   "age_days": 84,
    "brand_new": false,
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 43
+   "rank": 48
   },
   {
    "id": "6778099993",
@@ -2590,7 +2730,7 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-06-09",
-   "age_days": 85,
+   "age_days": 86,
    "brand_new": false,
    "freshly_verified": true,
    "region": "gb",
@@ -2606,12 +2746,12 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-06-09",
-   "age_days": 85,
+   "age_days": 86,
    "brand_new": false,
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 9
+   "rank": 8
   },
   {
    "id": "6746846372",
@@ -2622,12 +2762,12 @@
    "category_id": "6003",
    "is_game": false,
    "releaseDate": "2026-06-08",
-   "age_days": 86,
+   "age_days": 87,
    "brand_new": false,
    "freshly_verified": true,
    "region": "de",
    "chart": "free",
-   "rank": 58
+   "rank": 69
   }
  ]
 }

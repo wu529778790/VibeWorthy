@@ -35,6 +35,57 @@
  ],
  "candidates": [
   {
+   "id": "1531467766",
+   "name": "ViX: TV, Sports and News",
+   "developer": "Univision Communications Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-02-28T08:00:00Z",
+   "age_days": 2012,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "363590051",
    "name": "Netflix",
    "developer": "Netflix, Inc.",
@@ -45,7 +96,7 @@
    "direction": "in",
    "source_region": "us",
    "releaseDate": "2010-04-01T20:41:34Z",
-   "age_days": 5997,
+   "age_days": 5998,
    "regions": {
     "us": {
      "available": true,
@@ -86,57 +137,6 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1531467766",
-   "name": "ViX: TV, Sports and News",
-   "developer": "Univision Communications Inc.",
-   "category": "Entertainment",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2021-02-28T08:00:00Z",
-   "age_days": 2012,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "grossing 榜 #96（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
    "id": "587366035",
    "name": "Picsart AI Photo Editor, Video",
    "developer": "PicsArt, Inc.",
@@ -147,11 +147,11 @@
    "direction": "in",
    "source_region": "us",
    "releaseDate": "2013-01-02T22:14:40Z",
-   "age_days": 4990,
+   "age_days": 4991,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #98（美国）"
+     "evidence": "grossing 榜 #97（美国）"
     },
     "cn": {
      "available": false
@@ -202,7 +202,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #100（美国）"
+     "evidence": "grossing 榜 #99（美国）"
     },
     "cn": {
      "available": false
@@ -253,7 +253,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #89（美国）"
+     "evidence": "paid 榜 #66（美国）"
     },
     "cn": {
      "available": true,
@@ -282,6 +282,56 @@
     "de": {
      "available": true,
      "name": "ASCCP Management Guidelines"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760485985",
+   "name": "Govvy: US Politicians",
+   "developer": "Jordan Gillispie",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-03-19T07:00:00Z",
+   "age_days": 167,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #77（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "jp": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "kr": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "tw": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "hk": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "gb": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "de": {
+     "available": true,
+     "name": "Govvy: US Politicians"
     }
    },
    "arbitrage_hint": null,
@@ -303,7 +353,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #93（美国）"
+     "evidence": "paid 榜 #80（美国）"
     },
     "cn": {
      "available": true,
@@ -339,6 +389,258 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "1569922923",
+   "name": "Air & Space Fitness Calculator",
+   "developer": "Patrick Smith",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-05-30T07:00:00Z",
+   "age_days": 1921,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "jp": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "kr": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "tw": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "hk": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "gb": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "de": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "894811756",
+   "name": "PromptSmart Pro - Teleprompter",
+   "developer": "PromptSmart",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-08-14T01:27:37Z",
+   "age_days": 4403,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PromptSmart Pro - Teleprompter"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "327963391",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "age_days": 6213,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "de": {
+     "available": true,
+     "name": "Pedi STAT"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "525299323",
+   "name": "Land Nav Assistant",
+   "developer": "Gammon Applications, LLC",
+   "category": "Navigation",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-05-18T16:59:25Z",
+   "age_days": 5220,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Land Nav Assistant"
+    },
+    "jp": {
+     "available": true,
+     "name": "Land Nav Assistant"
+    },
+    "kr": {
+     "available": true,
+     "name": "Land Nav Assistant"
+    },
+    "tw": {
+     "available": true,
+     "name": "Land Nav Assistant"
+    },
+    "hk": {
+     "available": true,
+     "name": "Land Nav Assistant"
+    },
+    "gb": {
+     "available": true,
+     "name": "Land Nav Assistant"
+    },
+    "de": {
+     "available": true,
+     "name": "Land Nav Assistant"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6767364919",
+   "name": "Trump Accounts: Official App",
+   "developer": "U.S. Department of the Treasury",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-27T07:00:00Z",
+   "age_days": 98,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #61（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "490179405",
    "name": "Okta Verify",
    "developer": "Okta, Inc.",
@@ -349,11 +651,11 @@
    "direction": "cross",
    "source_region": "us",
    "releaseDate": "2012-01-06T19:59:32Z",
-   "age_days": 5352,
+   "age_days": 5353,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #90（美国）"
+     "evidence": "free 榜 #85（美国）"
     },
     "cn": {
      "available": true,
@@ -403,7 +705,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #95（美国）"
+     "evidence": "free 榜 #88（美国）"
     },
     "cn": {
      "available": false
@@ -454,7 +756,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #100（美国）"
+     "evidence": "free 榜 #90（美国）"
     },
     "cn": {
      "available": false
@@ -488,307 +790,6 @@
     "gb",
     "de"
    ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "497716362",
-   "name": "TonalEnergy Tuner & Metronome",
-   "developer": "TonalEnergy, Inc",
-   "category": "Music",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2012-02-17T16:24:35-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #13（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "TonalEnergy 调音器—节拍器"
-    },
-    "jp": {
-     "available": true,
-     "name": "TonalEnergyチューナーとメトロノーム"
-    },
-    "kr": {
-     "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
-    },
-    "tw": {
-     "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
-    },
-    "hk": {
-     "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
-    },
-    "gb": {
-     "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
-    },
-    "de": {
-     "available": true,
-     "name": "TonalEnergy Stimmgerät & Metro"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "916366645",
-   "name": "Procreate Pocket",
-   "developer": "Savage Interactive Pty Ltd",
-   "category": "Graphics & Design",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2014-12-17T14:48:10-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #16（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "jp": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "kr": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "tw": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "hk": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "gb": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "de": {
-     "available": true,
-     "name": "Procreate Pocket"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "category": "Music",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2026-08-19T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #20（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "jp": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "kr": {
-     "available": null,
-     "error": "fetch failed"
-    },
-    "tw": {
-     "available": null,
-     "error": "fetch failed"
-    },
-    "hk": {
-     "available": null,
-     "error": "fetch failed"
-    },
-    "gb": {
-     "available": null,
-     "error": "fetch failed"
-    },
-    "de": {
-     "available": null,
-     "error": "fetch failed"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1303222868",
-   "name": "Paprika Recipe Manager 3",
-   "developer": "Hindsight Labs LLC",
-   "category": "Food & Drink",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2017-11-15T03:55:29-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #25（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Paprika食谱管理3"
-    },
-    "jp": {
-     "available": true,
-     "name": "Paprika レシピ・マネージャー３"
-    },
-    "kr": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "tw": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "hk": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "gb": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "de": {
-     "available": true,
-     "name": "Paprika Rezept-Manager 3"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6711336814",
-   "name": "美职篮全明星",
-   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-   "category": "Games",
-   "is_game": true,
-   "is_indie": null,
-   "score": 2,
-   "direction": "out",
-   "source_region": "cn",
-   "releaseDate": "2025-03-24T07:00:00Z",
-   "age_days": 527,
-   "regions": {
-    "us": {
-     "available": false
-    },
-    "cn": {
-     "available": true,
-     "evidence": "grossing 榜 #100（中国）"
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "us",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6740698426",
-   "name": "帝国传奇：像素英雄",
-   "developer": "Hangzhou Qingyou Network Co., Ltd.",
-   "category": "Games",
-   "is_game": true,
-   "is_indie": null,
-   "score": 0,
-   "direction": "cross",
-   "source_region": "cn",
-   "releaseDate": "2026-03-26T07:00:00Z",
-   "age_days": 160,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "Empires Game"
-    },
-    "cn": {
-     "available": true,
-     "evidence": "paid 榜 #95（中国）"
-    },
-    "jp": {
-     "available": true,
-     "name": "Empires Game"
-    },
-    "kr": {
-     "available": true,
-     "name": "Empires Game"
-    },
-    "tw": {
-     "available": true,
-     "name": "Empires Game"
-    },
-    "hk": {
-     "available": true,
-     "name": "Empires Game"
-    },
-    "gb": {
-     "available": true,
-     "name": "Empires Game"
-    },
-    "de": {
-     "available": true,
-     "name": "Empires Game"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

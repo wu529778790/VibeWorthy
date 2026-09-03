@@ -1,0 +1,108 @@
+// RSS 2.0 输出：/new.xml（管道 A）、/signals.xml（管道 B）、/arbitrage.xml（管道 C）。
+// 每条目 description 为一句「为什么值得关注」，与报告口径一致。
+const esc = (s) => String(s ?? "")
+  .replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
+  .replaceAll('"', "&quot;");
+
+const SITE = "https://wu529778790.github.io/VibeWorthy/";
+
+function rssFeed({ file, title, link, description, items }) {
+  const body = items.map((it) => {
+    const guid = it.guid ?? it.link;
+    return [
+      "    <item>",
+      `      <title>${esc(it.title)}</title>`,
+      `      <link>${esc(it.link)}</link>`,
+      `      <guid isPermaLink="${it.guid ? "false" : "true"}">${esc(guid)}</guid>`,
+      it.pubDate ? `      <pubDate>${new Date(it.pubDate).toUTCString()}</pubDate>` : null,
+      `      <description>${esc(it.description)}</description>`,
+      "    </item>",
+    ].filter(Boolean).join("\n");
+  }).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>${esc(title)}</title>
+    <link>${esc(link)}</link>
+    <description>${esc(description)}</description>
+    <language>zh-CN</language>
+    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+${body}
+  </channel>
+</rss>
+`;
+}
+
+// 三条 feed 的条目构造：把当日各管道结果映射成 RSS item
+export function buildFeeds({ today, charts, trustmrr, showhn, arbitrage }) {
+  const appUrl = (a) => a.url ?? `https://apps.apple.com/${a.source_region ?? a.region}/app/id${a.id}`;
+  const appDesc = (a) =>
+    `${a.region?.toUpperCase() ?? "?"} ${a.chart ?? ""} 榜 #${a.rank ?? "?"} · 上架 ${a.age_days ?? "?"} 天` +
+    (a.is_indie == null ? "" : a.is_indie ? " · 疑似独立开发者" : a.is_indie === false ? " · 非独立开发者" : "");
+
+  const newItems = [
+    ...(charts?.brand_new ?? []).map((a) => ({
+      title: `🆕 ${a.name}（${a.category ?? "App"}）`,
+      link: appUrl(a),
+      description: `上架 ≤30 天即冲进榜单：${appDesc(a)}`,
+      pubDate: a.releaseDate ?? undefined,
+    })),
+    ...(showhn?.items ?? []).slice(0, 15).map((h) => ({
+      title: `Show HN：${h.name}`,
+      link: h.url,
+      guid: h.hn_url,
+      description: `Hacker News 新发布 · ${h.points} 分 ${h.comments} 评`,
+      pubDate: h.created_at ?? undefined,
+    })),
+  ];
+
+  const signalItems = [
+    ...(charts?.fresh ?? []).map((a) => ({
+      title: `🔥 ${a.name}（${a.category ?? "App"}）`,
+      link: appUrl(a),
+      description: `上架 ≤90 天即上榜，被市场验证：${appDesc(a)}`,
+      pubDate: a.releaseDate ?? undefined,
+    })),
+    ...(trustmrr?.new_faces ?? []).map((s) => ({
+      title: `💰 ${s.name}（TrustMRR 新面孔）`,
+      link: s.url,
+      guid: `trustmrr:${s.slug}:${today}`,
+      description: s.revenue_last30d != null
+        ? `收入经支付渠道验证：近 30 天 $${Math.round(s.revenue_last30d).toLocaleString()}${s.on_sale ? " · 正在出售" : ""} · 数据来源 TrustMRR`
+        : `收入经支付渠道验证 · 数据来源 TrustMRR`,
+    })),
+    ...(trustmrr?.revenue_movers ?? []).map((s) => ({
+      title: `📈 ${s.name}（收入 ${s.revenue_delta > 0 ? "+" : ""}${Math.round(s.revenue_delta * 100)}%）`,
+      link: s.url,
+      guid: `trustmrr:${s.slug}:moved:${today}`,
+      description: `近 30 天收入 $${Math.round(s.prev_revenue_last30d).toLocaleString()} → $${Math.round(s.revenue_last30d).toLocaleString()} · 经支付渠道验证 · 数据来源 TrustMRR`,
+    })),
+  ];
+
+  const arbItems = (arbitrage?.opportunities ?? []).map((r) => ({
+    title: `🌍 ${r.name}：${r.arbitrage_hint}`,
+    link: appUrl(r),
+    description: r.regions?.[r.source_region]?.evidence ?? "跨区上架矩阵空缺，候选线索需人工复核",
+  }));
+
+  return {
+    "new.xml": rssFeed({
+      title: `VibeWorthy · 新动态（${today}）`,
+      link: SITE,
+      description: "今日新上架：App Store 冲榜新面孔与 Show HN 新发布",
+      items: newItems,
+    }),
+    "signals.xml": rssFeed({
+      title: `VibeWorthy · 赚钱信号（${today}）`,
+      link: SITE,
+      description: "被验证的赚钱信号：年轻 App 上榜 + TrustMRR 验证收入",
+      items: signalItems,
+    }),
+    "arbitrage.xml": rssFeed({
+      title: `VibeWorthy · 搬运机会（${today}）`,
+      link: SITE,
+      description: "跨区搬运机会：一区在榜、另一区空缺的候选线索",
+      items: arbItems,
+    }),
+  };
+}

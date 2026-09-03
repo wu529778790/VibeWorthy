@@ -17,6 +17,8 @@ jobs:
         with:
           node-version: 24
       - run: node pipeline/run-all.mjs
+        env:
+          TRUSTMRR_API_KEY: ${{ secrets.TRUSTMRR_API_KEY }}
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "daily intel data"

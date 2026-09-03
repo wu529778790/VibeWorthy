@@ -220,6 +220,8 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .tag.fresh { background: var(--tag-fresh-bg); color: var(--fresh); }
 .tag.indie { background: var(--tag-indie-bg); color: var(--accent); }
 .tag.game { background: var(--panel-2); color: var(--muted); }
+.tag.hn { background: var(--tag-new-bg); color: var(--new); }
+.tag.verified { background: var(--tag-fresh-bg); color: var(--fresh); }
 .score-chip {
   display: inline-block; margin-left: 6px; padding: 1px 9px; vertical-align: 1px;
   border: 1px solid color-mix(in srgb, var(--fresh) 45%, transparent);
@@ -308,3 +310,5 @@ body.modal-open { overflow: hidden; }
 }
 .footer-inner a { margin-left: auto; color: var(--muted); }
 .footer-inner a:hover { color: var(--accent); }
+.footer-right { margin-left: auto; display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-right a { margin-left: 0; }

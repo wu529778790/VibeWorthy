@@ -1,0 +1,7 @@
+# 凭据绝不入库（TrustMRR key 只放 GitHub Secrets / 本地 .env）
+.env
+*.local
+
+node_modules/
+.DS_Store
+EOF

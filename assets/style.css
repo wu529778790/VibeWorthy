@@ -329,3 +329,13 @@ body.modal-open { overflow: hidden; }
 .footer-inner a:hover { color: var(--accent); }
 .footer-right { margin-left: auto; display: flex; gap: 16px; flex-wrap: wrap; }
 .footer-right a { margin-left: 0; }
+
+/* 自报（未验证）信号标签 + 隐藏大厂文字开关 */
+.tag.self { background: var(--panel-2); color: var(--muted); border: 1px dashed var(--line); }
+.text-btn {
+  height: 34px; padding: 0 14px; border-radius: var(--radius-ctl);
+  background: var(--panel); color: var(--muted); border: 1px solid var(--line);
+  cursor: pointer; font-size: 12.5px; transition: border-color .2s, color .2s; white-space: nowrap;
+}
+.text-btn:hover { border-color: var(--accent); color: var(--text); }
+.text-btn.off { opacity: .55; }

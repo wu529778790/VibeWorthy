@@ -4,22 +4,28 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { lookup, isGameGenre } from "./lib/itunes.mjs";
+import { brandTier } from "./lib/brands.mjs";
 import { REGIONS, REGION_CCS, REGION_LABELS } from "./regions.mjs";
 
 export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {}) {
   const dataDir = join(dataRoot, today);
 
-  // 候选优先级：榜单新面孔 > 美区付费榜 11 名之后补位（indie 密集区）；应用优先于游戏
+  // 候选优先级：榜单新面孔 > 美区付费榜 11 名之后补位（indie 密集区）；应用优先于游戏。
+  // brand 档直接排除：知名公司上榜没有搬运参考价值（你不会去仿一个沃尔玛）。
   const candidates = [];
   try {
     const ne = JSON.parse(await readFile(join(dataDir, "new-entrants.json"), "utf8"));
-    candidates.push(...ne.new_entrants.filter((a) => a.freshly_verified), ...ne.new_entrants);
+    candidates.push(
+      ...ne.new_entrants.filter((a) => a.freshly_verified && a.tier !== "brand"),
+      ...ne.new_entrants.filter((a) => a.tier !== "brand"),
+    );
   } catch { /* 无文件 */ }
   try {
     const charts = JSON.parse(await readFile(join(dataDir, "charts-us.json"), "utf8"));
     const pool = [...(charts.paid ?? []).filter((a) => a.rank > 10), ...(charts.grossing ?? [])];
     for (const app of pool) {
       if (candidates.length >= maxCandidates * 2) break;
+      if (brandTier(app.developer) === "brand") continue;
       if (!candidates.some((c) => c.id === app.id)) {
         candidates.push({
           ...app, region: "us", chart: "paid",

@@ -68,6 +68,7 @@
         <button data-tab="fresh">被验证的信号</button>
         <button data-tab="showhn">Show HN</button>
         <button data-tab="webrev">Web 收入</button>
+        <button data-tab="webopen">Web 动态</button>
         <button data-tab="in">搬进中国</button>
         <button data-tab="out">搬出海</button>
       </div>
@@ -76,14 +77,15 @@
         <button data-cat="app">应用</button>
         <button data-cat="game">游戏</button>
       </div>
-      <div class="toolbar-right">
-        <div class="chips" id="regionChips">
-          <button data-region="all" class="on">全部地区</button>
-          <button data-region="us">美区</button>
-          <button data-region="cn">中国区</button>
+        <div class="toolbar-right">
+          <div class="chips" id="regionChips">
+            <button data-region="all" class="on">全部地区</button>
+            <button data-region="us">美区</button>
+            <button data-region="cn">中国区</button>
+          </div>
+          <button id="brandToggle" class="text-btn" title="知名公司上榜对选品没有参考价值，默认隐藏（仿它没有意义）">隐藏大厂：开</button>
+          <input id="search" type="search" placeholder="搜索 App、开发者、分类" aria-label="搜索">
         </div>
-        <input id="search" type="search" placeholder="搜索 App、开发者、分类" aria-label="搜索">
-      </div>
     </div>
 
     <div id="list" class="list">
@@ -115,9 +117,10 @@
       <li><b>上榜即赚钱证据</b>：付费榜看直接收入，畅销榜看内购流水，免费榜只代表下载量。三种榜单在数据里分别标注。</li>
       <li><b>「疑似 indie」</b>：开发者名下 App 数 ≤2 即打标，是自动推断（重名会误判），供筛选参考而非事实认定。</li>
       <li><b>搬运候选需人工复核</b>：目标区「未上架」不等于没人做过，可能已下架或改名。</li>
-      <li><b>Web 收入口径</b>：TrustMRR 条目的收入经 Stripe / RevenueCat 等支付渠道验证，为摘要式引用并链回原站；Show HN 是社区自荐，热度高不等于赚钱。</li>
+      <li><b>Web 收入口径</b>：TrustMRR 条目的收入经 Stripe / RevenueCat 等支付渠道验证，为摘要式引用并链回原站；「Web 动态」里的 Indie Hackers 收入为开发者自报（未验证）；Show HN / Product Hunt 是社区自荐，热度高不等于赚钱。</li>
+      <li><b>关于大厂</b>：知名公司产品（默认隐藏，可用「隐藏大厂」开关打开）上榜对选品没有参考价值；「疑似 indie」为开发者名下 App 数 ≤2 的自动推断，供筛选参考而非事实认定。</li>
       <li><b>链接与区域</b>：每条链接指向该 App 上架区域的商店页面。若与你的 Apple ID 区域不同，手机上可能提示不可用，用浏览器打开网页版即可查看完整详情。</li>
-      <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR，每天凌晨 4 点（北京时间）自动抓取并归档。</li>
+      <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt，每天凌晨 4 点（北京时间）自动抓取并归档。</li>
     </ul>
   </section>
 </main>
@@ -125,11 +128,12 @@
 <footer class="footer">
   <div class="footer-inner">
     <span class="wordmark small">Vibe<span>Worthy</span></span>
-    <span>数据来自 Apple / Hacker News / TrustMRR 公开渠道，每天定时更新</span>
+    <span>数据来自 Apple / Hacker News / TrustMRR / Indie Hackers / Product Hunt 公开渠道，每天定时更新</span>
     <span class="footer-right">
       <a href="data/new.xml">RSS·新动态</a>
       <a href="data/signals.xml">RSS·赚钱信号</a>
       <a href="data/arbitrage.xml">RSS·搬运机会</a>
+      <a href="data/web.xml">RSS·Web 动态</a>
     </span>
   </div>
 </footer>
@@ -142,6 +146,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=9"></script>
+<script src="assets/app.js?v=10"></script>
 </body>
 </html>

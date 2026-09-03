@@ -6,6 +6,8 @@ import { runCharts } from "./run-charts.mjs";
 import { runArbitrage } from "./run-arbitrage.mjs";
 import { runShowHn } from "./lib/hn.mjs";
 import { runTrustMrr } from "./lib/trustmrr.mjs";
+import { runIndieHackers } from "./lib/indiehackers.mjs";
+import { runProductHunt } from "./lib/producthunt.mjs";
 import { buildFeeds } from "./lib/rss.mjs";
 import { REGIONS } from "./regions.mjs";
 
@@ -21,28 +23,31 @@ function localDate() {
 const table = (apps, cols) =>
   apps.map((a) => `| ${cols.map((c) => c(a)).join(" | ")} |`).join("\n");
 
-// 管道 A/B 的 App 侧名单（报告与 RSS 共用）
+// 管道 A/B 的 App 侧名单（报告与 RSS 共用）。
+// 用跨区去重后的名单 + 隐藏 brand 档（沃尔玛问题：知名公司上榜没有参考价值）。
 function pickBrandNewAndFresh(b) {
+  const young = b.young_deduped ?? b.young_on_charts ?? [];
   const entrants = b.new_entrants ?? [];
-  const young = b.young_on_charts ?? [];
   const youngIds = new Set(young.map((a) => `${a.region}:${a.id}`));
+  const visible = (list) => list.filter((a) => a.tier !== "brand");
   return {
-    brandNew: young.filter((a) => a.brand_new),
-    fresh: [
+    brandNew: visible(young.filter((a) => a.brand_new)),
+    fresh: visible([
       ...young.filter((a) => !a.brand_new),
       ...entrants.filter((a) => a.freshly_verified && !a.brand_new && !youngIds.has(`${a.region}:${a.id}`)),
-    ],
+    ]),
+    hiddenBrands: young.filter((a) => a.tier === "brand").length,
   };
 }
 
 async function writeReport(today, b, c, w = {}) {
-  const { brandNew, fresh } = pickBrandNewAndFresh(b);
+  const { brandNew, fresh, hiddenBrands } = pickBrandNewAndFresh(b);
 
   const appCols = [
     (a) => `[${a.name}](${a.url ?? `https://apps.apple.com/${a.region}/app/id${a.id}`})`,
     (a) => a.category ?? "-",
     (a) => a.developer ?? "-",
-    (a) => `${a.region.toUpperCase()} ${a.chart} #${a.rank}`,
+    (a) => `${a.region.toUpperCase()} ${a.chart} #${a.rank}` + (a.region_count > 1 ? ` ·另${a.region_count - 1}区` : ""),
     (a) => String(a.age_days ?? "?"),
     (a) => a.is_indie == null ? "?" : a.is_indie ? "是" : "否",
   ];
@@ -51,10 +56,10 @@ async function writeReport(today, b, c, w = {}) {
   const lines = [
     `# VibeWorthy 每日情报 · ${today}`,
     "",
-    `> 数据来源：Apple 官方榜单 RSS / Search API、Hacker News（Show HN）、TrustMRR API。赚钱证据与可信度分档见 brief。`,
-    `> 与 ${b.prev_dir ?? "（暂无更早快照）"} 比对。`,
+    `> 数据来源：Apple 官方榜单 RSS / Search API、Hacker News（Show HN）、TrustMRR API、Indie Hackers、Product Hunt。赚钱证据与可信度分档见 brief。`,
+    `> 与 ${b.prev_dir ?? "（暂无更早快照）"} 比对。同一 App 多区在榜只算一款；知名公司产品（tier=brand）默认不列。`,
     "",
-    `## 🆕 管道 A · 新 App 冲榜（在榜且上架 ≤30 天，${brandNew.length} 款）`,
+    `## 🆕 管道 A · 新 App 冲榜（在榜且上架 ≤30 天，${brandNew.length} 款${hiddenBrands ? `，已隐藏知名公司产品 ${hiddenBrands} 款` : ""}）`,
     "",
   ];
   lines.push(brandNew.length
@@ -62,7 +67,7 @@ async function writeReport(today, b, c, w = {}) {
     : "_今日无。_");
   lines.push(
     "",
-    `## 🔥 管道 B · 被验证的赚钱信号（在榜且上架 31–90 天，${fresh.length} 款）`,
+    `## 🔥 管道 B · 被验证的赚钱信号（在榜且上架 31–90 天，${fresh.length} 款${hiddenBrands ? `，已隐藏知名公司产品 ${hiddenBrands} 款` : ""}）`,
     "",
   );
   lines.push(fresh.length
@@ -132,6 +137,44 @@ async function writeReport(today, b, c, w = {}) {
   } else {
     lines.push("## 💰 TrustMRR", "", "_本日未运行（缺 TRUSTMRR_API_KEY 或源失败）。_");
   }
+
+  // Web 动态：Indie Hackers（自报）+ Product Hunt（社区 launch）。与验证档严格区分。
+  const ih = w.indiehackers;
+  const ph = w.producthunt;
+  if (ih || ph) {
+    lines.push(
+      "",
+      "## 🌐 Web 动态 · 自报与社区信号（非验证）",
+      "",
+      "> 出海线补充：Indie Hackers 收入为开发者自报（revenue_verified=false），仅作线索，勿与上方支付验证档混淆。Product Hunt 为社区自荐 launch。",
+      "",
+    );
+    if (ih) {
+      lines.push(`**Indie Hackers 新面孔（自报收入，${ih.new_faces.length} 条，对比 ${ih.compared_against ?? "首日"}）**：`, "");
+      if (ih.new_faces.length) {
+        lines.push("| 产品 | 一句话 | 自报月收入 |", "|---|---|---|");
+        lines.push(table(ih.new_faces.slice(0, 10), [
+          (s) => `[${s.name}](${s.url})`,
+          (s) => s.tagline ?? "-",
+          (s) => (s.revenue_monthly != null ? `$${s.revenue_monthly.toLocaleString()}/mo` : "-"),
+        ]));
+      } else {
+        lines.push("_今日无新面孔。_");
+      }
+    }
+    if (ph) {
+      lines.push("", `**Product Hunt 最近 ${ph.window_hours ?? 24}h（${ph.items.length} 条）**：`, "");
+      if (ph.items.length) {
+        lines.push("| 产品 | 一句话 |", "|---|---|");
+        lines.push(table(ph.items.slice(0, 15), [
+          (p) => `[${p.name}](${p.url})`,
+          (p) => p.tagline ?? "-",
+        ]));
+      } else {
+        lines.push("_窗口内无新 launch。_");
+      }
+    }
+  }
   lines.push(
     "",
     "---",
@@ -170,6 +213,20 @@ export async function main() {
   } catch (err) {
     console.error(`  TrustMRR 失败（跳过）：${err.message}`);
   }
+  console.log(`[${today}] Web 源：Indie Hackers…`);
+  try {
+    w.indiehackers = await runIndieHackers(DATA_ROOT, today);
+    console.log(`  最新列表 ${w.indiehackers.latest_count} 条，新面孔 ${w.indiehackers.new_faces.length}（对比 ${w.indiehackers.compared_against ?? "无"}）`);
+  } catch (err) {
+    console.error(`  Indie Hackers 失败（跳过）：${err.message}`);
+  }
+  console.log(`[${today}] Web 源：Product Hunt…`);
+  try {
+    w.producthunt = await runProductHunt(DATA_ROOT, today);
+    console.log(`  最近 24h launch ${w.producthunt.items.length} 条（feed 共 ${w.producthunt.scanned}）`);
+  } catch (err) {
+    console.error(`  Product Hunt 失败（跳过）：${err.message}`);
+  }
 
   await writeReport(today, b, c, w);
 
@@ -181,6 +238,8 @@ export async function main() {
     charts: { brand_new: brandNew, fresh },
     trustmrr: w.trustmrr,
     showhn: w.showhn,
+    indiehackers: w.indiehackers,
+    producthunt: w.producthunt,
     arbitrage: { opportunities: opps },
   });
   for (const [file, xml] of Object.entries(feeds)) {

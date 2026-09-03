@@ -8,6 +8,7 @@
 node pipeline/run-all.mjs          # 今天
 node pipeline/run-all.mjs 2026-09-03   # 指定日期
 TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key 时自动跳过该源）
+# 或把 key 写进 .env（已被 .gitignore 排除）：source .env && node pipeline/run-all.mjs
 ```
 
 零依赖（Node 22+，内置 fetch）。全局限速 ~20 req/min（`ITUNES_GAP_MS` 可调），完整一轮约 5–6 分钟。
@@ -19,8 +20,10 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 | Apple 榜单 RSS + Search API | A / B / C | 8 区榜单快照、年轻 App 扫描、跨区 lookup 矩阵（`pipeline/run-charts.mjs`、`run-arbitrage.mjs`） |
 | Hacker News Show HN | A | 官方 Algolia API，最近 24h 按热度取前 30（`pipeline/lib/hn.mjs`） |
 | TrustMRR | B | 官方 API，收入经支付渠道验证；**摘要式引用**（3 个精选切片 ~4 req/日 + 与昨日快照 diff），条目一律链回原站，遵守其 AUP（`pipeline/lib/trustmrr.mjs`） |
+| Indie Hackers | A / B | 公开 SSR 目录页 `?sorting=recently-added`（18 条/页，1 req/日），与昨日 diff 得新面孔；收入为**自报**（`pipeline/lib/indiehackers.mjs`） |
+| Product Hunt | A | 官方 Atom feed（`/feed`，零 key），最近 24h 新 launch（`pipeline/lib/producthunt.mjs`） |
 
-待接入（见 `indie-intel-brief.md`）：Indie Hackers、Product Hunt、Baremetrics、ROSS Index、实体对齐。
+明确不接的源：**Baremetrics Open Startups**（MRR 由 JS 异步填充，无依赖抓不到）与 **ROSS Index**（表格 JS 渲染且季度更新，对日更 feed 价值低）。**大厂过滤**：知名公司产品（`pipeline/lib/brands.mjs` 名单 + 名下 App 数 ≥6）tier=brand，报告与前端默认隐藏——上榜的沃尔玛对选品没有参考价值；同一 App 多区在榜跨区去重（`pipeline/lib/dedupe.mjs`）。
 
 ## 产出
 
@@ -29,8 +32,10 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/<日期>/arbitrage.json` — 管道 C：8 区上架矩阵 + 搬运机会候选（进国/出海/跨区机会）
 - `data/<日期>/show-hn.json` — Show HN 最近 24h（管道 A 的 Web 半边）
 - `data/<日期>/trustmrr.json` — TrustMRR 每日摘要 + 增量信号（新面孔 / 收入显著变动，diff 基线）
+- `data/<日期>/indiehackers.json` — Indie Hackers 最新列表（自报收入）+ 新面孔 diff
+- `data/<日期>/producthunt.json` — Product Hunt 最近 24h 新 launch
 - `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道）
-- `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml` — 三条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
+- `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 
 > ⚠️ brief 里的 `newapplications`（新上架 App）RSS 已失效：2026-09-03 实测美区/中国区等全部内容卡死在 7 月初。
 > 管道 A 改为「榜单新面孔中上架 ≤30 天的新 App」——比全量新上架噪音流的信号强得多。
@@ -70,5 +75,5 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 ## 可信度分档（brief 2c，不可妥协）
 
 - **验证**（revenue_verified）：App Store 榜单上榜、TrustMRR（支付渠道验证）
-- **自报**：Indie Hackers（尚未接入）
+- **自报**：Indie Hackers（已接入，`pipeline/lib/indiehackers.mjs`）
 - **估算**：评分人数增速推算（尚未启用）

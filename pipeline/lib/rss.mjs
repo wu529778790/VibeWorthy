@@ -33,11 +33,15 @@ ${body}
 `;
 }
 
-// 三条 feed 的条目构造：把当日各管道结果映射成 RSS item
-export function buildFeeds({ today, charts, trustmrr, showhn, arbitrage }) {
+// 四条 feed 的条目构造：把当日各管道结果映射成 RSS item
+export function buildFeeds({ today, charts, trustmrr, showhn, indiehackers, producthunt, arbitrage }) {
   const appUrl = (a) => a.url ?? `https://apps.apple.com/${a.source_region ?? a.region}/app/id${a.id}`;
+  // 预售/时区原因 releaseDate 可能晚于当前时刻：未来日期的 pubDate 是非法 feed 语义（阅读器会隐藏），此时不输出
+  const pastIso = (iso) => (iso && new Date(iso).getTime() <= Date.now() ? iso : undefined);
   const appDesc = (a) =>
-    `${a.region?.toUpperCase() ?? "?"} ${a.chart ?? ""} 榜 #${a.rank ?? "?"} · 上架 ${a.age_days ?? "?"} 天` +
+    `${a.region?.toUpperCase() ?? "?"} ${a.chart ?? ""} 榜 #${a.rank ?? "?"}` +
+    (a.region_count > 1 ? ` · 另在 ${a.region_count - 1} 个区在榜` : "") +
+    ` · 上架 ${a.age_days ?? "?"} 天` +
     (a.is_indie == null ? "" : a.is_indie ? " · 疑似独立开发者" : a.is_indie === false ? " · 非独立开发者" : "");
 
   const newItems = [
@@ -45,7 +49,7 @@ export function buildFeeds({ today, charts, trustmrr, showhn, arbitrage }) {
       title: `🆕 ${a.name}（${a.category ?? "App"}）`,
       link: appUrl(a),
       description: `上架 ≤30 天即冲进榜单：${appDesc(a)}`,
-      pubDate: a.releaseDate ?? undefined,
+      pubDate: pastIso(a.releaseDate),
     })),
     ...(showhn?.items ?? []).slice(0, 15).map((h) => ({
       title: `Show HN：${h.name}`,
@@ -61,7 +65,7 @@ export function buildFeeds({ today, charts, trustmrr, showhn, arbitrage }) {
       title: `🔥 ${a.name}（${a.category ?? "App"}）`,
       link: appUrl(a),
       description: `上架 ≤90 天即上榜，被市场验证：${appDesc(a)}`,
-      pubDate: a.releaseDate ?? undefined,
+      pubDate: pastIso(a.releaseDate),
     })),
     ...(trustmrr?.new_faces ?? []).map((s) => ({
       title: `💰 ${s.name}（TrustMRR 新面孔）`,
@@ -85,6 +89,26 @@ export function buildFeeds({ today, charts, trustmrr, showhn, arbitrage }) {
     description: r.regions?.[r.source_region]?.evidence ?? "跨区上架矩阵空缺，候选线索需人工复核",
   }));
 
+  // Web 动态：Indie Hackers（自报收入）+ Product Hunt（社区 launch）。与验证档严格区分。
+  const webItems = [
+    ...(indiehackers?.new_faces ?? []).map((s) => ({
+      title: `🧑‍💻 ${s.name}（Indie Hackers 新面孔）`,
+      link: s.url,
+      guid: `indiehackers:${s.slug}:${today}`,
+      description:
+        (s.tagline ? `${s.tagline} · ` : "") +
+        (s.revenue_monthly != null ? `自报收入 $${s.revenue_monthly.toLocaleString()}/mo（未经验证）` : "自报收入未知（未经验证）"),
+      pubDate: undefined,
+    })),
+    ...(producthunt?.items ?? []).map((p) => ({
+      title: `🚀 ${p.name}（Product Hunt）`,
+      link: p.url,
+      guid: `producthunt:${p.id}:${today}`,
+      description: p.tagline ?? "Product Hunt 新发布",
+      pubDate: p.published ?? undefined,
+    })),
+  ];
+
   return {
     "new.xml": rssFeed({
       title: `VibeWorthy · 新动态（${today}）`,
@@ -103,6 +127,12 @@ export function buildFeeds({ today, charts, trustmrr, showhn, arbitrage }) {
       link: SITE,
       description: "跨区搬运机会：一区在榜、另一区空缺的候选线索",
       items: arbItems,
+    }),
+    "web.xml": rssFeed({
+      title: `VibeWorthy · Web 动态（${today}）`,
+      link: SITE,
+      description: "Indie Hackers 自报收入新面孔与 Product Hunt 新发布（非验证信号）",
+      items: webItems,
     }),
   };
 }

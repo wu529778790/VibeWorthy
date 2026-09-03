@@ -5,6 +5,8 @@
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fetchChart, fetchChartWithDates, lookup, searchDeveloperApps, daysSince, isGameGenre } from "./lib/itunes.mjs";
+import { brandTier } from "./lib/brands.mjs";
+import { dedupeApps } from "./lib/dedupe.mjs";
 import { REGIONS, REGION_CCS } from "./regions.mjs";
 
 const KINDS = [
@@ -111,6 +113,9 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
   }
   youngOnCharts.sort((a, b) => a.age_days - b.age_days);
 
+  // 大厂标注（沃尔玛问题）：知名公司上榜对“抄作业”没有参考价值，报告/前端默认隐藏
+  for (const a of youngOnCharts) a.tier = brandTier(a.developer, a.developer_app_count ?? null);
+
   // 与上一个快照日比对（全部区域）
   const prevDir = await findPrevSnapshot(dataRoot, today);
   const prev = {};
@@ -156,22 +161,27 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
 
   // 独立开发者识别：只对最有价值的（新 App / ≤90天上榜者）做，控制请求数
   const indieTargets = newEntrants.filter((a) => a.brand_new || a.freshly_verified).slice(0, indieScanMax);
-  for (const app of indieTargets) {
+  for (const a of indieTargets) {
     try {
       const dev = await searchDeveloperApps(app.developer, app.region);
       app.developer_app_count = dev.count;
       app.is_indie = dev.count > 0 && dev.count <= 2;
+      app.tier = brandTier(app.developer, dev.count);
     } catch {
       app.developer_app_count = null;
       app.is_indie = null;
     }
   }
 
+  // 去重版本供报告/RSS/前端使用（同一 App 多区在榜只算一款）
+  const youngDeduped = dedupeApps(youngOnCharts);
+
   await writeFile(join(dataDir, "new-entrants.json"), JSON.stringify({
     compared_against: prevDir,
     regions: REGIONS,
     new_entrants: newEntrants,
     young_on_charts: youngOnCharts,
+    young_deduped: youngDeduped,
   }, null, 1));
 
   return {
@@ -182,6 +192,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
     young_count: youngOnCharts.length,
     young_new: youngOnCharts.filter((a) => a.brand_new).length,
     young_on_charts: youngOnCharts,
+    young_deduped: youngDeduped,
     new_entrants: newEntrants,
   };
 }

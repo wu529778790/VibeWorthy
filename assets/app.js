@@ -8,7 +8,8 @@ const jf = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.st
 const CHART_NAMES = { grossing: "畅销榜", paid: "付费榜", free: "免费榜" };
 const rankText = (a) => {
   const label = REGION_MAP[a.region]?.label ?? (a.region || "").toUpperCase();
-  return `${label} ${CHART_NAMES[a.chart] || a.chart || ""} #${a.rank ?? "?"}`.trim();
+  const extra = a.region_count > 1 ? ` ·另${a.region_count - 1}区` : "";
+  return `${label} ${CHART_NAMES[a.chart] || a.chart || ""} #${a.rank ?? "?"}${extra}`.trim();
 };
 
 function ageHtml(a) {
@@ -25,6 +26,7 @@ let idx = -1;
 let dayData = null; // { items, hasYoungScan, entrantCount }
 let tab = "all";
 let home = localStorage.getItem("vw_home") || "cn"; // 我的市场，两个机会视图以此为准
+let hideBrand = localStorage.getItem("vw_hidebrand") !== "0"; // 隐藏知名公司产品（默认开）
 let region = "all";
 let cat = "all"; // all | app | game
 let query = "";
@@ -33,15 +35,18 @@ const REGION_MAP = {};
 function ageOf(a) { return a.age_days ?? 9999; }
 
 async function loadDay(date) {
-  const [ne, arb, hn, tm] = await Promise.all([
+  const [ne, arb, hn, tm, ih, ph] = await Promise.all([
     jf(`data/${date}/new-entrants.json`),
     jf(`data/${date}/arbitrage.json`).catch(() => ({ candidates: [] })),
     jf(`data/${date}/show-hn.json`).catch(() => null), // 09-03 起才有该文件
     jf(`data/${date}/trustmrr.json`).catch(() => null),
+    jf(`data/${date}/indiehackers.json`).catch(() => null), // 09-04 起才有该文件
+    jf(`data/${date}/producthunt.json`).catch(() => null),
   ]);
   const entrants = ne.new_entrants ?? [];
-  const young = ne.young_on_charts ?? [];
-  const hasYoungScan = young.length > 0;
+  // 优先用跨区去重名单（同一 App 多区在榜只算一款）；旧日期无此字段则回退原始名单
+  const young = ne.young_deduped ?? ne.young_on_charts ?? [];
+  const hasYoungScan = (ne.young_on_charts ?? []).length > 0;
   const youngIds = new Set(young.map((a) => `${a.region}:${a.id}`));
 
   const items = [];
@@ -92,7 +97,21 @@ async function loadDay(date) {
   });
   for (const s of tm?.signals?.new_faces ?? []) items.push(tmItem(s));
   for (const s of tm?.signals?.revenue_movers ?? []) items.push(tmItem(s));
-  return { items, hasYoungScan, entrantCount: entrants.length, hasWeb: !!(hn || tm) };
+  // Web 动态：Indie Hackers（自报收入新面孔）+ Product Hunt（新 launch），非验证档
+  for (const s of ih?.signals?.new_faces ?? []) {
+    items.push({
+      type: "webopen", id: `ih-${s.slug}`, name: s.name, source: "indiehackers",
+      sourceLabel: "Indie Hackers", url: s.url, tagline: s.tagline,
+      revenue_monthly: s.revenue_monthly, verified: false,
+    });
+  }
+  for (const p of ph?.items ?? []) {
+    items.push({
+      type: "webopen", id: `ph-${p.id}`, name: p.name, source: "producthunt",
+      sourceLabel: "Product Hunt", url: p.url, tagline: p.tagline, published: p.published,
+    });
+  }
+  return { items, hasYoungScan, entrantCount: entrants.length, hasWeb: !!(hn || tm || ih || ph) };
 }
 
 const homeLabel = () => REGION_MAP[home]?.label ?? home.toUpperCase();
@@ -157,6 +176,16 @@ function rowHtml(a) {
       <div class="c-age"></div>
     </div>`;
   }
+  if (a.type === "webopen") {
+    const rev = a.revenue_monthly != null ? `自报 $${Math.round(a.revenue_monthly).toLocaleString("en-US")}/mo` : (a.source === "indiehackers" ? "自报收入未知" : "");
+    return `<div class="row" data-region="web">
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="tag ${a.source === "producthunt" ? "hn" : "self"}">${esc(a.sourceLabel)}</span></div>
+      <div class="c-cat">Web</div>
+      <div class="c-dev">${esc(a.sourceLabel)}</div>
+      <div class="c-rank">${esc(a.tagline ?? "")}${rev ? ` <span class="tag game">${esc(rev)}</span>` : ""}</div>
+      <div class="c-age"></div>
+    </div>`;
+  }
   if (a.type === "arb") {
     const dir = directionOf(a);
     const score = scoreOf(a, dir);
@@ -164,7 +193,7 @@ function rowHtml(a) {
       .map((cc) => `<a class="region-link" href="https://apps.apple.com/${cc}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(REGION_MAP[cc]?.label ?? cc)}</a>`)
       .join(" ");
     return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
-      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${indieHtml(a)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${score}</span></div>
+      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${brandTag(a)} ${indieHtml(a)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${score}</span></div>
       <div class="c-cat">${esc(a.category ?? "-")}</div>
       <div class="c-dev">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${esc(a.evidence)}</div>
@@ -173,7 +202,7 @@ function rowHtml(a) {
     </div>`;
   }
   return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
-    <div class="c-app"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${indieHtml(a)}</div>
+    <div class="c-app"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${brandTag(a)} ${indieHtml(a)}</div>
     <div class="c-cat">${esc(a.category ?? "-")}</div>
     <div class="c-dev">${esc(a.developer ?? "-")}</div>
     <div class="c-rank">${esc(rankText(a))}</div>
@@ -182,6 +211,7 @@ function rowHtml(a) {
 }
 
 const gameTag = (a) => (a.is_game === true ? `<span class="tag game">游戏</span>` : "");
+const brandTag = (a) => (a.tier === "brand" ? `<span class="tag game">知名公司</span>` : "");
 
 function filtered(type) {
   if (!dayData) return [];
@@ -192,6 +222,7 @@ function filtered(type) {
   };
   return dayData.items
     .filter(matchType)
+    .filter((a) => !(hideBrand && a.tier === "brand")) // 知名公司上榜没有参考价值，默认隐藏
     .filter((a) => region === "all" || a.region === region)
     .filter((a) => cat === "all" || (cat === "game" ? a.is_game === true : a.is_game === false))
     .filter((a) => !q || [a.name, a.developer, a.category].some((f) => (f || "").toLowerCase().includes(q)))
@@ -199,6 +230,7 @@ function filtered(type) {
       if (type === "in" || type === "out") return scoreOf(y, type) - scoreOf(x, type); // 机会按可执行度排
       if (type === "showhn") return (y.points ?? 0) - (x.points ?? 0); // 热度排
       if (type === "webrev") return (y.revenue_last30d ?? -1) - (x.revenue_last30d ?? -1); // 收入排
+      if (type === "webopen") return (y.revenue_monthly ?? -1) - (x.revenue_monthly ?? -1); // 自报收入排，PH（无收入数）沉底
       return ageOf(x) - ageOf(y);
     });
 }
@@ -208,6 +240,7 @@ function typeMeta(t) {
   if (t === "new") return { title: "今日动态 · 新 App 冲榜", cls: "n-new", desc: "在榜且上架 ≤30 天", empty: "今日无" };
   if (t === "fresh") return { title: "被验证的信号", cls: "n-fresh", desc: "在榜且上架 31-90 天，三个月内被用户用钱投票", empty: "今日无" };
   if (t === "showhn") return { title: "Show HN · 新发布", cls: "n-new", desc: "最近 24h Hacker News 新产品，按热度排（社区自荐，热度 ≠ 收入）", empty: "当日未抓取或无" };
+  if (t === "webopen") return { title: "Web 动态 · 自报与社区", cls: "n-new", desc: "Indie Hackers 自报收入新面孔 + Product Hunt 新发布（非验证信号，按自报收入排）", empty: "当日未抓取或无" };
   if (t === "webrev") return { title: "Web 收入 · TrustMRR", cls: "n-fresh", desc: "收入经支付渠道验证，摘要引用自 TrustMRR，按近30天收入排", empty: "当日未抓取或无" };
   if (t === "in") return { title: `搬进${hl}`, cls: "n-arb", desc: `其他区在榜、${hl}区空缺，按可执行度排序，动手前需人工复核`, empty: "今日无命中" };
   return { title: `搬出${hl}`, cls: "n-new", desc: `${hl}区在榜、海外空缺，按可执行度排序，动手前需人工复核`, empty: "今日无命中" };
@@ -216,7 +249,7 @@ function typeMeta(t) {
 function renderList() {
   const el = $("#list");
   if (!dayData) { el.innerHTML = `<div class="loading-note">加载中…</div>`; return; }
-  const groups = tab === "all" ? ["new", "fresh", "showhn", "webrev", "in", "out"] : [tab];
+  const groups = tab === "all" ? ["new", "fresh", "showhn", "webrev", "webopen", "in", "out"] : [tab];
   let html = "";
   if (!dayData.hasYoungScan) {
     html += `<div class="day-note">该日为旧版管道数据，年轻 App 扫描未运行（09-03 起上线），仅显示搬运机会。</div>`;
@@ -305,6 +338,20 @@ async function init() {  const cfg = await jf("data/index.json");
     });
   }
   syncHomeLabels();
+  // 隐藏大厂开关（沃尔玛问题：知名公司上榜对选品没有参考价值）
+  const bt = $("#brandToggle");
+  const syncBrandToggle = () => {
+    if (bt) { bt.textContent = `隐藏大厂：${hideBrand ? "开" : "关"}`; bt.classList.toggle("off", !hideBrand); }
+  };
+  if (bt) {
+    syncBrandToggle();
+    bt.addEventListener("click", () => {
+      hideBrand = !hideBrand;
+      localStorage.setItem("vw_hidebrand", hideBrand ? "1" : "0");
+      syncBrandToggle();
+      renderList(); renderHeroAndStats();
+    });
+  }
   // 区域筛选 chip 动态生成（与管道配置一致）
   $("#regionChips").innerHTML =
     `<button data-region="all" class="on">全部地区</button>` +

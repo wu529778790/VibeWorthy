@@ -49,9 +49,9 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 - 容器 = 站点 + 定时管道一体：nginx 监听 80，crond 每天北京时间 04:00 跑 `pipeline/run-all.mjs`（镜像内时区 Asia/Shanghai）。
 - 首次启动若无当日快照或 RSS，entrypoint 先跑一轮管道（约 5–6 分钟），期间站点先以空数据服务。
-- 服务器侧约定：站点目录 `/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/`，数据卷挂在其 `data/`，宿主机端口 **6709**，环境变量（`TRUSTMRR_API_KEY`）放站点 `index/.env`。
+- 服务器侧约定：站点目录 `/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/`，数据卷挂在其 `data/`，宿主机端口 **6712**，环境变量（`TRUSTMRR_API_KEY`）放站点 `index/.env`。
 - 仓库 Secrets 需配置（与 shenzjd.com 仓库相同的三件）：`DEPLOY_HOST` / `DEPLOY_USER` / `DEPLOY_PASSWORD`。
-- 服务器一次性准备：`docker login ghcr.io`（PAT 带 read:packages，拉私有镜像）；1Panel 建 `vibeworthy.shenzjd.com` 站点反代到 `127.0.0.1:6709`；DNS 加 A 记录。
+- 服务器一次性准备：`docker login ghcr.io`（PAT 带 read:packages，拉私有镜像）；1Panel 建 `vibeworthy.shenzjd.com` 站点反代到 `127.0.0.1:6712`；DNS 加 A 记录。
 - 常用运维：管道日志 `docker exec VibeWorthy tail -50 /var/log/pipeline.log`；重跑一轮 `docker exec VibeWorthy node pipeline/run-all.mjs`；备份 = 打包站点的 `data/` 目录。
 - 本地调试可用 `docker compose up -d --build`（同样挂 `./data`，端口 127.0.0.1:8088）。
 - GitHub Actions 的每日定时已停用，`daily.yml` 仅保留手动触发（workflow_dispatch）用于补跑（结果只进仓库存档，不回传服务器）。

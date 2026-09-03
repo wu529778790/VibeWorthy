@@ -83,6 +83,6 @@ jobs:
               --log-opt max-file=3 \
               $ENV_FLAGS \
               -v "$DATA_DIR:/srv/app/data" \
-              -p 6709:80 \
+              -p 6712:80 \
               "$IMAGE"
             sudo docker image prune -f

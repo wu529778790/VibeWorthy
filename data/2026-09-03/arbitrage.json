@@ -35,119 +35,17 @@
  ],
  "candidates": [
   {
-   "id": "1531467766",
-   "name": "ViX: TV, Sports and News",
-   "developer": "Univision Communications Inc.",
-   "category": "Entertainment",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2021-02-28T08:00:00Z",
-   "age_days": 2012,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "grossing 榜 #89（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "363590051",
-   "name": "Netflix",
-   "developer": "Netflix, Inc.",
+   "id": "6504849169",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
    "category": "Entertainment",
    "is_game": false,
    "is_indie": null,
    "score": 5,
    "direction": "in",
    "source_region": "us",
-   "releaseDate": "2010-04-01T20:41:34Z",
-   "age_days": 5998,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "grossing 榜 #95（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Netflix"
-    },
-    "kr": {
-     "available": true,
-     "name": "Netflix"
-    },
-    "tw": {
-     "available": true,
-     "name": "Netflix"
-    },
-    "hk": {
-     "available": true,
-     "name": "Netflix"
-    },
-    "gb": {
-     "available": true,
-     "name": "Netflix"
-    },
-    "de": {
-     "available": true,
-     "name": "Netflix"
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "587366035",
-   "name": "Picsart AI Photo Editor, Video",
-   "developer": "PicsArt, Inc.",
-   "category": "Photo & Video",
-   "is_game": false,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2013-01-02T22:14:40Z",
-   "age_days": 4991,
+   "releaseDate": "2024-07-12T07:00:00Z",
+   "age_days": 783,
    "regions": {
     "us": {
      "available": true,
@@ -158,134 +56,33 @@
     },
     "jp": {
      "available": true,
-     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ"
+     "name": "NetShort - 人気短編ドラマ"
     },
     "kr": {
      "available": true,
-     "name": "Picsart 픽스아트 AI 사진 & 동영상 편집"
+     "name": "NetShort - 인기 드라마 및 TV 프로그램"
     },
     "tw": {
      "available": true,
-     "name": "Picsart圖片視頻編輯工具"
+     "name": "NetShort - 熱門短劇盡情觀賞"
     },
     "hk": {
      "available": true,
-     "name": "Picsart圖片視頻編輯工具"
+     "name": "NetShort - 熱門短劇盡情觀賞"
     },
     "gb": {
      "available": true,
-     "name": "Picsart AI Photo Editor, Video"
+     "name": "NetShort - Popular Dramas & TV"
     },
     "de": {
      "available": true,
-     "name": "Picsart: KI Bilder bearbeiten"
+     "name": "NetShort -Beliebte Dramen & TV"
     }
    },
    "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
    "missing_regions": [
     "cn"
    ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "462638897",
-   "name": "Google Health (Fitbit)",
-   "developer": "Google",
-   "category": "Health & Fitness",
-   "is_game": false,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2011-10-18T04:18:41Z",
-   "age_days": 5433,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "grossing 榜 #99（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Google Health (Fitbit)"
-    },
-    "kr": {
-     "available": true,
-     "name": "Google Health (Fitbit)"
-    },
-    "tw": {
-     "available": true,
-     "name": "Google Health (Fitbit)"
-    },
-    "hk": {
-     "available": true,
-     "name": "Google Health (Fitbit)"
-    },
-    "gb": {
-     "available": true,
-     "name": "Google Health (Fitbit)"
-    },
-    "de": {
-     "available": true,
-     "name": "Google Health (Fitbit)"
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1498550832",
-   "name": "ASCCP Management Guidelines",
-   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
-   "category": "Medical",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2020-06-05T07:00:00Z",
-   "age_days": 2280,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #68（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "jp": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "kr": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "tw": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "hk": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "gb": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "de": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -299,11 +96,11 @@
    "direction": "cross",
    "source_region": "us",
    "releaseDate": "2026-03-19T07:00:00Z",
-   "age_days": 167,
+   "age_days": 168,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #76（美国）"
+     "evidence": "paid 榜 #69（美国）"
     },
     "cn": {
      "available": true,
@@ -339,49 +136,99 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "430234732",
-   "name": "Site Audit Pro",
-   "developer": "Veam Studios Ltd",
-   "category": "Productivity",
+   "id": "334278376",
+   "name": "Prepware Private Pilot",
+   "developer": "ASA",
+   "category": "Education",
    "is_game": false,
    "is_indie": null,
    "score": 2,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2011-04-26T17:07:48Z",
-   "age_days": 5608,
+   "releaseDate": "2009-10-13T23:54:50Z",
+   "age_days": 6168,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #78（美国）"
+     "evidence": "paid 榜 #87（美国）"
     },
     "cn": {
      "available": true,
-     "name": "Site Audit Pro"
+     "name": "Prepware Private Pilot"
     },
     "jp": {
      "available": true,
-     "name": "Site Audit Pro"
+     "name": "Prepware Private Pilot"
     },
     "kr": {
      "available": true,
-     "name": "Site Audit Pro"
+     "name": "Prepware Private Pilot"
     },
     "tw": {
      "available": true,
-     "name": "Site Audit Pro"
+     "name": "Prepware Private Pilot"
     },
     "hk": {
      "available": true,
-     "name": "Site Audit Pro"
+     "name": "Prepware Private Pilot"
     },
     "gb": {
      "available": true,
-     "name": "Site Audit Pro"
+     "name": "Prepware Private Pilot"
     },
     "de": {
      "available": true,
-     "name": "Site Audit Pro"
+     "name": "Prepware Private Pilot"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1416,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
     }
    },
    "arbitrage_hint": null,
@@ -403,7 +250,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #83（美国）"
+     "evidence": "paid 榜 #96（美国）"
     },
     "cn": {
      "available": true,
@@ -432,107 +279,6 @@
     "de": {
      "available": true,
      "name": "Land Nav Assistant"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "894811756",
-   "name": "PromptSmart Pro - Teleprompter",
-   "developer": "PromptSmart",
-   "category": "Photo & Video",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2014-08-14T01:27:37Z",
-   "age_days": 4403,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #84（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": true,
-     "name": "PromptSmart Pro - Teleprompter"
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1569922923",
-   "name": "Air & Space Fitness Calculator",
-   "developer": "Patrick Smith",
-   "category": "Health & Fitness",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2021-05-30T07:00:00Z",
-   "age_days": 1921,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #91（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Air & Space Fitness Calculator"
-    },
-    "jp": {
-     "available": true,
-     "name": "Air & Space Fitness Calculator"
-    },
-    "kr": {
-     "available": true,
-     "name": "Air & Space Fitness Calculator"
-    },
-    "tw": {
-     "available": true,
-     "name": "Air & Space Fitness Calculator"
-    },
-    "hk": {
-     "available": true,
-     "name": "Air & Space Fitness Calculator"
-    },
-    "gb": {
-     "available": true,
-     "name": "Air & Space Fitness Calculator"
-    },
-    "de": {
-     "available": true,
-     "name": "Air & Space Fitness Calculator"
     }
    },
    "arbitrage_hint": null,
@@ -550,11 +296,11 @@
    "direction": "in",
    "source_region": "us",
    "releaseDate": "2026-05-27T07:00:00Z",
-   "age_days": 98,
+   "age_days": 99,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #44（美国）"
+     "evidence": "free 榜 #38（美国）"
     },
     "cn": {
      "available": false
@@ -601,11 +347,11 @@
    "direction": "in",
    "source_region": "us",
    "releaseDate": "2013-05-08T07:00:00Z",
-   "age_days": 4865,
+   "age_days": 4866,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #86（美国）"
+     "evidence": "free 榜 #76（美国）"
     },
     "cn": {
      "available": false
@@ -642,72 +388,123 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "535509415",
-   "name": "Costco",
-   "developer": "Costco Wholesale Corporation",
-   "category": "Shopping",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2012-07-06T15:08:48Z",
-   "age_days": 5171,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #87（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "327228455",
-   "name": "Chipotle",
-   "developer": "Chipotle Mexican Grill",
+   "id": "1060683933",
+   "name": "Too Good To Go: Save Good Food",
+   "developer": "Too Good To Go",
    "category": "Food & Drink",
    "is_game": false,
    "is_indie": null,
    "score": 4,
    "direction": "in",
    "source_region": "us",
-   "releaseDate": "2009-08-25T02:35:35Z",
-   "age_days": 6217,
+   "releaseDate": "2015-12-08T16:11:45Z",
+   "age_days": 3922,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #88（美国）"
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Too Good To Go:おいしい選択をはじめよう"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Too Good To Go: Save Good Food"
+    },
+    "de": {
+     "available": true,
+     "name": "Too Good To Go: Essen retten"
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1542571008",
+   "name": "Gauth: AI Study Companion",
+   "developer": "GAUTHTECH PTE. LTD.",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-03-31T07:00:00Z",
+   "age_days": 1982,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Gauth: AI学習コンパニオン"
+    },
+    "kr": {
+     "available": true,
+     "name": "Gauth: AI 학습 동반자"
+    },
+    "tw": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "hk": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "gb": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "de": {
+     "available": true,
+     "name": "Gauth: KI-Lernbegleiter"
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5334,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
     },
     "cn": {
      "available": false
@@ -744,53 +541,255 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "490179405",
-   "name": "Okta Verify",
-   "developer": "Okta, Inc.",
-   "category": "Business",
+   "id": "1152396902",
+   "name": "凤凰新闻专业版",
+   "developer": "Beijing TianyingJiuzhou Network Technology Co. Ltd",
+   "category": "News",
    "is_game": false,
    "is_indie": null,
    "score": 2,
    "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2012-01-06T19:59:32Z",
-   "age_days": 5353,
+   "source_region": "cn",
+   "releaseDate": "2016-10-08T02:08:40Z",
+   "age_days": 3617,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #91（美国）"
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
     },
     "cn": {
      "available": true,
-     "name": "Okta Verify"
+     "evidence": "paid 榜 #96（中国）"
     },
     "jp": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
     },
     "kr": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "凤凰新闻专业版"
     },
     "tw": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
     },
     "hk": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
     },
     "gb": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
     },
     "de": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "凤凰新闻专业版"
     }
    },
    "arbitrage_hint": null,
    "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1116905928",
+   "name": "nPlayer",
+   "developer": "Newin Inc.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "kr": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "tw": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "hk": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "gb": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "de": {
+     "available": true,
+     "name": "nPlayer"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1571652872",
+   "name": "数字人民币",
+   "developer": "数字人民币运营管理中心有限公司",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2022-01-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "e-CNY"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "数字人民币"
+    },
+    "kr": {
+     "available": true,
+     "name": "数字人民币"
+    },
+    "tw": {
+     "available": true,
+     "name": "數字人民幣"
+    },
+    "hk": {
+     "available": true,
+     "name": "數字人民幣"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-CNY"
+    },
+    "de": {
+     "available": true,
+     "name": "数字人民币"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1552823102",
+   "name": "国家反诈中心",
+   "developer": "criminal investigation department ministry of public security",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2021-03-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #95（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054598922",
+   "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送",
+   "developer": "McDonald's (China) Co., Ltd.",
+   "category": "美食佳饮",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-01-24T22:16:11-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+    },
+    "hk": {
+     "available": true,
+     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+    },
+    "gb": {
+     "available": true,
+     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：韩国/德国",
+   "missing_regions": [
+    "kr",
+    "de"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

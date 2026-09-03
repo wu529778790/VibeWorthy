@@ -123,7 +123,7 @@
    "releaseDate": "2020-06-05T07:00:00Z",
    "category": "Medical",
    "category_id": "6020",
-   "rank": 66,
+   "rank": 68,
    "region": "us",
    "chart": "paid",
    "age_days": 2280,
@@ -139,7 +139,7 @@
    "releaseDate": "2026-03-19T07:00:00Z",
    "category": "Education",
    "category_id": "6017",
-   "rank": 77,
+   "rank": 76,
    "region": "us",
    "chart": "paid",
    "age_days": 167,
@@ -155,58 +155,10 @@
    "releaseDate": "2011-04-26T17:07:48Z",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 80,
+   "rank": 78,
    "region": "us",
    "chart": "paid",
    "age_days": 5608,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "1569922923",
-   "bundleId": "com.patricksmith.USAF-PT-Calculator",
-   "name": "Air & Space Fitness Calculator",
-   "developer": "Patrick Smith",
-   "releaseDate": "2021-05-30T07:00:00Z",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 96,
-   "region": "us",
-   "chart": "paid",
-   "age_days": 1921,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "894811756",
-   "bundleId": "com.belleautechnologies.promptsmart",
-   "name": "PromptSmart Pro - Teleprompter",
-   "developer": "PromptSmart",
-   "releaseDate": "2014-08-14T01:27:37Z",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 97,
-   "region": "us",
-   "chart": "paid",
-   "age_days": 4403,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "327963391",
-   "bundleId": "com.qxmd.pedsGuide",
-   "name": "Pedi STAT",
-   "developer": "James M Kempema MD PA",
-   "releaseDate": "2009-08-29T03:28:38Z",
-   "category": "Medical",
-   "category_id": "6020",
-   "rank": 98,
-   "region": "us",
-   "chart": "paid",
-   "age_days": 6213,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -219,10 +171,42 @@
    "releaseDate": "2012-05-18T16:59:25Z",
    "category": "Navigation",
    "category_id": "6010",
-   "rank": 99,
+   "rank": 83,
    "region": "us",
    "chart": "paid",
    "age_days": 5220,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "894811756",
+   "bundleId": "com.belleautechnologies.promptsmart",
+   "name": "PromptSmart Pro - Teleprompter",
+   "developer": "PromptSmart",
+   "releaseDate": "2014-08-14T01:27:37Z",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 84,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 4403,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "1569922923",
+   "bundleId": "com.patricksmith.USAF-PT-Calculator",
+   "name": "Air & Space Fitness Calculator",
+   "developer": "Patrick Smith",
+   "releaseDate": "2021-05-30T07:00:00Z",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 91,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 1921,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -235,42 +219,10 @@
    "releaseDate": "2026-05-27T07:00:00Z",
    "category": "Finance",
    "category_id": "6015",
-   "rank": 61,
+   "rank": 44,
    "region": "us",
    "chart": "free",
    "age_days": 98,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "490179405",
-   "bundleId": "com.okta.mobile",
-   "name": "Okta Verify",
-   "developer": "Okta, Inc.",
-   "releaseDate": "2012-01-06T19:59:32Z",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 85,
-   "region": "us",
-   "chart": "free",
-   "age_days": 5353,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "535509415",
-   "bundleId": "com.costco.costco",
-   "name": "Costco",
-   "developer": "Costco Wholesale Corporation",
-   "releaseDate": "2012-07-06T15:08:48Z",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 88,
-   "region": "us",
-   "chart": "free",
-   "age_days": 5171,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -283,10 +235,26 @@
    "releaseDate": "2013-05-08T07:00:00Z",
    "category": "Food & Drink",
    "category_id": "6023",
-   "rank": 90,
+   "rank": 86,
    "region": "us",
    "chart": "free",
    "age_days": 4865,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "535509415",
+   "bundleId": "com.costco.costco",
+   "name": "Costco",
+   "developer": "Costco Wholesale Corporation",
+   "releaseDate": "2012-07-06T15:08:48Z",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 87,
+   "region": "us",
+   "chart": "free",
+   "age_days": 5171,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -299,10 +267,58 @@
    "releaseDate": "2009-08-25T02:35:35Z",
    "category": "Food & Drink",
    "category_id": "6023",
-   "rank": 96,
+   "rank": 88,
    "region": "us",
    "chart": "free",
    "age_days": 6217,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "490179405",
+   "bundleId": "com.okta.mobile",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "releaseDate": "2012-01-06T19:59:32Z",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 91,
+   "region": "us",
+   "chart": "free",
+   "age_days": 5353,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "542613198",
+   "bundleId": "com.nhncorp.m2app",
+   "name": "BAND - App for all groups",
+   "developer": "NAVER Corp.",
+   "releaseDate": "2012-08-07T10:52:32Z",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 94,
+   "region": "us",
+   "chart": "free",
+   "age_days": 5139,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "488818252",
+   "bundleId": "com.engauge.Chick-fil-A",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 95,
+   "region": "us",
+   "chart": "free",
+   "age_days": 5374,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -315,7 +331,7 @@
    "releaseDate": "2020-01-28T08:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 98,
+   "rank": 99,
    "region": "cn",
    "chart": "grossing",
    "age_days": 2409,
@@ -324,48 +340,92 @@
    "is_game": true
   },
   {
-   "id": "6740698426",
-   "bundleId": "com.kingyou.empires",
-   "name": "帝国传奇：像素英雄",
-   "developer": "Hangzhou Qingyou Network Co., Ltd.",
-   "releaseDate": "2026-03-26T07:00:00Z",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 98,
+   "id": "1152396902",
+   "bundleId": "ifengnewsprofessional",
+   "name": "凤凰新闻专业版",
+   "developer": "Beijing TianyingJiuzhou Network Technology Co. Ltd",
+   "releaseDate": "2016-10-08T02:08:40Z",
+   "category": "News",
+   "category_id": "6009",
+   "rank": 73,
    "region": "cn",
    "chart": "paid",
-   "age_days": 160,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": true
-  },
-  {
-   "id": "6744356917",
-   "bundleId": "com.hx.interactive",
-   "name": "开局五个亿-超现实模拟经营真人互动影游",
-   "developer": "TIANJIN KUNYU TECHNOLOGY CO LTD",
-   "releaseDate": "2025-08-07T07:00:00Z",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 99,
-   "region": "cn",
-   "chart": "paid",
-   "age_days": 391,
+   "age_days": 3616,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
   },
   {
-   "id": "6746705608",
-   "bundleId": "com.tantsissa.AutoSnore",
-   "name": "AutoSnore: 鼾声记录器",
-   "developer": "Tantsissa",
-   "releaseDate": "2025-11-02T00:00:00-07:00",
-   "category": "医疗",
-   "category_id": "6020",
+   "id": "1329434099",
+   "bundleId": "com.obsidian.ldt3",
+   "name": "乱斗堂3",
+   "developer": "Obsidian Games",
+   "releaseDate": "2018-03-27T02:50:38-07:00",
+   "category": "游戏",
+   "category_id": "6014",
+   "rank": 76,
+   "region": "cn",
+   "chart": "paid"
+  },
+  {
+   "id": "1115520522",
+   "bundleId": "com.yile.jm",
+   "name": "姬魔恋战纪-单机剧情手游戏",
+   "developer": "yile",
+   "releaseDate": "2017-08-23T18:43:54-07:00",
+   "category": "游戏",
+   "category_id": "6014",
+   "rank": 95,
+   "region": "cn",
+   "chart": "paid"
+  },
+  {
+   "id": "899003026",
+   "bundleId": "com.colorscamera",
+   "name": "色影 - 1000个滤镜",
+   "developer": "晓东 王",
+   "releaseDate": "2015-01-19T21:42:57-07:00",
+   "category": "摄影与录像",
+   "category_id": "6008",
    "rank": 100,
    "region": "cn",
    "chart": "paid"
+  },
+  {
+   "id": "458318329",
+   "bundleId": "com.tencent.live4iphone",
+   "name": "腾讯视频-《灵境行者》独播",
+   "developer": "Tencent Technology (Shenzhen) Company Limited",
+   "releaseDate": "2011-09-08T19:02:04-07:00",
+   "category": "娱乐",
+   "category_id": "6016",
+   "rank": 95,
+   "region": "cn",
+   "chart": "free"
+  },
+  {
+   "id": "472208016",
+   "bundleId": "com.kugou.kugou1002",
+   "name": "酷狗音乐 - 就是歌多",
+   "developer": "Guangzhou KuGou Technology CO. , LTD",
+   "releaseDate": "2011-11-01T03:56:19-07:00",
+   "category": "音乐",
+   "category_id": "6011",
+   "rank": 96,
+   "region": "cn",
+   "chart": "free"
+  },
+  {
+   "id": "629774477",
+   "bundleId": "com.hunantv.imgotv",
+   "name": "芒果TV",
+   "developer": "快乐阳光",
+   "releaseDate": "2013-04-06T12:50:48-07:00",
+   "category": "娱乐",
+   "category_id": "6016",
+   "rank": 100,
+   "region": "cn",
+   "chart": "free"
   }
  ],
  "young_on_charts": [
@@ -492,8 +552,8 @@
    "region": "gb",
    "chart": "paid",
    "rank": 46,
-   "developer_app_count": 2,
-   "is_indie": true
+   "developer_app_count": 4,
+   "is_indie": false
   },
   {
    "id": "6799366732",
@@ -559,7 +619,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 40
+   "rank": 39
   },
   {
    "id": "6802565793",
@@ -575,7 +635,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 34
+   "rank": 36
   },
   {
    "id": "6804184566",
@@ -623,7 +683,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 24
+   "rank": 27
   },
   {
    "id": "6760122905",
@@ -671,7 +731,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "free",
-   "rank": 80
+   "rank": 85
   },
   {
    "id": "6759154440",
@@ -687,7 +747,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 80
+   "rank": 88
   },
   {
    "id": "6801799964",
@@ -800,6 +860,22 @@
    "region": "jp",
    "chart": "paid",
    "rank": 40
+  },
+  {
+   "id": "6760401505",
+   "name": "Fantasy Life i",
+   "developer": "Level-5 Inc.",
+   "url": null,
+   "category": "게임",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-08-19T00:00:00-07:00",
+   "age_days": 14,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 91
   },
   {
    "id": "6760401505",
@@ -1055,7 +1131,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 68
+   "rank": 71
   },
   {
    "id": "6762803589",
@@ -1311,7 +1387,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 81
+   "rank": 83
   },
   {
    "id": "6762286865",
@@ -1343,7 +1419,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "free",
-   "rank": 9
+   "rank": 13
   },
   {
    "id": "6793950109",
@@ -1407,7 +1483,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 79
+   "rank": 90
   },
   {
    "id": "6786316806",
@@ -1423,7 +1499,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 33
+   "rank": 32
   },
   {
    "id": "6762605506",
@@ -1487,7 +1563,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 49
+   "rank": 59
   },
   {
    "id": "6760777178",
@@ -1615,7 +1691,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 39
+   "rank": 41
   },
   {
    "id": "6753077755",
@@ -1695,7 +1771,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "free",
-   "rank": 96
+   "rank": 99
   },
   {
    "id": "6792072690",
@@ -1711,7 +1787,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 30
+   "rank": 31
   },
   {
    "id": "6786938491",
@@ -1727,7 +1803,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 48
+   "rank": 51
   },
   {
    "id": "6787857278",
@@ -1743,7 +1819,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 35
+   "rank": 37
   },
   {
    "id": "6792708146",
@@ -1775,7 +1851,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 54
+   "rank": 56
   },
   {
    "id": "6791820112",
@@ -1967,7 +2043,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 69
+   "rank": 70
   },
   {
    "id": "6772103820",
@@ -1983,7 +2059,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 20
+   "rank": 24
   },
   {
    "id": "6780478751",
@@ -2015,7 +2091,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 80
+   "rank": 76
   },
   {
    "id": "6761606472",
@@ -2063,7 +2139,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 37
+   "rank": 41
   },
   {
    "id": "6790034925",
@@ -2175,7 +2251,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 73
+   "rank": 81
   },
   {
    "id": "6783653484",
@@ -2191,7 +2267,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 88
+   "rank": 90
   },
   {
    "id": "6785550835",
@@ -2255,7 +2331,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 47
+   "rank": 55
   },
   {
    "id": "6779939767",
@@ -2319,7 +2395,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 77
+   "rank": 87
   },
   {
    "id": "6783366739",
@@ -2495,7 +2571,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 55
+   "rank": 63
   },
   {
    "id": "6760749740",
@@ -2671,7 +2747,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 89
+   "rank": 100
   },
   {
    "id": "6761920228",
@@ -2687,7 +2763,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 56
+   "rank": 65
   },
   {
    "id": "6756371706",
@@ -2703,7 +2779,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 70
+   "rank": 74
   },
   {
    "id": "6761360838",
@@ -2719,7 +2795,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 48
+   "rank": 58
   },
   {
    "id": "6778099993",

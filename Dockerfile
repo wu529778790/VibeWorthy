@@ -1,19 +1,9 @@
-# 站点 + 每日管道一体容器：nginx 提供静态服务，busybox crond 每天 04:00（北京时间）跑 pipeline。
-# 镜像只含代码（不可变）；全部可变产物（data/ 快照 + RSS）都在 ./data 数据卷里。
-FROM node:24-alpine
+# 纯静态站点容器：nginx 直接读镜像内的页面代码 + 数据卷里的 data/。
+# 管道不在容器里跑——GitHub Actions 每天跑完后把 data/ scp 到服务器数据卷（见 daily.yml）。
+FROM nginx:alpine
 
-RUN apk add --no-cache nginx tzdata \
-    && ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime \
-    && ln -sf /dev/stdout /var/log/nginx/access.log \
-    && ln -sf /dev/stderr /var/log/nginx/error.log
-
-WORKDIR /srv/app
-COPY . .
-COPY docker/nginx.conf /etc/nginx/http.d/default.conf
-COPY docker/crontab /etc/crontabs/root
-COPY docker/entrypoint.sh /usr/local/bin/entrypoint.sh
-RUN chmod +x /usr/local/bin/entrypoint.sh
+COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+COPY index.html /usr/share/nginx/html/index.html
+COPY assets/ /usr/share/nginx/html/assets/
 
 EXPOSE 80
-ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
-CMD ["nginx", "-g", "daemon off;"]

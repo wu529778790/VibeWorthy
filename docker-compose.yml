@@ -11,4 +11,4 @@ services:
     ports:
       - "127.0.0.1:8088:80"
     volumes:
-      - ./data:/srv/app/data
+      - ./data:/usr/share/nginx/html/data:ro

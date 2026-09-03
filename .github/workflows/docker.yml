@@ -62,27 +62,21 @@ jobs:
             IMAGE="ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]'):latest"
             CONTAINER="${{ github.event.repository.name }}"
             SITE_DIR="/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com"
-            ENV_FILE="$SITE_DIR/index/.env"
             sudo docker pull "$IMAGE"
             sudo docker stop "$CONTAINER" || true
             sudo docker rm "$CONTAINER" || true
-            ENV_FLAGS=""
-            if [ -f "$ENV_FILE" ]; then
-              ENV_FLAGS="--env-file $ENV_FILE"
-            fi
             DATA_DIR="$SITE_DIR/data"
             sudo mkdir -p "$DATA_DIR"
-            # 首次启动 entrypoint 会先跑一轮管道（约 5-6 分钟），期间站点先以空数据服务
+            # 容器只是纯 nginx；data/ 由 daily.yml 的管道跑完后 scp 到 DATA_DIR
             sudo docker run -d \
               --name "$CONTAINER" \
               --restart unless-stopped \
-              --memory=512m \
-              --memory-swap=768m \
-              --cpus=1.0 \
+              --memory=128m \
+              --memory-swap=192m \
+              --cpus=0.5 \
               --log-opt max-size=10m \
               --log-opt max-file=3 \
-              $ENV_FLAGS \
-              -v "$DATA_DIR:/srv/app/data" \
+              -v "$DATA_DIR:/usr/share/nginx/html/data:ro" \
               -p 6712:80 \
               "$IMAGE"
             sudo docker image prune -f

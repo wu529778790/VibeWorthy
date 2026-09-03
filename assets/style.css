@@ -185,7 +185,16 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 @media (max-width: 640px) { #search { width: 100%; } .toolbar-right { width: 100%; } }
 
 /* 列表 */
-.list { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+.list {
+  margin-top: 20px; display: flex; flex-direction: column; gap: 10px;
+  /* 列表内部滚动：限定高度，让下方「方法 / 口径」区保持可达（全部视图很长） */
+  max-height: calc(100vh - 320px);
+  min-height: 260px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable; /* 滚动条占位，避免出现/消失导致布局跳动 */
+  padding-right: 4px;
+}
 .row {
   display: grid;
   grid-template-columns: minmax(200px, 2.2fr) 1fr 1.4fr 1fr 90px;

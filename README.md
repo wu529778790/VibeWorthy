@@ -45,7 +45,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 ## 每日自动运行
 
-推送到 GitHub 后，`.github/workflows/daily.yml` 每天 21:30（北京时间）自动跑一次并把 `data/` 提交回仓库。TrustMRR 源需要先在仓库 Secrets 配置 `TRUSTMRR_API_KEY`（key 在 trustmrr.com 开发者仪表盘申请，标准档 10 req/min）。
+推送到 GitHub 后，`.github/workflows/daily.yml` 每天北京时间凌晨 4 点自动跑一次并把 `data/` 提交回仓库。TrustMRR 源需要先在仓库 Secrets 配置 `TRUSTMRR_API_KEY`（key 在 trustmrr.com 开发者仪表盘申请，标准档 10 req/min）。
 
 ## 可信度分档（brief 2c，不可妥协）
 

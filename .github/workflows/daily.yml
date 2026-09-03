@@ -2,7 +2,7 @@ name: daily-intel
 
 on:
   schedule:
-    - cron: "30 13 * * *" # UTC 13:30 = 北京时间 21:30，每天一次
+    - cron: "0 20 * * *" # UTC 20:00 = 北京时间 04:00，每天一次
   workflow_dispatch:
 
 permissions:

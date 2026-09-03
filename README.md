@@ -37,6 +37,8 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道）
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 
+页面为两级导航：顶部先切 **iOS App / Web 产品** 平台（Web 平台下不再出现 App Store 分类/地区筛选），平台内再分「全部 / 新动态 / 赚钱信号 /（App 专属）搬运机会」。Web 侧信号分三档：新发布（PH / Show HN / IH 新面孔，社区自荐）→ 验证收入（TrustMRR）→ 自报收入（IH ≥ $100/mo），与「口径与边界」的可信度分档一一对应。
+
 > ⚠️ brief 里的 `newapplications`（新上架 App）RSS 已失效：2026-09-03 实测美区/中国区等全部内容卡死在 7 月初。
 > 管道 A 改为「榜单新面孔中上架 ≤30 天的新 App」——比全量新上架噪音流的信号强得多。
 

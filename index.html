@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VibeWorthy · 每日 App 情报</title>
-<meta name="description" content="每天自动追踪 App Store 美区与中国区榜单：新 App 冲榜、早期赚钱信号、跨区搬运机会。">
+<title>VibeWorthy · 每日情报</title>
+<meta name="description" content="每天自动追踪 App Store 榜单与 Product Hunt / Show HN / Indie Hackers / TrustMRR：新 App 冲榜、早期赚钱信号、跨区搬运机会、Web 产品动态。">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0c10">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-<link rel="stylesheet" href="assets/style.css?v=10">
+<link rel="stylesheet" href="assets/style.css?v=11">
 </head>
 <body>
 
@@ -15,7 +15,21 @@
   <div class="nav-inner">
     <a class="wordmark" href="#top">Vibe<span>Worthy</span></a>
     <div class="nav-links">
-      <a href="#intel">每日情报</a>
+      <div class="seg seg-platform" role="group" aria-label="平台">
+        <button data-platform="app">iOS App</button>
+        <button data-platform="web">Web 产品</button>
+      </div>
+      <div class="sub-wrap">
+        <button id="subBtn" class="nav-plain" aria-haspopup="true" aria-expanded="false">订阅 <span class="caret">▾</span></button>
+        <div class="sub-panel" id="subPanel" hidden>
+          <div class="sub-title">RSS 订阅（每天 04:00 更新）</div>
+          <a href="data/new.xml">新动态 · App Store</a>
+          <a href="data/signals.xml">赚钱信号 · App Store</a>
+          <a href="data/arbitrage.xml">搬运机会</a>
+          <a href="data/web.xml">Web 动态</a>
+          <p class="sub-note">复制链接粘贴到任意 RSS 阅读器即可。</p>
+        </div>
+      </div>
       <a href="#method">方法</a>
       <a href="#about">口径</a>
     </div>
@@ -25,8 +39,8 @@
 <header class="hero" id="top">
   <div class="hero-inner">
     <div class="hero-copy">
-      <h1>谁的新 App，<br>正在被<span class="accent">真金白银</span>验证</h1>
-      <p class="hero-sub">每天自动追踪美区与中国区榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。</p>
+      <h1 id="heroTitle">谁的新 App，<br>正在被<span class="accent">真金白银</span>验证</h1>
+      <p class="hero-sub" id="heroSub">每天自动追踪美区与中国区榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。</p>
       <div class="hero-cta">
         <a class="btn-primary" href="#intel">看今日情报</a>
         <a class="btn-ghost" href="data/new.xml">订阅 RSS</a>
@@ -38,8 +52,8 @@
     </aside>
   </div>
   <div class="stats" id="stats">
-    <div class="stat"><b id="statNew">–</b><span>新 App 冲榜</span></div>
-    <div class="stat"><b id="statFresh">–</b><span>被验证的信号</span></div>
+    <div class="stat"><b id="statNew">–</b><span id="statNewLabel">新 App 冲榜</span></div>
+    <div class="stat"><b id="statFresh">–</b><span id="statFreshLabel">赚钱信号</span></div>
     <div class="stat"><b id="statIn" style="color:var(--fresh)">–</b><span id="statInLabel">搬进中国</span></div>
     <div class="stat"><b id="statOut" style="color:var(--accent)">–</b><span id="statOutLabel">搬出海</span></div>
   </div>
@@ -50,7 +64,11 @@
     <div class="section-head">
       <h2>今日情报</h2>
       <div class="section-head-right">
-        <label class="home-sel">我的市场
+        <div class="seg seg-platform" role="group" aria-label="平台">
+          <button data-platform="app">iOS App</button>
+          <button data-platform="web">Web 产品</button>
+        </div>
+        <label class="home-sel app-only">我的市场
           <select id="homeSel" aria-label="选择我的市场"></select>
         </label>
         <div class="date-nav">
@@ -62,30 +80,19 @@
     </div>
 
     <div class="toolbar">
-      <div class="tabs" id="tabs">
-        <button data-tab="all" class="on">全部</button>
-        <button data-tab="new">今日动态</button>
-        <button data-tab="fresh">被验证的信号</button>
-        <button data-tab="showhn">Show HN</button>
-        <button data-tab="webrev">Web 收入</button>
-        <button data-tab="webopen">Web 动态</button>
-        <button data-tab="in">搬进中国</button>
-        <button data-tab="out">搬出海</button>
-      </div>
-      <div class="chips" id="catChips">
+      <div class="tabs" id="tabs"></div>
+      <div class="chips app-only" id="catChips">
         <button data-cat="all" class="on">全部类型</button>
         <button data-cat="app">应用</button>
         <button data-cat="game">游戏</button>
       </div>
-        <div class="toolbar-right">
-          <div class="chips" id="regionChips">
-            <button data-region="all" class="on">全部地区</button>
-            <button data-region="us">美区</button>
-            <button data-region="cn">中国区</button>
-          </div>
-          <button id="brandToggle" class="text-btn" title="知名公司上榜对选品没有参考价值，默认隐藏（仿它没有意义）">隐藏大厂：开</button>
-          <input id="search" type="search" placeholder="搜索 App、开发者、分类" aria-label="搜索">
+      <div class="toolbar-right">
+        <div class="chips app-only" id="regionChips">
+          <button data-region="all" class="on">全部地区</button>
         </div>
+        <button id="brandToggle" class="text-btn app-only" title="知名公司上榜对选品没有参考价值，默认隐藏（仿它没有意义）">隐藏大厂：开</button>
+        <input id="search" type="search" placeholder="搜索 App / Web 产品、开发者、分类" aria-label="搜索">
+      </div>
     </div>
 
     <div id="list" class="list">
@@ -94,21 +101,22 @@
   </section>
 
   <section class="method" id="method">
-    <h2>三条管道，每天自动挖</h2>
+    <h2>每天自动挖，三条 App 管道 + Web 信号</h2>
     <div class="method-grid">
       <div class="m-card m-new">
         <div class="m-head">新 App 冲榜</div>
-        <p>上架 30 天内就挤进免费榜或付费榜的产品。数量少，但每一个都同时满足「刚上线」和「有人买单」。Show HN 新发布也在此列。</p>
+        <p>上架 30 天内就挤进免费榜或付费榜的产品。数量少，但每一个都同时满足「刚上线」和「有人买单」。</p>
       </div>
       <div class="m-card m-fresh">
         <div class="m-head">赚钱信号</div>
-        <p>上架三个月内就站稳畅销榜或付费榜的 App。上榜即证据：用户已经用钱投过票了。Web 端补充 TrustMRR 的支付渠道验证收入。</p>
+        <p>上架三个月内就站稳畅销榜或付费榜的 App。上榜即证据：用户已经用钱投过票了。</p>
       </div>
       <div class="m-card m-arb">
         <div class="m-head">跨区搬运机会</div>
         <p>对每个候选做美、中、日、英、台、韩六区上架矩阵：一个区在榜、另一个区空缺，就是候选线索。</p>
       </div>
     </div>
+    <p class="method-note">Web 产品另有一套信号：Product Hunt / Show HN 新发布（社区自荐，热度 ≠ 收入）、TrustMRR 验证收入、Indie Hackers 自报收入新面孔——在顶部切到「Web 产品」标签查看。</p>
   </section>
 
   <section class="about" id="about">
@@ -117,9 +125,9 @@
       <li><b>上榜即赚钱证据</b>：付费榜看直接收入，畅销榜看内购流水，免费榜只代表下载量。三种榜单在数据里分别标注。</li>
       <li><b>「疑似 indie」</b>：开发者名下 App 数 ≤2 即打标，是自动推断（重名会误判），供筛选参考而非事实认定。</li>
       <li><b>搬运候选需人工复核</b>：目标区「未上架」不等于没人做过，可能已下架或改名。</li>
-      <li><b>Web 收入口径</b>：TrustMRR 条目的收入经 Stripe / RevenueCat 等支付渠道验证，为摘要式引用并链回原站；「Web 动态」里的 Indie Hackers 收入为开发者自报（未验证）；Show HN / Product Hunt 是社区自荐，热度高不等于赚钱。</li>
-      <li><b>关于大厂</b>：知名公司产品（默认隐藏，可用「隐藏大厂」开关打开）上榜对选品没有参考价值；「疑似 indie」为开发者名下 App 数 ≤2 的自动推断，供筛选参考而非事实认定。</li>
-      <li><b>链接与区域</b>：每条链接指向该 App 上架区域的商店页面。若与你的 Apple ID 区域不同，手机上可能提示不可用，用浏览器打开网页版即可查看完整详情。</li>
+      <li><b>Web 收入分三档</b>：TrustMRR 条目收入经支付渠道验证（摘要引用并链回原站）；Indie Hackers 收入为开发者自报（未验证），自报 ≥ $100/mo 才进「赚钱信号」；Show HN / Product Hunt 是社区自荐，热度高不等于赚钱。</li>
+      <li><b>关于大厂</b>：知名公司产品（「隐藏大厂」开关默认隐藏）上榜对选品没有参考价值，仿它没有意义。</li>
+      <li><b>链接与区域</b>：每条链接指向该产品上架区域的页面。App 若与你的 Apple ID 区域不同，手机上可能提示不可用，用浏览器打开网页版即可查看完整详情。</li>
       <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt，每天凌晨 4 点（北京时间）自动抓取并归档。</li>
     </ul>
   </section>
@@ -146,6 +154,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=10"></script>
+<script src="assets/app.js?v=11"></script>
 </body>
 </html>

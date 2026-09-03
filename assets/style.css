@@ -339,3 +339,32 @@ body.modal-open { overflow: hidden; }
 }
 .text-btn:hover { border-color: var(--accent); color: var(--text); }
 .text-btn.off { opacity: .55; }
+
+/* ===== v11：平台分段切换 + 订阅下拉 ===== */
+.seg { display: inline-flex; align-items: center; gap: 2px; border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 3px; }
+.seg button { border: none; background: none; color: var(--muted); font-size: 13px; padding: 5px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap; transition: background .2s, color .2s; }
+.seg button:hover { color: var(--text); }
+.seg button.on { background: var(--accent); color: var(--btn-text); font-weight: 600; }
+
+.nav-plain { background: none; border: none; padding: 0; color: var(--muted); font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: color .2s; font-family: inherit; }
+.nav-plain:hover { color: var(--text); }
+.caret { display: inline-block; transition: transform .2s; font-size: 10px; }
+.nav-plain[aria-expanded="true"] .caret { transform: rotate(180deg); }
+.sub-wrap { position: relative; }
+.sub-panel { position: absolute; right: 0; top: calc(100% + 14px); width: 250px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; box-shadow: 0 14px 44px rgba(0,0,0,.30); z-index: 60; }
+.sub-panel .sub-title { font-size: 11.5px; color: var(--muted); letter-spacing: .06em; margin-bottom: 6px; }
+.sub-panel a { display: block; padding: 5px 0; font-size: 13.5px; }
+.sub-panel a:hover { color: var(--accent); }
+.sub-panel .sub-note { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 11.5px; color: var(--muted); }
+
+/* 平台显隐：Web 平台下隐藏「我的市场 / 分类 / 地区 / 隐藏大厂」筛选 */
+body.platform-web .app-only { display: none !important; }
+
+.method-note { margin-top: 18px; color: var(--muted); font-size: 13.5px; max-width: 52em; }
+
+@media (max-width: 640px) {
+  .nav-inner { height: auto; min-height: 64px; padding: 10px 16px; gap: 10px; flex-wrap: wrap; }
+  .nav-links { gap: 10px; }
+  .seg button { padding: 4px 10px; font-size: 12px; }
+  .section-head-right { gap: 10px; }
+}

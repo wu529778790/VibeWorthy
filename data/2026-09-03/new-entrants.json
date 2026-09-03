@@ -36,6 +36,22 @@
  ],
  "new_entrants": [
   {
+   "id": "1229016807",
+   "bundleId": "com.supercell.laser",
+   "name": "Brawl Stars",
+   "developer": "Supercell",
+   "releaseDate": "2018-12-13T09:14:36Z",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 90,
+   "region": "us",
+   "chart": "grossing",
+   "age_days": 2821,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": true
+  },
+  {
    "id": "6504849169",
    "bundleId": "com.netshort.abroad",
    "name": "NetShort - Popular Dramas & TV",
@@ -52,20 +68,20 @@
    "is_game": false
   },
   {
-   "id": "1094930513",
-   "bundleId": "com.ea.ios.fifamobile",
-   "name": "EA SPORTS FC Soccer Mobile 26",
-   "developer": "Electronic Arts",
-   "releaseDate": "2016-10-11T08:25:15Z",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 100,
+   "id": "1553774029",
+   "bundleId": "com.avalonuk.taskmaster",
+   "name": "Taskmaster The App",
+   "developer": "Avalon Television",
+   "releaseDate": "2021-09-22T07:00:00Z",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 68,
    "region": "us",
-   "chart": "grossing",
-   "age_days": 3614,
+   "chart": "paid",
+   "age_days": 1807,
    "freshly_verified": false,
    "brand_new": false,
-   "is_game": true
+   "is_game": false
   },
   {
    "id": "6760485985",
@@ -75,7 +91,7 @@
    "releaseDate": "2026-03-19T07:00:00Z",
    "category": "Education",
    "category_id": "6017",
-   "rank": 69,
+   "rank": 77,
    "region": "us",
    "chart": "paid",
    "age_days": 168,
@@ -91,7 +107,7 @@
    "releaseDate": "2009-10-13T23:54:50Z",
    "category": "Education",
    "category_id": "6017",
-   "rank": 87,
+   "rank": 86,
    "region": "us",
    "chart": "paid",
    "age_days": 6168,
@@ -107,7 +123,7 @@
    "releaseDate": "2022-10-18T07:00:00Z",
    "category": "Music",
    "category_id": "6011",
-   "rank": 89,
+   "rank": 88,
    "region": "us",
    "chart": "paid",
    "age_days": 1416,
@@ -116,20 +132,20 @@
    "is_game": false
   },
   {
-   "id": "598581396",
-   "bundleId": "com.ironhidegames.frontiers",
-   "name": "Kingdom Rush Frontiers TD",
-   "developer": "Ironhide S.A.",
-   "releaseDate": "2013-06-06T07:00:00Z",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 92,
+   "id": "525299323",
+   "bundleId": "com.gammonapps.landnav",
+   "name": "Land Nav Assistant",
+   "developer": "Gammon Applications, LLC",
+   "releaseDate": "2012-05-18T16:59:25Z",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 89,
    "region": "us",
    "chart": "paid",
-   "age_days": 4837,
+   "age_days": 5220,
    "freshly_verified": false,
    "brand_new": false,
-   "is_game": true
+   "is_game": false
   },
   {
    "id": "6764310415",
@@ -139,7 +155,7 @@
    "releaseDate": "2026-08-20T07:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 95,
+   "rank": 93,
    "region": "us",
    "chart": "paid",
    "age_days": 14,
@@ -150,33 +166,17 @@
    "is_indie": false
   },
   {
-   "id": "525299323",
-   "bundleId": "com.gammonapps.landnav",
-   "name": "Land Nav Assistant",
-   "developer": "Gammon Applications, LLC",
-   "releaseDate": "2012-05-18T16:59:25Z",
-   "category": "Navigation",
-   "category_id": "6010",
-   "rank": 96,
-   "region": "us",
-   "chart": "paid",
-   "age_days": 5220,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "1459520638",
-   "bundleId": "com.monstercouch.wingspan",
-   "name": "Wingspan: The Board Game",
-   "developer": "Monster Couch",
-   "releaseDate": "2021-07-20T07:00:00Z",
+   "id": "598581396",
+   "bundleId": "com.ironhidegames.frontiers",
+   "name": "Kingdom Rush Frontiers TD",
+   "developer": "Ironhide S.A.",
+   "releaseDate": "2013-06-06T07:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 98,
+   "rank": 94,
    "region": "us",
    "chart": "paid",
-   "age_days": 1871,
+   "age_days": 4837,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": true
@@ -205,7 +205,7 @@
    "releaseDate": "2026-05-27T07:00:00Z",
    "category": "Finance",
    "category_id": "6015",
-   "rank": 38,
+   "rank": 28,
    "region": "us",
    "chart": "free",
    "age_days": 99,
@@ -221,58 +221,10 @@
    "releaseDate": "2013-05-08T07:00:00Z",
    "category": "Food & Drink",
    "category_id": "6023",
-   "rank": 76,
+   "rank": 77,
    "region": "us",
    "chart": "free",
    "age_days": 4866,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "1060683933",
-   "bundleId": "com.moonsted.TGTG",
-   "name": "Too Good To Go: Save Good Food",
-   "developer": "Too Good To Go",
-   "releaseDate": "2015-12-08T16:11:45Z",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 96,
-   "region": "us",
-   "chart": "free",
-   "age_days": 3922,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "1542571008",
-   "bundleId": "com.gauthmath.intelligence",
-   "name": "Gauth: AI Study Companion",
-   "developer": "GAUTHTECH PTE. LTD.",
-   "releaseDate": "2021-03-31T07:00:00Z",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 99,
-   "region": "us",
-   "chart": "free",
-   "age_days": 1982,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
-   "id": "497387361",
-   "bundleId": "com.tacobell.ARgame",
-   "name": "Taco Bell Fast Food & Delivery",
-   "developer": "Taco Bell",
-   "releaseDate": "2012-01-26T05:14:47Z",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 100,
-   "region": "us",
-   "chart": "free",
-   "age_days": 5334,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -285,7 +237,7 @@
    "releaseDate": "2019-08-10T07:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 61,
+   "rank": 56,
    "region": "cn",
    "chart": "grossing",
    "age_days": 2581,
@@ -310,6 +262,38 @@
    "is_game": true
   },
   {
+   "id": "1108397779",
+   "bundleId": "com.bilibili.fatego",
+   "name": "命运-冠位指定（Fate/Grand Order）",
+   "developer": "Wuhu Sharejoy Network Technology Co.Ltd",
+   "releaseDate": "2016-09-28T10:34:37Z",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 82,
+   "region": "cn",
+   "chart": "grossing",
+   "age_days": 3627,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": true
+  },
+  {
+   "id": "6466232155",
+   "bundleId": "com.bilibili.nslg",
+   "name": "三国：谋定天下",
+   "developer": "Shanghai Hode Information Technology Co.,Ltd.",
+   "releaseDate": "2024-06-10T07:00:00Z",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 100,
+   "region": "cn",
+   "chart": "grossing",
+   "age_days": 815,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": true
+  },
+  {
    "id": "6740698426",
    "bundleId": "com.kingyou.empires",
    "name": "帝国传奇：像素英雄",
@@ -317,7 +301,7 @@
    "releaseDate": "2026-03-26T07:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 84,
+   "rank": 91,
    "region": "cn",
    "chart": "paid",
    "age_days": 161,
@@ -342,6 +326,22 @@
    "is_game": true
   },
   {
+   "id": "6760693468",
+   "bundleId": "com.intiny.hd8.ios",
+   "name": "对不起，我是警察",
+   "developer": "GUANGZHOU XIAOYOU CONTENT INTERACTIVE ENTERTAINMENT CO., LTD.",
+   "releaseDate": "2026-04-27T07:00:00Z",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 97,
+   "region": "cn",
+   "chart": "paid",
+   "age_days": 129,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
    "id": "1152396902",
    "bundleId": "ifengnewsprofessional",
    "name": "凤凰新闻专业版",
@@ -349,7 +349,7 @@
    "releaseDate": "2016-10-08T02:08:40Z",
    "category": "News",
    "category_id": "6009",
-   "rank": 96,
+   "rank": 99,
    "region": "cn",
    "chart": "paid",
    "age_days": 3617,
@@ -358,16 +358,16 @@
    "is_game": false
   },
   {
-   "id": "1116905928",
-   "bundleId": "com.newin.nplayer.basic",
-   "name": "nPlayer",
-   "developer": "Newin Inc.",
-   "releaseDate": "2016-07-20T18:25:32-07:00",
-   "category": "娱乐",
-   "category_id": "6016",
-   "rank": 100,
+   "id": "1620867042",
+   "bundleId": "com.jinshu.jzt",
+   "name": "家长通",
+   "developer": "Beijing Jingshu Online Technology Co., Ltd",
+   "releaseDate": "2022-05-08T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 97,
    "region": "cn",
-   "chart": "paid"
+   "chart": "free"
   },
   {
    "id": "1571652872",
@@ -377,7 +377,7 @@
    "releaseDate": "2022-01-03T00:00:00-07:00",
    "category": "财务",
    "category_id": "6015",
-   "rank": 90,
+   "rank": 98,
    "region": "cn",
    "chart": "free"
   },
@@ -389,42 +389,18 @@
    "releaseDate": "2021-03-10T00:00:00-07:00",
    "category": "工具",
    "category_id": "6002",
-   "rank": 95,
+   "rank": 99,
    "region": "cn",
    "chart": "free"
   },
   {
-   "id": "1054598922",
-   "bundleId": "com.mcdonalds.gma.cn",
-   "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送",
-   "developer": "McDonald's (China) Co., Ltd.",
-   "releaseDate": "2016-01-24T22:16:11-07:00",
-   "category": "美食佳饮",
-   "category_id": "6023",
-   "rank": 97,
-   "region": "cn",
-   "chart": "free"
-  },
-  {
-   "id": "491024740",
-   "bundleId": "cn.mucang.ios.jiakaobaodianhuoche",
-   "name": "驾考宝典-2026驾校学车考驾照",
-   "developer": "武汉木仓科技股份有限公司",
-   "releaseDate": "2012-01-20T22:51:15-07:00",
-   "category": "教育",
-   "category_id": "6017",
-   "rank": 98,
-   "region": "cn",
-   "chart": "free"
-  },
-  {
-   "id": "1444411068",
-   "bundleId": "com.baobaoaichi.imaicai",
-   "name": "小象超市-原美团买菜",
-   "developer": "Beijing Baobao Eat Better Food and Dining Management Co., Ltd.",
-   "releaseDate": "2019-01-06T10:05:06-07:00",
-   "category": "美食佳饮",
-   "category_id": "6023",
+   "id": "6737597349",
+   "bundleId": "com.deepseek.chat",
+   "name": "DeepSeek - AI 智能助手",
+   "developer": "杭州深度求索人工智能基础技术研究有限公司",
+   "releaseDate": "2025-01-10T00:00:00-07:00",
+   "category": "效率",
+   "category_id": "6007",
    "rank": 100,
    "region": "cn",
    "chart": "free"
@@ -463,8 +439,26 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 74,
+   "rank": 64,
    "developer_app_count": 43,
+   "is_indie": false
+  },
+  {
+   "id": "6762255813",
+   "name": "スマスロ とある魔術の禁書目録2",
+   "developer": "SUNSOFT",
+   "url": null,
+   "category": "ゲーム",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-09-02T00:00:00-07:00",
+   "age_days": 1,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "jp",
+   "chart": "paid",
+   "rank": 64,
+   "developer_app_count": 13,
    "is_indie": false
   },
   {
@@ -481,7 +475,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 72,
+   "rank": 80,
    "developer_app_count": 2,
    "is_indie": true
   },
@@ -535,7 +529,25 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 84,
+   "rank": 98,
+   "developer_app_count": 1,
+   "is_indie": true
+  },
+  {
+   "id": "6799509100",
+   "name": "House of Villain",
+   "developer": "House of Villains Limited",
+   "url": "https://apps.apple.com/hk/app/house-of-villain/id6799509100",
+   "category": "生活風格",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-09-01",
+   "age_days": 2,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "free",
+   "rank": 61,
    "developer_app_count": 1,
    "is_indie": true
   },
@@ -553,9 +565,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 40,
-   "developer_app_count": 4,
-   "is_indie": false
+   "rank": 52
   },
   {
    "id": "6799752217",
@@ -571,25 +581,39 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 93,
-   "developer_app_count": 4,
-   "is_indie": false
+   "rank": 95
   },
   {
-   "id": "6762182398",
-   "name": "After Inc. Scenario Creator",
-   "developer": "Ndemic Creations",
-   "url": "https://apps.apple.com/gb/app/after-inc-scenario-creator/id6762182398",
+   "id": "6785603702",
+   "name": "ArrivAlarm",
+   "developer": "WIJNAND EMILE JANSVELD",
+   "url": "https://apps.apple.com/us/app/arrivalarm/id6785603702",
+   "category": "Navigation",
+   "category_id": "6010",
+   "is_game": false,
+   "releaseDate": "2026-08-31",
+   "age_days": 3,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 93
+  },
+  {
+   "id": "6795320999",
+   "name": "CanPhone",
+   "developer": "Hubei Qiyu Interactive Information Technology Co., Ltd",
+   "url": "https://apps.apple.com/cn/app/canphone/id6795320999",
    "category": "Utilities",
    "category_id": "6002",
    "is_game": false,
-   "releaseDate": "2026-08-30",
-   "age_days": 4,
+   "releaseDate": "2026-08-31",
+   "age_days": 3,
    "brand_new": true,
    "freshly_verified": true,
-   "region": "gb",
+   "region": "cn",
    "chart": "paid",
-   "rank": 96
+   "rank": 81
   },
   {
    "id": "6762182398",
@@ -608,6 +632,22 @@
    "rank": 93
   },
   {
+   "id": "6800214956",
+   "name": "钱包续航",
+   "developer": "晓潇 裴",
+   "url": "https://apps.apple.com/cn/app/%E9%92%B1%E5%8C%85%E7%BB%AD%E8%88%AA/id6800214956",
+   "category": "Finance",
+   "category_id": "6015",
+   "is_game": false,
+   "releaseDate": "2026-08-28",
+   "age_days": 6,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "cn",
+   "chart": "paid",
+   "rank": 78
+  },
+  {
    "id": "6799366732",
    "name": "宵闇のレリクス",
    "developer": "東京AI映像合同会社",
@@ -621,7 +661,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 48
+   "rank": 47
   },
   {
    "id": "6801989232",
@@ -653,7 +693,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 48
+   "rank": 55
   },
   {
    "id": "6802250148",
@@ -669,7 +709,23 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 38
+   "rank": 34
+  },
+  {
+   "id": "6804184566",
+   "name": "Nerja Amigos - Whats On",
+   "developer": "Niina Strobel",
+   "url": "https://apps.apple.com/gb/app/nerja-amigos-whats-on/id6804184566",
+   "category": "Travel",
+   "category_id": "6003",
+   "is_game": false,
+   "releaseDate": "2026-08-25",
+   "age_days": 9,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "gb",
+   "chart": "paid",
+   "rank": 78
   },
   {
    "id": "6771328654",
@@ -701,7 +757,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 71
+   "rank": 87
   },
   {
    "id": "6760122905",
@@ -717,7 +773,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 29
+   "rank": 32
   },
   {
    "id": "6745190566",
@@ -781,7 +837,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 95
+   "rank": 93
   },
   {
    "id": "6759154440",
@@ -797,7 +853,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 75
+   "rank": 72
   },
   {
    "id": "6802031722",
@@ -829,7 +885,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 70
+   "rank": 66
   },
   {
    "id": "6754172711",
@@ -877,7 +933,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 25
+   "rank": 24
   },
   {
    "id": "6800616114",
@@ -941,7 +997,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 35
+   "rank": 26
   },
   {
    "id": "6800616114",
@@ -957,7 +1013,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 59
+   "rank": 66
   },
   {
    "id": "6760401505",
@@ -973,7 +1029,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 50
+   "rank": 46
   },
   {
    "id": "6760401505",
@@ -996,7 +1052,7 @@
    "name": "play_music_theory",
    "developer": "TALA RAE SCHLOSSBERG",
    "url": "https://apps.apple.com/hk/app/play-music-theory/id6800616114",
-   "category": "Music",
+   "category": "音樂",
    "category_id": "6011",
    "is_game": false,
    "releaseDate": "2026-08-19",
@@ -1021,7 +1077,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 9
+   "rank": 8
   },
   {
    "id": "6800616114",
@@ -1037,7 +1093,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "6800616114",
@@ -1069,7 +1125,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 72
+   "rank": 86
   },
   {
    "id": "6783288687",
@@ -1085,7 +1141,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 74
+   "rank": 95
   },
   {
    "id": "6788989728",
@@ -1133,7 +1189,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 77
+   "rank": 76
   },
   {
    "id": "6801980968",
@@ -1165,7 +1221,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 54
+   "rank": 66
   },
   {
    "id": "6762803589",
@@ -1181,7 +1237,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 55
+   "rank": 67
   },
   {
    "id": "6762803589",
@@ -1197,7 +1253,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 42
+   "rank": 56
   },
   {
    "id": "6762803589",
@@ -1229,23 +1285,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 34
-  },
-  {
-   "id": "6757541297",
-   "name": "Sally Face",
-   "developer": "Portable Moose LLC",
-   "url": null,
-   "category": "Games",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-08-16T00:00:00-07:00",
-   "age_days": 18,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 91
+   "rank": 35
   },
   {
    "id": "6791601086",
@@ -1261,7 +1301,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "free",
-   "rank": 90
+   "rank": 85
   },
   {
    "id": "6761354266",
@@ -1293,7 +1333,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 18
+   "rank": 21
   },
   {
    "id": "6797274503",
@@ -1309,7 +1349,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 68
+   "rank": 67
   },
   {
    "id": "6794107437",
@@ -1325,7 +1365,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 80
+   "rank": 73
   },
   {
    "id": "6748751735",
@@ -1357,7 +1397,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 33
+   "rank": 38
   },
   {
    "id": "6748751735",
@@ -1373,7 +1413,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 9
+   "rank": 8
   },
   {
    "id": "6748751735",
@@ -1437,7 +1477,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 41
+   "rank": 33
   },
   {
    "id": "6762023973",
@@ -1485,7 +1525,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 44
+   "rank": 50
   },
   {
    "id": "6793950109",
@@ -1517,7 +1557,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 69
+   "rank": 65
   },
   {
    "id": "6768917844",
@@ -1549,7 +1589,23 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 32
+   "rank": 34
+  },
+  {
+   "id": "6770125662",
+   "name": "OwnTime.",
+   "developer": "Sta Labs FlexCo",
+   "url": "https://apps.apple.com/us/app/owntime/id6770125662",
+   "category": "Productivity",
+   "category_id": "6007",
+   "is_game": false,
+   "releaseDate": "2026-08-05",
+   "age_days": 29,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 94
   },
   {
    "id": "6762605506",
@@ -1613,7 +1669,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 32
+   "rank": 44
   },
   {
    "id": "6796377018",
@@ -1629,7 +1685,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 70
+   "rank": 85
   },
   {
    "id": "6770125662",
@@ -1709,7 +1765,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 12
+   "rank": 15
   },
   {
    "id": "6753077755",
@@ -1725,7 +1781,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 22
+   "rank": 21
   },
   {
    "id": "6789872736",
@@ -1741,7 +1797,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 36
+   "rank": 32
   },
   {
    "id": "6787897705",
@@ -1757,7 +1813,23 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 44
+   "rank": 45
+  },
+  {
+   "id": "6787897705",
+   "name": "火山的女兒",
+   "developer": "株式会社 Colorful Palette",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-07-30T00:00:00-07:00",
+   "age_days": 35,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 75
   },
   {
    "id": "6753077755",
@@ -1773,7 +1845,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 26
+   "rank": 21
   },
   {
    "id": "6787897705",
@@ -1789,7 +1861,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 48
+   "rank": 61
   },
   {
    "id": "6753077755",
@@ -1805,7 +1877,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 69
+   "rank": 62
   },
   {
    "id": "6753077755",
@@ -1821,7 +1893,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 55
+   "rank": 58
   },
   {
    "id": "6793892368",
@@ -1837,23 +1909,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 10
-  },
-  {
-   "id": "6788413784",
-   "name": "ScotRail: New Official App",
-   "developer": "ScotRail Trains Limited",
-   "url": "https://apps.apple.com/gb/app/scotrail-new-official-app/id6788413784",
-   "category": "Travel",
-   "category_id": "6003",
-   "is_game": false,
-   "releaseDate": "2026-07-29",
-   "age_days": 36,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "free",
-   "rank": 94
+   "rank": 11
   },
   {
    "id": "6792072690",
@@ -1869,7 +1925,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 31
+   "rank": 34
   },
   {
    "id": "6786938491",
@@ -1901,7 +1957,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 36
+   "rank": 39
   },
   {
    "id": "6792708146",
@@ -1940,6 +1996,22 @@
    "name": "Don't Starve Together",
    "developer": "Playdigious",
    "url": null,
+   "category": "게임",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-07-21T00:00:00-07:00",
+   "age_days": 44,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 91
+  },
+  {
+   "id": "6474194438",
+   "name": "Don't Starve Together",
+   "developer": "Playdigious",
+   "url": null,
    "category": "遊戲",
    "category_id": "6014",
    "is_game": true,
@@ -1949,7 +2021,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 96
+   "rank": 36
   },
   {
    "id": "6474194438",
@@ -1965,7 +2037,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 51
+   "rank": 63
   },
   {
    "id": "6762959682",
@@ -1981,7 +2053,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 27
+   "rank": 34
   },
   {
    "id": "6762959682",
@@ -1997,7 +2069,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "free",
-   "rank": 6
+   "rank": 8
   },
   {
    "id": "6757729278",
@@ -2013,7 +2085,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 11
+   "rank": 9
   },
   {
    "id": "6790482210",
@@ -2045,7 +2117,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 67
+   "rank": 70
   },
   {
    "id": "6772103820",
@@ -2093,7 +2165,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 70
+   "rank": 59
   },
   {
    "id": "6786115854",
@@ -2107,9 +2179,9 @@
    "age_days": 50,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "tw",
+   "region": "hk",
    "chart": "paid",
-   "rank": 87
+   "rank": 42
   },
   {
    "id": "6780478751",
@@ -2125,7 +2197,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 46
+   "rank": 49
   },
   {
    "id": "6785557805",
@@ -2141,7 +2213,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 76
+   "rank": 80
   },
   {
    "id": "6787942323",
@@ -2157,7 +2229,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 50
+   "rank": 46
   },
   {
    "id": "6790034925",
@@ -2189,7 +2261,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 17
+   "rank": 16
   },
   {
    "id": "6787942323",
@@ -2205,7 +2277,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 60
+   "rank": 47
   },
   {
    "id": "6774624118",
@@ -2221,7 +2293,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 64
+   "rank": 66
   },
   {
    "id": "6781998623",
@@ -2269,7 +2341,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 76
+   "rank": 74
   },
   {
    "id": "6776153321",
@@ -2285,7 +2357,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 56
+   "rank": 43
   },
   {
    "id": "6783653484",
@@ -2301,7 +2373,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 82
+   "rank": 84
   },
   {
    "id": "6786246807",
@@ -2317,7 +2389,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 62
+   "rank": 65
   },
   {
    "id": "6766455615",
@@ -2333,7 +2405,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 47
+   "rank": 44
   },
   {
    "id": "6779939767",
@@ -2381,7 +2453,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 53
+   "rank": 48
   },
   {
    "id": "6784084452",
@@ -2397,7 +2469,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 96
+   "rank": 95
   },
   {
    "id": "6783366739",
@@ -2429,7 +2501,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 66
+   "rank": 74
   },
   {
    "id": "6784287657",
@@ -2445,7 +2517,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 78
+   "rank": 85
   },
   {
    "id": "6761046326",
@@ -2493,7 +2565,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 58
+   "rank": 66
   },
   {
    "id": "6763737180",
@@ -2557,7 +2629,23 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 27
+   "rank": 25
+  },
+  {
+   "id": "6746944662",
+   "name": "Voidloop",
+   "developer": "Jasper Levin",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-06-25T00:00:00-07:00",
+   "age_days": 70,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 89
   },
   {
    "id": "6782311773",
@@ -2573,14 +2661,14 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 88
+   "rank": 83
   },
   {
    "id": "6782926999",
    "name": "小说角色关系卡专业版2026",
    "developer": "Nanjing Yunxiaochuang Technology Co., Ltd",
    "url": "https://apps.apple.com/tw/app/%E5%B0%8F%E8%AF%B4%E8%A7%92%E8%89%B2%E5%85%B3%E7%B3%BB%E5%8D%A1%E4%B8%93%E4%B8%9A%E7%89%882026/id6782926999",
-   "category": "Book",
+   "category": "書籍",
    "category_id": "6018",
    "is_game": false,
    "releaseDate": "2026-06-24",
@@ -2590,22 +2678,6 @@
    "region": "tw",
    "chart": "paid",
    "rank": 19
-  },
-  {
-   "id": "6754467968",
-   "name": "Foggy: Bay Area Fog Tracker",
-   "developer": "Nyfik, Inc.",
-   "url": "https://apps.apple.com/us/app/foggy-bay-area-fog-tracker/id6754467968",
-   "category": "Weather",
-   "category_id": "6001",
-   "is_game": false,
-   "releaseDate": "2026-06-22",
-   "age_days": 73,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "us",
-   "chart": "paid",
-   "rank": 91
   },
   {
    "id": "6760749740",
@@ -2621,14 +2693,14 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 28
+   "rank": 30
   },
   {
    "id": "6781875729",
    "name": "CS Leaders(관리사) | 2026년 대비 문제",
    "developer": "Masaki Kobayashi",
    "url": "https://apps.apple.com/kr/app/cs-leaders-%EA%B4%80%EB%A6%AC%EC%82%AC-2026%EB%85%84-%EB%8C%80%EB%B9%84-%EB%AC%B8%EC%A0%9C/id6781875729",
-   "category": "교육",
+   "category": "Education",
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-06-19",
@@ -2637,7 +2709,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 37
+   "rank": 42
   },
   {
    "id": "6780166484",
@@ -2669,14 +2741,30 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 34
+   "rank": 29
+  },
+  {
+   "id": "6776477513",
+   "name": "PetMira-貓語翻譯器，寵物養護助手",
+   "developer": "PAWNESE HK LIMITED",
+   "url": "https://apps.apple.com/hk/app/petmira-%E8%B2%93%E8%AA%9E%E7%BF%BB%E8%AD%AF%E5%99%A8-%E5%AF%B5%E7%89%A9%E9%A4%8A%E8%AD%B7%E5%8A%A9%E6%89%8B/id6776477513",
+   "category": "生活風格",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-06-16",
+   "age_days": 79,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "free",
+   "rank": 88
   },
   {
    "id": "6779676299",
    "name": "警務處投考全攻略",
    "developer": "SUET MUI NG",
    "url": "https://apps.apple.com/hk/app/%E8%AD%A6%E5%8B%99%E8%99%95%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5/id6779676299",
-   "category": "教育",
+   "category": "Education",
    "category_id": "6017",
    "is_game": false,
    "releaseDate": "2026-06-16",
@@ -2686,22 +2774,6 @@
    "region": "hk",
    "chart": "paid",
    "rank": 44
-  },
-  {
-   "id": "6772577448",
-   "name": "Var课程表-优雅，简洁，干净的课程表",
-   "developer": "泽坤 周",
-   "url": "https://apps.apple.com/cn/app/var%E8%AF%BE%E7%A8%8B%E8%A1%A8-%E4%BC%98%E9%9B%85-%E7%AE%80%E6%B4%81-%E5%B9%B2%E5%87%80%E7%9A%84%E8%AF%BE%E7%A8%8B%E8%A1%A8/id6772577448",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-06-15",
-   "age_days": 80,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "cn",
-   "chart": "paid",
-   "rank": 94
   },
   {
    "id": "6759147233",
@@ -2717,7 +2789,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 65
+   "rank": 63
   },
   {
    "id": "6756371706",
@@ -2733,7 +2805,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 61
+   "rank": 56
   },
   {
    "id": "6761920228",
@@ -2765,7 +2837,23 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 56
+   "rank": 50
+  },
+  {
+   "id": "6776315156",
+   "name": "拾级·爬楼梯打卡",
+   "developer": "凯 张",
+   "url": "https://apps.apple.com/cn/app/%E6%8B%BE%E7%BA%A7-%E7%88%AC%E6%A5%BC%E6%A2%AF%E6%89%93%E5%8D%A1/id6776315156",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "is_game": false,
+   "releaseDate": "2026-06-11",
+   "age_days": 84,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "cn",
+   "chart": "paid",
+   "rank": 99
   },
   {
    "id": "6777400037",
@@ -2781,7 +2869,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 71
+   "rank": 79
   },
   {
    "id": "6761535318",
@@ -2797,7 +2885,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "free",
-   "rank": 94
+   "rank": 81
   },
   {
    "id": "6778099993",

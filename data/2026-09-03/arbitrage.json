@@ -86,6 +86,57 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "1553774029",
+   "name": "Taskmaster The App",
+   "developer": "Avalon Television",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-09-22T07:00:00Z",
+   "age_days": 1807,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #68（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Taskmaster The App"
+    },
+    "kr": {
+     "available": true,
+     "name": "Taskmaster The App"
+    },
+    "tw": {
+     "available": true,
+     "name": "Taskmaster The App"
+    },
+    "hk": {
+     "available": true,
+     "name": "Taskmaster The App"
+    },
+    "gb": {
+     "available": true,
+     "name": "Taskmaster The App"
+    },
+    "de": {
+     "available": true,
+     "name": "Taskmaster The App"
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "6760485985",
    "name": "Govvy: US Politicians",
    "developer": "Jordan Gillispie",
@@ -100,7 +151,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #69（美国）"
+     "evidence": "paid 榜 #77（美国）"
     },
     "cn": {
      "available": true,
@@ -150,7 +201,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #87（美国）"
+     "evidence": "paid 榜 #86（美国）"
     },
     "cn": {
      "available": true,
@@ -200,7 +251,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #89（美国）"
+     "evidence": "paid 榜 #88（美国）"
     },
     "cn": {
      "available": true,
@@ -250,7 +301,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #96（美国）"
+     "evidence": "paid 榜 #89（美国）"
     },
     "cn": {
      "available": true,
@@ -300,7 +351,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #38（美国）"
+     "evidence": "free 榜 #28（美国）"
     },
     "cn": {
      "available": false
@@ -351,7 +402,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #76（美国）"
+     "evidence": "free 榜 #77（美国）"
     },
     "cn": {
      "available": false
@@ -388,156 +439,53 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1060683933",
-   "name": "Too Good To Go: Save Good Food",
-   "developer": "Too Good To Go",
-   "category": "Food & Drink",
+   "id": "6760693468",
+   "name": "对不起，我是警察",
+   "developer": "GUANGZHOU XIAOYOU CONTENT INTERACTIVE ENTERTAINMENT CO., LTD.",
+   "category": "Entertainment",
    "is_game": false,
    "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2015-12-08T16:11:45Z",
-   "age_days": 3922,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-04-27T07:00:00Z",
+   "age_days": 129,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #96（美国）"
+     "name": "对不起，我是警察"
     },
     "cn": {
-     "available": false
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
     },
     "jp": {
      "available": true,
-     "name": "Too Good To Go:おいしい選択をはじめよう"
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": true,
-     "name": "Too Good To Go: Save Good Food"
-    },
-    "de": {
-     "available": true,
-     "name": "Too Good To Go: Essen retten"
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港",
-   "missing_regions": [
-    "cn",
-    "kr",
-    "tw",
-    "hk"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1542571008",
-   "name": "Gauth: AI Study Companion",
-   "developer": "GAUTHTECH PTE. LTD.",
-   "category": "Education",
-   "is_game": false,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2021-03-31T07:00:00Z",
-   "age_days": 1982,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #99（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Gauth: AI学習コンパニオン"
+     "name": "对不起，我是警察"
     },
     "kr": {
      "available": true,
-     "name": "Gauth: AI 학습 동반자"
+     "name": "对不起，我是警察"
     },
     "tw": {
      "available": true,
-     "name": "Gauth: AI Study Companion"
+     "name": "对不起，我是警察"
     },
     "hk": {
      "available": true,
-     "name": "Gauth: AI Study Companion"
+     "name": "对不起，我是警察"
     },
     "gb": {
      "available": true,
-     "name": "Gauth: AI Study Companion"
+     "name": "对不起，我是警察"
     },
     "de": {
      "available": true,
-     "name": "Gauth: KI-Lernbegleiter"
+     "name": "对不起，我是警察"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "497387361",
-   "name": "Taco Bell Fast Food & Delivery",
-   "developer": "Taco Bell",
-   "category": "Food & Drink",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2012-01-26T05:14:47Z",
-   "age_days": 5334,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #100（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
+   "arbitrage_hint": null,
+   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -559,7 +507,7 @@
     },
     "cn": {
      "available": true,
-     "evidence": "paid 榜 #96（中国）"
+     "evidence": "paid 榜 #99（中国）"
     },
     "jp": {
      "available": true,
@@ -591,49 +539,49 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1116905928",
-   "name": "nPlayer",
-   "developer": "Newin Inc.",
-   "category": "娱乐",
+   "id": "1620867042",
+   "name": "家长通",
+   "developer": "Beijing Jingshu Online Technology Co., Ltd",
+   "category": "教育",
    "is_game": null,
    "is_indie": null,
    "score": 1,
    "direction": "cross",
    "source_region": "cn",
-   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "releaseDate": "2022-05-08T00:00:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "name": "nPlayer"
+     "name": "家长通"
     },
     "cn": {
      "available": true,
-     "evidence": "paid 榜 #100（中国）"
+     "evidence": "free 榜 #97（中国）"
     },
     "jp": {
      "available": true,
-     "name": "nPlayer"
+     "name": "家长通"
     },
     "kr": {
      "available": true,
-     "name": "nPlayer"
+     "name": "家长通"
     },
     "tw": {
      "available": true,
-     "name": "nPlayer"
+     "name": "家长通"
     },
     "hk": {
      "available": true,
-     "name": "nPlayer"
+     "name": "家长通"
     },
     "gb": {
      "available": true,
-     "name": "nPlayer"
+     "name": "家长通"
     },
     "de": {
      "available": true,
-     "name": "nPlayer"
+     "name": "家长通"
     }
    },
    "arbitrage_hint": null,
@@ -659,7 +607,7 @@
     },
     "cn": {
      "available": true,
-     "evidence": "free 榜 #90（中国）"
+     "evidence": "free 榜 #98（中国）"
     },
     "jp": {
      "available": true,
@@ -708,7 +656,7 @@
     },
     "cn": {
      "available": true,
-     "evidence": "free 榜 #95（中国）"
+     "evidence": "free 榜 #99（中国）"
     },
     "jp": {
      "available": false
@@ -742,54 +690,104 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1054598922",
-   "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送",
-   "developer": "McDonald's (China) Co., Ltd.",
-   "category": "美食佳饮",
+   "id": "6737597349",
+   "name": "DeepSeek - AI 智能助手",
+   "developer": "杭州深度求索人工智能基础技术研究有限公司",
+   "category": "效率",
    "is_game": null,
    "is_indie": null,
    "score": 2,
    "direction": "cross",
    "source_region": "cn",
-   "releaseDate": "2016-01-24T22:16:11-07:00",
+   "releaseDate": "2025-01-10T00:00:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+     "name": "DeepSeek - AI Assistant"
     },
     "cn": {
      "available": true,
-     "evidence": "free 榜 #97（中国）"
+     "evidence": "free 榜 #100（中国）"
     },
     "jp": {
      "available": true,
-     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+     "name": "DeepSeek - AI アシスタント"
     },
     "kr": {
-     "available": false
+     "available": true,
+     "name": "DeepSeek - AI 어시스턴트"
     },
     "tw": {
      "available": true,
-     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+     "name": "DeepSeek - AI 智能助手"
     },
     "hk": {
      "available": true,
-     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+     "name": "DeepSeek - AI 智能助手"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": true,
+     "name": "DeepSeek - KI-Assistent"
+    }
+   },
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：英国",
+   "missing_regions": [
+    "gb"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497716362",
+   "name": "TonalEnergy Tuner & Metronome",
+   "developer": "TonalEnergy, Inc",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-02-17T16:24:35-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #13（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "TonalEnergy 调音器—节拍器"
+    },
+    "jp": {
+     "available": true,
+     "name": "TonalEnergyチューナーとメトロノーム"
+    },
+    "kr": {
+     "available": true,
+     "name": "TonalEnergy Tuner & Metronome"
+    },
+    "tw": {
+     "available": true,
+     "name": "TonalEnergy 調音器—節拍器"
+    },
+    "hk": {
+     "available": true,
+     "name": "TonalEnergy 調音器—節拍器"
     },
     "gb": {
      "available": true,
-     "name": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送"
+     "name": "TonalEnergy Tuner & Metronome"
     },
     "de": {
-     "available": false
+     "available": true,
+     "name": "TonalEnergy Stimmgerät & Metro"
     }
    },
-   "arbitrage_hint": "跨区机会：中国区在榜，未上架：韩国/德国",
-   "missing_regions": [
-    "kr",
-    "de"
-   ],
+   "arbitrage_hint": null,
+   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

@@ -1,5 +1,6 @@
 // VibeWorthy 官网数据逻辑：日期切换 + 分类切换 + 地区筛选 + 搜索
 const $ = (s) => document.querySelector(s);
+const setText = (s, v) => { const el = document.querySelector(s); if (el) el.textContent = v; };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const storeUrl = (a) => a.url || `https://apps.apple.com/${a.region || "us"}/app/id${a.id}`;
 const jf = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status} ${u}`); return r.json(); });
@@ -139,19 +140,22 @@ function renderList() {
 
 function renderHeroAndStats() {
   const date = dates[idx];
-  $("#dateSel").value = date;
-  $("#statDays").textContent = dates.length;
-  $("#prevDay").disabled = idx <= 0;
-  $("#nextDay").disabled = idx >= dates.length - 1;
+  const sel = $("#dateSel");
+  if (sel) sel.value = date;
+  setText("#statDays", dates.length);
+  const prev = $("#prevDay"), next = $("#nextDay");
+  if (prev) prev.disabled = idx <= 0;
+  if (next) next.disabled = idx >= dates.length - 1;
 
   if (!dayData) return;
   const n = (t) => dayData.items.filter((a) => a.type === t).length;
-  $("#statNew").textContent = n("new");
-  $("#statFresh").textContent = n("fresh");
-  $("#statIn").textContent = dayData.items.filter((a) => a.type === "arb" && a.direction === "in").length;
-  $("#statOut").textContent = dayData.items.filter((a) => a.type === "arb" && a.direction === "out").length;
+  setText("#statNew", n("new"));
+  setText("#statFresh", n("fresh"));
+  setText("#statIn", dayData.items.filter((a) => a.type === "arb" && a.direction === "in").length);
+  setText("#statOut", dayData.items.filter((a) => a.type === "arb" && a.direction === "out").length);
 
   const panel = $("#heroPanel");
+  if (!panel) return;
   const focus = filtered("new").slice(0, 3);
   panel.querySelector(".panel-body").innerHTML = focus.length
     ? focus.map((a) => `<div class="panel-row"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="rk">${esc(rankText(a))}</span><span class="age">${a.age_days}天</span></div>`).join("")
@@ -186,10 +190,10 @@ async function init() {  const cfg = await jf("data/index.json");
   sel.innerHTML = dates.map((d) => `<option value="${d}">${d}</option>`).join("");
   sel.value = dates.at(-1);
   sel.addEventListener("change", () => selectDay(dates.indexOf(sel.value)));
-  $("#prevDay").addEventListener("click", () => idx > 0 && selectDay(idx - 1));
-  $("#nextDay").addEventListener("click", () => idx < dates.length - 1 && selectDay(idx + 1));
+  $("#prevDay")?.addEventListener("click", () => idx > 0 && selectDay(idx - 1));
+  $("#nextDay")?.addEventListener("click", () => idx < dates.length - 1 && selectDay(idx + 1));
 
-  $("#tabs").addEventListener("click", (e) => {
+  $("#tabs")?.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     tab = b.dataset.tab;
     // 搬进中国视图：默认隐藏游戏（需版号），用户可手动切回
@@ -200,22 +204,22 @@ async function init() {  const cfg = await jf("data/index.json");
     document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x === b));
     renderList();
   });
-  $("#regionChips").addEventListener("click", (e) => {
+  $("#regionChips")?.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     region = b.dataset.region;
     document.querySelectorAll("#regionChips button").forEach((x) => x.classList.toggle("on", x === b));
     renderList(); renderHeroAndStats();
   });
-  $("#catChips").addEventListener("click", (e) => {
+  $("#catChips")?.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     cat = b.dataset.cat;
     document.querySelectorAll("#catChips button").forEach((x) => x.classList.toggle("on", x === b));
     renderList(); renderHeroAndStats();
   });
-  $("#search").addEventListener("input", (e) => { query = e.target.value; renderList(); });
+  $("#search")?.addEventListener("input", (e) => { query = e.target.value; renderList(); });
 
   // 行内点击 App 名 → 站内详情弹窗（绕开 App Store 的区域劫持）
-  $("#list").addEventListener("click", (e) => {
+  $("#list")?.addEventListener("click", (e) => {
     const a = e.target.closest(".c-app a");
     if (!a || !a.href.includes("apps.apple.com")) return;
     const row = a.closest(".row");
@@ -227,8 +231,8 @@ async function init() {  const cfg = await jf("data/index.json");
 
   const modal = $("#modal");
   const close = () => { modal.hidden = true; document.body.classList.remove("modal-open"); $("#modalBody").innerHTML = `<div class="loading-note">加载详情…</div>`; };
-  $("#modalClose").addEventListener("click", close);
-  $("#modalBackdrop").addEventListener("click", close);
+  $("#modalClose")?.addEventListener("click", close);
+  $("#modalBackdrop")?.addEventListener("click", close);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
 
   await selectDay(dates.length - 1);

@@ -1,8 +1,8 @@
 name: daily-intel
 
+# 定时已由自有服务器的 Docker cron 接管（见 docker/crontab，北京时间 04:00）。
+# 此 workflow 仅保留手动触发：偶发补跑用，结果只提交回仓库存档，不回传服务器。
 on:
-  schedule:
-    - cron: "0 20 * * *" # UTC 20:00 = 北京时间 04:00，每天一次
   workflow_dispatch:
 
 permissions:

@@ -173,7 +173,7 @@ export async function main() {
 
   await writeReport(today, b, c, w);
 
-  // RSS 输出到站点根目录：/new.xml /signals.xml /arbitrage.xml
+  // RSS 输出到 data/（随数据卷持久化，站点从 /data/*.xml 提供）
   const { brandNew, fresh } = pickBrandNewAndFresh(b);
   const opps = c.results.filter((r) => r.arbitrage_hint).sort((a, b2) => (b2.score ?? 0) - (a.score ?? 0));
   const feeds = buildFeeds({
@@ -184,7 +184,7 @@ export async function main() {
     arbitrage: { opportunities: opps },
   });
   for (const [file, xml] of Object.entries(feeds)) {
-    await writeFile(join(ROOT, file), xml);
+    await writeFile(join(DATA_ROOT, file), xml);
   }
 
   // 更新日期与区域清单（前端从这里发现可用数据与区域列表）

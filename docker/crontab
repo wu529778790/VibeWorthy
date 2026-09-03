@@ -1,0 +1,3 @@
+# 每天北京时间 04:00 跑一轮完整管道（镜像里 /etc/localtime 已设为 Asia/Shanghai）
+# 日志：docker exec vibeworthy tail -50 /var/log/pipeline.log
+0 4 * * * cd /srv/app && node pipeline/run-all.mjs >> /var/log/pipeline.log 2>&1

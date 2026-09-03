@@ -1,10 +1,10 @@
-// RSS 2.0 输出：/new.xml（管道 A）、/signals.xml（管道 B）、/arbitrage.xml（管道 C）。
+// RSS 2.0 输出：data/new.xml（管道 A）、data/signals.xml（管道 B）、data/arbitrage.xml（管道 C）。
 // 每条目 description 为一句「为什么值得关注」，与报告口径一致。
 const esc = (s) => String(s ?? "")
   .replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
-const SITE = "https://wu529778790.github.io/VibeWorthy/";
+const SITE = process.env.SITE_URL ?? "https://vibeworthy.shenzjd.com/";
 
 function rssFeed({ file, title, link, description, items }) {
   const body = items.map((it) => {

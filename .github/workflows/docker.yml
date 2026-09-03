@@ -1,0 +1,94 @@
+# Docker build, push, and deploy workflow（参照 shenzjd.com 的 docker.yml）
+# push 到 main：构建镜像 → 推 GHCR → SSH 到服务器 docker pull + docker run
+name: Create and publish a Docker image
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  build-and-push-image:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+      attestations: write
+      id-token: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Log in to the Container registry
+        uses: docker/login-action@65b78e6e13532edd9afa3aa52ac7964289d1a9c1
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Extract metadata (tags, labels) for Docker
+        id: meta
+        uses: docker/metadata-action@9ec57ed1fcdbf14dcef7dfbe97b2010124a938b7
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          # Always emit a `latest` tag so the deploy step can pull `:latest`.
+          flavor: |
+            latest=true
+      - name: Build and push Docker image
+        id: push
+        uses: docker/build-push-action@f2a1d5e99d037542a71f64918e516c093c6f3fc4
+        with:
+          context: .
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+      - name: Generate artifact attestation
+        uses: actions/attest-build-provenance@v1
+        continue-on-error: true
+        with:
+          subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME}}
+          subject-digest: ${{ steps.push.outputs.digest }}
+          push-to-registry: true
+
+  deploy:
+    needs: build-and-push-image
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - name: Deploy to server
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          password: ${{ secrets.DEPLOY_PASSWORD }}
+          script: |
+            IMAGE="ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]'):latest"
+            CONTAINER="${{ github.event.repository.name }}"
+            SITE_DIR="/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com"
+            ENV_FILE="$SITE_DIR/index/.env"
+            sudo docker pull "$IMAGE"
+            sudo docker stop "$CONTAINER" || true
+            sudo docker rm "$CONTAINER" || true
+            ENV_FLAGS=""
+            if [ -f "$ENV_FILE" ]; then
+              ENV_FLAGS="--env-file $ENV_FILE"
+            fi
+            DATA_DIR="$SITE_DIR/data"
+            sudo mkdir -p "$DATA_DIR"
+            # 首次启动 entrypoint 会先跑一轮管道（约 5-6 分钟），期间站点先以空数据服务
+            sudo docker run -d \
+              --name "$CONTAINER" \
+              --restart unless-stopped \
+              --memory=512m \
+              --memory-swap=768m \
+              --cpus=1.0 \
+              --log-opt max-size=10m \
+              --log-opt max-file=3 \
+              $ENV_FLAGS \
+              -v "$DATA_DIR:/srv/app/data" \
+              -p 6709:80 \
+              "$IMAGE"
+            sudo docker image prune -f

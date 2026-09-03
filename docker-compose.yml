@@ -1,0 +1,14 @@
+services:
+  vibeworthy:
+    build: .
+    image: vibeworthy:latest
+    container_name: vibeworthy
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      TRUSTMRR_API_KEY: ${TRUSTMRR_API_KEY:-}
+    # 只监听本机回环，由宿主机已有的 nginx/caddy 反代到公网（带证书）
+    ports:
+      - "127.0.0.1:8088:80"
+    volumes:
+      - ./data:/srv/app/data

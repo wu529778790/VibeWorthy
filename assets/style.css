@@ -186,15 +186,16 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 
 /* 列表 */
 .list {
-  margin-top: 20px; display: flex; flex-direction: column; gap: 10px;
+  margin-top: 20px; display: flex; flex-direction: column;
   /* 列表内部滚动：限定高度，让下方「方法 / 口径」区保持可达（全部视图很长） */
-  max-height: calc(100vh - 320px);
-  min-height: 260px;
+  max-height: calc(100vh - 240px);
+  min-height: 320px;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-gutter: stable; /* 滚动条占位，避免出现/消失导致布局跳动 */
   padding-right: 4px;
 }
+.row { margin-bottom: 10px; }
 .row {
   display: grid;
   grid-template-columns: minmax(200px, 2.2fr) 1fr 1.4fr 1fr 90px;
@@ -236,9 +237,16 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
   border: 1px solid color-mix(in srgb, var(--fresh) 45%, transparent);
   border-radius: 999px; color: var(--fresh); font-size: 11.5px; font-variant-numeric: tabular-nums;
 }
-.day-note { color: var(--muted); font-size: 13px; margin: 4px 0 2px; }
+.day-note { color: var(--muted); font-size: 13px; margin: 4px 0 10px; }
 .empty-block { color: var(--muted); font-size: 14px; padding: 18px 4px; }
-.list-head { display: flex; align-items: baseline; gap: 10px; margin: 18px 0 2px; }
+.list-head {
+  display: flex; align-items: baseline; gap: 10px; margin: 18px 0 12px;
+  /* 分组标题固定：列表内部滚动时始终可见，不随行滚走 */
+  position: sticky; top: 0; z-index: 2;
+  background: var(--bg);
+  padding: 8px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
 .list-head:first-child { margin-top: 0; }
 .list-head b { font-size: 15.5px; }
 .list-head span { color: var(--muted); font-size: 13px; }

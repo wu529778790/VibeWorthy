@@ -10,6 +10,11 @@ on:
 permissions:
   contents: write
 
+# 防止手动触发与定时撞车：同一时间只跑一条，后来的取消前面的
+concurrency:
+  group: daily-intel
+  cancel-in-progress: true
+
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -24,6 +29,15 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "daily intel data"
+      - name: Ensure data dir writable
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          password: ${{ secrets.DEPLOY_PASSWORD }}
+          script: |
+            sudo mkdir -p /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/data
+            sudo chown -R "$(id -u):$(id -g)" /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/data
       - name: Sync data to server
         uses: appleboy/scp-action@v1
         with:

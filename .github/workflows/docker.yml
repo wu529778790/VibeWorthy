@@ -67,6 +67,8 @@ jobs:
             sudo docker rm "$CONTAINER" || true
             DATA_DIR="$SITE_DIR/data"
             sudo mkdir -p "$DATA_DIR"
+            # scp 以部署用户写入，目录属主要给它
+            sudo chown -R "$(id -u):$(id -g)" "$DATA_DIR"
             # 容器只是纯 nginx；data/ 由 daily.yml 的管道跑完后 scp 到 DATA_DIR
             sudo docker run -d \
               --name "$CONTAINER" \

@@ -61,7 +61,7 @@ jobs:
           script: |
             IMAGE="ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]'):latest"
             CONTAINER="${{ github.event.repository.name }}"
-            SITE_DIR="/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com"
+            SITE_DIR="/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index"
             sudo docker pull "$IMAGE"
             sudo docker stop "$CONTAINER" || true
             sudo docker rm "$CONTAINER" || true

@@ -31,6 +31,6 @@ jobs:
           username: ${{ secrets.DEPLOY_USER }}
           password: ${{ secrets.DEPLOY_PASSWORD }}
           source: "data/*"
-          target: /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/data
+          target: /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/data
           strip_components: 1
           overwrite: true

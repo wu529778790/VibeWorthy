@@ -24,6 +24,7 @@ let regions = []; // [{cc, label}]，来自 data/index.json
 let idx = -1;
 let dayData = null; // { items, hasYoungScan, entrantCount }
 let tab = "all";
+let home = localStorage.getItem("vw_home") || "cn"; // 我的市场，两个机会视图以此为准
 let region = "all";
 let cat = "all"; // all | app | game
 let query = "";
@@ -53,12 +54,15 @@ async function loadDay(date) {
     const links = Object.entries(r.regions ?? {})
       .filter(([, v]) => v.available === true)
       .map(([cc]) => cc);
+    const avail = Object.fromEntries(Object.entries(r.regions ?? {}).map(([cc, v]) => [cc, v.available === true]));
     items.push({
       type: "arb", id: r.id, name: r.name, developer: r.developer, category: r.category,
       region: src, chart: "",
       rank: null, age_days: r.age_days, brand_new: false, freshly_verified: false,
-      hint: r.arbitrage_hint, evidence: r.regions?.[src]?.evidence ?? "",
+      evidence: r.regions?.[src]?.evidence ?? "",
       links,
+      avail,
+      missing: r.missing_regions ?? [],
       is_game: r.is_game ?? null,
       is_indie: r.is_indie ?? null,
       direction: r.direction ?? "cross",
@@ -68,18 +72,59 @@ async function loadDay(date) {
   return { items, hasYoungScan, entrantCount: entrants.length };
 }
 
+const homeLabel = () => REGION_MAP[home]?.label ?? home.toUpperCase();
+
+// 方向以“我的市场”为准动态判定（管道里存的 direction 只是管道默认视角的参考）
+function directionOf(a) {
+  if (a.type !== "arb") return null;
+  if (a.avail) {
+    if (a.avail[home] === false) return "in";
+    if (a.region === home) return "out";
+    return "cross";
+  }
+  return a.direction ?? "cross";
+}
+const missingOf = (a) => (a.missing?.length ? a.missing : Object.entries(a.avail ?? {}).filter(([, v]) => v === false).map(([cc]) => cc));
+
+// 与管道同口径的可执行度评分，但方向分按我的市场重算
+function scoreOf(a, dir) {
+  let s = 0;
+  if (a.is_game === false) s += 2; else if (a.is_game == null) s += 1;
+  if (a.is_indie === true) s += 2;
+  if (a.age_days != null && a.age_days <= 30) s += 1;
+  const rk = Number((a.evidence ?? "").match(/#(\d+)/)?.[1]);
+  if (rk && rk <= 50) s += 1;
+  if (rk && rk <= 20) s += 1;
+  const missingCount = missingOf(a).length;
+  if (dir === "in" || dir === "out") s += missingCount === 1 ? 3 : 2; else s += 1;
+  return Math.min(10, s);
+}
+
+function hintOf(a, dir) {
+  const missingNames = missingOf(a).map((cc) => REGION_MAP[cc]?.label ?? cc).join("/");
+  const srcLabel = REGION_MAP[a.region]?.label ?? (a.region || "").toUpperCase();
+  if (dir === "in") {
+    const note = home === "cn" && a.is_game === true ? "（游戏进国需版号，难度高）" : "";
+    return `搬进${homeLabel()}候选${note}：${srcLabel}区在榜，未上架：${missingNames}`;
+  }
+  if (dir === "out") return `搬出${homeLabel()}候选：${homeLabel()}区在榜，未上架：${missingNames}`;
+  return `跨区机会：${srcLabel}区在榜，未上架：${missingNames}`;
+}
+
 function rowHtml(a) {
   if (a.type === "arb") {
+    const dir = directionOf(a);
+    const score = scoreOf(a, dir);
     const regionLinks = (a.links ?? [])
       .map((cc) => `<a class="region-link" href="https://apps.apple.com/${cc}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(REGION_MAP[cc]?.label ?? cc)}</a>`)
       .join(" ");
     return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
-      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${indieHtml(a)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${a.score ?? "-"}</span></div>
+      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(a.name)}</a> ${gameTag(a)} ${indieHtml(a)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${score}</span></div>
       <div class="c-cat">${esc(a.category ?? "-")}</div>
       <div class="c-dev">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${esc(a.evidence)}</div>
       <div class="c-age"></div>
-      <div class="c-hint ${a.hint.includes("出海") ? "cn" : ""}">${esc(a.hint)}${regionLinks ? `<span class="region-links">已上架：${regionLinks}</span>` : ""}</div>
+      <div class="c-hint ${dir === "out" ? "cn" : ""}">${esc(hintOf(a, dir))}${regionLinks ? `<span class="region-links">已上架：${regionLinks}</span>` : ""}</div>
     </div>`;
   }
   return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
@@ -97,7 +142,7 @@ function filtered(type) {
   if (!dayData) return [];
   const q = query.trim().toLowerCase();
   const matchType = (a) => {
-    if (type === "in" || type === "out") return a.type === "arb" && a.direction === type;
+    if (type === "in" || type === "out") return a.type === "arb" && directionOf(a) === type;
     return a.type === type;
   };
   return dayData.items
@@ -106,17 +151,18 @@ function filtered(type) {
     .filter((a) => cat === "all" || (cat === "game" ? a.is_game === true : a.is_game === false))
     .filter((a) => !q || [a.name, a.developer, a.category].some((f) => (f || "").toLowerCase().includes(q)))
     .sort((x, y) => {
-      if (type === "in" || type === "out") return (y.score ?? 0) - (x.score ?? 0); // 机会按可执行度排
+      if (type === "in" || type === "out") return scoreOf(y, type) - scoreOf(x, type); // 机会按可执行度排
       return ageOf(x) - ageOf(y);
     });
 }
 
-const TYPE_META = {
-  new: { title: "今日动态 · 新 App 冲榜", cls: "n-new", desc: "在榜且上架 ≤30 天", empty: "今日无" },
-  fresh: { title: "被验证的信号", cls: "n-fresh", desc: "在榜且上架 31-90 天，三个月内被用户用钱投票", empty: "今日无" },
-  in: { title: "搬进中国", cls: "n-arb", desc: "其他区在榜、中国区空缺，按可执行度排序，动手前需人工复核", empty: "今日无命中" },
-  out: { title: "搬出海", cls: "n-new", desc: "中国区在榜、海外空缺，按可执行度排序，动手前需人工复核", empty: "今日无命中" },
-};
+function typeMeta(t) {
+  const hl = homeLabel();
+  if (t === "new") return { title: "今日动态 · 新 App 冲榜", cls: "n-new", desc: "在榜且上架 ≤30 天", empty: "今日无" };
+  if (t === "fresh") return { title: "被验证的信号", cls: "n-fresh", desc: "在榜且上架 31-90 天，三个月内被用户用钱投票", empty: "今日无" };
+  if (t === "in") return { title: `搬进${hl}`, cls: "n-arb", desc: `其他区在榜、${hl}区空缺，按可执行度排序，动手前需人工复核`, empty: "今日无命中" };
+  return { title: `搬出${hl}`, cls: "n-new", desc: `${hl}区在榜、海外空缺，按可执行度排序，动手前需人工复核`, empty: "今日无命中" };
+}
 
 function renderList() {
   const el = $("#list");
@@ -128,10 +174,10 @@ function renderList() {
   }
   for (const t of groups) {
     const rows = filtered(t);
-    const meta = TYPE_META[t];
-    html += `<div class="list-head"><b class="${meta.cls}">${meta.title}</b><span>${meta.desc} · ${rows.length}</span></div>`;
+    const meta = typeMeta(t);
+    html += `<div class="list-head"><b class="${meta.cls}">${esc(meta.title)}</b><span>${esc(meta.desc)} · ${rows.length}</span></div>`;
     if (t === "in" && cat === "app") {
-      html += `<div class="day-note">已默认只看应用：游戏进国需要版号，难度完全不同。点上方「游戏」筛选可切换。</div>`;
+      html += `<div class="day-note">已默认只看应用${home === "cn" ? "：游戏进国需要版号，难度完全不同。点上方「游戏」筛选可切换。" : "。"}</div>`;
     }
     html += rows.length ? rows.map(rowHtml).join("") : `<div class="empty-block">${meta.empty}</div>`;
   }
@@ -151,8 +197,10 @@ function renderHeroAndStats() {
   const n = (t) => dayData.items.filter((a) => a.type === t).length;
   setText("#statNew", n("new"));
   setText("#statFresh", n("fresh"));
-  setText("#statIn", dayData.items.filter((a) => a.type === "arb" && a.direction === "in").length);
-  setText("#statOut", dayData.items.filter((a) => a.type === "arb" && a.direction === "out").length);
+  setText("#statIn", dayData.items.filter((a) => directionOf(a) === "in").length);
+  setText("#statOut", dayData.items.filter((a) => directionOf(a) === "out").length);
+  setText("#statInLabel", `搬进${homeLabel()}`);
+  setText("#statOutLabel", `搬出${homeLabel()}`);
 
   const panel = $("#heroPanel");
   if (!panel) return;
@@ -179,9 +227,33 @@ async function selectDay(i) {
   renderList();
 }
 
+// 我的市场变化时同步两个机会 Tab 与统计的文案
+function syncHomeLabels() {
+  const hl = homeLabel();
+  const inBtn = document.querySelector('[data-tab="in"]');
+  const outBtn = document.querySelector('[data-tab="out"]');
+  if (inBtn) inBtn.textContent = `搬进${hl}`;
+  if (outBtn) outBtn.textContent = `搬出${hl}`;
+  setText("#statInLabel", `搬进${hl}`);
+  setText("#statOutLabel", `搬出${hl}`);
+}
+
 async function init() {  const cfg = await jf("data/index.json");
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; }
   for (const r of regions) REGION_MAP[r.cc] = r;
+  // 我的市场选择器
+  const homeSel = $("#homeSel");
+  if (homeSel) {
+    homeSel.innerHTML = regions.map((r) => `<option value="${r.cc}"${r.cc === home ? " selected" : ""}>${r.label}</option>`).join("");
+    homeSel.value = home;
+    homeSel.addEventListener("change", () => {
+      home = homeSel.value;
+      localStorage.setItem("vw_home", home);
+      syncHomeLabels();
+      renderList(); renderHeroAndStats();
+    });
+  }
+  syncHomeLabels();
   // 区域筛选 chip 动态生成（与管道配置一致）
   $("#regionChips").innerHTML =
     `<button data-region="all" class="on">全部地区</button>` +

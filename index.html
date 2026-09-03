@@ -7,7 +7,7 @@
 <meta name="description" content="每天自动追踪 App Store 美区与中国区榜单：新 App 冲榜、早期赚钱信号、跨区搬运机会。">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0c10">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 
@@ -41,8 +41,8 @@
   <div class="stats" id="stats">
     <div class="stat"><b id="statNew">–</b><span>新 App 冲榜</span></div>
     <div class="stat"><b id="statFresh">–</b><span>被验证的信号</span></div>
-    <div class="stat"><b id="statIn" style="color:var(--fresh)">–</b><span>搬进中国</span></div>
-    <div class="stat"><b id="statOut" style="color:var(--accent)">–</b><span>搬出海</span></div>
+    <div class="stat"><b id="statIn" style="color:var(--fresh)">–</b><span id="statInLabel">搬进中国</span></div>
+    <div class="stat"><b id="statOut" style="color:var(--accent)">–</b><span id="statOutLabel">搬出海</span></div>
   </div>
 </header>
 
@@ -50,10 +50,15 @@
   <section class="intel" id="intel">
     <div class="section-head">
       <h2>今日情报</h2>
-      <div class="date-nav">
-        <button id="prevDay" class="icon-btn" title="前一天" aria-label="前一天">&larr;</button>
-        <select id="dateSel" aria-label="选择日期"></select>
-        <button id="nextDay" class="icon-btn" title="后一天" aria-label="后一天">&rarr;</button>
+      <div class="section-head-right">
+        <label class="home-sel">我的市场
+          <select id="homeSel" aria-label="选择我的市场"></select>
+        </label>
+        <div class="date-nav">
+          <button id="prevDay" class="icon-btn" title="前一天" aria-label="前一天">&larr;</button>
+          <select id="dateSel" aria-label="选择日期"></select>
+          <button id="nextDay" class="icon-btn" title="后一天" aria-label="后一天">&rarr;</button>
+        </div>
       </div>
     </div>
 
@@ -131,6 +136,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=7"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>

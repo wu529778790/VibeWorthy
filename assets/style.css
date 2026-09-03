@@ -146,6 +146,12 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 
 /* 情报区 */
 .section-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.section-head-right { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.home-sel { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.home-sel select {
+  background: var(--panel); color: var(--text); border: 1px solid var(--line);
+  border-radius: var(--radius-ctl); padding: 7px 12px; font-size: 13.5px;
+}
 .date-nav { display: flex; gap: 8px; align-items: center; }
 .date-nav select {
   background: var(--panel); color: var(--text); border: 1px solid var(--line);

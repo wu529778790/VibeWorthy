@@ -35,49 +35,49 @@
  ],
  "candidates": [
   {
-   "id": "497716362",
-   "name": "TonalEnergy Tuner & Metronome",
-   "developer": "TonalEnergy, Inc",
-   "category": "Music",
+   "id": "493619333",
+   "name": "MLB",
+   "developer": "MLB",
+   "category": "Sports",
    "is_game": false,
    "is_indie": null,
-   "score": 4,
+   "score": 2,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2012-02-17T16:24:35-07:00",
-   "age_days": null,
+   "releaseDate": "2012-02-29T12:29:04Z",
+   "age_days": 5301,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #16（美国）"
+     "evidence": "grossing 榜 #97（美国）"
     },
     "cn": {
      "available": true,
-     "name": "TonalEnergy 调音器—节拍器"
+     "name": "MLB"
     },
     "jp": {
      "available": true,
-     "name": "TonalEnergyチューナーとメトロノーム"
+     "name": "MLB"
     },
     "kr": {
      "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
+     "name": "MLB"
     },
     "tw": {
      "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
+     "name": "MLB"
     },
     "hk": {
      "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
+     "name": "MLB"
     },
     "gb": {
      "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
+     "name": "MLB"
     },
     "de": {
      "available": true,
-     "name": "TonalEnergy Stimmgerät & Metro"
+     "name": "MLB"
     }
    },
    "arbitrage_hint": null,
@@ -85,49 +85,49 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "916366645",
-   "name": "Procreate Pocket",
-   "developer": "Savage Interactive Pty Ltd",
-   "category": "Graphics & Design",
+   "id": "1438779037",
+   "name": "Skylight App",
+   "developer": "Skylight Frame",
+   "category": "Photo & Video",
    "is_game": false,
    "is_indie": null,
-   "score": 4,
+   "score": 2,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2014-12-17T14:48:10-07:00",
-   "age_days": null,
+   "releaseDate": "2018-10-15T09:35:15Z",
+   "age_days": 2881,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #17（美国）"
+     "evidence": "grossing 榜 #100（美国）"
     },
     "cn": {
      "available": true,
-     "name": "Procreate Pocket"
+     "name": "Skylight App"
     },
     "jp": {
      "available": true,
-     "name": "Procreate Pocket"
+     "name": "Skylight App"
     },
     "kr": {
      "available": true,
-     "name": "Procreate Pocket"
+     "name": "Skylight App"
     },
     "tw": {
      "available": true,
-     "name": "Procreate Pocket"
+     "name": "Skylight App"
     },
     "hk": {
      "available": true,
-     "name": "Procreate Pocket"
+     "name": "Skylight App"
     },
     "gb": {
      "available": true,
-     "name": "Procreate Pocket"
+     "name": "Skylight App"
     },
     "de": {
      "available": true,
-     "name": "Procreate Pocket"
+     "name": "Skylight App"
     }
    },
    "arbitrage_hint": null,
@@ -135,83 +135,181 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "301387274",
-   "name": "Pocket God",
-   "developer": "Bolt Creative",
-   "category": "Entertainment",
+   "id": "1264484428",
+   "name": "趣智校园",
+   "developer": "深圳市凯路创新科技有限公司",
+   "category": "Utilities",
    "is_game": false,
    "is_indie": null,
-   "score": 6,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2009-01-09T13:49:21-07:00",
-   "age_days": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2017-08-01T19:26:21Z",
+   "age_days": 3320,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #20（美国）"
+     "name": "趣智校园"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #95（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "趣智校园"
+    },
+    "kr": {
+     "available": true,
+     "name": "趣智校园"
+    },
+    "tw": {
+     "available": true,
+     "name": "趣智校园"
+    },
+    "hk": {
+     "available": true,
+     "name": "趣智校园"
+    },
+    "gb": {
+     "available": true,
+     "name": "趣智校园"
+    },
+    "de": {
+     "available": true,
+     "name": "趣智校园"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "521055533",
+   "name": "出会い・出会い系はハッピー｜マッチングアプリ｜マッチング",
+   "developer": "株式会社アイベック",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2012-06-21T04:11:31Z",
+   "age_days": 5188,
+   "regions": {
+    "us": {
+     "available": false
     },
     "cn": {
      "available": false
     },
     "jp": {
      "available": true,
-     "name": "Pocket God"
+     "evidence": "grossing 榜 #96（日本）"
     },
     "kr": {
-     "available": true,
-     "name": "Pocket God"
+     "available": false
     },
     "tw": {
-     "available": true,
-     "name": "Pocket God"
+     "available": false
     },
     "hk": {
-     "available": true,
-     "name": "Pocket God"
+     "available": false
     },
     "gb": {
-     "available": true,
-     "name": "Pocket God"
+     "available": false
     },
     "de": {
      "available": false
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/德国",
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
    "missing_regions": [
+    "us",
     "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
     "de"
    ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "288419283",
-   "name": "RadarScope",
-   "developer": "Base Velocity, LLC",
-   "category": "Weather",
+   "id": "1432582444",
+   "name": "旅行英会話 - Help me Travel",
+   "developer": "バイリンガール",
+   "category": "Travel",
    "is_game": false,
    "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2019-02-12T00:00:00-07:00",
-   "age_days": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2018-09-27T15:58:56Z",
+   "age_days": 2899,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #28（美国）"
+     "name": "旅行英会話 - Help me Travel"
+    },
+    "cn": {
+     "available": true,
+     "name": "旅行英会話 - Help me Travel"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #96（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "旅行英会話 - Help me Travel"
+    },
+    "tw": {
+     "available": true,
+     "name": "旅行英会話 - Help me Travel"
+    },
+    "hk": {
+     "available": true,
+     "name": "旅行英会話 - Help me Travel"
+    },
+    "gb": {
+     "available": true,
+     "name": "旅行英会話 - Help me Travel"
+    },
+    "de": {
+     "available": true,
+     "name": "旅行英会話 - Help me Travel"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1495930546",
+   "name": "Rakuten Fashion ファッション通販も楽天で！",
+   "developer": "Rakuten Group, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2020-06-28T07:00:00Z",
+   "age_days": 2259,
+   "regions": {
+    "us": {
+     "available": false
     },
     "cn": {
      "available": false
     },
     "jp": {
      "available": true,
-     "name": "RadarScope"
+     "evidence": "free 榜 #94（日本）"
     },
     "kr": {
-     "available": true,
-     "name": "RadarScope"
+     "available": false
     },
     "tw": {
      "available": false
@@ -220,575 +318,478 @@
      "available": false
     },
     "gb": {
-     "available": true,
-     "name": "RadarScope"
+     "available": false
     },
     "de": {
-     "available": true,
-     "name": "RadarScope"
+     "available": false
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港",
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
    "missing_regions": [
+    "us",
     "cn",
+    "kr",
     "tw",
-    "hk"
+    "hk",
+    "gb",
+    "de"
    ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1303222868",
-   "name": "Paprika Recipe Manager 3",
-   "developer": "Hindsight Labs LLC",
-   "category": "Food & Drink",
+   "id": "878577184",
+   "name": "SHEIN - オンラインショッピング",
+   "developer": "ROADGET BUSINESS PTE. LTD.",
+   "category": "Shopping",
    "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2017-11-15T03:55:29-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #30（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Paprika食谱管理3"
-    },
-    "jp": {
-     "available": true,
-     "name": "Paprika レシピ・マネージャー３"
-    },
-    "kr": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "tw": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "hk": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "gb": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "de": {
-     "available": true,
-     "name": "Paprika Rezept-Manager 3"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "404990064",
-   "name": "SkyView®",
-   "developer": "Terminal Eleven LLC",
-   "category": "Education",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2010-12-10T14:27:03-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #32（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "jp": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "kr": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "tw": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "hk": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "gb": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "de": {
-     "available": true,
-     "name": "SkyView®"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "category": "Music",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2026-08-19T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #34（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "jp": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "kr": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "tw": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "hk": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "gb": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "de": {
-     "available": true,
-     "name": "play_music_theory"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "379485721",
-   "name": "Blood Type Diet®",
-   "developer": "D'Adamo Personalized Nutrition®",
-   "category": "Health & Fitness",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2010-07-06T15:43:41-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #38（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "jp": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "kr": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "tw": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "hk": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "gb": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "de": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "432850619",
-   "name": "FL Studio Mobile",
-   "developer": "Image Line Software",
-   "category": "Music",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2011-06-21T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #41（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "FL Studio Mobile"
-    },
-    "jp": {
-     "available": true,
-     "name": "FL Studio Mobile"
-    },
-    "kr": {
-     "available": true,
-     "name": "FL Studio Mobile"
-    },
-    "tw": {
-     "available": true,
-     "name": "FL Studio Mobile"
-    },
-    "hk": {
-     "available": true,
-     "name": "FL Studio Mobile"
-    },
-    "gb": {
-     "available": true,
-     "name": "FL Studio Mobile"
-    },
-    "de": {
-     "available": true,
-     "name": "FL Studio Mobile"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "586149216",
-   "name": "Monash FODMAP Diet",
-   "developer": "Monash University",
-   "category": "Medical",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2012-12-17T10:43:36-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #42（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "jp": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "kr": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "tw": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "hk": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "gb": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "de": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1406710800",
-   "name": "Stardew Valley",
-   "developer": "ConcernedApe",
-   "category": "Games",
-   "is_game": true,
    "is_indie": null,
    "score": 5,
    "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2018-10-24T00:00:00-07:00",
-   "age_days": null,
+   "source_region": "jp",
+   "releaseDate": "2014-05-20T03:45:36Z",
+   "age_days": 4490,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #11（美国）"
+     "name": "SHEIN - Shopping Online"
     },
     "cn": {
      "available": false
     },
     "jp": {
      "available": true,
-     "name": "Stardew Valley 「スターデューバレー」"
+     "evidence": "free 榜 #95（日本）"
     },
     "kr": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "SHEIN - 온라인 쇼핑"
     },
     "tw": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "SHEIN購物：線上購物"
     },
     "hk": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "SHEIN購物：線上購物"
     },
     "gb": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "SHEIN-Shopping Online"
     },
     "de": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "SHEIN - Shopping Online"
     }
    },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
    "missing_regions": [
     "cn"
    ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1461751938",
-   "name": "Purple Place - Classic Games",
-   "developer": "Semyon Popov",
-   "category": "Games",
-   "is_game": true,
+   "id": "1303314426",
+   "name": "アソビュー！：休日の便利でお得な遊び予約アプリ",
+   "developer": "ASOVIEW Inc.",
+   "category": "Travel",
+   "is_game": false,
    "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2019-05-17T15:03:24-07:00",
-   "age_days": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2022-08-02T07:00:00Z",
+   "age_days": 1494,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #13（美国）"
+     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
+    },
+    "cn": {
+     "available": true,
+     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #96（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
+    },
+    "tw": {
+     "available": true,
+     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
+    },
+    "hk": {
+     "available": true,
+     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
+    },
+    "gb": {
+     "available": true,
+     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
+    },
+    "de": {
+     "available": true,
+     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "465887673",
+   "name": "e＋(イープラス)　チケット・ニュース・スマチケ",
+   "developer": "eplus inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2011-10-26T07:00:00Z",
+   "age_days": 5427,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
+    },
+    "cn": {
+     "available": true,
+     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #97（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
+    },
+    "tw": {
+     "available": true,
+     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
+    },
+    "hk": {
+     "available": true,
+     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
+    },
+    "gb": {
+     "available": true,
+     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "667861049",
+   "name": "フリマアプリはメルカリ - メルペイのスマホ決済でもっとお得",
+   "developer": "Mercari, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2013-07-22T05:11:05Z",
+   "age_days": 4792,
+   "regions": {
+    "us": {
+     "available": false
     },
     "cn": {
      "available": false
     },
     "jp": {
      "available": true,
-     "name": "Purple Place - Classic Games"
+     "evidence": "free 榜 #99（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "351785536",
+   "name": "JAL",
+   "developer": "Japan Airlines Co., Ltd.",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2010-02-15T01:57:04Z",
+   "age_days": 6045,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Japan Airlines"
+    },
+    "cn": {
+     "available": true,
+     "name": "Japan Airlines"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #100（日本）"
     },
     "kr": {
      "available": true,
-     "name": "Purple Place - Classic Games"
+     "name": "Japan Airlines"
     },
     "tw": {
      "available": true,
-     "name": "Purple Place - Classic Games"
+     "name": "Japan Airlines"
     },
     "hk": {
      "available": true,
-     "name": "Purple Place - Classic Games"
+     "name": "Japan Airlines"
     },
     "gb": {
      "available": true,
-     "name": "Purple Place - Classic Games"
+     "name": "Japan Airlines"
     },
     "de": {
      "available": true,
-     "name": "Purple Place - Classic Games"
+     "name": "Japan Airlines"
     }
    },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6747059622",
+   "name": "PHOTOISM - 포토이즘",
+   "developer": "Seobuk",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "kr",
+   "releaseDate": "2025-06-27T07:00:00Z",
+   "age_days": 434,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "evidence": "free 榜 #64（韩国）"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "跨区机会：韩国区在榜，未上架：美国/中国/日本/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "cn",
+    "jp",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1636235979",
+   "name": "ReelShort - 드라마 & TV 실시간",
+   "developer": "NewLeaf Publishing",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "kr",
+   "releaseDate": "2022-08-07T07:00:00Z",
+   "age_days": 1489,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ReelShort - オリジナル短尺ドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "evidence": "free 榜 #78（韩国）"
+    },
+    "tw": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
    "missing_regions": [
     "cn"
    ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "824305459",
-   "name": "Papa's Freezeria To Go!",
-   "developer": "Flipline Studios",
-   "category": "Games",
-   "is_game": true,
+   "id": "6445905219",
+   "name": "DramaBox - 영화와 숏폼 드라마",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
    "is_indie": null,
    "score": 5,
    "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2014-02-26T15:08:16-07:00",
-   "age_days": null,
+   "source_region": "kr",
+   "releaseDate": "2023-04-18T07:00:00Z",
+   "age_days": 1235,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #15（美国）"
+     "name": "DramaBox - Stream Drama Shorts"
     },
     "cn": {
      "available": false
     },
     "jp": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "DramaBox（ドラマボックス） -ショートドラマ見放題"
     },
     "kr": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "evidence": "free 榜 #97（韩国）"
     },
     "tw": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
     },
     "hk": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
     },
     "gb": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "DramaBox - Stream Drama Shorts"
     },
     "de": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "DramaBox - Filme und Dramen"
     }
    },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
    "missing_regions": [
     "cn"
    ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "6758328352",
-   "name": "Scritchy Scratchy",
-   "developer": "Funday Games ApS",
-   "category": "Games",
-   "is_game": true,
+   "id": "333903271",
+   "name": "X",
+   "developer": "X Corp.",
+   "category": "뉴스",
+   "is_game": null,
    "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2026-03-18T00:00:00-07:00",
+   "score": 1,
+   "direction": "cross",
+   "source_region": "kr",
+   "releaseDate": "2009-10-09T12:50:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #18（美国）"
+     "name": "X"
     },
     "cn": {
-     "available": false
+     "available": true,
+     "name": "X（前身为Twitter）"
     },
     "jp": {
      "available": true,
-     "name": "Scritchy Scratchy"
+     "name": "X"
     },
     "kr": {
      "available": true,
-     "name": "Scritchy Scratchy"
+     "evidence": "free 榜 #98（韩国）"
     },
     "tw": {
      "available": true,
-     "name": "Scritchy Scratchy"
+     "name": "X（前身為Twitter）"
     },
     "hk": {
      "available": true,
-     "name": "Scritchy Scratchy"
+     "name": "X（前身為Twitter）"
     },
     "gb": {
      "available": true,
-     "name": "Scritchy Scratchy"
+     "name": "X"
     },
     "de": {
      "available": true,
-     "name": "Scritchy Scratchy"
+     "name": "X"
     }
    },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1631859420",
-   "name": "After Inc.",
-   "developer": "Ndemic Creations",
-   "category": "Games",
-   "is_game": true,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2024-11-26T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #19（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "アフターインク (劫後株式会社)"
-    },
-    "kr": {
-     "available": true,
-     "name": "재건 주식회사"
-    },
-    "tw": {
-     "available": true,
-     "name": "劫後公司"
-    },
-    "hk": {
-     "available": true,
-     "name": "劫後公司"
-    },
-    "gb": {
-     "available": true,
-     "name": "After Inc."
-    },
-    "de": {
-     "available": true,
-     "name": "After Inc."
-    }
-   },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
+   "arbitrage_hint": null,
+   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

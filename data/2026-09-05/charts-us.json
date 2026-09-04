@@ -51,16 +51,6 @@
    "rank": 5
   },
   {
-   "id": "1621328561",
-   "bundleId": "com.scopely.monopolygo",
-   "name": "MONOPOLY GO!",
-   "developer": "Scopely, Inc.",
-   "releaseDate": "2023-04-11T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 6
-  },
-  {
    "id": "530168168",
    "bundleId": "com.cbsvideo.app",
    "name": "Paramount+",
@@ -68,6 +58,16 @@
    "releaseDate": "2013-03-14T00:41:45-07:00",
    "category": "Entertainment",
    "category_id": "6016",
+   "rank": 6
+  },
+  {
+   "id": "1621328561",
+   "bundleId": "com.scopely.monopolygo",
+   "name": "MONOPOLY GO!",
+   "developer": "Scopely, Inc.",
+   "releaseDate": "2023-04-11T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 7
   },
   {
@@ -91,16 +91,6 @@
    "rank": 9
   },
   {
-   "id": "288429040",
-   "bundleId": "com.linkedin.LinkedIn",
-   "name": "LinkedIn: Community & Network",
-   "developer": "LinkedIn Corporation",
-   "releaseDate": "2019-02-03T00:00:00-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 10
-  },
-  {
    "id": "1666653815",
    "bundleId": "com.wbd.stream",
    "name": "HBO Max: Stream Movies & TV",
@@ -108,6 +98,16 @@
    "releaseDate": "2023-05-22T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
+   "rank": 10
+  },
+  {
+   "id": "288429040",
+   "bundleId": "com.linkedin.LinkedIn",
+   "name": "LinkedIn: Community & Network",
+   "developer": "LinkedIn Corporation",
+   "releaseDate": "2019-02-03T00:00:00-07:00",
+   "category": "Business",
+   "category_id": "6000",
    "rank": 11
   },
   {
@@ -141,13 +141,13 @@
    "rank": 14
   },
   {
-   "id": "1623318294",
-   "bundleId": "com.mergegame.icookie",
-   "name": "Gossip Harbor®: Merge & Story",
-   "developer": "Microfun Limited",
-   "releaseDate": "2022-07-07T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "1446075923",
+   "bundleId": "com.disney.disneyplus",
+   "name": "Disney+",
+   "developer": "Disney",
+   "releaseDate": "2019-11-11T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 15
   },
   {
@@ -161,13 +161,13 @@
    "rank": 16
   },
   {
-   "id": "1446075923",
-   "bundleId": "com.disney.disneyplus",
-   "name": "Disney+",
-   "developer": "Disney",
-   "releaseDate": "2019-11-11T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
+   "id": "1623318294",
+   "bundleId": "com.mergegame.icookie",
+   "name": "Gossip Harbor®: Merge & Story",
+   "developer": "Microfun Limited",
+   "releaseDate": "2022-07-07T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 17
   },
   {
@@ -241,16 +241,6 @@
    "rank": 24
   },
   {
-   "id": "1606549505",
-   "bundleId": "com.dreamgames.royalkingdom",
-   "name": "Royal Kingdom",
-   "developer": "Dream Games",
-   "releaseDate": "2024-11-21T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 25
-  },
-  {
    "id": "379693831",
    "bundleId": "com.audible.iphone",
    "name": "Audible: Audiobooks & Podcasts",
@@ -258,6 +248,16 @@
    "releaseDate": "2010-07-10T12:50:29-07:00",
    "category": "Books",
    "category_id": "6018",
+   "rank": 25
+  },
+  {
+   "id": "1606549505",
+   "bundleId": "com.dreamgames.royalkingdom",
+   "name": "Royal Kingdom",
+   "developer": "Dream Games",
+   "releaseDate": "2024-11-21T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 26
   },
   {
@@ -271,16 +271,6 @@
    "rank": 27
   },
   {
-   "id": "6443575749",
-   "bundleId": "com.gof.global",
-   "name": "Whiteout Survival",
-   "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2023-02-12T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 28
-  },
-  {
    "id": "319881193",
    "bundleId": "com.grindrguy.grindrx",
    "name": "Grindr - Gay Dating & Chat",
@@ -288,17 +278,17 @@
    "releaseDate": "2009-06-24T18:15:02-07:00",
    "category": "Social Networking",
    "category_id": "6005",
-   "rank": 29
+   "rank": 28
   },
   {
-   "id": "376510438",
-   "bundleId": "com.hulu.plus",
-   "name": "Hulu: Stream TV shows & movies",
-   "developer": "Hulu, LLC",
-   "releaseDate": "2010-06-29T11:39:25-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 30
+   "id": "6443575749",
+   "bundleId": "com.gof.global",
+   "name": "Whiteout Survival",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2023-02-12T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 29
   },
   {
    "id": "327630330",
@@ -308,16 +298,26 @@
    "releaseDate": "2009-09-29T13:44:23-07:00",
    "category": "Productivity",
    "category_id": "6007",
+   "rank": 30
+  },
+  {
+   "id": "376510438",
+   "bundleId": "com.hulu.plus",
+   "name": "Hulu: Stream TV shows & movies",
+   "developer": "Hulu, LLC",
+   "releaseDate": "2010-06-29T11:39:25-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 31
   },
   {
-   "id": "6503272652",
-   "bundleId": "com.readygo.barrel.ios",
-   "name": "Last Z: Survival Shooter",
-   "developer": "Omnilojo Pte Ltd",
-   "releaseDate": "2025-04-24T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "545519333",
+   "bundleId": "com.amazon.aiv.AIVApp",
+   "name": "Amazon Prime Video",
+   "developer": "AMZN Mobile LLC",
+   "releaseDate": "2012-07-31T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 32
   },
   {
@@ -331,6 +331,16 @@
    "rank": 33
   },
   {
+   "id": "6503272652",
+   "bundleId": "com.readygo.barrel.ios",
+   "name": "Last Z: Survival Shooter",
+   "developer": "Omnilojo Pte Ltd",
+   "releaseDate": "2025-04-24T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 34
+  },
+  {
    "id": "6448786147",
    "bundleId": "com.lastwar.ios",
    "name": "Last War:Survival",
@@ -338,27 +348,7 @@
    "releaseDate": "2023-08-02T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 34
-  },
-  {
-   "id": "545519333",
-   "bundleId": "com.amazon.aiv.AIVApp",
-   "name": "Amazon Prime Video",
-   "developer": "AMZN Mobile LLC",
-   "releaseDate": "2012-07-31T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
    "rank": 35
-  },
-  {
-   "id": "686449807",
-   "bundleId": "ph.telegra.Telegraph",
-   "name": "Telegram Messenger",
-   "developer": "Telegram FZ-LLC",
-   "releaseDate": "2013-08-14T00:00:00-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 36
   },
   {
    "id": "341232718",
@@ -368,7 +358,7 @@
    "releaseDate": "2009-12-07T18:04:45-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 37
+   "rank": 36
   },
   {
    "id": "672902340",
@@ -378,7 +368,27 @@
    "releaseDate": "2013-08-07T15:24:16-07:00",
    "category": "Navigation",
    "category_id": "6010",
+   "rank": 37
+  },
+  {
+   "id": "317469184",
+   "bundleId": "com.espn.ScoreCenter",
+   "name": "ESPN: Live Sports & Scores",
+   "developer": "Disney",
+   "releaseDate": "2009-06-01T23:42:49-07:00",
+   "category": "Sports",
+   "category_id": "6004",
    "rank": 38
+  },
+  {
+   "id": "686449807",
+   "bundleId": "ph.telegra.Telegraph",
+   "name": "Telegram Messenger",
+   "developer": "Telegram FZ-LLC",
+   "releaseDate": "2013-08-14T00:00:00-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 39
   },
   {
    "id": "595287172",
@@ -388,16 +398,6 @@
    "releaseDate": "2013-02-05T22:50:22-07:00",
    "category": "Lifestyle",
    "category_id": "6012",
-   "rank": 39
-  },
-  {
-   "id": "6471045672",
-   "bundleId": "com.fatmerge.global",
-   "name": "Tasty Travels: Merge Game",
-   "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2024-04-11T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
    "rank": 40
   },
   {
@@ -411,34 +411,14 @@
    "rank": 41
   },
   {
-   "id": "638689075",
-   "bundleId": "com.playrix.township-ios",
-   "name": "Township",
-   "developer": "Playrix",
-   "releaseDate": "2013-10-23T18:11:48-07:00",
+   "id": "6471045672",
+   "bundleId": "com.fatmerge.global",
+   "name": "Tasty Travels: Merge Game",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2024-04-11T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 42
-  },
-  {
-   "id": "317469184",
-   "bundleId": "com.espn.ScoreCenter",
-   "name": "ESPN: Live Sports & Scores",
-   "developer": "Disney",
-   "releaseDate": "2009-06-01T23:42:49-07:00",
-   "category": "Sports",
-   "category_id": "6004",
-   "rank": 43
-  },
-  {
-   "id": "1510944943",
-   "bundleId": "com.codeway.cleanerplus",
-   "name": "Cleanup: Phone Storage Cleaner",
-   "developer": "DEEP FLOW SOFTWARE SERVICES",
-   "releaseDate": "2020-12-05T00:00:00-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
-   "rank": 44
   },
   {
    "id": "1149994032",
@@ -448,27 +428,37 @@
    "releaseDate": "2016-11-24T15:31:38-07:00",
    "category": "Photo & Video",
    "category_id": "6008",
+   "rank": 43
+  },
+  {
+   "id": "638689075",
+   "bundleId": "com.playrix.township-ios",
+   "name": "Township",
+   "developer": "Playrix",
+   "releaseDate": "2013-10-23T18:11:48-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 44
+  },
+  {
+   "id": "1510944943",
+   "bundleId": "com.codeway.cleanerplus",
+   "name": "Cleanup: Phone Storage Cleaner",
+   "developer": "DEEP FLOW SOFTWARE SERVICES",
+   "releaseDate": "2020-12-05T00:00:00-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
    "rank": 45
   },
   {
-   "id": "333903271",
-   "bundleId": "com.atebits.Tweetie2",
-   "name": "X",
-   "developer": "X Corp.",
-   "releaseDate": "2009-10-09T12:50:00-07:00",
-   "category": "News",
-   "category_id": "6009",
-   "rank": 46
-  },
-  {
-   "id": "6449094229",
-   "bundleId": "net.peakgames.match",
-   "name": "Match Factory!",
-   "developer": "Peak Games",
-   "releaseDate": "2023-11-01T00:00:00-07:00",
+   "id": "1098157959",
+   "bundleId": "com.topgamesinc.evony",
+   "name": "Evony",
+   "developer": "TOP GAMES INC.",
+   "releaseDate": "2016-04-26T19:06:23-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 47
+   "rank": 46
   },
   {
    "id": "552602056",
@@ -478,7 +468,27 @@
    "releaseDate": "2012-09-10T00:00:00-07:00",
    "category": "Education",
    "category_id": "6017",
+   "rank": 47
+  },
+  {
+   "id": "333903271",
+   "bundleId": "com.atebits.Tweetie2",
+   "name": "X",
+   "developer": "X Corp.",
+   "releaseDate": "2009-10-09T12:50:00-07:00",
+   "category": "News",
+   "category_id": "6009",
    "rank": 48
+  },
+  {
+   "id": "6449094229",
+   "bundleId": "net.peakgames.match",
+   "name": "Match Factory!",
+   "developer": "Peak Games",
+   "releaseDate": "2023-11-01T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 49
   },
   {
    "id": "1105855019",
@@ -488,27 +498,7 @@
    "releaseDate": "2016-08-24T21:13:46-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 49
-  },
-  {
-   "id": "1300146617",
-   "bundleId": "com.dts.freefireth",
-   "name": "Free Fire: 9th Anniversary",
-   "developer": "GARENA INTERNATIONAL I PRIVATE LIMITED",
-   "releaseDate": "2017-12-07T19:42:29-07:00",
-   "category": "Games",
-   "category_id": "6014",
    "rank": 50
-  },
-  {
-   "id": "529479190",
-   "bundleId": "com.supercell.magic",
-   "name": "Clash of Clans",
-   "developer": "Supercell",
-   "releaseDate": "2012-08-02T01:24:58-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 51
   },
   {
    "id": "426826309",
@@ -518,27 +508,7 @@
    "releaseDate": "2011-03-23T23:41:32-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 52
-  },
-  {
-   "id": "6751056652",
-   "bundleId": "com.loomgames.pixelflow",
-   "name": "Pixel Flow!",
-   "developer": "Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi",
-   "releaseDate": "2025-08-17T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 53
-  },
-  {
-   "id": "1522122685",
-   "bundleId": "com.newsclapper.video",
-   "name": "Clapper: Video, Live, Chat",
-   "developer": "CLAPPER MEDIA GROUP INC.",
-   "releaseDate": "2020-07-10T00:00:00-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 54
+   "rank": 51
   },
   {
    "id": "1308415878",
@@ -548,7 +518,27 @@
    "releaseDate": "2017-11-15T03:42:12-07:00",
    "category": "Sports",
    "category_id": "6004",
-   "rank": 55
+   "rank": 52
+  },
+  {
+   "id": "1300146617",
+   "bundleId": "com.dts.freefireth",
+   "name": "Free Fire: 9th Anniversary",
+   "developer": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+   "releaseDate": "2017-12-07T19:42:29-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 53
+  },
+  {
+   "id": "529479190",
+   "bundleId": "com.supercell.magic",
+   "name": "Clash of Clans",
+   "developer": "Supercell",
+   "releaseDate": "2012-08-02T01:24:58-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 54
   },
   {
    "id": "985746746",
@@ -558,16 +548,26 @@
    "releaseDate": "2015-05-21T00:08:40-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 55
+  },
+  {
+   "id": "1502936453",
+   "bundleId": "com.ladder.bootcamp",
+   "name": "LADDER Strength Training Plans",
+   "developer": "Ladder Technologies, Inc.",
+   "releaseDate": "2020-06-23T00:00:00-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 56
   },
   {
-   "id": "6572296119",
-   "bundleId": "chat.beta.tipsy",
-   "name": "Tipsy Chat: Live Your Story",
-   "developer": "LIGHTSPEED INTELLIGENCE LTD",
-   "releaseDate": "2024-08-15T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
+   "id": "6751056652",
+   "bundleId": "com.loomgames.pixelflow",
+   "name": "Pixel Flow!",
+   "developer": "Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi",
+   "releaseDate": "2025-08-17T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 57
   },
   {
@@ -581,24 +581,14 @@
    "rank": 58
   },
   {
-   "id": "1502936453",
-   "bundleId": "com.ladder.bootcamp",
-   "name": "LADDER Strength Training Plans",
-   "developer": "Ladder Technologies, Inc.",
-   "releaseDate": "2020-06-23T00:00:00-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
+   "id": "6572296119",
+   "bundleId": "chat.beta.tipsy",
+   "name": "Tipsy Chat: Live Your Story",
+   "developer": "LIGHTSPEED INTELLIGENCE LTD",
+   "releaseDate": "2024-08-15T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 59
-  },
-  {
-   "id": "307569751",
-   "bundleId": "com.magmic.NYTCrosswords09",
-   "name": "NYT Games: Wordle & Crossword",
-   "developer": "The New York Times Company",
-   "releaseDate": "2009-03-26T19:01:58-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 60
   },
   {
    "id": "1636235979",
@@ -608,57 +598,17 @@
    "releaseDate": "2022-08-24T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
+   "rank": 60
+  },
+  {
+   "id": "1522122685",
+   "bundleId": "com.newsclapper.video",
+   "name": "Clapper: Video, Live, Chat",
+   "developer": "CLAPPER MEDIA GROUP INC.",
+   "releaseDate": "2020-07-10T00:00:00-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
    "rank": 61
-  },
-  {
-   "id": "1668000334",
-   "bundleId": "ai.perplexity.app",
-   "name": "Perplexity - AI Search & Chat",
-   "developer": "Perplexity AI, Inc.",
-   "releaseDate": "2023-03-27T00:00:00-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 62
-  },
-  {
-   "id": "1274132545",
-   "bundleId": "com.totalbattle",
-   "name": "Total Battle: War Strategy",
-   "developer": "Scorewarrior",
-   "releaseDate": "2018-10-20T08:45:58-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 63
-  },
-  {
-   "id": "6445905219",
-   "bundleId": "com.storymatrix.drama",
-   "name": "DramaBox - Stream Drama Shorts",
-   "developer": "STORYMATRIX PTE. LTD.",
-   "releaseDate": "2023-04-18T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 64
-  },
-  {
-   "id": "1098157959",
-   "bundleId": "com.topgamesinc.evony",
-   "name": "Evony",
-   "developer": "TOP GAMES INC.",
-   "releaseDate": "2016-04-26T19:06:23-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 65
-  },
-  {
-   "id": "336353151",
-   "bundleId": "com.soundcloud.TouchApp",
-   "name": "SoundCloud: The Music You Love",
-   "developer": "SoundCloud Global Limited & Co KG",
-   "releaseDate": "2009-11-03T10:42:46-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 66
   },
   {
    "id": "1252497129",
@@ -668,77 +618,57 @@
    "releaseDate": "2017-07-20T03:21:00-07:00",
    "category": "Education",
    "category_id": "6017",
-   "rank": 67
+   "rank": 62
   },
   {
-   "id": "6752672568",
-   "bundleId": "com.grandgames.catblockjam",
-   "name": "Block Out! - Color Sort Puzzle",
-   "developer": "Grand Games A.Ş.",
-   "releaseDate": "2025-10-31T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 68
+   "id": "336353151",
+   "bundleId": "com.soundcloud.TouchApp",
+   "name": "SoundCloud: The Music You Love",
+   "developer": "SoundCloud Global Limited & Co KG",
+   "releaseDate": "2009-11-03T10:42:46-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 63
   },
   {
-   "id": "1243005112",
-   "bundleId": "com.productmadness.lightninglink",
-   "name": "Lightning Link Casino Slots",
-   "developer": "Product Madness",
-   "releaseDate": "2018-05-22T12:03:04-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 69
+   "id": "1668000334",
+   "bundleId": "ai.perplexity.app",
+   "name": "Perplexity - AI Search & Chat",
+   "developer": "Perplexity AI, Inc.",
+   "releaseDate": "2023-03-27T00:00:00-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 64
   },
   {
-   "id": "1287282214",
-   "bundleId": "com.activision.callofduty.shooter",
-   "name": "Call of Duty®: Mobile",
-   "developer": "Activision Publishing, Inc.",
-   "releaseDate": "2019-09-30T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 70
-  },
-  {
-   "id": "930441707",
-   "bundleId": "com.moxco.bumble",
-   "name": "Bumble Dating App: Meet & Date",
-   "developer": "Bumble Holding Limited",
-   "releaseDate": "2014-11-18T18:18:55-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "rank": 71
-  },
-  {
-   "id": "1195621598",
-   "bundleId": "com.playrix.gardenscapes-sweethome",
-   "name": "Homescapes: Match 3 Games",
-   "developer": "Playrix",
-   "releaseDate": "2017-09-19T03:45:36-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 72
-  },
-  {
-   "id": "1038369065",
-   "bundleId": "org.iggymedia.periodtracker",
-   "name": "Flo Cycle & Period Tracker",
-   "developer": "FLO HEALTH UK LIMITED",
-   "releaseDate": "2015-10-03T15:28:36-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 73
-  },
-  {
-   "id": "284862083",
-   "bundleId": "com.nytimes.NYTimes",
-   "name": "NYTimes: US and Global News",
+   "id": "307569751",
+   "bundleId": "com.magmic.NYTCrosswords09",
+   "name": "NYT Games: Wordle & Crossword",
    "developer": "The New York Times Company",
-   "releaseDate": "2019-01-31T00:00:00-07:00",
-   "category": "News",
-   "category_id": "6009",
-   "rank": 74
+   "releaseDate": "2009-03-26T19:01:58-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 65
+  },
+  {
+   "id": "6445905219",
+   "bundleId": "com.storymatrix.drama",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 66
+  },
+  {
+   "id": "1274132545",
+   "bundleId": "com.totalbattle",
+   "name": "Total Battle: War Strategy",
+   "developer": "Scorewarrior",
+   "releaseDate": "2018-10-20T08:45:58-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 67
   },
   {
    "id": "1288415553",
@@ -748,47 +678,17 @@
    "releaseDate": "2017-10-13T21:50:55-07:00",
    "category": "Lifestyle",
    "category_id": "6012",
-   "rank": 75
+   "rank": 68
   },
   {
-   "id": "575980917",
-   "bundleId": "com.williamsinteractive.jackpotparty",
-   "name": "Jackpot Party - Casino Slots",
-   "developer": "Phantom EFX, Inc.",
-   "releaseDate": "2012-12-12T15:33:11-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 76
-  },
-  {
-   "id": "6464002625",
-   "bundleId": "live.shorttv.ios",
-   "name": "ShortMax - Short Dramas & TV",
-   "developer": "SHORTTV LIMITED",
-   "releaseDate": "2023-09-11T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 77
-  },
-  {
-   "id": "1180884341",
-   "bundleId": "io.faceapp.ios",
-   "name": "FaceApp: Perfect Face Editor",
-   "developer": "FaceApp Technology Limited",
-   "releaseDate": "2017-01-24T06:13:07-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 78
-  },
-  {
-   "id": "1229016807",
-   "bundleId": "com.supercell.laser",
-   "name": "Brawl Stars",
-   "developer": "Supercell",
-   "releaseDate": "2018-12-13T01:14:36-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 79
+   "id": "930441707",
+   "bundleId": "com.moxco.bumble",
+   "name": "Bumble Dating App: Meet & Date",
+   "developer": "Bumble Holding Limited",
+   "releaseDate": "2014-11-18T18:18:55-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "rank": 69
   },
   {
    "id": "389781154",
@@ -798,17 +698,67 @@
    "releaseDate": "2010-09-09T19:13:00-07:00",
    "category": "Sports",
    "category_id": "6004",
-   "rank": 80
+   "rank": 70
   },
   {
-   "id": "6756058501",
-   "bundleId": "com.moonactive.jellybusters",
-   "name": "Jelly Busters: Puzzle Game",
-   "developer": "Moon Active",
-   "releaseDate": "2026-01-26T00:00:00-07:00",
+   "id": "1195621598",
+   "bundleId": "com.playrix.gardenscapes-sweethome",
+   "name": "Homescapes: Match 3 Games",
+   "developer": "Playrix",
+   "releaseDate": "2017-09-19T03:45:36-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 81
+   "rank": 71
+  },
+  {
+   "id": "6752672568",
+   "bundleId": "com.grandgames.catblockjam",
+   "name": "Block Out! - Color Sort Puzzle",
+   "developer": "Grand Games A.Ş.",
+   "releaseDate": "2025-10-31T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 72
+  },
+  {
+   "id": "1180884341",
+   "bundleId": "io.faceapp.ios",
+   "name": "FaceApp: Perfect Face Editor",
+   "developer": "FaceApp Technology Limited",
+   "releaseDate": "2017-01-24T06:13:07-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 73
+  },
+  {
+   "id": "1243005112",
+   "bundleId": "com.productmadness.lightninglink",
+   "name": "Lightning Link Casino Slots",
+   "developer": "Product Madness",
+   "releaseDate": "2018-05-22T12:03:04-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 74
+  },
+  {
+   "id": "1038369065",
+   "bundleId": "org.iggymedia.periodtracker",
+   "name": "Flo Cycle & Period Tracker",
+   "developer": "FLO HEALTH UK LIMITED",
+   "releaseDate": "2015-10-03T15:28:36-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 75
+  },
+  {
+   "id": "1287282214",
+   "bundleId": "com.activision.callofduty.shooter",
+   "name": "Call of Duty®: Mobile",
+   "developer": "Activision Publishing, Inc.",
+   "releaseDate": "2019-09-30T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 76
   },
   {
    "id": "469337564",
@@ -818,7 +768,27 @@
    "releaseDate": "2011-10-17T00:00:00-07:00",
    "category": "Business",
    "category_id": "6000",
-   "rank": 82
+   "rank": 77
+  },
+  {
+   "id": "284862083",
+   "bundleId": "com.nytimes.NYTimes",
+   "name": "NYTimes: US and Global News",
+   "developer": "The New York Times Company",
+   "releaseDate": "2019-01-31T00:00:00-07:00",
+   "category": "News",
+   "category_id": "6009",
+   "rank": 78
+  },
+  {
+   "id": "6464002625",
+   "bundleId": "live.shorttv.ios",
+   "name": "ShortMax - Short Dramas & TV",
+   "developer": "SHORTTV LIMITED",
+   "releaseDate": "2023-09-11T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 79
   },
   {
    "id": "405075943",
@@ -828,17 +798,7 @@
    "releaseDate": "2010-12-17T15:35:17-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 83
-  },
-  {
-   "id": "1643509748",
-   "bundleId": "com.merge.cooking.theme.restaurant.food",
-   "name": "Merge Cooking®",
-   "developer": "Happibits",
-   "releaseDate": "2022-09-19T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 84
+   "rank": 80
   },
   {
    "id": "1399446592",
@@ -848,17 +808,17 @@
    "releaseDate": "2018-07-30T10:35:33-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 85
+   "rank": 81
   },
   {
-   "id": "664575829",
-   "bundleId": "com.playrix.fishdom-freeplay",
-   "name": "Fishdom",
-   "developer": "Playrix",
-   "releaseDate": "2015-12-09T19:20:41-07:00",
+   "id": "575980917",
+   "bundleId": "com.williamsinteractive.jackpotparty",
+   "name": "Jackpot Party - Casino Slots",
+   "developer": "Phantom EFX, Inc.",
+   "releaseDate": "2012-12-12T15:33:11-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 86
+   "rank": 82
   },
   {
    "id": "6478287397",
@@ -868,6 +828,46 @@
    "releaseDate": "2024-09-25T00:00:00-07:00",
    "category": "Education",
    "category_id": "6017",
+   "rank": 83
+  },
+  {
+   "id": "664575829",
+   "bundleId": "com.playrix.fishdom-freeplay",
+   "name": "Fishdom",
+   "developer": "Playrix",
+   "releaseDate": "2015-12-09T19:20:41-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 84
+  },
+  {
+   "id": "1229016807",
+   "bundleId": "com.supercell.laser",
+   "name": "Brawl Stars",
+   "developer": "Supercell",
+   "releaseDate": "2018-12-13T01:14:36-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 85
+  },
+  {
+   "id": "1643509748",
+   "bundleId": "com.merge.cooking.theme.restaurant.food",
+   "name": "Merge Cooking®",
+   "developer": "Happibits",
+   "releaseDate": "2022-09-19T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 86
+  },
+  {
+   "id": "6756058501",
+   "bundleId": "com.moonactive.jellybusters",
+   "name": "Jelly Busters: Puzzle Game",
+   "developer": "Moon Active",
+   "releaseDate": "2026-01-26T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 87
   },
   {
@@ -881,6 +881,16 @@
    "rank": 88
   },
   {
+   "id": "957215308",
+   "bundleId": "com.raya.raya",
+   "name": "Raya",
+   "developer": "Raya App Inc",
+   "releaseDate": "2015-02-25T12:38:44-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "rank": 89
+  },
+  {
    "id": "1123582513",
    "bundleId": "com.productmadness.mrcashmancasino",
    "name": "Cashman Casino Slots Games",
@@ -888,27 +898,7 @@
    "releaseDate": "2017-07-14T11:24:56-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 89
-  },
-  {
-   "id": "1077137248",
-   "bundleId": "sg.bigo.live",
-   "name": "BIGO LIVE-Live Stream, Go Live",
-   "developer": "BIGO TECHNOLOGY PTE. LTD.",
-   "releaseDate": "2016-03-11T16:35:29-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
    "rank": 90
-  },
-  {
-   "id": "6740043080",
-   "bundleId": "com.dino.screwdom",
-   "name": "Screwdom",
-   "developer": "Zego Global Pte Ltd",
-   "releaseDate": "2025-01-02T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 91
   },
   {
    "id": "951627425",
@@ -918,17 +908,7 @@
    "releaseDate": "2015-07-15T19:59:25-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 92
-  },
-  {
-   "id": "957215308",
-   "bundleId": "com.raya.raya",
-   "name": "Raya",
-   "developer": "Raya App Inc",
-   "releaseDate": "2015-02-25T12:38:44-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "rank": 93
+   "rank": 91
   },
   {
    "id": "6504849169",
@@ -938,6 +918,26 @@
    "releaseDate": "2024-07-12T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
+   "rank": 92
+  },
+  {
+   "id": "1077137248",
+   "bundleId": "sg.bigo.live",
+   "name": "BIGO LIVE-Live Stream, Go Live",
+   "developer": "BIGO TECHNOLOGY PTE. LTD.",
+   "releaseDate": "2016-03-11T16:35:29-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 93
+  },
+  {
+   "id": "6740043080",
+   "bundleId": "com.dino.screwdom",
+   "name": "Screwdom",
+   "developer": "Zego Global Pte Ltd",
+   "releaseDate": "2025-01-02T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 94
   },
   {
@@ -961,6 +961,16 @@
    "rank": 96
   },
   {
+   "id": "493619333",
+   "bundleId": "com.mlb.AtBatUniversal",
+   "name": "MLB",
+   "developer": "MLB",
+   "releaseDate": "2012-02-29T04:29:04-07:00",
+   "category": "Sports",
+   "category_id": "6004",
+   "rank": 97
+  },
+  {
    "id": "364387007",
    "bundleId": "com.dowjones.WSJ.ipad",
    "name": "The Wall Street Journal. News",
@@ -968,36 +978,26 @@
    "releaseDate": "2010-04-01T14:02:20-07:00",
    "category": "News",
    "category_id": "6009",
-   "rank": 97
-  },
-  {
-   "id": "887914690",
-   "bundleId": "com.3nder.threender",
-   "name": "Feeld: Dating for the Curious",
-   "developer": "Feeld Ltd",
-   "releaseDate": "2014-06-28T22:07:31-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
    "rank": 98
   },
   {
-   "id": "6479970832",
-   "bundleId": "jp.pokemon.pokemontcgp",
-   "name": "Pokémon TCG Pocket",
-   "developer": "The Pokemon Company",
-   "releaseDate": "2024-10-30T00:00:00-07:00",
+   "id": "506627515",
+   "bundleId": "com.supercell.soil",
+   "name": "Hay Day",
+   "developer": "Supercell",
+   "releaseDate": "2012-06-21T01:10:22-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 99
   },
   {
-   "id": "6670441558",
-   "bundleId": "com.readygo.dark.nbios",
-   "name": "Dark War:Survival",
-   "developer": "Omnilojo Pte Ltd",
-   "releaseDate": "2024-09-11T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "1438779037",
+   "bundleId": "com.skylightframe.mobile",
+   "name": "Skylight App",
+   "developer": "Skylight Frame",
+   "releaseDate": "2018-10-15T02:35:15-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 100
   }
  ],

@@ -137,6 +137,280 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "1175031995",
+   "name": "My Lightning Tracker Pro",
+   "developer": "JRustonApps B.V.",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-11-16T15:56:17Z",
+   "age_days": 3579,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "My Lightning Tracker Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Mein Blitz-Tracker Pro"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6803100634",
+     "name": "Lightning Tracker: BOLT",
+     "developer": "Augustin Villetard",
+     "releaseDate": "2026-08-28T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/lightning-tracker-bolt/id6803100634?uo=4",
+     "age_days": 7,
+     "name_overlap": 2
+    },
+    {
+     "id": "6801899752",
+     "name": "Lightning Tracker & Map",
+     "developer": "SULEYMAN FURKAN CIGDEM",
+     "releaseDate": "2026-08-24T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/lightning-tracker-map/id6801899752?uo=4",
+     "age_days": 11,
+     "name_overlap": 2
+    },
+    {
+     "id": "6752844617",
+     "name": "Lightning Tracker & Live Radar",
+     "developer": "Appelio",
+     "releaseDate": "2025-10-06T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/lightning-tracker-live-radar/id6752844617?uo=4",
+     "age_days": 333,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Lightning Tracker: BOLT、Lightning Tracker & Map、Lightning Tracker & Live Radar",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6154,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5532,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "323229106",
+   "name": "Waze Navigation & Live Traffic",
+   "developer": "Waze Inc.",
+   "category": "Navigation",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-08-01T21:14:40Z",
+   "age_days": 6242,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waze カーナビ & 交通情報"
+    },
+    "kr": {
+     "available": true,
+     "name": "Waze - 길안내 및 실시간 교통 상황"
+    },
+    "tw": {
+     "available": true,
+     "name": "Waze 社群導航與即時路況"
+    },
+    "hk": {
+     "available": true,
+     "name": "Waze 社群導航與即時路況"
+    },
+    "gb": {
+     "available": true,
+     "name": "Waze Navigation & Live Traffic"
+    },
+    "de": {
+     "available": true,
+     "name": "Waze Navigation und Verkehr"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1447272508",
+     "name": "GPS: Navigation & Live Traffic",
+     "developer": "Prominent IT Tech Solutions LLC",
+     "releaseDate": "2018-12-21T06:07:27Z",
+     "genre": "Navigation",
+     "genre_id": "6010",
+     "url": "https://apps.apple.com/cn/app/gps-navigation-live-traffic/id1447272508?uo=4",
+     "age_days": 2814,
+     "name_overlap": 3
+    },
+    {
+     "id": "1665672451",
+     "name": "Yango Maps",
+     "developer": "Direct Cursus Computer Systems Trading",
+     "releaseDate": "2023-05-26T07:00:00Z",
+     "genre": "Navigation",
+     "genre_id": "6010",
+     "url": "https://apps.apple.com/cn/app/yango-maps/id1665672451?uo=4",
+     "age_days": 1197,
+     "name_overlap": 0
+    },
+    {
+     "id": "1616499387",
+     "name": "GPS 地图导航旅行离线 - 位置共享",
+     "developer": "Zed Philippines, Inc.",
+     "releaseDate": "2022-04-01T07:00:00Z",
+     "genre": "Navigation",
+     "genre_id": "6010",
+     "url": "https://apps.apple.com/cn/app/gps-%E5%9C%B0%E5%9B%BE%E5%AF%BC%E8%88%AA%E6%97%85%E8%A1%8C%E7%A6%BB%E7%BA%BF-%E4%BD%8D%E7%BD%AE%E5%85%B1%E4%BA%AB/id1616499387?uo=4",
+     "age_days": 1617,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：GPS: Navigation & Live Traffic、Yango Maps、GPS 地图导航旅行离线 - 位置共享",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "1264484428",
    "name": "趣智校园",
    "developer": "深圳市凯路创新科技有限公司",
@@ -495,14 +769,14 @@
    "id": "465887673",
    "name": "e＋(イープラス)　チケット・ニュース・スマチケ",
    "developer": "eplus inc.",
-   "category": "Entertainment",
-   "is_game": false,
+   "category": "エンターテインメント",
+   "is_game": null,
    "is_indie": null,
-   "score": 3,
+   "score": 2,
    "direction": "cross",
    "source_region": "jp",
-   "releaseDate": "2011-10-26T07:00:00Z",
-   "age_days": 5427,
+   "releaseDate": "2011-10-26T00:00:00-07:00",
+   "age_days": null,
    "regions": {
     "us": {
      "available": true,
@@ -547,14 +821,14 @@
    "id": "667861049",
    "name": "フリマアプリはメルカリ - メルペイのスマホ決済でもっとお得",
    "developer": "Mercari, Inc.",
-   "category": "Shopping",
-   "is_game": false,
+   "category": "ショッピング",
+   "is_game": null,
    "is_indie": null,
-   "score": 3,
+   "score": 2,
    "direction": "cross",
    "source_region": "jp",
-   "releaseDate": "2013-07-22T05:11:05Z",
-   "age_days": 4792,
+   "releaseDate": "2013-07-21T22:11:05-07:00",
+   "age_days": null,
    "regions": {
     "us": {
      "available": false
@@ -599,14 +873,14 @@
    "id": "351785536",
    "name": "JAL",
    "developer": "Japan Airlines Co., Ltd.",
-   "category": "Travel",
-   "is_game": false,
+   "category": "旅行",
+   "is_game": null,
    "is_indie": null,
-   "score": 2,
+   "score": 1,
    "direction": "cross",
    "source_region": "jp",
-   "releaseDate": "2010-02-15T01:57:04Z",
-   "age_days": 6045,
+   "releaseDate": "2010-02-14T17:57:04-07:00",
+   "age_days": null,
    "regions": {
     "us": {
      "available": true,
@@ -639,236 +913,6 @@
     "de": {
      "available": true,
      "name": "Japan Airlines"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6747059622",
-   "name": "PHOTOISM - 포토이즘",
-   "developer": "Seobuk",
-   "category": "Photo & Video",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "kr",
-   "releaseDate": "2025-06-27T07:00:00Z",
-   "age_days": 434,
-   "regions": {
-    "us": {
-     "available": false
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": true,
-     "evidence": "free 榜 #64（韩国）"
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "cn_similar": [],
-   "arbitrage_hint": "跨区机会：韩国区在榜，未上架：美国/中国/日本/台湾/香港/英国/德国",
-   "missing_regions": [
-    "us",
-    "cn",
-    "jp",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1636235979",
-   "name": "ReelShort - 드라마 & TV 실시간",
-   "developer": "NewLeaf Publishing",
-   "category": "Entertainment",
-   "is_game": false,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "kr",
-   "releaseDate": "2022-08-07T07:00:00Z",
-   "age_days": 1489,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "ReelShort - Stream Drama & TV"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "ReelShort - オリジナル短尺ドラマ見放題"
-    },
-    "kr": {
-     "available": true,
-     "evidence": "free 榜 #78（韩国）"
-    },
-    "tw": {
-     "available": true,
-     "name": "ReelShort - 全網熱門短劇盡情觀賞"
-    },
-    "hk": {
-     "available": true,
-     "name": "ReelShort - 全網熱門短劇盡情觀賞"
-    },
-    "gb": {
-     "available": true,
-     "name": "ReelShort - Stream Drama & TV"
-    },
-    "de": {
-     "available": true,
-     "name": "ReelShort - Stream Drama & TV"
-    }
-   },
-   "cn_similar": [
-    {
-     "id": "6736356559",
-     "name": "DramaTV - 畅享精彩短剧",
-     "developer": "DramaTV",
-     "releaseDate": "2025-01-08T08:00:00Z",
-     "genre": "Entertainment",
-     "genre_id": "6016",
-     "url": "https://apps.apple.com/cn/app/dramatv-%E7%95%85%E4%BA%AB%E7%B2%BE%E5%BD%A9%E7%9F%AD%E5%89%A7/id6736356559?uo=4",
-     "age_days": 604,
-     "name_overlap": 0
-    },
-    {
-     "id": "6503421271",
-     "name": "Vigloo - Premier Short Dramas",
-     "developer": "Spoonlabs, Inc.",
-     "releaseDate": "2024-06-30T07:00:00Z",
-     "genre": "Entertainment",
-     "genre_id": "6016",
-     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
-     "age_days": 796,
-     "name_overlap": 0
-    }
-   ],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaTV - 畅享精彩短剧、Vigloo - Premier Short Dramas",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6445905219",
-   "name": "DramaBox - 영화와 숏폼 드라마",
-   "developer": "STORYMATRIX PTE. LTD.",
-   "category": "Entertainment",
-   "is_game": false,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "kr",
-   "releaseDate": "2023-04-18T07:00:00Z",
-   "age_days": 1235,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "DramaBox - Stream Drama Shorts"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "DramaBox（ドラマボックス） -ショートドラマ見放題"
-    },
-    "kr": {
-     "available": true,
-     "evidence": "free 榜 #97（韩国）"
-    },
-    "tw": {
-     "available": true,
-     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
-    },
-    "hk": {
-     "available": true,
-     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
-    },
-    "gb": {
-     "available": true,
-     "name": "DramaBox - Stream Drama Shorts"
-    },
-    "de": {
-     "available": true,
-     "name": "DramaBox - Filme und Dramen"
-    }
-   },
-   "cn_similar": [],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "333903271",
-   "name": "X",
-   "developer": "X Corp.",
-   "category": "뉴스",
-   "is_game": null,
-   "is_indie": null,
-   "score": 1,
-   "direction": "cross",
-   "source_region": "kr",
-   "releaseDate": "2009-10-09T12:50:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "X"
-    },
-    "cn": {
-     "available": true,
-     "name": "X（前身为Twitter）"
-    },
-    "jp": {
-     "available": true,
-     "name": "X"
-    },
-    "kr": {
-     "available": true,
-     "evidence": "free 榜 #98（韩国）"
-    },
-    "tw": {
-     "available": true,
-     "name": "X（前身為Twitter）"
-    },
-    "hk": {
-     "available": true,
-     "name": "X（前身為Twitter）"
-    },
-    "gb": {
-     "available": true,
-     "name": "X"
-    },
-    "de": {
-     "available": true,
-     "name": "X"
     }
    },
    "cn_similar": null,

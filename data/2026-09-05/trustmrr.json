@@ -1,8 +1,22 @@
 {
- "fetched_at": "2026-09-04T16:41:21.476Z",
+ "fetched_at": "2026-09-04T17:19:52.038Z",
  "compared_against": "2026-09-04T16:08:24.478Z",
  "verification_source": "stripe-or-payment-provider",
  "digest": [
+  {
+   "slug": "search-your-screen",
+   "name": "Search Your Screen — Google Lens Extension | 35K weekly users | 4.5 Stars | $150 Monthly Profit",
+   "description": "Search anything on your screen with Google Lens — drag, right-click, or full-page. 35K weekly users, 151,000+ searches, 4.5★ (28 reviews), $0 running costs. Monetization barely started: one affiliate",
+   "website": "https://chromewebstore.google.com/detail/google-lens-search-your-s/kphdjcakmfncjfhkedgjlalobcmmmdeo",
+   "url": "https://trustmrr.com/startup/search-your-screen",
+   "category": "SaaS",
+   "is_mobile_app": false,
+   "revenue_last30d": 68.95,
+   "mrr": 0,
+   "growth30d": null,
+   "on_sale": true,
+   "asking_price": 14000
+  },
   {
    "slug": "beroomie-rooms-roommates",
    "name": "BeRoomie - Rooms & Roommates",
@@ -130,20 +144,6 @@
    "asking_price": 4500
   },
   {
-   "slug": "mort",
-   "name": "MORT",
-   "description": "MORT scrapes over 200K+ job listings each month from 14 ATS providers, making sure MORT users get hired faster. With personalised scoring, auto-apply, interview practice, resume builder, job tracker a",
-   "website": "https://mortit.com",
-   "url": "https://trustmrr.com/startup/mort",
-   "category": "Artificial Intelligence",
-   "is_mobile_app": false,
-   "revenue_last30d": 83.72500979491991,
-   "mrr": 87.11,
-   "growth30d": -11.419576416714385,
-   "on_sale": true,
-   "asking_price": 6400
-  },
-  {
    "slug": "stealth-company-17",
    "name": "Anonymous startup",
    "description": null,
@@ -165,8 +165,8 @@
    "url": "https://trustmrr.com/startup/yew",
    "category": "SaaS",
    "is_mobile_app": false,
-   "revenue_last30d": 124582.91,
-   "mrr": 2542.33,
+   "revenue_last30d": 126096.14,
+   "mrr": 2516.98,
    "growth30d": 407.0801931564902,
    "on_sale": false,
    "asking_price": null
@@ -385,6 +385,20 @@
  "slices": {
   "newly_listed": [
    {
+    "slug": "search-your-screen",
+    "name": "Search Your Screen — Google Lens Extension | 35K weekly users | 4.5 Stars | $150 Monthly Profit",
+    "description": "Search anything on your screen with Google Lens — drag, right-click, or full-page. 35K weekly users, 151,000+ searches, 4.5★ (28 reviews), $0 running costs. Monetization barely started: one affiliate",
+    "website": "https://chromewebstore.google.com/detail/google-lens-search-your-s/kphdjcakmfncjfhkedgjlalobcmmmdeo",
+    "url": "https://trustmrr.com/startup/search-your-screen",
+    "category": "SaaS",
+    "is_mobile_app": false,
+    "revenue_last30d": 68.95,
+    "mrr": 0,
+    "growth30d": null,
+    "on_sale": true,
+    "asking_price": 14000
+   },
+   {
     "slug": "beroomie-rooms-roommates",
     "name": "BeRoomie - Rooms & Roommates",
     "description": "BeRoomie makes it easy to connect with rooms and people who share your lifestyle, schedule, and budget.",
@@ -509,20 +523,6 @@
     "growth30d": 0,
     "on_sale": true,
     "asking_price": 4500
-   },
-   {
-    "slug": "mort",
-    "name": "MORT",
-    "description": "MORT scrapes over 200K+ job listings each month from 14 ATS providers, making sure MORT users get hired faster. With personalised scoring, auto-apply, interview practice, resume builder, job tracker a",
-    "website": "https://mortit.com",
-    "url": "https://trustmrr.com/startup/mort",
-    "category": "Artificial Intelligence",
-    "is_mobile_app": false,
-    "revenue_last30d": 83.72500979491991,
-    "mrr": 87.11,
-    "growth30d": -11.419576416714385,
-    "on_sale": true,
-    "asking_price": 6400
    }
   ],
   "top_growth": [
@@ -548,8 +548,8 @@
     "url": "https://trustmrr.com/startup/yew",
     "category": "SaaS",
     "is_mobile_app": false,
-    "revenue_last30d": 124582.91,
-    "mrr": 2542.33,
+    "revenue_last30d": 126096.14,
+    "mrr": 2516.98,
     "growth30d": 407.0801931564902,
     "on_sale": false,
     "asking_price": null
@@ -811,6 +811,20 @@
   ],
   "recently_listed_all": [
    {
+    "slug": "search-your-screen",
+    "name": "Search Your Screen — Google Lens Extension | 35K weekly users | 4.5 Stars | $150 Monthly Profit",
+    "description": "Search anything on your screen with Google Lens — drag, right-click, or full-page. 35K weekly users, 151,000+ searches, 4.5★ (28 reviews), $0 running costs. Monetization barely started: one affiliate",
+    "website": "https://chromewebstore.google.com/detail/google-lens-search-your-s/kphdjcakmfncjfhkedgjlalobcmmmdeo",
+    "url": "https://trustmrr.com/startup/search-your-screen",
+    "category": "SaaS",
+    "is_mobile_app": false,
+    "revenue_last30d": 68.95,
+    "mrr": 0,
+    "growth30d": null,
+    "on_sale": true,
+    "asking_price": 14000
+   },
+   {
     "slug": "beroomie-rooms-roommates",
     "name": "BeRoomie - Rooms & Roommates",
     "description": "BeRoomie makes it easy to connect with rooms and people who share your lifestyle, schedule, and budget.",
@@ -935,25 +949,28 @@
     "growth30d": 0,
     "on_sale": true,
     "asking_price": 4500
-   },
-   {
-    "slug": "mort",
-    "name": "MORT",
-    "description": "MORT scrapes over 200K+ job listings each month from 14 ATS providers, making sure MORT users get hired faster. With personalised scoring, auto-apply, interview practice, resume builder, job tracker a",
-    "website": "https://mortit.com",
-    "url": "https://trustmrr.com/startup/mort",
-    "category": "Artificial Intelligence",
-    "is_mobile_app": false,
-    "revenue_last30d": 83.72500979491991,
-    "mrr": 87.11,
-    "growth30d": -11.419576416714385,
-    "on_sale": true,
-    "asking_price": 6400
    }
   ]
  },
  "signals": {
-  "new_faces": [],
+  "new_faces": [
+   {
+    "slug": "search-your-screen",
+    "name": "Search Your Screen — Google Lens Extension | 35K weekly users | 4.5 Stars | $150 Monthly Profit",
+    "description": "Search anything on your screen with Google Lens — drag, right-click, or full-page. 35K weekly users, 151,000+ searches, 4.5★ (28 reviews), $0 running costs. Monetization barely started: one affiliate",
+    "website": "https://chromewebstore.google.com/detail/google-lens-search-your-s/kphdjcakmfncjfhkedgjlalobcmmmdeo",
+    "url": "https://trustmrr.com/startup/search-your-screen",
+    "category": "SaaS",
+    "is_mobile_app": false,
+    "revenue_last30d": 68.95,
+    "mrr": 0,
+    "growth30d": null,
+    "on_sale": true,
+    "asking_price": 14000,
+    "signal": "new_in_digest",
+    "prev_revenue_last30d": null
+   }
+  ],
   "revenue_movers": []
  }
 }

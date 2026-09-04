@@ -1193,16 +1193,6 @@
    "rank": 19
   },
   {
-   "id": "301387274",
-   "bundleId": "com.boltcreative.pocketgod",
-   "name": "Pocket God",
-   "developer": "Bolt Creative",
-   "releaseDate": "2009-01-09T13:49:21-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 20
-  },
-  {
    "id": "640364616",
    "bundleId": "com.505games.terraria",
    "name": "Terraria",
@@ -1210,7 +1200,7 @@
    "releaseDate": "2013-08-28T18:48:49-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 21
+   "rank": 20
   },
   {
    "id": "1491530147",
@@ -1220,6 +1210,16 @@
    "releaseDate": "2020-06-13T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 21
+  },
+  {
+   "id": "301387274",
+   "bundleId": "com.boltcreative.pocketgod",
+   "name": "Pocket God",
+   "developer": "Bolt Creative",
+   "releaseDate": "2009-01-09T13:49:21-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 22
   },
   {
@@ -1283,11 +1283,11 @@
    "rank": 28
   },
   {
-   "id": "6748751735",
-   "bundleId": "com.RustyLake.ServantOfTheLake",
-   "name": "Servant of the Lake",
-   "developer": "Rusty Lake",
-   "releaseDate": "2026-08-13T00:00:00-07:00",
+   "id": "6754894237",
+   "bundleId": "com.PanikArcade.CloverPit",
+   "name": "CloverPit",
+   "developer": "Future Friends Games",
+   "releaseDate": "2025-12-17T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 29
@@ -1303,16 +1303,6 @@
    "rank": 30
   },
   {
-   "id": "6754894237",
-   "bundleId": "com.PanikArcade.CloverPit",
-   "name": "CloverPit",
-   "developer": "Future Friends Games",
-   "releaseDate": "2025-12-17T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 31
-  },
-  {
    "id": "404990064",
    "bundleId": "com.t11.celeste",
    "name": "SkyView®",
@@ -1320,6 +1310,16 @@
    "releaseDate": "2010-12-10T14:27:03-07:00",
    "category": "Education",
    "category_id": "6017",
+   "rank": 31
+  },
+  {
+   "id": "6748751735",
+   "bundleId": "com.RustyLake.ServantOfTheLake",
+   "name": "Servant of the Lake",
+   "developer": "Rusty Lake",
+   "releaseDate": "2026-08-13T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 32
   },
   {
@@ -1333,16 +1333,6 @@
    "rank": 33
   },
   {
-   "id": "6800616114",
-   "bundleId": "com.talaschlossberg.InkSynth",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "releaseDate": "2026-08-19T00:00:00-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 34
-  },
-  {
    "id": "941143328",
    "bundleId": "com.scottgames.fnaf2",
    "name": "Five Nights at Freddy's 2",
@@ -1350,17 +1340,7 @@
    "releaseDate": "2014-11-19T21:08:48-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 35
-  },
-  {
-   "id": "563718995",
-   "bundleId": "com.ninjakiwi.bloonstd5",
-   "name": "Bloons TD 5",
-   "developer": "Ninja Kiwi",
-   "releaseDate": "2012-11-15T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 36
+   "rank": 34
   },
   {
    "id": "891194610",
@@ -1370,7 +1350,37 @@
    "releaseDate": "2014-11-20T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 35
+  },
+  {
+   "id": "1010311475",
+   "bundleId": "Bret-H.-Hardman.QuickBend",
+   "name": "QuickBend: Conduit Bending",
+   "developer": "Bret Hardman",
+   "releaseDate": "2015-07-28T09:04:32-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 36
+  },
+  {
+   "id": "563718995",
+   "bundleId": "com.ninjakiwi.bloonstd5",
+   "name": "Bloons TD 5",
+   "developer": "Ninja Kiwi",
+   "releaseDate": "2012-11-15T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 37
+  },
+  {
+   "id": "6800616114",
+   "bundleId": "com.talaschlossberg.InkSynth",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "releaseDate": "2026-08-19T00:00:00-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 38
   },
   {
    "id": "379485721",
@@ -1380,16 +1390,6 @@
    "releaseDate": "2010-07-06T15:43:41-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 38
-  },
-  {
-   "id": "6757541297",
-   "bundleId": "unity.Steve-Gabry.Sally-Face",
-   "name": "Sally Face",
-   "developer": "Portable Moose LLC",
-   "releaseDate": "2026-08-16T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
    "rank": 39
   },
   {
@@ -1403,6 +1403,16 @@
    "rank": 40
   },
   {
+   "id": "6757541297",
+   "bundleId": "unity.Steve-Gabry.Sally-Face",
+   "name": "Sally Face",
+   "developer": "Portable Moose LLC",
+   "releaseDate": "2026-08-16T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 41
+  },
+  {
    "id": "432850619",
    "bundleId": "com.imageline.FLStudioMobileHD",
    "name": "FL Studio Mobile",
@@ -1410,7 +1420,7 @@
    "releaseDate": "2011-06-21T00:00:00-07:00",
    "category": "Music",
    "category_id": "6011",
-   "rank": 41
+   "rank": 42
   },
   {
    "id": "586149216",
@@ -1420,16 +1430,6 @@
    "releaseDate": "2012-12-17T10:43:36-07:00",
    "category": "Medical",
    "category_id": "6020",
-   "rank": 42
-  },
-  {
-   "id": "6633412890",
-   "bundleId": "com.VuVuu.TinyTerraces",
-   "name": "Tiny Terraces",
-   "developer": "Jaxon Gallegos Garcia",
-   "releaseDate": "2025-08-11T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
    "rank": 43
   },
   {
@@ -1443,23 +1443,23 @@
    "rank": 44
   },
   {
-   "id": "1010311475",
-   "bundleId": "Bret-H.-Hardman.QuickBend",
-   "name": "QuickBend: Conduit Bending",
-   "developer": "Bret Hardman",
-   "releaseDate": "2015-07-28T09:04:32-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
+   "id": "6633412890",
+   "bundleId": "com.VuVuu.TinyTerraces",
+   "name": "Tiny Terraces",
+   "developer": "Jaxon Gallegos Garcia",
+   "releaseDate": "2025-08-11T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 45
   },
   {
-   "id": "459313476",
-   "bundleId": "net.musictheory.Tenuto",
-   "name": "Tenuto",
-   "developer": "musictheory.net",
-   "releaseDate": "2011-08-30T13:12:52-07:00",
-   "category": "Music",
-   "category_id": "6011",
+   "id": "582584117",
+   "bundleId": ".com.solocator.solocator",
+   "name": "Solocator - GPS Field Camera",
+   "developer": "Civi Corp",
+   "releaseDate": "2012-12-09T07:12:33-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
    "rank": 46
   },
   {
@@ -1473,6 +1473,16 @@
    "rank": 47
   },
   {
+   "id": "459313476",
+   "bundleId": "net.musictheory.Tenuto",
+   "name": "Tenuto",
+   "developer": "musictheory.net",
+   "releaseDate": "2011-08-30T13:12:52-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 48
+  },
+  {
    "id": "317809458",
    "bundleId": "net.liveatc.LiveATC",
    "name": "LiveATC Air Radio",
@@ -1480,37 +1490,7 @@
    "releaseDate": "2009-06-09T14:22:59-07:00",
    "category": "Travel",
    "category_id": "6003",
-   "rank": 48
-  },
-  {
-   "id": "1553774029",
-   "bundleId": "com.avalonuk.taskmaster",
-   "name": "Taskmaster The App",
-   "developer": "Avalon Television",
-   "releaseDate": "2021-09-22T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
    "rank": 49
-  },
-  {
-   "id": "578448682",
-   "bundleId": "com.rockstargames.gta3vc",
-   "name": "Grand Theft Auto: Vice City",
-   "developer": "Rockstar Games",
-   "releaseDate": "2012-12-06T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 50
-  },
-  {
-   "id": "338893931",
-   "bundleId": "com.asa2fly.AMT",
-   "name": "Prepware Aviation Maintenance",
-   "developer": "ASA",
-   "releaseDate": "2009-11-24T12:24:32-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 51
   },
   {
    "id": "1140451547",
@@ -1520,87 +1500,7 @@
    "releaseDate": "2016-09-10T18:25:04-07:00",
    "category": "Sports",
    "category_id": "6004",
-   "rank": 52
-  },
-  {
-   "id": "562989701",
-   "bundleId": "com.nekki.vector.iphone",
-   "name": "Vector Classic",
-   "developer": "Nekki Limited",
-   "releaseDate": "2012-10-20T16:21:27-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 53
-  },
-  {
-   "id": "449735650",
-   "bundleId": "com.disney.SwampyGame",
-   "name": "Where's My Water?",
-   "developer": "Disney",
-   "releaseDate": "2011-09-21T21:15:11-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 54
-  },
-  {
-   "id": "1504952058",
-   "bundleId": "com.flipline.papassushiriatogo",
-   "name": "Papa's Sushiria To Go!",
-   "developer": "Flipline Studios",
-   "releaseDate": "2020-04-21T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 55
-  },
-  {
-   "id": "6793744610",
-   "bundleId": "com.amagarian.twoam",
-   "name": "2AM CAM",
-   "developer": "Aiden Magarian",
-   "releaseDate": "2026-08-27T00:00:00-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 56
-  },
-  {
-   "id": "6449003064",
-   "bundleId": "com.goblintools",
-   "name": "Goblin Tools",
-   "developer": "Skyhook",
-   "releaseDate": "2023-05-31T00:00:00-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 57
-  },
-  {
-   "id": "405835358",
-   "bundleId": "com.kvurd.milgps",
-   "name": "MilGPS",
-   "developer": "Cascode Labs Pty Ltd",
-   "releaseDate": "2010-12-01T15:24:59-07:00",
-   "category": "Navigation",
-   "category_id": "6010",
-   "rank": 58
-  },
-  {
-   "id": "298206806",
-   "bundleId": "com.massimobiolcati.iRealBook",
-   "name": "iReal Pro",
-   "developer": "Technimo LLC",
-   "releaseDate": "2008-12-02T15:51:38-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 59
-  },
-  {
-   "id": "1392608717",
-   "bundleId": "com.flipline.papasscooperiatogo",
-   "name": "Papa's Scooperia To Go!",
-   "developer": "Flipline Studios",
-   "releaseDate": "2018-08-02T09:15:03-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 60
+   "rank": 50
   },
   {
    "id": "357421934",
@@ -1610,47 +1510,87 @@
    "releaseDate": "2010-03-12T00:00:00-07:00",
    "category": "Travel",
    "category_id": "6003",
-   "rank": 61
+   "rank": 51
   },
   {
-   "id": "582584117",
-   "bundleId": ".com.solocator.solocator",
-   "name": "Solocator - GPS Field Camera",
-   "developer": "Civi Corp",
-   "releaseDate": "2012-12-09T07:12:33-07:00",
+   "id": "562989701",
+   "bundleId": "com.nekki.vector.iphone",
+   "name": "Vector Classic",
+   "developer": "Nekki Limited",
+   "releaseDate": "2012-10-20T16:21:27-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 52
+  },
+  {
+   "id": "338893931",
+   "bundleId": "com.asa2fly.AMT",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "releaseDate": "2009-11-24T12:24:32-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 53
+  },
+  {
+   "id": "578448682",
+   "bundleId": "com.rockstargames.gta3vc",
+   "name": "Grand Theft Auto: Vice City",
+   "developer": "Rockstar Games",
+   "releaseDate": "2012-12-06T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 54
+  },
+  {
+   "id": "1553774029",
+   "bundleId": "com.avalonuk.taskmaster",
+   "name": "Taskmaster The App",
+   "developer": "Avalon Television",
+   "releaseDate": "2021-09-22T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 55
+  },
+  {
+   "id": "405835358",
+   "bundleId": "com.kvurd.milgps",
+   "name": "MilGPS",
+   "developer": "Cascode Labs Pty Ltd",
+   "releaseDate": "2010-12-01T15:24:59-07:00",
    "category": "Navigation",
    "category_id": "6010",
-   "rank": 62
+   "rank": 56
   },
   {
-   "id": "963034692",
-   "bundleId": "com.streaksapp.streak",
-   "name": "Streaks",
-   "developer": "Crunchy Bagel",
-   "releaseDate": "2015-05-31T19:53:36-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 63
-  },
-  {
-   "id": "600626116",
-   "bundleId": "com.flipline.papasburgeriatogo",
-   "name": "Papa's Burgeria To Go!",
+   "id": "1392608717",
+   "bundleId": "com.flipline.papasscooperiatogo",
+   "name": "Papa's Scooperia To Go!",
    "developer": "Flipline Studios",
-   "releaseDate": "2013-02-21T00:00:00-07:00",
+   "releaseDate": "2018-08-02T09:15:03-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 64
+   "rank": 57
   },
   {
-   "id": "1451873044",
-   "bundleId": "com.flipline.papaswingeriatogo",
-   "name": "Papa's Wingeria To Go!",
-   "developer": "Flipline Studios",
-   "releaseDate": "2019-02-23T13:40:11-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 65
+   "id": "6793744610",
+   "bundleId": "com.amagarian.twoam",
+   "name": "2AM CAM",
+   "developer": "Aiden Magarian",
+   "releaseDate": "2026-08-27T00:00:00-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 58
+  },
+  {
+   "id": "6449003064",
+   "bundleId": "com.goblintools",
+   "name": "Goblin Tools",
+   "developer": "Skyhook",
+   "releaseDate": "2023-05-31T00:00:00-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 59
   },
   {
    "id": "578665578",
@@ -1660,37 +1600,27 @@
    "releaseDate": "2012-12-28T03:53:33-07:00",
    "category": "Social Networking",
    "category_id": "6005",
-   "rank": 66
+   "rank": 60
   },
   {
-   "id": "935216956",
-   "bundleId": "co.3909.papersplease",
-   "name": "Papers, Please",
-   "developer": "3909",
-   "releaseDate": "2014-12-12T00:55:29-07:00",
+   "id": "963034692",
+   "bundleId": "com.streaksapp.streak",
+   "name": "Streaks",
+   "developer": "Crunchy Bagel",
+   "releaseDate": "2015-05-31T19:53:36-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 61
+  },
+  {
+   "id": "449735650",
+   "bundleId": "com.disney.SwampyGame",
+   "name": "Where's My Water?",
+   "developer": "Disney",
+   "releaseDate": "2011-09-21T21:15:11-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 67
-  },
-  {
-   "id": "6547834967",
-   "bundleId": "com.nintendo.zasa",
-   "name": "Animal Crossing: Pocket Camp C",
-   "developer": "Nintendo Co., Ltd.",
-   "releaseDate": "2024-12-02T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 68
-  },
-  {
-   "id": "6748837351",
-   "bundleId": "com.momentinc.procamera",
-   "name": "Moment Pro Camera II",
-   "developer": "Moment Inc.",
-   "releaseDate": "2025-11-14T00:00:00-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 69
+   "rank": 62
   },
   {
    "id": "1164801111",
@@ -1700,7 +1630,47 @@
    "releaseDate": "2016-12-19T20:18:30-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 70
+   "rank": 63
+  },
+  {
+   "id": "1504952058",
+   "bundleId": "com.flipline.papassushiriatogo",
+   "name": "Papa's Sushiria To Go!",
+   "developer": "Flipline Studios",
+   "releaseDate": "2020-04-21T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 64
+  },
+  {
+   "id": "935216956",
+   "bundleId": "co.3909.papersplease",
+   "name": "Papers, Please",
+   "developer": "3909",
+   "releaseDate": "2014-12-12T00:55:29-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 65
+  },
+  {
+   "id": "298206806",
+   "bundleId": "com.massimobiolcati.iRealBook",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "releaseDate": "2008-12-02T15:51:38-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 66
+  },
+  {
+   "id": "600626116",
+   "bundleId": "com.flipline.papasburgeriatogo",
+   "name": "Papa's Burgeria To Go!",
+   "developer": "Flipline Studios",
+   "releaseDate": "2013-02-21T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 67
   },
   {
    "id": "925494667",
@@ -1710,37 +1680,37 @@
    "releaseDate": "2014-11-13T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 68
+  },
+  {
+   "id": "6547834967",
+   "bundleId": "com.nintendo.zasa",
+   "name": "Animal Crossing: Pocket Camp C",
+   "developer": "Nintendo Co., Ltd.",
+   "releaseDate": "2024-12-02T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 69
+  },
+  {
+   "id": "1451873044",
+   "bundleId": "com.flipline.papaswingeriatogo",
+   "name": "Papa's Wingeria To Go!",
+   "developer": "Flipline Studios",
+   "releaseDate": "2019-02-23T13:40:11-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 70
+  },
+  {
+   "id": "6748837351",
+   "bundleId": "com.momentinc.procamera",
+   "name": "Moment Pro Camera II",
+   "developer": "Moment Inc.",
+   "releaseDate": "2025-11-14T00:00:00-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 71
-  },
-  {
-   "id": "1023146677",
-   "bundleId": "com.scottgames.fnaf4",
-   "name": "Five Nights at Freddy's 4",
-   "developer": "CLICKTEAM LLC USA",
-   "releaseDate": "2015-08-03T14:19:58-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 72
-  },
-  {
-   "id": "388857410",
-   "bundleId": "com.BlackjackApprenticeship.BJATrainerPro",
-   "name": "Blackjack & Card Counting Pro",
-   "developer": "Dealer Bust Time LLC",
-   "releaseDate": "2010-09-23T17:44:05-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 73
-  },
-  {
-   "id": "6760485985",
-   "bundleId": "com.jozo.govvy",
-   "name": "Govvy: US Politicians",
-   "developer": "Jordan Gillispie",
-   "releaseDate": "2026-03-19T00:00:00-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 74
   },
   {
    "id": "1555509600",
@@ -1750,7 +1720,17 @@
    "releaseDate": "2021-02-25T00:00:00-07:00",
    "category": "Education",
    "category_id": "6017",
-   "rank": 75
+   "rank": 72
+  },
+  {
+   "id": "1023146677",
+   "bundleId": "com.scottgames.fnaf4",
+   "name": "Five Nights at Freddy's 4",
+   "developer": "CLICKTEAM LLC USA",
+   "releaseDate": "2015-08-03T14:19:58-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 73
   },
   {
    "id": "892347083",
@@ -1760,17 +1740,27 @@
    "releaseDate": "2014-11-02T15:26:12-07:00",
    "category": "Utilities",
    "category_id": "6002",
-   "rank": 76
+   "rank": 74
   },
   {
-   "id": "1633243177",
-   "bundleId": "com.ableton.note",
-   "name": "Ableton Note",
-   "developer": "Ableton AG",
-   "releaseDate": "2022-10-18T00:00:00-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 77
+   "id": "388857410",
+   "bundleId": "com.BlackjackApprenticeship.BJATrainerPro",
+   "name": "Blackjack & Card Counting Pro",
+   "developer": "Dealer Bust Time LLC",
+   "releaseDate": "2010-09-23T17:44:05-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 75
+  },
+  {
+   "id": "6760485985",
+   "bundleId": "com.jozo.govvy",
+   "name": "Govvy: US Politicians",
+   "developer": "Jordan Gillispie",
+   "releaseDate": "2026-03-19T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 76
   },
   {
    "id": "1479608271",
@@ -1780,67 +1770,17 @@
    "releaseDate": "2019-12-18T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 78
+   "rank": 77
   },
   {
-   "id": "549105915",
-   "bundleId": "com.trueaxis.skate",
-   "name": "True Skate",
-   "developer": "True Axis",
-   "releaseDate": "2012-10-18T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 79
-  },
-  {
-   "id": "904237743",
-   "bundleId": "com.culturedcode.ThingsiPhone",
-   "name": "Things 3",
-   "developer": "Cultured Code GmbH & Co. KG",
-   "releaseDate": "2017-05-18T08:10:30-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 80
-  },
-  {
-   "id": "1449584007",
-   "bundleId": "com.elf-audio.koala",
-   "name": "Koala Sampler • Beat Maker",
-   "developer": "Mazbox Limited",
-   "releaseDate": "2019-02-28T10:02:40-07:00",
+   "id": "1633243177",
+   "bundleId": "com.ableton.note",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "releaseDate": "2022-10-18T00:00:00-07:00",
    "category": "Music",
    "category_id": "6011",
-   "rank": 81
-  },
-  {
-   "id": "6463616555",
-   "bundleId": "com.marmalade.tickettoride",
-   "name": "Ticket to Ride®",
-   "developer": "Marmalade Game Studio",
-   "releaseDate": "2023-12-12T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 82
-  },
-  {
-   "id": "6477835115",
-   "bundleId": "com.flipline.papaspaleteriatogo",
-   "name": "Papa's Paleteria To Go!",
-   "developer": "Flipline Studios",
-   "releaseDate": "2024-03-06T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 83
-  },
-  {
-   "id": "1662217862",
-   "bundleId": "site.kaylees.Wipr2",
-   "name": "Wipr 2",
-   "developer": "Kaylee Calderolla",
-   "releaseDate": "2024-11-12T00:00:00-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
-   "rank": 84
+   "rank": 78
   },
   {
    "id": "1581140954",
@@ -1850,47 +1790,27 @@
    "releaseDate": "2021-09-20T00:00:00-07:00",
    "category": "Utilities",
    "category_id": "6002",
-   "rank": 85
+   "rank": 79
   },
   {
-   "id": "1512751689",
-   "bundleId": "com.marmalade.gol2",
-   "name": "The Game of Life 2",
+   "id": "549105915",
+   "bundleId": "com.trueaxis.skate",
+   "name": "True Skate",
+   "developer": "True Axis",
+   "releaseDate": "2012-10-18T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 80
+  },
+  {
+   "id": "6463616555",
+   "bundleId": "com.marmalade.tickettoride",
+   "name": "Ticket to Ride®",
    "developer": "Marmalade Game Studio",
-   "releaseDate": "2020-07-15T00:00:00-07:00",
+   "releaseDate": "2023-12-12T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 86
-  },
-  {
-   "id": "1029932207",
-   "bundleId": "com.flipline.papascupcakeriatogo",
-   "name": "Papa's Cupcakeria To Go!",
-   "developer": "Flipline Studios",
-   "releaseDate": "2015-09-14T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 87
-  },
-  {
-   "id": "6740349587",
-   "bundleId": "com.megacatstudios.backyardbaseball01",
-   "name": "Backyard Baseball '01",
-   "developer": "Playground Productions LLC",
-   "releaseDate": "2025-07-08T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 88
-  },
-  {
-   "id": "1551207253",
-   "bundleId": "com.flipline.papasmochariatogo",
-   "name": "Papa's Mocharia To Go!",
-   "developer": "Flipline Studios",
-   "releaseDate": "2021-03-01T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 89
+   "rank": 81
   },
   {
    "id": "6760401505",
@@ -1900,27 +1820,97 @@
    "releaseDate": "2026-08-19T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 82
+  },
+  {
+   "id": "1662217862",
+   "bundleId": "site.kaylees.Wipr2",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "releaseDate": "2024-11-12T00:00:00-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
+   "rank": 83
+  },
+  {
+   "id": "904237743",
+   "bundleId": "com.culturedcode.ThingsiPhone",
+   "name": "Things 3",
+   "developer": "Cultured Code GmbH & Co. KG",
+   "releaseDate": "2017-05-18T08:10:30-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 84
+  },
+  {
+   "id": "1449584007",
+   "bundleId": "com.elf-audio.koala",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "releaseDate": "2019-02-28T10:02:40-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 85
+  },
+  {
+   "id": "6740349587",
+   "bundleId": "com.megacatstudios.backyardbaseball01",
+   "name": "Backyard Baseball '01",
+   "developer": "Playground Productions LLC",
+   "releaseDate": "2025-07-08T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 86
+  },
+  {
+   "id": "6477835115",
+   "bundleId": "com.flipline.papaspaleteriatogo",
+   "name": "Papa's Paleteria To Go!",
+   "developer": "Flipline Studios",
+   "releaseDate": "2024-03-06T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 87
+  },
+  {
+   "id": "1512751689",
+   "bundleId": "com.marmalade.gol2",
+   "name": "The Game of Life 2",
+   "developer": "Marmalade Game Studio",
+   "releaseDate": "2020-07-15T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 88
+  },
+  {
+   "id": "6778029370",
+   "bundleId": "com.pixelperfectdude.orderautomatica",
+   "name": "Order Automatica",
+   "developer": "Pixel Perfect Dude S.A.",
+   "releaseDate": "2026-09-04T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 89
+  },
+  {
+   "id": "1029932207",
+   "bundleId": "com.flipline.papascupcakeriatogo",
+   "name": "Papa's Cupcakeria To Go!",
+   "developer": "Flipline Studios",
+   "releaseDate": "2015-09-14T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 90
   },
   {
-   "id": "360256797",
-   "bundleId": "com.inadaydevelopment.cashcalculator",
-   "name": "10bii Financial Calculator",
-   "developer": "K2 Cashflow, Inc.",
-   "releaseDate": "2010-10-04T14:57:03-07:00",
-   "category": "Finance",
-   "category_id": "6015",
+   "id": "1551207253",
+   "bundleId": "com.flipline.papasmochariatogo",
+   "name": "Papa's Mocharia To Go!",
+   "developer": "Flipline Studios",
+   "releaseDate": "2021-03-01T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 91
-  },
-  {
-   "id": "1400579543",
-   "bundleId": "co.babypenguin.imo",
-   "name": "imo video calls and chat HD",
-   "developer": "Baby Penguin",
-   "releaseDate": "2018-09-02T00:29:35-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 92
   },
   {
    "id": "6797274503",
@@ -1930,17 +1920,17 @@
    "releaseDate": "2026-08-13T00:00:00-07:00",
    "category": "Sports",
    "category_id": "6004",
-   "rank": 93
+   "rank": 92
   },
   {
-   "id": "837860959",
-   "bundleId": "nz.co.codepoint.minimetro",
-   "name": "Mini Metro",
-   "developer": "Dinosaur Polo Club",
-   "releaseDate": "2015-12-25T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 94
+   "id": "1175031995",
+   "bundleId": "com.jrustonapps.My-Lightning-Tracker-Pro",
+   "name": "My Lightning Tracker Pro",
+   "developer": "JRustonApps B.V.",
+   "releaseDate": "2016-11-16T07:56:17-07:00",
+   "category": "Weather",
+   "category_id": "6001",
+   "rank": 93
   },
   {
    "id": "6747752407",
@@ -1950,6 +1940,16 @@
    "releaseDate": "2026-05-01T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 94
+  },
+  {
+   "id": "335709058",
+   "bundleId": "com.leftbrainrightbrain.stylebook",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "releaseDate": "2009-10-28T22:13:08-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
    "rank": 95
   },
   {
@@ -1963,31 +1963,31 @@
    "rank": 96
   },
   {
-   "id": "6786316806",
-   "bundleId": "com.wildinart.wildwoodfollowthecrows",
-   "name": "Wildwood: Follow the Crows",
-   "developer": "Wild In Art Ltd.",
-   "releaseDate": "2026-08-06T00:00:00-07:00",
-   "category": "Graphics & Design",
-   "category_id": "6027",
+   "id": "1400579543",
+   "bundleId": "co.babypenguin.imo",
+   "name": "imo video calls and chat HD",
+   "developer": "Baby Penguin",
+   "releaseDate": "2018-09-02T00:29:35-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
    "rank": 97
   },
   {
-   "id": "1438245901",
-   "bundleId": "com.flipline.papaspancakeriatogo",
-   "name": "Papa's Pancakeria To Go!",
-   "developer": "Flipline Studios",
-   "releaseDate": "2018-10-29T14:25:04-07:00",
+   "id": "728293409",
+   "bundleId": "com.ustwo.monumentvalley",
+   "name": "Monument Valley",
+   "developer": "ustwo games",
+   "releaseDate": "2014-04-03T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 98
   },
   {
-   "id": "1069549814",
-   "bundleId": "com.Nicalis.Isaac-iOS",
-   "name": "The Binding of Isaac: Rebirth",
-   "developer": "Nicalis, Inc.",
-   "releaseDate": "2017-01-09T11:42:25-07:00",
+   "id": "837860959",
+   "bundleId": "nz.co.codepoint.minimetro",
+   "name": "Mini Metro",
+   "developer": "Dinosaur Polo Club",
+   "releaseDate": "2015-12-25T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 99
@@ -2045,6 +2045,16 @@
    "rank": 5
   },
   {
+   "id": "6762023973",
+   "bundleId": "com.7brew.loyalty.app",
+   "name": "7 Brew Coffee",
+   "developer": "Brew Culture, LLC",
+   "releaseDate": "2026-08-11T00:00:00-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 6
+  },
+  {
    "id": "6477489729",
    "bundleId": "com.google.gemini",
    "name": "Google Gemini",
@@ -2052,7 +2062,7 @@
    "releaseDate": "2024-11-13T00:00:00-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "6473753684",
@@ -2062,27 +2072,7 @@
    "releaseDate": "2024-05-01T00:00:00-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 7
-  },
-  {
-   "id": "6762023973",
-   "bundleId": "com.7brew.loyalty.app",
-   "name": "7 Brew Coffee",
-   "developer": "Brew Culture, LLC",
-   "releaseDate": "2026-08-11T00:00:00-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
    "rank": 8
-  },
-  {
-   "id": "6754134922",
-   "bundleId": "com.ss.iphone.ttmd.video",
-   "name": "PineDrama - Short Dramas",
-   "developer": "TikTok Ltd.",
-   "releaseDate": "2025-12-23T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 9
   },
   {
    "id": "6446901002",
@@ -2092,6 +2082,16 @@
    "releaseDate": "2023-07-05T00:00:00-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 9
+  },
+  {
+   "id": "6754134922",
+   "bundleId": "com.ss.iphone.ttmd.video",
+   "name": "PineDrama - Short Dramas",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2025-12-23T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 10
   },
   {
@@ -2165,64 +2165,14 @@
    "rank": 17
   },
   {
-   "id": "6447582581",
-   "bundleId": "com.netflix.ssicapp",
-   "name": "Netflix Game Controller",
-   "developer": "Netflix, Inc.",
-   "releaseDate": "2023-08-07T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
+   "id": "1113153706",
+   "bundleId": "com.microsoft.skype.teams",
+   "name": "Microsoft Teams",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2016-11-02T14:19:53-07:00",
+   "category": "Business",
+   "category_id": "6000",
    "rank": 18
-  },
-  {
-   "id": "407558537",
-   "bundleId": "com.capitalone.enterprisemobilebanking",
-   "name": "Capital One Mobile",
-   "developer": "Capital One",
-   "releaseDate": "2010-12-13T00:00:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 19
-  },
-  {
-   "id": "1641486558",
-   "bundleId": "com.einnovation.temu",
-   "name": "Temu: Shop Like a Billionaire",
-   "developer": "Temu",
-   "releaseDate": "2022-08-31T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 20
-  },
-  {
-   "id": "835599320",
-   "bundleId": "com.zhiliaoapp.musically",
-   "name": "TikTok - Videos, Shop & LIVE",
-   "developer": "TikTok Ltd.",
-   "releaseDate": "2014-04-02T15:44:45-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 21
-  },
-  {
-   "id": "333903271",
-   "bundleId": "com.atebits.Tweetie2",
-   "name": "X",
-   "developer": "X Corp.",
-   "releaseDate": "2009-10-09T12:50:00-07:00",
-   "category": "News",
-   "category_id": "6009",
-   "rank": 22
-  },
-  {
-   "id": "535886823",
-   "bundleId": "com.google.chrome.ios",
-   "name": "Google Chrome",
-   "developer": "Google",
-   "releaseDate": "2012-06-28T12:57:38-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
-   "rank": 23
   },
   {
    "id": "983156458",
@@ -2232,17 +2182,37 @@
    "releaseDate": "2015-05-30T02:25:44-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 24
+   "rank": 19
   },
   {
-   "id": "1113153706",
-   "bundleId": "com.microsoft.skype.teams",
-   "name": "Microsoft Teams",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2016-11-02T14:19:53-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 25
+   "id": "407558537",
+   "bundleId": "com.capitalone.enterprisemobilebanking",
+   "name": "Capital One Mobile",
+   "developer": "Capital One",
+   "releaseDate": "2010-12-13T00:00:00-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 20
+  },
+  {
+   "id": "1641486558",
+   "bundleId": "com.einnovation.temu",
+   "name": "Temu: Shop Like a Billionaire",
+   "developer": "Temu",
+   "releaseDate": "2022-08-31T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 21
+  },
+  {
+   "id": "835599320",
+   "bundleId": "com.zhiliaoapp.musically",
+   "name": "TikTok - Videos, Shop & LIVE",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2014-04-02T15:44:45-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 22
   },
   {
    "id": "1223471316",
@@ -2252,6 +2222,36 @@
    "releaseDate": "2017-11-15T20:26:51-07:00",
    "category": "Shopping",
    "category_id": "6024",
+   "rank": 23
+  },
+  {
+   "id": "535886823",
+   "bundleId": "com.google.chrome.ios",
+   "name": "Google Chrome",
+   "developer": "Google",
+   "releaseDate": "2012-06-28T12:57:38-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
+   "rank": 24
+  },
+  {
+   "id": "333903271",
+   "bundleId": "com.atebits.Tweetie2",
+   "name": "X",
+   "developer": "X Corp.",
+   "releaseDate": "2009-10-09T12:50:00-07:00",
+   "category": "News",
+   "category_id": "6009",
+   "rank": 25
+  },
+  {
+   "id": "1631584032",
+   "bundleId": "com.theoremreach.WizardBucks",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "releaseDate": "2023-09-26T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 26
   },
   {
@@ -2275,6 +2275,16 @@
    "rank": 28
   },
   {
+   "id": "6447582581",
+   "bundleId": "com.netflix.ssicapp",
+   "name": "Netflix Game Controller",
+   "developer": "Netflix, Inc.",
+   "releaseDate": "2023-08-07T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 29
+  },
+  {
    "id": "6745190566",
    "bundleId": "com.2ksports.sherpa",
    "name": "NBA 2K HQ",
@@ -2282,77 +2292,7 @@
    "releaseDate": "2026-08-21T00:00:00-07:00",
    "category": "Sports",
    "category_id": "6004",
-   "rank": 29
-  },
-  {
-   "id": "1631584032",
-   "bundleId": "com.theoremreach.WizardBucks",
-   "name": "PLAYFUL REWARDS: Earn Rewards",
-   "developer": "Playful Rewards",
-   "releaseDate": "2023-09-26T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
    "rank": 30
-  },
-  {
-   "id": "284882215",
-   "bundleId": "com.facebook.Facebook",
-   "name": "Facebook",
-   "developer": "Meta Platforms, Inc.",
-   "releaseDate": "2019-02-05T00:00:00-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 31
-  },
-  {
-   "id": "389801252",
-   "bundleId": "com.burbn.instagram",
-   "name": "Instagram",
-   "developer": "Instagram, Inc.",
-   "releaseDate": "2010-10-06T01:12:41-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 32
-  },
-  {
-   "id": "719972451",
-   "bundleId": "doordash.DoorDashConsumer",
-   "name": "DoorDash: Food, Grocery, More",
-   "developer": "DoorDash, Inc.",
-   "releaseDate": "2013-10-10T12:46:20-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 33
-  },
-  {
-   "id": "686449807",
-   "bundleId": "ph.telegra.Telegraph",
-   "name": "Telegram Messenger",
-   "developer": "Telegram FZ-LLC",
-   "releaseDate": "2013-08-14T00:00:00-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 34
-  },
-  {
-   "id": "338137227",
-   "bundleId": "com.walmart.electronics",
-   "name": "Walmart: Shopping & Savings",
-   "developer": "Walmart",
-   "releaseDate": "2009-11-02T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 35
-  },
-  {
-   "id": "1558240027",
-   "bundleId": "com.facebook.stellaapp",
-   "name": "Meta AI",
-   "developer": "Meta Platforms, Inc.",
-   "releaseDate": "2021-09-09T00:00:00-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 36
   },
   {
    "id": "6761538521",
@@ -2362,7 +2302,47 @@
    "releaseDate": "2026-04-08T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 37
+   "rank": 31
+  },
+  {
+   "id": "1558240027",
+   "bundleId": "com.facebook.stellaapp",
+   "name": "Meta AI",
+   "developer": "Meta Platforms, Inc.",
+   "releaseDate": "2021-09-09T00:00:00-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 32
+  },
+  {
+   "id": "338137227",
+   "bundleId": "com.walmart.electronics",
+   "name": "Walmart: Shopping & Savings",
+   "developer": "Walmart",
+   "releaseDate": "2009-11-02T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 33
+  },
+  {
+   "id": "389801252",
+   "bundleId": "com.burbn.instagram",
+   "name": "Instagram",
+   "developer": "Instagram, Inc.",
+   "releaseDate": "2010-10-06T01:12:41-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 34
+  },
+  {
+   "id": "284882215",
+   "bundleId": "com.facebook.Facebook",
+   "name": "Facebook",
+   "developer": "Meta Platforms, Inc.",
+   "releaseDate": "2019-02-05T00:00:00-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 35
   },
   {
    "id": "324684580",
@@ -2372,6 +2352,26 @@
    "releaseDate": "2011-07-14T04:22:37-07:00",
    "category": "Music",
    "category_id": "6011",
+   "rank": 36
+  },
+  {
+   "id": "686449807",
+   "bundleId": "ph.telegra.Telegraph",
+   "name": "Telegram Messenger",
+   "developer": "Telegram FZ-LLC",
+   "releaseDate": "2013-08-14T00:00:00-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 37
+  },
+  {
+   "id": "6744257048",
+   "bundleId": "com.tesla.riders",
+   "name": "Tesla Robotaxi",
+   "developer": "Tesla, Inc.",
+   "releaseDate": "2025-09-03T00:00:00-07:00",
+   "category": "Travel",
+   "category_id": "6003",
    "rank": 38
   },
   {
@@ -2385,6 +2385,16 @@
    "rank": 39
   },
   {
+   "id": "719972451",
+   "bundleId": "doordash.DoorDashConsumer",
+   "name": "DoorDash: Food, Grocery, More",
+   "developer": "DoorDash, Inc.",
+   "releaseDate": "2013-10-10T12:46:20-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 40
+  },
+  {
    "id": "6670324846",
    "bundleId": "ai.x.GrokApp",
    "name": "Grok AI",
@@ -2392,16 +2402,6 @@
    "releaseDate": "2025-01-08T00:00:00-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 40
-  },
-  {
-   "id": "6749139358",
-   "bundleId": "com.reelrut.dream",
-   "name": "PopDrama",
-   "developer": "Rahat Social Media Marketing co",
-   "releaseDate": "2025-07-30T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
    "rank": 41
   },
   {
@@ -2425,24 +2425,14 @@
    "rank": 43
   },
   {
-   "id": "392796698",
-   "bundleId": "com.groupme.iphone-app",
-   "name": "GroupMe",
-   "developer": "Skype Communications S.a.r.l",
-   "releaseDate": "2010-09-25T16:16:39-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
+   "id": "1370293473",
+   "bundleId": "mobi.mobilejump.freevpn",
+   "name": "VPN - Super Unlimited Proxy",
+   "developer": "Mobile Jump Pte Ltd",
+   "releaseDate": "2018-05-15T04:50:11-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
    "rank": 44
-  },
-  {
-   "id": "711923939",
-   "bundleId": "com.squareup.cash",
-   "name": "Cash App",
-   "developer": "Block, Inc.",
-   "releaseDate": "2013-10-16T00:51:06-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 45
   },
   {
    "id": "1632713844",
@@ -2452,7 +2442,37 @@
    "releaseDate": "2022-09-16T00:00:00-07:00",
    "category": "Finance",
    "category_id": "6015",
+   "rank": 45
+  },
+  {
+   "id": "711923939",
+   "bundleId": "com.squareup.cash",
+   "name": "Cash App",
+   "developer": "Block, Inc.",
+   "releaseDate": "2013-10-16T00:51:06-07:00",
+   "category": "Finance",
+   "category_id": "6015",
    "rank": 46
+  },
+  {
+   "id": "6749139358",
+   "bundleId": "com.reelrut.dream",
+   "name": "PopDrama",
+   "developer": "Rahat Social Media Marketing co",
+   "releaseDate": "2025-07-30T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 47
+  },
+  {
+   "id": "392796698",
+   "bundleId": "com.groupme.iphone-app",
+   "name": "GroupMe",
+   "developer": "Skype Communications S.a.r.l",
+   "releaseDate": "2010-09-25T16:16:39-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 48
   },
   {
    "id": "283646709",
@@ -2462,7 +2482,7 @@
    "releaseDate": "2019-02-03T00:00:00-07:00",
    "category": "Finance",
    "category_id": "6015",
-   "rank": 47
+   "rank": 49
   },
   {
    "id": "500003565",
@@ -2472,87 +2492,7 @@
    "releaseDate": "2012-02-22T18:09:55-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 48
-  },
-  {
-   "id": "1370293473",
-   "bundleId": "mobi.mobilejump.freevpn",
-   "name": "VPN - Super Unlimited Proxy",
-   "developer": "Mobile Jump Pte Ltd",
-   "releaseDate": "2018-05-15T04:50:11-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 49
-  },
-  {
-   "id": "6744257048",
-   "bundleId": "com.tesla.riders",
-   "name": "Tesla Robotaxi",
-   "developer": "Tesla, Inc.",
-   "releaseDate": "2025-09-03T00:00:00-07:00",
-   "category": "Travel",
-   "category_id": "6003",
    "rank": 50
-  },
-  {
-   "id": "985746746",
-   "bundleId": "com.hammerandchisel.discord",
-   "name": "Discord - Talk, Play, Hang Out",
-   "developer": "Discord Inc.",
-   "releaseDate": "2015-05-21T00:08:40-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 51
-  },
-  {
-   "id": "297606951",
-   "bundleId": "com.amazon.Amazon",
-   "name": "Amazon Shopping",
-   "developer": "AMZN Mobile LLC",
-   "releaseDate": "2008-12-03T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 52
-  },
-  {
-   "id": "6751549725",
-   "bundleId": "com.fis.ebt.nch",
-   "name": "ebtEDGE NEW!",
-   "developer": "FIS",
-   "releaseDate": "2025-12-05T00:00:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 53
-  },
-  {
-   "id": "497387361",
-   "bundleId": "com.tacobell.ARgame",
-   "name": "Taco Bell Fast Food & Delivery",
-   "developer": "Taco Bell",
-   "releaseDate": "2012-01-25T21:14:47-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 54
-  },
-  {
-   "id": "429047995",
-   "bundleId": "pinterest",
-   "name": "Pinterest",
-   "developer": "Pinterest, Inc.",
-   "releaseDate": "2011-04-28T08:51:13-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "rank": 55
-  },
-  {
-   "id": "1673567402",
-   "bundleId": "de.rewards.app",
-   "name": "Freecash - Get Paid Real Money",
-   "developer": "Freecash - Get Paid Real Money",
-   "releaseDate": "2024-04-01T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 56
   },
   {
    "id": "1089294040",
@@ -2562,7 +2502,7 @@
    "releaseDate": "2016-09-04T12:21:36-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 57
+   "rank": 51
   },
   {
    "id": "951937596",
@@ -2572,27 +2512,7 @@
    "releaseDate": "2015-01-28T21:22:59-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 58
-  },
-  {
-   "id": "507874739",
-   "bundleId": "com.google.Drive",
-   "name": "Google Drive",
-   "developer": "Google",
-   "releaseDate": "2012-06-28T10:40:50-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 59
-  },
-  {
-   "id": "351727428",
-   "bundleId": "net.kortina.labs.Venmo",
-   "name": "Venmo",
-   "developer": "Venmo",
-   "releaseDate": "2010-04-02T22:41:47-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 60
+   "rank": 52
   },
   {
    "id": "6670430706",
@@ -2602,16 +2522,96 @@
    "releaseDate": "2024-09-23T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
+   "rank": 53
+  },
+  {
+   "id": "6751549725",
+   "bundleId": "com.fis.ebt.nch",
+   "name": "ebtEDGE NEW!",
+   "developer": "FIS",
+   "releaseDate": "2025-12-05T00:00:00-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 54
+  },
+  {
+   "id": "6745274862",
+   "bundleId": "com.dealseekorg.dealseek",
+   "name": "DealSeek: Coupons & Discounts",
+   "developer": "DealSeek LLC",
+   "releaseDate": "2025-06-19T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 55
+  },
+  {
+   "id": "6445849909",
+   "bundleId": "com.ukg.oneapp",
+   "name": "UKG Pro",
+   "developer": "UKG INC.",
+   "releaseDate": "2023-10-02T00:00:00-07:00",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 56
+  },
+  {
+   "id": "297606951",
+   "bundleId": "com.amazon.Amazon",
+   "name": "Amazon Shopping",
+   "developer": "AMZN Mobile LLC",
+   "releaseDate": "2008-12-03T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 57
+  },
+  {
+   "id": "507874739",
+   "bundleId": "com.google.Drive",
+   "name": "Google Drive",
+   "developer": "Google",
+   "releaseDate": "2012-06-28T10:40:50-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 58
+  },
+  {
+   "id": "351727428",
+   "bundleId": "net.kortina.labs.Venmo",
+   "name": "Venmo",
+   "developer": "Venmo",
+   "releaseDate": "2010-04-02T22:41:47-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 59
+  },
+  {
+   "id": "985746746",
+   "bundleId": "com.hammerandchisel.discord",
+   "name": "Discord - Talk, Play, Hang Out",
+   "developer": "Discord Inc.",
+   "releaseDate": "2015-05-21T00:08:40-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 60
+  },
+  {
+   "id": "1673567402",
+   "bundleId": "de.rewards.app",
+   "name": "Freecash - Get Paid Real Money",
+   "developer": "Freecash - Get Paid Real Money",
+   "releaseDate": "2024-04-01T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 61
   },
   {
-   "id": "6767364919",
-   "bundleId": "gov.trumpaccounts.release.GoldenEagle",
-   "name": "Trump Accounts: Official App",
-   "developer": "U.S. Department of the Treasury",
-   "releaseDate": "2026-05-27T00:00:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
+   "id": "429047995",
+   "bundleId": "pinterest",
+   "name": "Pinterest",
+   "developer": "Pinterest, Inc.",
+   "releaseDate": "2011-04-28T08:51:13-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
    "rank": 62
   },
   {
@@ -2625,13 +2625,13 @@
    "rank": 63
   },
   {
-   "id": "6751921248",
-   "bundleId": "com.triumpharcade.tcg",
-   "name": "Rips by Triumph",
-   "developer": "Triumph Arcade",
-   "releaseDate": "2025-10-22T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
+   "id": "552602056",
+   "bundleId": "com.ClassDojo",
+   "name": "ClassDojo",
+   "developer": "ClassDojo, Inc.",
+   "releaseDate": "2012-09-10T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
    "rank": 64
   },
   {
@@ -2645,14 +2645,24 @@
    "rank": 65
   },
   {
-   "id": "6445849909",
-   "bundleId": "com.ukg.oneapp",
-   "name": "UKG Pro",
-   "developer": "UKG INC.",
-   "releaseDate": "2023-10-02T00:00:00-07:00",
-   "category": "Business",
-   "category_id": "6000",
+   "id": "6767364919",
+   "bundleId": "gov.trumpaccounts.release.GoldenEagle",
+   "name": "Trump Accounts: Official App",
+   "developer": "U.S. Department of the Treasury",
+   "releaseDate": "2026-05-27T00:00:00-07:00",
+   "category": "Finance",
+   "category_id": "6015",
    "rank": 66
+  },
+  {
+   "id": "6751921248",
+   "bundleId": "com.triumpharcade.tcg",
+   "name": "Rips by Triumph",
+   "developer": "Triumph Arcade",
+   "releaseDate": "2025-10-22T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 67
   },
   {
    "id": "447188370",
@@ -2662,7 +2672,7 @@
    "releaseDate": "2011-07-13T16:51:40-07:00",
    "category": "Photo & Video",
    "category_id": "6008",
-   "rank": 67
+   "rank": 68
   },
   {
    "id": "570060128",
@@ -2672,107 +2682,7 @@
    "releaseDate": "2012-11-13T00:00:00-07:00",
    "category": "Education",
    "category_id": "6017",
-   "rank": 68
-  },
-  {
-   "id": "552602056",
-   "bundleId": "com.ClassDojo",
-   "name": "ClassDojo",
-   "developer": "ClassDojo, Inc.",
-   "releaseDate": "2012-09-10T00:00:00-07:00",
-   "category": "Education",
-   "category_id": "6017",
    "rank": 69
-  },
-  {
-   "id": "6745274862",
-   "bundleId": "com.dealseekorg.dealseek",
-   "name": "DealSeek: Coupons & Discounts",
-   "developer": "DealSeek LLC",
-   "releaseDate": "2025-06-19T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 70
-  },
-  {
-   "id": "401626263",
-   "bundleId": "com.airbnb.app",
-   "name": "Airbnb",
-   "developer": "Airbnb, Inc.",
-   "releaseDate": "2010-11-10T12:28:11-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 71
-  },
-  {
-   "id": "922103212",
-   "bundleId": "com.mcdonalds.gma",
-   "name": "McDonald's",
-   "developer": "McDonald's USA",
-   "releaseDate": "2014-10-24T19:15:04-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 72
-  },
-  {
-   "id": "480883488",
-   "bundleId": "com.instructure.icanvas",
-   "name": "Canvas by Instructure",
-   "developer": "Instructure Inc.",
-   "releaseDate": "2011-12-08T09:41:59-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 73
-  },
-  {
-   "id": "6504849169",
-   "bundleId": "com.netshort.abroad",
-   "name": "NetShort - Popular Dramas & TV",
-   "developer": "NETSTORY PTE. LTD.",
-   "releaseDate": "2024-07-12T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 74
-  },
-  {
-   "id": "363590051",
-   "bundleId": "com.netflix.Netflix",
-   "name": "Netflix",
-   "developer": "Netflix, Inc.",
-   "releaseDate": "2010-04-01T13:41:34-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 75
-  },
-  {
-   "id": "897446215",
-   "bundleId": "com.canva.canvaeditor",
-   "name": "Canva AI Photo & Video Editor",
-   "developer": "Canva",
-   "releaseDate": "2014-10-15T03:23:37-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 76
-  },
-  {
-   "id": "529379082",
-   "bundleId": "com.zimride.instant",
-   "name": "Lyft",
-   "developer": "Lyft, Inc.",
-   "releaseDate": "2012-05-30T17:43:05-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 77
-  },
-  {
-   "id": "328415391",
-   "bundleId": "com.yahoo.ffootball2009",
-   "name": "Yahoo Fantasy Sports: NFL, MLB",
-   "developer": "Yahoo",
-   "releaseDate": "2009-09-07T20:58:33-07:00",
-   "category": "Sports",
-   "category_id": "6004",
-   "rank": 78
   },
   {
    "id": "382952264",
@@ -2782,67 +2692,47 @@
    "releaseDate": "2010-09-14T01:14:14-07:00",
    "category": "Medical",
    "category_id": "6020",
-   "rank": 79
+   "rank": 70
   },
   {
-   "id": "6445905219",
-   "bundleId": "com.storymatrix.drama",
-   "name": "DramaBox - Stream Drama Shorts",
-   "developer": "STORYMATRIX PTE. LTD.",
-   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "id": "922103212",
+   "bundleId": "com.mcdonalds.gma",
+   "name": "McDonald's",
+   "developer": "McDonald's USA",
+   "releaseDate": "2014-10-24T19:15:04-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 71
+  },
+  {
+   "id": "497387361",
+   "bundleId": "com.tacobell.ARgame",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "releaseDate": "2012-01-25T21:14:47-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 72
+  },
+  {
+   "id": "6504849169",
+   "bundleId": "com.netshort.abroad",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "releaseDate": "2024-07-12T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 80
+   "rank": 73
   },
   {
-   "id": "288429040",
-   "bundleId": "com.linkedin.LinkedIn",
-   "name": "LinkedIn: Community & Network",
-   "developer": "LinkedIn Corporation",
-   "releaseDate": "2019-02-03T00:00:00-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 81
-  },
-  {
-   "id": "1111876388",
-   "bundleId": "com.tmobile.tuesdays",
-   "name": "T-Life",
-   "developer": "T-Mobile",
-   "releaseDate": "2016-06-06T12:50:53-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "rank": 82
-  },
-  {
-   "id": "878577184",
-   "bundleId": "zzkko.com.ZZKKO",
-   "name": "SHEIN - Shopping Online",
-   "developer": "ROADGET BUSINESS PTE. LTD.",
-   "releaseDate": "2014-05-19T20:45:36-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 83
-  },
-  {
-   "id": "6648798962",
-   "bundleId": "com.polymarket.ios-app",
-   "name": "Polymarket",
-   "developer": "Polymarket",
-   "releaseDate": "2024-09-24T00:00:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 84
-  },
-  {
-   "id": "546505307",
-   "bundleId": "us.zoom.videomeetings",
-   "name": "Zoom Workplace",
-   "developer": "Zoom Communications, Inc.",
-   "releaseDate": "2012-08-15T00:00:00-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 85
+   "id": "401626263",
+   "bundleId": "com.airbnb.app",
+   "name": "Airbnb",
+   "developer": "Airbnb, Inc.",
+   "releaseDate": "2010-11-10T12:28:11-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 74
   },
   {
    "id": "1636235979",
@@ -2852,7 +2742,97 @@
    "releaseDate": "2022-08-24T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 86
+   "rank": 75
+  },
+  {
+   "id": "529379082",
+   "bundleId": "com.zimride.instant",
+   "name": "Lyft",
+   "developer": "Lyft, Inc.",
+   "releaseDate": "2012-05-30T17:43:05-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 76
+  },
+  {
+   "id": "480883488",
+   "bundleId": "com.instructure.icanvas",
+   "name": "Canvas by Instructure",
+   "developer": "Instructure Inc.",
+   "releaseDate": "2011-12-08T09:41:59-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 77
+  },
+  {
+   "id": "897446215",
+   "bundleId": "com.canva.canvaeditor",
+   "name": "Canva AI Photo & Video Editor",
+   "developer": "Canva",
+   "releaseDate": "2014-10-15T03:23:37-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 78
+  },
+  {
+   "id": "546505307",
+   "bundleId": "us.zoom.videomeetings",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "releaseDate": "2012-08-15T00:00:00-07:00",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 79
+  },
+  {
+   "id": "363590051",
+   "bundleId": "com.netflix.Netflix",
+   "name": "Netflix",
+   "developer": "Netflix, Inc.",
+   "releaseDate": "2010-04-01T13:41:34-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 80
+  },
+  {
+   "id": "328415391",
+   "bundleId": "com.yahoo.ffootball2009",
+   "name": "Yahoo Fantasy Sports: NFL, MLB",
+   "developer": "Yahoo",
+   "releaseDate": "2009-09-07T20:58:33-07:00",
+   "category": "Sports",
+   "category_id": "6004",
+   "rank": 81
+  },
+  {
+   "id": "288429040",
+   "bundleId": "com.linkedin.LinkedIn",
+   "name": "LinkedIn: Community & Network",
+   "developer": "LinkedIn Corporation",
+   "releaseDate": "2019-02-03T00:00:00-07:00",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 82
+  },
+  {
+   "id": "6445905219",
+   "bundleId": "com.storymatrix.drama",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 83
+  },
+  {
+   "id": "1111876388",
+   "bundleId": "com.tmobile.tuesdays",
+   "name": "T-Life",
+   "developer": "T-Mobile",
+   "releaseDate": "2016-06-06T12:50:53-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "rank": 84
   },
   {
    "id": "842849113",
@@ -2862,16 +2842,36 @@
    "releaseDate": "2014-04-30T09:04:38-07:00",
    "category": "Productivity",
    "category_id": "6007",
+   "rank": 85
+  },
+  {
+   "id": "878577184",
+   "bundleId": "zzkko.com.ZZKKO",
+   "name": "SHEIN - Shopping Online",
+   "developer": "ROADGET BUSINESS PTE. LTD.",
+   "releaseDate": "2014-05-19T20:45:36-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 86
+  },
+  {
+   "id": "6648798962",
+   "bundleId": "com.polymarket.ios-app",
+   "name": "Polymarket",
+   "developer": "Polymarket",
+   "releaseDate": "2024-09-24T00:00:00-07:00",
+   "category": "Finance",
+   "category_id": "6015",
    "rank": 87
   },
   {
-   "id": "482066631",
-   "bundleId": "com.roku.ios.roku",
-   "name": "The Roku App (Official)",
-   "developer": "ROKU INC",
-   "releaseDate": "2011-12-15T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
+   "id": "6738967378",
+   "bundleId": "com.burbn.basel",
+   "name": "Edits: Video Editor",
+   "developer": "Instagram, Inc.",
+   "releaseDate": "2025-04-22T00:00:00-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
    "rank": 88
   },
   {
@@ -2885,44 +2885,24 @@
    "rank": 89
   },
   {
-   "id": "6738967378",
-   "bundleId": "com.burbn.basel",
-   "name": "Edits: Video Editor",
-   "developer": "Instagram, Inc.",
-   "releaseDate": "2025-04-22T00:00:00-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
+   "id": "388497605",
+   "bundleId": "com.google.Authenticator",
+   "name": "Google Authenticator",
+   "developer": "Google",
+   "releaseDate": "2010-09-20T00:29:36-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
    "rank": 90
   },
   {
-   "id": "6791916451",
-   "bundleId": "com.SleepMonitor.health",
-   "name": "SleepSense: Sleep Tracker",
-   "developer": "Dualstar Entertainment Group",
-   "releaseDate": "2026-07-22T00:00:00-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
+   "id": "444553167",
+   "bundleId": "com.adp.adpmobile",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "releaseDate": "2011-07-13T07:01:08-07:00",
+   "category": "Business",
+   "category_id": "6000",
    "rank": 91
-  },
-  {
-   "id": "836215269",
-   "bundleId": "com.1debit.ChimeProdApp",
-   "name": "Chime® – Mobile Banking",
-   "developer": "Chime Financial, Inc.",
-   "releaseDate": "2014-03-15T22:21:25-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 92
-  },
-  {
-   "id": "436672029",
-   "bundleId": "com.alibaba.iAliexpress",
-   "name": "AliExpress - Shopping App",
-   "developer": "Alibaba",
-   "releaseDate": "2011-05-26T19:51:53-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 93
   },
   {
    "id": "426826309",
@@ -2932,27 +2912,57 @@
    "releaseDate": "2011-03-23T23:41:32-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
+   "rank": 92
+  },
+  {
+   "id": "836215269",
+   "bundleId": "com.1debit.ChimeProdApp",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "releaseDate": "2014-03-15T22:21:25-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 93
+  },
+  {
+   "id": "436672029",
+   "bundleId": "com.alibaba.iAliexpress",
+   "name": "AliExpress - Shopping App",
+   "developer": "Alibaba",
+   "releaseDate": "2011-05-26T19:51:53-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
    "rank": 94
   },
   {
-   "id": "638323895",
-   "bundleId": "com.emn8.mobilem8.native.bkrewards",
-   "name": "BURGER KING® App",
-   "developer": "Burger King Corporation",
-   "releaseDate": "2013-05-08T00:00:00-07:00",
+   "id": "331177714",
+   "bundleId": "com.starbucks.mystarbucks",
+   "name": "Starbucks",
+   "developer": "Starbucks Coffee Company",
+   "releaseDate": "2009-09-22T22:33:59-07:00",
    "category": "Food & Drink",
    "category_id": "6023",
    "rank": 95
   },
   {
-   "id": "545519333",
-   "bundleId": "com.amazon.aiv.AIVApp",
-   "name": "Amazon Prime Video",
-   "developer": "AMZN Mobile LLC",
-   "releaseDate": "2012-07-31T00:00:00-07:00",
+   "id": "482066631",
+   "bundleId": "com.roku.ios.roku",
+   "name": "The Roku App (Official)",
+   "developer": "ROKU INC",
+   "releaseDate": "2011-12-15T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
    "rank": 96
+  },
+  {
+   "id": "323229106",
+   "bundleId": "com.waze.iphone",
+   "name": "Waze Navigation & Live Traffic",
+   "developer": "Waze Inc.",
+   "releaseDate": "2009-08-01T14:14:40-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 97
   },
   {
    "id": "886445756",
@@ -2962,36 +2972,26 @@
    "releaseDate": "2014-07-23T17:00:41-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 97
-  },
-  {
-   "id": "1542571008",
-   "bundleId": "com.gauthmath.intelligence",
-   "name": "Gauth: AI Study Companion",
-   "developer": "GAUTHTECH PTE. LTD.",
-   "releaseDate": "2021-03-31T00:00:00-07:00",
-   "category": "Education",
-   "category_id": "6017",
    "rank": 98
   },
   {
-   "id": "6778760884",
-   "bundleId": "com.potto.mealplanner.app",
-   "name": "Potto: Meal Planner & Recipes",
-   "developer": "Anete Ziedina",
-   "releaseDate": "2026-06-12T00:00:00-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
+   "id": "545519333",
+   "bundleId": "com.amazon.aiv.AIVApp",
+   "name": "Amazon Prime Video",
+   "developer": "AMZN Mobile LLC",
+   "releaseDate": "2012-07-31T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 99
   },
   {
-   "id": "388497605",
-   "bundleId": "com.google.Authenticator",
-   "name": "Google Authenticator",
-   "developer": "Google",
-   "releaseDate": "2010-09-20T00:29:36-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
+   "id": "638323895",
+   "bundleId": "com.emn8.mobilem8.native.bkrewards",
+   "name": "BURGER KING® App",
+   "developer": "Burger King Corporation",
+   "releaseDate": "2013-05-08T00:00:00-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
    "rank": 100
   }
  ]

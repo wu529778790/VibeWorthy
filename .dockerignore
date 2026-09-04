@@ -5,3 +5,6 @@ data
 *.md
 docker/.gitkeep
 .env
+
+# sitemap 要进镜像（其余 xml 仍排除）
+!sitemap.xml

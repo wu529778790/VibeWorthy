@@ -35,54 +35,104 @@
  ],
  "candidates": [
   {
-   "id": "363590051",
-   "name": "Netflix",
-   "developer": "Netflix, Inc.",
-   "category": "Entertainment",
+   "id": "6793744610",
+   "name": "2AM CAM",
+   "developer": "Aiden Magarian",
+   "category": "Photo & Video",
    "is_game": false,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
+   "is_indie": false,
+   "score": 4,
+   "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2010-04-01T20:41:34Z",
-   "age_days": 5999,
+   "releaseDate": "2026-08-27T07:00:00Z",
+   "age_days": 8,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #96（美国）"
+     "evidence": "paid 榜 #56（美国）"
     },
     "cn": {
-     "available": false
+     "available": true,
+     "name": "2AM CAM"
     },
     "jp": {
      "available": true,
-     "name": "Netflix"
+     "name": "2AM CAM"
     },
     "kr": {
      "available": true,
-     "name": "Netflix"
+     "name": "2AM CAM"
     },
     "tw": {
      "available": true,
-     "name": "Netflix"
+     "name": "2AM CAM"
     },
     "hk": {
      "available": true,
-     "name": "Netflix"
+     "name": "2AM CAM"
     },
     "gb": {
      "available": true,
-     "name": "Netflix"
+     "name": "2AM CAM"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1555509600",
+   "name": "Practice Lock",
+   "developer": "James Randolph",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-02-25T08:00:00Z",
+   "age_days": 2017,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #75（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Practice Lock"
+    },
+    "jp": {
+     "available": true,
+     "name": "Practice Lock"
+    },
+    "kr": {
+     "available": true,
+     "name": "Practice Lock"
+    },
+    "tw": {
+     "available": true,
+     "name": "Practice Lock"
+    },
+    "hk": {
+     "available": true,
+     "name": "Practice Lock"
+    },
+    "gb": {
+     "available": true,
+     "name": "Practice Lock"
     },
     "de": {
      "available": true,
-     "name": "Netflix"
+     "name": "Practice Lock"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
+   "arbitrage_hint": null,
+   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -92,7 +142,7 @@
    "category": "Finance",
    "is_game": false,
    "is_indie": null,
-   "score": 3,
+   "score": 2,
    "direction": "cross",
    "source_region": "us",
    "releaseDate": "2010-10-04T21:57:03Z",
@@ -100,7 +150,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #46（美国）"
+     "evidence": "paid 榜 #91（美国）"
     },
     "cn": {
      "available": true,
@@ -133,309 +183,6 @@
    },
    "arbitrage_hint": null,
    "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "335709058",
-   "name": "Stylebook",
-   "developer": "left brain / right brain, LLC",
-   "category": "Lifestyle",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2009-10-29T05:13:08Z",
-   "age_days": 6153,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #77（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Stylebook"
-    },
-    "jp": {
-     "available": true,
-     "name": "Stylebook"
-    },
-    "kr": {
-     "available": true,
-     "name": "Stylebook"
-    },
-    "tw": {
-     "available": true,
-     "name": "Stylebook"
-    },
-    "hk": {
-     "available": true,
-     "name": "Stylebook"
-    },
-    "gb": {
-     "available": true,
-     "name": "Stylebook"
-    },
-    "de": {
-     "available": true,
-     "name": "Stylebook"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1498550832",
-   "name": "ASCCP Management Guidelines",
-   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
-   "category": "Medical",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2020-06-05T07:00:00Z",
-   "age_days": 2281,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #80（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "jp": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "kr": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "tw": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "hk": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "gb": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    },
-    "de": {
-     "available": true,
-     "name": "ASCCP Management Guidelines"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1175031995",
-   "name": "My Lightning Tracker Pro",
-   "developer": "JRustonApps B.V.",
-   "category": "Weather",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2016-11-16T15:56:17Z",
-   "age_days": 3578,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #88（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": true,
-     "name": "My Lightning Tracker Pro"
-    },
-    "de": {
-     "available": true,
-     "name": "Mein Blitz-Tracker Pro"
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "894811756",
-   "name": "PromptSmart Pro - Teleprompter",
-   "developer": "PromptSmart",
-   "category": "Photo & Video",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2014-08-14T01:27:37Z",
-   "age_days": 4404,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #92（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": true,
-     "name": "PromptSmart Pro - Teleprompter"
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "430234732",
-   "name": "Site Audit Pro",
-   "developer": "Veam Studios Ltd",
-   "category": "Productivity",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2011-04-26T17:07:48Z",
-   "age_days": 5609,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #96（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "jp": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "kr": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "tw": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "hk": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "gb": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "de": {
-     "available": true,
-     "name": "Site Audit Pro"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "601159497",
-   "name": "ecMobile",
-   "developer": "e-Courier, Inc.",
-   "category": "Business",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2013-02-16T00:22:27Z",
-   "age_days": 4948,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #99（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -449,11 +196,11 @@
    "direction": "in",
    "source_region": "us",
    "releaseDate": "2012-01-26T05:14:47Z",
-   "age_days": 5334,
+   "age_days": 5335,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #68（美国）"
+     "evidence": "free 榜 #54（美国）"
     },
     "cn": {
      "available": false
@@ -490,220 +237,68 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "298867247",
-   "name": "Chase Mobile®: Bank & Invest",
-   "developer": "JPMorgan Chase & Co.",
-   "category": "Finance",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2008-12-15T08:00:00Z",
-   "age_days": 6471,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #82（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "jp": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "kr": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "tw": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "hk": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "gb": {
-     "available": true,
-     "name": "Chase Mobile® U.S."
-    },
-    "de": {
-     "available": true,
-     "name": "Chase Mobile® U.S."
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "535509415",
-   "name": "Costco",
-   "developer": "Costco Wholesale Corporation",
-   "category": "Shopping",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2012-07-06T15:08:48Z",
-   "age_days": 5172,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #89（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "488818252",
-   "name": "Chick-fil-A",
-   "developer": "Chick-fil-A, Inc.",
-   "category": "Food & Drink",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2011-12-16T21:48:58Z",
-   "age_days": 5375,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #90（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "327228455",
-   "name": "Chipotle",
-   "developer": "Chipotle Mexican Grill",
-   "category": "Food & Drink",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2009-08-25T02:35:35Z",
-   "age_days": 6218,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #92（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "542613198",
-   "name": "BAND - App for all groups",
-   "developer": "NAVER Corp.",
-   "category": "Social Networking",
+   "id": "545519333",
+   "name": "Amazon Prime Video",
+   "developer": "AMZN Mobile LLC",
+   "category": "Entertainment",
    "is_game": false,
    "is_indie": null,
    "score": 5,
    "direction": "in",
    "source_region": "us",
-   "releaseDate": "2012-08-07T10:52:32Z",
-   "age_days": 5140,
+   "releaseDate": "2012-07-31T07:00:00Z",
+   "age_days": 5148,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "kr": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "tw": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "hk": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "gb": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1542571008",
+   "name": "Gauth: AI Study Companion",
+   "developer": "GAUTHTECH PTE. LTD.",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-03-31T07:00:00Z",
+   "age_days": 1983,
    "regions": {
     "us": {
      "available": true,
@@ -714,27 +309,27 @@
     },
     "jp": {
      "available": true,
-     "name": "BAND"
+     "name": "Gauth: AI学習コンパニオン"
     },
     "kr": {
      "available": true,
-     "name": "밴드-모임이 쉬워진다!"
+     "name": "Gauth: AI 학습 동반자"
     },
     "tw": {
      "available": true,
-     "name": "BAND"
+     "name": "Gauth: AI Study Companion"
     },
     "hk": {
      "available": true,
-     "name": "BAND"
+     "name": "Gauth: AI Study Companion"
     },
     "gb": {
      "available": true,
-     "name": "BAND - App for all groups"
+     "name": "Gauth: AI Study Companion"
     },
     "de": {
      "available": true,
-     "name": "BAND - App for all groups"
+     "name": "Gauth: KI-Lernbegleiter"
     }
    },
    "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
@@ -744,53 +339,460 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "490179405",
-   "name": "Okta Verify",
-   "developer": "Okta, Inc.",
-   "category": "Business",
-   "is_game": false,
+   "id": "963152777",
+   "name": "帆书-「原樊登读书」精选好书，轻松阅读",
+   "developer": "Shanghai Soybean Network Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
    "is_indie": null,
    "score": 2,
    "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2012-01-06T19:59:32Z",
-   "age_days": 5354,
+   "source_region": "cn",
+   "releaseDate": "2015-02-17T20:59:27-07:00",
+   "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #100（美国）"
+     "name": "帆书-听大咖解读经典 收获知识"
     },
     "cn": {
      "available": true,
-     "name": "Okta Verify"
+     "evidence": "grossing 榜 #97（中国）"
     },
     "jp": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "帆书-原樊登读书"
     },
     "kr": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
     },
     "tw": {
-     "available": true,
-     "name": "Okta Verify"
+     "available": false
     },
     "hk": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "帆书-听书读书讲书社区"
     },
     "gb": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "帆书-AI听书品书 学习必备"
     },
     "de": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
+    }
+   },
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1116905928",
+   "name": "nPlayer",
+   "developer": "Newin Inc.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #88（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "kr": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "tw": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "hk": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "gb": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "de": {
+     "available": true,
+     "name": "nPlayer"
     }
    },
    "arbitrage_hint": null,
    "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1329434099",
+   "name": "乱斗堂3",
+   "developer": "Obsidian Games",
+   "category": "游戏",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2018-03-27T02:50:38-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #89（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6800214956",
+   "name": "钱包续航",
+   "developer": "晓潇 裴",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-08-28T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "898876435",
+   "name": "巧摄专业版：风光摄影计划神器",
+   "developer": "JIDE Software, Inc.",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-01-23T07:41:17-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Planit Pro: Photo Planner"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #92（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Planit Pro: 写真家の利器プロ用"
+    },
+    "kr": {
+     "available": true,
+     "name": "Planit Pro: 사진 플레너"
+    },
+    "tw": {
+     "available": true,
+     "name": "Planit巧攝專業版：风光攝影計劃神器"
+    },
+    "hk": {
+     "available": true,
+     "name": "Planit巧攝專業版：风光攝影計劃神器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Planit Pro: Photo Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "Planit Pro: Fotoplaner"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1246083840",
+   "name": "荒野日记：孤岛",
+   "developer": "Suzhou sector 51 Network Technology Co., Ltd.",
+   "category": "游戏",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2017-08-28T18:29:22-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #98（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "912164020",
+   "name": "完美校园 - 科技让校园更美好",
+   "developer": "Perfect DigConn (Hangzhou) Technology Co.,Ltd.",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2014-10-05T04:42:55-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #90（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6451242037",
+   "name": "河马剧场-全网热门短剧无限看",
+   "developer": "Beijing Point Public Watch Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2023-08-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #100（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746465127",
+   "name": "セルサバイバー - シューティングゲーム",
+   "developer": "Snap Brain Games",
+   "category": "ゲーム",
+   "is_game": null,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "jp",
+   "releaseDate": "2025-06-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Cell Survivor - Shoot Defense"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "grossing 榜 #43（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "세포 특공대 - 전략형 타워 디펜스"
+    },
+    "tw": {
+     "available": true,
+     "name": "細胞保衛戰 - 生存射擊大亂鬥"
+    },
+    "hk": {
+     "available": true,
+     "name": "細胞保衛戰 - 生存射擊大亂鬥"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cell Survivor - Idle Tower RPG"
+    },
+    "de": {
+     "available": true,
+     "name": "Cell Survivor - Tower Spiele"
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

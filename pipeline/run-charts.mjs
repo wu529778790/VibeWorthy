@@ -70,8 +70,9 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
         });
       }
     }
-    // 源 B：经典榜单 RSS（releaseDate 为英文格式，Date 可解析；分类内联，无需兜底查询）
-    for (const key of ["paid", "free"]) {
+    // 源 B：经典榜单 RSS（releaseDate 为英文格式，Date 可解析；分类内联，无需兜底查询）。
+    // 畅销榜也要扫：上架 ≤90 天冲进畅销榜是最强的赚钱信号，新版 API 没有畅销榜，只有这里有。
+    for (const key of ["paid", "free", "grossing"]) {
       for (const a of charts[cc][key]) {
         const age = daysSince(a.releaseDate);
         if (age == null || age > 90) continue;

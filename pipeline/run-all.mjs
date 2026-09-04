@@ -15,9 +15,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_ROOT = join(ROOT, "data");
 
 function localDate() {
-  const d = new Date();
-  const p = (n) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+  // 目录名按北京时间：Actions runner 是 UTC，20:00 UTC 跑的其实是北京次日 04:00，
+  // 按 UTC 取日期会让当日数据永远落在"昨天"的目录里
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai" }).format(new Date());
 }
 
 const table = (apps, cols) =>

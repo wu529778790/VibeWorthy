@@ -15,9 +15,13 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {})
   const candidates = [];
   try {
     const ne = JSON.parse(await readFile(join(dataDir, "new-entrants.json"), "utf8"));
+    // 大厂过滤：tier 只有被 indie 识别扫过的少数条目才有，其余按开发者名兜底判断
+    const notBrand = (a) => (a.tier ?? brandTier(a.developer, null)) !== "brand";
+    // 榜单新面孔内部也去重（freshly_verified 优先排前），否则重复项会占掉 maxCandidates 名额
+    const pool = ne.new_entrants.filter(notBrand);
     candidates.push(
-      ...ne.new_entrants.filter((a) => a.freshly_verified && a.tier !== "brand"),
-      ...ne.new_entrants.filter((a) => a.tier !== "brand"),
+      ...pool.filter((a) => a.freshly_verified),
+      ...pool.filter((a) => !a.freshly_verified),
     );
   } catch { /* 无文件 */ }
   try {

@@ -39,6 +39,10 @@ const REGION_MAP = {};
 {
   const p = new URLSearchParams(location.search);
   if (p.get("platform") === "app" || p.get("platform") === "web") platform = p.get("platform");
+  else {
+    const saved = localStorage.getItem("vw_platform"); // URL 未指定时恢复上次选择
+    if (saved === "app" || saved === "web") platform = saved;
+  }
   sig = p.get("sig") || "all";
 }
 
@@ -71,7 +75,8 @@ async function loadDay(date) {
     const links = Object.entries(r.regions ?? {})
       .filter(([, v]) => v.available === true)
       .map(([cc]) => cc);
-    const avail = Object.fromEntries(Object.entries(r.regions ?? {}).map(([cc, v]) => [cc, v.available === true]));
+    // available 三态原样保留：lookup 失败（null）不等于未上架，directionOf/missingOf 只认 === false
+    const avail = Object.fromEntries(Object.entries(r.regions ?? {}).map(([cc, v]) => [cc, v.available]));
     items.push({
       type: "arb", id: r.id, name: r.name, developer: r.developer, category: r.category,
       region: src, chart: "",
@@ -340,7 +345,7 @@ function renderHero() {
     ? `谁的新 App，<br>正在被<span class="accent">真金白银</span>验证`
     : `谁的 Web 产品，<br>正在被<span class="accent">真金白银</span>验证`;
   if (sub) sub.textContent = platform === "app"
-    ? "每天自动追踪美区与中国区榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。"
+    ? "每天自动追踪 8 个热门区域的 App Store 榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。"
     : "每天追踪 Product Hunt / Show HN 新发布与 TrustMRR 验证收入，找出海可对标的 Web 生意。";
 
   const panel = $("#heroPanel");
@@ -369,7 +374,6 @@ function renderHeroAndStats() {
   const date = dates[idx];
   const sel = $("#dateSel");
   if (sel) sel.value = date;
-  setText("#statDays", dates.length);
   const prev = $("#prevDay"), next = $("#nextDay");
   if (prev) prev.disabled = idx <= 0;
   if (next) next.disabled = idx >= dates.length - 1;
@@ -377,18 +381,24 @@ function renderHeroAndStats() {
   renderHero();
 }
 
+let daySeq = 0; // 快速切换日期时丢弃过期响应
 async function selectDay(i) {
+  const seq = ++daySeq;
   idx = i;
   const date = dates[idx];
   $("#dateSel").value = date;
   $("#list").innerHTML = `<div class="skeleton-row"></div><div class="skeleton-row"></div>`;
   dayData = null;
+  let data;
   try {
-    dayData = await loadDay(date);
+    data = await loadDay(date);
   } catch (err) {
+    if (seq !== daySeq) return;
     $("#list").innerHTML = `<div class="empty-block">加载失败：${esc(err.message)}</div>`;
     return;
   }
+  if (seq !== daySeq) return;
+  dayData = data;
   renderHeroAndStats();
   renderList();
 }

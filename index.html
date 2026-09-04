@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://vibeworthy.shenzjd.com/">
 <meta property="og:image" content="https://vibeworthy.shenzjd.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/style.css?v=15">
+<link rel="stylesheet" href="assets/style.css?v=16">
 </head>
 <body>
 
@@ -39,7 +39,7 @@
         </div>
       </div>
       <a href="#method">方法</a>
-      <a href="#about">口径</a>
+      <button id="aboutBtn" class="nav-plain" aria-haspopup="dialog">口径</button>
     </div>
   </div>
 </nav>
@@ -115,18 +115,21 @@
     </div>
   </section>
 
-  <section class="about" id="about">
-    <h2>口径与边界</h2>
-    <ul>
-      <li><b>上榜即赚钱证据</b>：付费榜看直接收入，畅销榜看内购流水，免费榜只代表下载量。三种榜单在数据里分别标注。</li>
-      <li><b>「疑似 indie」</b>：开发者名下 App 数 ≤2 即打标，是自动推断（重名会误判），供筛选参考而非事实认定。</li>
-      <li><b>搬运候选需人工复核</b>：目标区「未上架」不等于没人做过，可能已下架或改名。</li>
-      <li><b>Web 收入分三档</b>：TrustMRR 条目收入经支付渠道验证（摘要引用并链回原站）；Indie Hackers 收入为开发者自报（未验证），自报 ≥ $100/mo 才进「赚钱信号」；Show HN / Product Hunt 是社区自荐，热度高不等于赚钱。</li>
-      <li><b>关于大厂</b>：知名公司产品（「隐藏大厂」开关默认隐藏）上榜对选品没有参考价值，仿它没有意义。</li>
-      <li><b>链接与区域</b>：每条链接指向该产品上架区域的页面。App 若与你的 Apple ID 区域不同，手机上可能提示不可用，用浏览器打开网页版即可查看完整详情。</li>
-      <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt，每天凌晨 4 点（北京时间）自动抓取并归档。</li>
-    </ul>
-  </section>
+  <!-- 口径与边界：收纳进弹窗（导航「口径」按钮打开），不再平铺在页尾 -->
+  <template id="aboutTpl">
+    <div class="d-about">
+      <h3>口径与边界</h3>
+      <ul>
+        <li><b>上榜即赚钱证据</b>：付费榜看直接收入，畅销榜看内购流水，免费榜只代表下载量。三种榜单在数据里分别标注。</li>
+        <li><b>「疑似 indie」</b>：开发者名下 App 数 ≤2 即打标，是自动推断（重名会误判），供筛选参考而非事实认定。</li>
+        <li><b>搬运候选需人工复核</b>：目标区「未上架」不等于没人做过，可能已下架或改名；进国候选附带的「国区疑似同类」来自 App Store 关键词检索，是启发式线索而非克隆认定。</li>
+        <li><b>Web 收入分三档</b>：TrustMRR 条目收入经支付渠道验证（摘要引用并链回原站）；Indie Hackers 收入为开发者自报（未验证），自报 ≥ $100/mo 才进「赚钱信号」；Show HN / Product Hunt 是社区自荐，热度高不等于赚钱。</li>
+        <li><b>关于大厂</b>：知名公司产品（「隐藏大厂」开关默认隐藏）上榜对选品没有参考价值，仿它没有意义。</li>
+        <li><b>链接与区域</b>：每条链接指向该产品上架区域的页面。App 若与你的 Apple ID 区域不同，手机上可能提示不可用，用浏览器打开网页版即可查看完整详情。</li>
+        <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt，每天凌晨 4 点（北京时间）自动抓取并归档。</li>
+      </ul>
+    </div>
+  </template>
 </main>
 
 <footer class="footer">
@@ -150,6 +153,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=14"></script>
+<script src="assets/app.js?v=15"></script>
 </body>
 </html>

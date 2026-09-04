@@ -95,7 +95,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .nav-links { display: flex; gap: 28px; font-size: 14px; color: var(--muted); align-items: center; }
 .nav-links a { transition: color .2s; }
 .nav-links a:hover { color: var(--text); }
-@media (max-width: 640px) { .nav-links a:not(:last-child) { display: none; } }
+@media (max-width: 640px) { .nav-links > :not(:last-child) { display: none; } }
 
 /* Hero */
 .hero { max-width: 1160px; margin: 0 auto; padding: 88px 24px 0; }
@@ -288,11 +288,11 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 /* 情报区紧跟速览条，顶部间距收窄，数据尽量靠上 */
 .intel { padding-top: 44px; }
 
-/* 口径区 */
-.about { padding-bottom: 40px; }
-.about ul { margin-top: 22px; list-style: none; max-width: 820px; }
-.about li { padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-.about li b { color: var(--text); font-weight: 600; }
+/* 口径与边界：收纳在详情弹窗内（导航「口径」按钮打开） */
+.d-about h3 { font-size: 19px; letter-spacing: -0.01em; margin-bottom: 8px; }
+.d-about ul { list-style: none; margin-top: 10px; }
+.d-about li { padding: 12px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; line-height: 1.65; }
+.d-about li b { color: var(--text); font-weight: 600; }
 
 /* 详情弹窗 */
 .modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; }

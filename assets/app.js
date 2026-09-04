@@ -529,6 +529,15 @@ async function init() {
   });
 
   const modal = $("#modal");
+  // 「口径与边界」：导航按钮 → 弹窗（复用详情弹窗的焦点圈定 / Esc / 遮罩关闭）
+  $("#aboutBtn")?.addEventListener("click", () => {
+    const tpl = $("#aboutTpl");
+    $("#modalBody").innerHTML = tpl ? tpl.innerHTML : "";
+    modal.hidden = false;
+    document.body.classList.add("modal-open");
+    lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    $("#modalClose")?.focus({ preventScroll: true });
+  });
   const close = () => {
     modal.hidden = true;
     document.body.classList.remove("modal-open");

@@ -17,7 +17,6 @@
   --tag-new-bg: rgba(63,214,140,.12);
   --tag-fresh-bg: rgba(255,154,61,.12);
   --tag-indie-bg: rgba(77,159,255,.12);
-  --arb-grad: linear-gradient(145deg, #101725, #0d1420);
   --radius-card: 14px;
   --radius-ctl: 8px;
 }
@@ -40,7 +39,6 @@
     --tag-new-bg: rgba(20,131,78,.1);
     --tag-fresh-bg: rgba(179,100,20,.1);
     --tag-indie-bg: rgba(11,102,208,.1);
-    --arb-grad: linear-gradient(145deg, #eef4fd, #e8effc);
   }
 }
 :root.light {
@@ -60,7 +58,6 @@
   --tag-new-bg: rgba(20,131,78,.1);
   --tag-fresh-bg: rgba(179,100,20,.1);
   --tag-indie-bg: rgba(11,102,208,.1);
-  --arb-grad: linear-gradient(145deg, #eef4fd, #e8effc);
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
@@ -276,16 +273,20 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .panel-body .skeleton-row { height: 38px; border-radius: 8px; margin-bottom: 8px; }
 @keyframes shimmer { to { background-position: -200% 0; } }
 
-/* 方法区 */
-.method-grid { margin-top: 30px; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 14px; }
-@media (max-width: 860px) { .method-grid { grid-template-columns: 1fr; } }
-.m-card { border: 1px solid var(--line); border-radius: var(--radius-card); padding: 26px 26px 30px; background: var(--panel); }
-.m-card p { margin-top: 12px; color: var(--muted); font-size: 14px; }
-.m-head { font-size: 16.5px; font-weight: 700; }
-.m-new .m-head { color: var(--new); }
-.m-fresh .m-head { color: var(--fresh); }
-.m-arb { background: var(--arb-grad); }
-.m-arb .m-head { color: var(--accent); }
+/* 方法速览条：hero 与情报区之间，一行看懂三条管道 + Web 信号（替代原列表下方的大卡片方法区） */
+.method-strip {
+  max-width: 1160px; margin: 0 auto; padding: 26px 24px 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 20px;
+  scroll-margin-top: 80px; /* 锚点定位时给 sticky 导航留出高度 */
+}
+@media (max-width: 860px) { .method-strip { grid-template-columns: repeat(2, 1fr); } }
+.ms-item b { display: block; font-size: 13.5px; font-weight: 700; }
+.ms-item span { display: block; margin-top: 2px; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
+.ms-item .c-new { color: var(--new); }
+.ms-item .c-fresh { color: var(--fresh); }
+.ms-item .c-arb { color: var(--accent); }
+/* 情报区紧跟速览条，顶部间距收窄，数据尽量靠上 */
+.intel { padding-top: 44px; }
 
 /* 口径区 */
 .about { padding-bottom: 40px; }
@@ -371,8 +372,6 @@ body.modal-open { overflow: hidden; }
 
 /* 平台显隐：Web 平台下隐藏「我的市场 / 分类 / 地区 / 隐藏大厂」筛选 */
 body.platform-web .app-only { display: none !important; }
-
-.method-note { margin-top: 18px; color: var(--muted); font-size: 13.5px; max-width: 52em; }
 
 @media (max-width: 640px) {
   .nav-inner { height: auto; min-height: 64px; padding: 10px 16px; gap: 10px; flex-wrap: wrap; }

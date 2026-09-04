@@ -9,6 +9,7 @@ import { runTrustMrr } from "./lib/trustmrr.mjs";
 import { runIndieHackers } from "./lib/indiehackers.mjs";
 import { runProductHunt } from "./lib/producthunt.mjs";
 import { buildFeeds } from "./lib/rss.mjs";
+import { buildWeeklyDigest } from "./lib/newsletter.mjs";
 import { REGIONS } from "./regions.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -245,6 +246,10 @@ export async function main() {
   for (const [file, xml] of Object.entries(feeds)) {
     await writeFile(join(DATA_ROOT, file), xml);
   }
+
+  // 每周精选草稿（价值单位原型）：跨日聚合，人工精选后发邮件
+  const wk = await buildWeeklyDigest(DATA_ROOT, today);
+  if (wk.days) console.log(`  每周精选草稿 → data/weekly-digest.md（聚合 ${wk.days} 天：冲榜 ${wk.fresh} / 赚钱 ${wk.money} / 机会 ${wk.arbitrage}）`);
 
   // 更新日期与区域清单（前端从这里发现可用数据与区域列表）
   const dates = (await readdir(DATA_ROOT, { withFileTypes: true }))

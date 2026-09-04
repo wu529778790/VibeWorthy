@@ -45,6 +45,9 @@ jobs:
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
+          # 访问统计：Cloudflare Web Analytics token（Secret 未配置时为空，镜像内不注入统计脚本）
+          build-args: |
+            CF_BEACON_TOKEN=${{ secrets.CF_BEACON_TOKEN }}
       # 注：用户私有仓库不支持 artifact attestation（shenzjd.com 是公开仓库才能用），故省略
 
   deploy:

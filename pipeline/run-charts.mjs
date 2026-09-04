@@ -161,7 +161,7 @@ export async function runCharts(dataRoot, today, { indieScanMax = 6, youngScanMa
 
   // 独立开发者识别：只对最有价值的（新 App / ≤90天上榜者）做，控制请求数
   const indieTargets = newEntrants.filter((a) => a.brand_new || a.freshly_verified).slice(0, indieScanMax);
-  for (const a of indieTargets) {
+  for (const app of indieTargets) {
     try {
       const dev = await searchDeveloperApps(app.developer, app.region);
       app.developer_app_count = dev.count;

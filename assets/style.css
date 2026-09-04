@@ -191,19 +191,9 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 /* 列表 */
 .list {
   margin-top: 20px; display: flex; flex-direction: column;
-  /* 列表内部滚动：限定高度，让下方「方法 / 口径」区保持可达（全部视图很长） */
-  max-height: calc(100vh - 240px);
-  min-height: 320px;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-gutter: stable; /* 滚动条占位，避免出现/消失导致布局跳动 */
-  padding-right: 4px;
+  min-height: 320px; /* 数据未就位时保留骨架高度；列表随页面自然滚动（方法/口径已收进弹窗，下方无常驻内容） */
 }
 .row { margin-bottom: 10px; }
-/* 矮视口（横屏/小窗口）：列表高度跟随视口，避免内部滚动区比窗口还高 */
-@media (max-height: 560px) {
-  .list { max-height: 42vh; min-height: 0; }
-}
 .row {
   display: grid;
   grid-template-columns: minmax(200px, 2.2fr) 1fr 1.4fr 1fr 90px;
@@ -249,8 +239,8 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .empty-block { color: var(--muted); font-size: 14px; padding: 18px 4px; }
 .list-head {
   display: flex; align-items: baseline; gap: 10px; margin: 18px 0 12px;
-  /* 分组标题固定：列表内部滚动时始终可见，不随行滚走 */
-  position: sticky; top: 0; z-index: 2;
+  /* 分组标题吸顶在 sticky 导航（64px）下方，长列表平铺滚动时始终知道在看哪一组 */
+  position: sticky; top: 63px; z-index: 2;
   background: var(--bg);
   padding: 8px 0 8px;
   border-bottom: 1px solid var(--line);

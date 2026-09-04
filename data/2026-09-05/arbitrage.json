@@ -49,7 +49,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #97（美国）"
+     "evidence": "grossing 榜 #86（美国）"
     },
     "cn": {
      "available": true,
@@ -100,7 +100,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #100（美国）"
+     "evidence": "grossing 榜 #99（美国）"
     },
     "cn": {
      "available": true,
@@ -137,6 +137,218 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "1531467766",
+   "name": "ViX: TV, Sports and News",
+   "developer": "Univision Communications Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-02-28T08:00:00Z",
+   "age_days": 2014,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1511251409",
+     "name": "TV Mexicana - En Vivo",
+     "developer": "Emmanuel Martinez",
+     "releaseDate": "2020-05-05T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/tv-mexicana-en-vivo/id1511251409?uo=4",
+     "age_days": 2313,
+     "name_overlap": 1
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2671,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：TV Mexicana - En Vivo、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6154,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "894811756",
+   "name": "PromptSmart Pro - Teleprompter",
+   "developer": "PromptSmart",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-08-14T01:27:37Z",
+   "age_days": 4404,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PromptSmart Pro - Teleprompter"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6474969496",
+     "name": "Slate AI: Video Teleprompter",
+     "developer": "New Level Apps",
+     "releaseDate": "2024-04-04T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/slate-ai-video-teleprompter/id6474969496?uo=4",
+     "age_days": 883,
+     "name_overlap": 1
+    },
+    {
+     "id": "1642557236",
+     "name": "PromptSmart+ Remote Control",
+     "developer": "PromptSmart",
+     "releaseDate": "2023-03-30T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/promptsmart-remote-control/id1642557236?uo=4",
+     "age_days": 1254,
+     "name_overlap": 1
+    },
+    {
+     "id": "1483052809",
+     "name": "Prompt+ Teleprompter",
+     "developer": "Norton Five Ltd",
+     "releaseDate": "2021-03-17T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/prompt-teleprompter/id1483052809?uo=4",
+     "age_days": 1997,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Slate AI: Video Teleprompter、PromptSmart+ Remote Control、Prompt+ Teleprompter",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "1175031995",
    "name": "My Lightning Tracker Pro",
    "developer": "JRustonApps B.V.",
@@ -151,7 +363,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #93（美国）"
+     "evidence": "paid 榜 #96（美国）"
     },
     "cn": {
      "available": false
@@ -223,54 +435,106 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "335709058",
-   "name": "Stylebook",
-   "developer": "left brain / right brain, LLC",
-   "category": "Lifestyle",
+   "id": "501527692",
+   "name": "Foundations Memory Work C3",
+   "developer": "Classical Conversations",
+   "category": "Education",
    "is_game": false,
    "is_indie": null,
    "score": 2,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2009-10-29T05:13:08Z",
-   "age_days": 6154,
+   "releaseDate": "2012-02-15T21:08:26Z",
+   "age_days": 5315,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #95（美国）"
+     "evidence": "paid 榜 #97（美国）"
     },
     "cn": {
      "available": true,
-     "name": "Stylebook"
+     "name": "Foundations Memory Work C3"
     },
     "jp": {
      "available": true,
-     "name": "Stylebook"
+     "name": "Foundations Memory Work C3"
     },
     "kr": {
      "available": true,
-     "name": "Stylebook"
+     "name": "Foundations Memory Work C3"
     },
     "tw": {
      "available": true,
-     "name": "Stylebook"
+     "name": "Foundations Memory Work C3"
     },
     "hk": {
      "available": true,
-     "name": "Stylebook"
+     "name": "Foundations Memory Work C3"
     },
     "gb": {
      "available": true,
-     "name": "Stylebook"
+     "name": "Foundations Memory Work C3"
     },
     "de": {
      "available": true,
-     "name": "Stylebook"
+     "name": "Foundations Memory Work C3"
     }
    },
    "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1729,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -288,7 +552,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #91（美国）"
+     "evidence": "free 榜 #86（美国）"
     },
     "cn": {
      "available": true,
@@ -325,6 +589,229 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6472,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "535509415",
+   "name": "Costco",
+   "developer": "Costco Wholesale Corporation",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-07-06T15:08:48Z",
+   "age_days": 5173,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6446449789",
+     "name": "Wholesale Club",
+     "developer": "Wholesale Club Ltd",
+     "releaseDate": "2023-04-07T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/wholesale-club/id6446449789?uo=4",
+     "age_days": 1246,
+     "name_overlap": 0
+    },
+    {
+     "id": "1176725607",
+     "name": "iHerb中国 - 跨境直邮正品保障",
+     "developer": "iHerb LLC",
+     "releaseDate": "2016-11-23T19:17:10Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/iherb%E4%B8%AD%E5%9B%BD-%E8%B7%A8%E5%A2%83%E7%9B%B4%E9%82%AE%E6%AD%A3%E5%93%81%E4%BF%9D%E9%9A%9C/id1176725607?uo=4",
+     "age_days": 3572,
+     "name_overlap": 0
+    },
+    {
+     "id": "375380948",
+     "name": "Apple Store",
+     "developer": "Apple",
+     "releaseDate": "2011-11-08T12:21:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/apple-store/id375380948?uo=4",
+     "age_days": 5414,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Wholesale Club、iHerb中国 - 跨境直邮正品保障、Apple Store",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5376,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1568,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2139,
+     "name_overlap": 0
+    },
+    {
+     "id": "1463076279",
+     "name": "Freddy’s",
+     "developer": "Freddy's Frozen Custard & Steakburgers",
+     "releaseDate": "2019-06-26T20:35:20Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/freddys/id1463076279?uo=4",
+     "age_days": 2627,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Freddy’s",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "323229106",
    "name": "Waze Navigation & Live Traffic",
    "developer": "Waze Inc.",
@@ -335,11 +822,11 @@
    "direction": "in",
    "source_region": "us",
    "releaseDate": "2009-08-01T21:14:40Z",
-   "age_days": 6242,
+   "age_days": 6243,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #97（美国）"
+     "evidence": "free 榜 #96（美国）"
     },
     "cn": {
      "available": false
@@ -421,7 +908,7 @@
    "direction": "cross",
    "source_region": "cn",
    "releaseDate": "2017-08-01T19:26:21Z",
-   "age_days": 3320,
+   "age_days": 3321,
    "regions": {
     "us": {
      "available": true,
@@ -429,7 +916,7 @@
     },
     "cn": {
      "available": true,
-     "evidence": "free 榜 #95（中国）"
+     "evidence": "free 榜 #98（中国）"
     },
     "jp": {
      "available": true,
@@ -462,27 +949,27 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "521055533",
-   "name": "出会い・出会い系はハッピー｜マッチングアプリ｜マッチング",
-   "developer": "株式会社アイベック",
-   "category": "Social Networking",
+   "id": "6502927070",
+   "name": "繁花剧场-全网追短剧必备神器app",
+   "developer": "Beijing Fast Reading Technology Co., Ltd.",
+   "category": "Entertainment",
    "is_game": false,
    "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "jp",
-   "releaseDate": "2012-06-21T04:11:31Z",
-   "age_days": 5188,
+   "score": 4,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-07-11T07:00:00Z",
+   "age_days": 785,
    "regions": {
     "us": {
      "available": false
     },
     "cn": {
-     "available": false
+     "available": true,
+     "evidence": "free 榜 #100（中国）"
     },
     "jp": {
-     "available": true,
-     "evidence": "grossing 榜 #96（日本）"
+     "available": false
     },
     "kr": {
      "available": false
@@ -500,424 +987,17 @@
      "available": false
     }
    },
-   "cn_similar": [
-    {
-     "id": "1462856270",
-     "name": "PJ（ピージェイ）-マッチングアプリPJで恋活/婚活/出会い",
-     "developer": "ECLIPSE, INC. (Tokyo)",
-     "releaseDate": "2019-11-17T08:00:00Z",
-     "genre": "Social Networking",
-     "genre_id": "6005",
-     "url": "https://apps.apple.com/cn/app/pj-%E3%83%94%E3%83%BC%E3%82%B8%E3%82%A7%E3%82%A4-%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%97%E3%83%AApj%E3%81%A7%E6%81%8B%E6%B4%BB-%E5%A9%9A%E6%B4%BB-%E5%87%BA%E4%BC%9A%E3%81%84/id1462856270?uo=4",
-     "age_days": 2483,
-     "name_overlap": 1
-    },
-    {
-     "id": "852801905",
-     "name": "マッチングアプリ タップル",
-     "developer": "Tapple, Inc.",
-     "releaseDate": "2014-05-12T12:22:58Z",
-     "genre": "Social Networking",
-     "genre_id": "6005",
-     "url": "https://apps.apple.com/cn/app/%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%97%E3%83%AA-%E3%82%BF%E3%83%83%E3%83%97%E3%83%AB/id852801905?uo=4",
-     "age_days": 4498,
-     "name_overlap": 1
-    },
-    {
-     "id": "1181714424",
-     "name": "出会い系なら【アポる】",
-     "developer": "Daichi Iwashita",
-     "releaseDate": "2016-12-15T09:36:45Z",
-     "genre": "Social Networking",
-     "genre_id": "6005",
-     "url": "https://apps.apple.com/cn/app/%E5%87%BA%E4%BC%9A%E3%81%84%E7%B3%BB%E3%81%AA%E3%82%89-%E3%82%A2%E3%83%9D%E3%82%8B/id1181714424?uo=4",
-     "age_days": 3550,
-     "name_overlap": 0
-    }
-   ],
-   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：PJ（ピージェイ）-マッチングアプリPJで恋活/婚活/出会い、マッチングアプリ タップル、出会い系なら【アポる】",
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
    "missing_regions": [
     "us",
-    "cn",
+    "jp",
     "kr",
     "tw",
     "hk",
     "gb",
     "de"
    ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1432582444",
-   "name": "旅行英会話 - Help me Travel",
-   "developer": "バイリンガール",
-   "category": "Travel",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "jp",
-   "releaseDate": "2018-09-27T15:58:56Z",
-   "age_days": 2899,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "旅行英会話 - Help me Travel"
-    },
-    "cn": {
-     "available": true,
-     "name": "旅行英会話 - Help me Travel"
-    },
-    "jp": {
-     "available": true,
-     "evidence": "paid 榜 #96（日本）"
-    },
-    "kr": {
-     "available": true,
-     "name": "旅行英会話 - Help me Travel"
-    },
-    "tw": {
-     "available": true,
-     "name": "旅行英会話 - Help me Travel"
-    },
-    "hk": {
-     "available": true,
-     "name": "旅行英会話 - Help me Travel"
-    },
-    "gb": {
-     "available": true,
-     "name": "旅行英会話 - Help me Travel"
-    },
-    "de": {
-     "available": true,
-     "name": "旅行英会話 - Help me Travel"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1495930546",
-   "name": "Rakuten Fashion ファッション通販も楽天で！",
-   "developer": "Rakuten Group, Inc.",
-   "category": "Shopping",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "jp",
-   "releaseDate": "2020-06-28T07:00:00Z",
-   "age_days": 2259,
-   "regions": {
-    "us": {
-     "available": false
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "evidence": "free 榜 #94（日本）"
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "cn_similar": [
-    {
-     "id": "1190037209",
-     "name": "楽天リーベイツ: お買い物でポイント高還元",
-     "developer": "Rakuten Group, Inc.",
-     "releaseDate": "2020-12-16T08:00:00Z",
-     "genre": "Shopping",
-     "genre_id": "6024",
-     "url": "https://apps.apple.com/cn/app/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%BC%E3%83%99%E3%82%A4%E3%83%84-%E3%81%8A%E8%B2%B7%E3%81%84%E7%89%A9%E3%81%A7%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E9%AB%98%E9%82%84%E5%85%83/id1190037209?uo=4",
-     "age_days": 2088,
-     "name_overlap": 0
-    }
-   ],
-   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：楽天リーベイツ: お買い物でポイント高還元",
-   "missing_regions": [
-    "us",
-    "cn",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "878577184",
-   "name": "SHEIN - オンラインショッピング",
-   "developer": "ROADGET BUSINESS PTE. LTD.",
-   "category": "Shopping",
-   "is_game": false,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "jp",
-   "releaseDate": "2014-05-20T03:45:36Z",
-   "age_days": 4490,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "SHEIN - Shopping Online"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "evidence": "free 榜 #95（日本）"
-    },
-    "kr": {
-     "available": true,
-     "name": "SHEIN - 온라인 쇼핑"
-    },
-    "tw": {
-     "available": true,
-     "name": "SHEIN購物：線上購物"
-    },
-    "hk": {
-     "available": true,
-     "name": "SHEIN購物：線上購物"
-    },
-    "gb": {
-     "available": true,
-     "name": "SHEIN-Shopping Online"
-    },
-    "de": {
-     "available": true,
-     "name": "SHEIN - Shopping Online"
-    }
-   },
-   "cn_similar": [],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1303314426",
-   "name": "アソビュー！：休日の便利でお得な遊び予約アプリ",
-   "developer": "ASOVIEW Inc.",
-   "category": "Travel",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "jp",
-   "releaseDate": "2022-08-02T07:00:00Z",
-   "age_days": 1494,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
-    },
-    "cn": {
-     "available": true,
-     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
-    },
-    "jp": {
-     "available": true,
-     "evidence": "free 榜 #96（日本）"
-    },
-    "kr": {
-     "available": true,
-     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
-    },
-    "tw": {
-     "available": true,
-     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
-    },
-    "hk": {
-     "available": true,
-     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
-    },
-    "gb": {
-     "available": true,
-     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
-    },
-    "de": {
-     "available": true,
-     "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "465887673",
-   "name": "e＋(イープラス)　チケット・ニュース・スマチケ",
-   "developer": "eplus inc.",
-   "category": "エンターテインメント",
-   "is_game": null,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "jp",
-   "releaseDate": "2011-10-26T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
-    },
-    "cn": {
-     "available": true,
-     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
-    },
-    "jp": {
-     "available": true,
-     "evidence": "free 榜 #97（日本）"
-    },
-    "kr": {
-     "available": true,
-     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
-    },
-    "tw": {
-     "available": true,
-     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
-    },
-    "hk": {
-     "available": true,
-     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
-    },
-    "gb": {
-     "available": true,
-     "name": "e＋(イープラス)　チケット・ニュース・スマチケ"
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": "跨区机会：日本区在榜，未上架：德国",
-   "missing_regions": [
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "667861049",
-   "name": "フリマアプリはメルカリ - メルペイのスマホ決済でもっとお得",
-   "developer": "Mercari, Inc.",
-   "category": "ショッピング",
-   "is_game": null,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "jp",
-   "releaseDate": "2013-07-21T22:11:05-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": false
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "evidence": "free 榜 #99（日本）"
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "cn_similar": [],
-   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "us",
-    "cn",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "351785536",
-   "name": "JAL",
-   "developer": "Japan Airlines Co., Ltd.",
-   "category": "旅行",
-   "is_game": null,
-   "is_indie": null,
-   "score": 1,
-   "direction": "cross",
-   "source_region": "jp",
-   "releaseDate": "2010-02-14T17:57:04-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "name": "Japan Airlines"
-    },
-    "cn": {
-     "available": true,
-     "name": "Japan Airlines"
-    },
-    "jp": {
-     "available": true,
-     "evidence": "free 榜 #100（日本）"
-    },
-    "kr": {
-     "available": true,
-     "name": "Japan Airlines"
-    },
-    "tw": {
-     "available": true,
-     "name": "Japan Airlines"
-    },
-    "hk": {
-     "available": true,
-     "name": "Japan Airlines"
-    },
-    "gb": {
-     "available": true,
-     "name": "Japan Airlines"
-    },
-    "de": {
-     "available": true,
-     "name": "Japan Airlines"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

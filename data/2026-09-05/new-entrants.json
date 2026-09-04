@@ -43,29 +43,13 @@
    "releaseDate": "2012-02-29T12:29:04Z",
    "category": "Sports",
    "category_id": "6004",
-   "rank": 97,
+   "rank": 86,
    "region": "us",
    "chart": "grossing",
    "age_days": 5301,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
-  },
-  {
-   "id": "506627515",
-   "bundleId": "com.supercell.soil",
-   "name": "Hay Day",
-   "developer": "Supercell",
-   "releaseDate": "2012-06-21T08:10:22Z",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 99,
-   "region": "us",
-   "chart": "grossing",
-   "age_days": 5188,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": true
   },
   {
    "id": "1438779037",
@@ -75,10 +59,26 @@
    "releaseDate": "2018-10-15T09:35:15Z",
    "category": "Photo & Video",
    "category_id": "6008",
-   "rank": 100,
+   "rank": 99,
    "region": "us",
    "chart": "grossing",
    "age_days": 2881,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "1531467766",
+   "bundleId": "com.univision.prendetv",
+   "name": "ViX: TV, Sports and News",
+   "developer": "Univision Communications Inc.",
+   "releaseDate": "2021-02-28T08:00:00Z",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 100,
+   "region": "us",
+   "chart": "grossing",
+   "age_days": 2014,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -91,7 +91,7 @@
    "releaseDate": "2026-09-04T07:00:00Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 89,
+   "rank": 75,
    "region": "us",
    "chart": "paid",
    "age_days": 0,
@@ -103,22 +103,6 @@
    "tier": "brand"
   },
   {
-   "id": "1175031995",
-   "bundleId": "com.jrustonapps.My-Lightning-Tracker-Pro",
-   "name": "My Lightning Tracker Pro",
-   "developer": "JRustonApps B.V.",
-   "releaseDate": "2016-11-16T15:56:17Z",
-   "category": "Weather",
-   "category_id": "6001",
-   "rank": 93,
-   "region": "us",
-   "chart": "paid",
-   "age_days": 3579,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
-  },
-  {
    "id": "335709058",
    "bundleId": "com.leftbrainrightbrain.stylebook",
    "name": "Stylebook",
@@ -126,7 +110,7 @@
    "releaseDate": "2009-10-29T05:13:08Z",
    "category": "Lifestyle",
    "category_id": "6012",
-   "rank": 95,
+   "rank": 82,
    "region": "us",
    "chart": "paid",
    "age_days": 6154,
@@ -135,20 +119,68 @@
    "is_game": false
   },
   {
-   "id": "728293409",
-   "bundleId": "com.ustwo.monumentvalley",
-   "name": "Monument Valley",
-   "developer": "ustwo games",
-   "releaseDate": "2014-04-03T07:00:00Z",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "894811756",
+   "bundleId": "com.belleautechnologies.promptsmart",
+   "name": "PromptSmart Pro - Teleprompter",
+   "developer": "PromptSmart",
+   "releaseDate": "2014-08-14T01:27:37Z",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 88,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 4404,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "1175031995",
+   "bundleId": "com.jrustonapps.My-Lightning-Tracker-Pro",
+   "name": "My Lightning Tracker Pro",
+   "developer": "JRustonApps B.V.",
+   "releaseDate": "2016-11-16T15:56:17Z",
+   "category": "Weather",
+   "category_id": "6001",
+   "rank": 96,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 3579,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "501527692",
+   "bundleId": "com.classicalconversations.Cycle3Tutorials",
+   "name": "Foundations Memory Work C3",
+   "developer": "Classical Conversations",
+   "releaseDate": "2012-02-15T21:08:26Z",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 97,
+   "region": "us",
+   "chart": "paid",
+   "age_days": 5315,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "1596063349",
+   "bundleId": "ws.stash.app",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "category": "Utilities",
+   "category_id": "6002",
    "rank": 98,
    "region": "us",
    "chart": "paid",
-   "age_days": 4537,
+   "age_days": 1729,
    "freshly_verified": false,
    "brand_new": false,
-   "is_game": true
+   "is_game": false
   },
   {
    "id": "444553167",
@@ -158,10 +190,42 @@
    "releaseDate": "2011-07-13T14:01:08Z",
    "category": "Business",
    "category_id": "6000",
-   "rank": 91,
+   "rank": 86,
    "region": "us",
    "chart": "free",
    "age_days": 5532,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "298867247",
+   "bundleId": "com.chase",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 91,
+   "region": "us",
+   "chart": "free",
+   "age_days": 6472,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "535509415",
+   "bundleId": "com.costco.costco",
+   "name": "Costco",
+   "developer": "Costco Wholesale Corporation",
+   "releaseDate": "2012-07-06T15:08:48Z",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 92,
+   "region": "us",
+   "chart": "free",
+   "age_days": 5173,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -174,10 +238,26 @@
    "releaseDate": "2009-09-23T05:33:59Z",
    "category": "Food & Drink",
    "category_id": "6023",
-   "rank": 95,
+   "rank": 94,
    "region": "us",
    "chart": "free",
    "age_days": 6190,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "488818252",
+   "bundleId": "com.engauge.Chick-fil-A",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 95,
+   "region": "us",
+   "chart": "free",
+   "age_days": 5376,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -190,10 +270,10 @@
    "releaseDate": "2009-08-01T21:14:40Z",
    "category": "Navigation",
    "category_id": "6010",
-   "rank": 97,
+   "rank": 96,
    "region": "us",
    "chart": "free",
-   "age_days": 6242,
+   "age_days": 6243,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
@@ -206,10 +286,42 @@
    "releaseDate": "2010-12-13T17:39:08Z",
    "category": "Games",
    "category_id": "6014",
-   "rank": 100,
+   "rank": 99,
    "region": "cn",
    "chart": "grossing",
    "age_days": 5744,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": true
+  },
+  {
+   "id": "1504236603",
+   "bundleId": "com.supercell.laser-cn",
+   "name": "荒野乱斗",
+   "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+   "releaseDate": "2020-06-08T07:00:00Z",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 100,
+   "region": "cn",
+   "chart": "grossing",
+   "age_days": 2279,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": true
+  },
+  {
+   "id": "6550914957",
+   "bundleId": "com.dzsj.3839",
+   "name": "打造世界-经典沙盒建造",
+   "developer": "厦门快爆游网络科技有限公司",
+   "releaseDate": "2025-01-26T08:00:00Z",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 100,
+   "region": "cn",
+   "chart": "paid",
+   "age_days": 586,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": true
@@ -222,151 +334,219 @@
    "releaseDate": "2017-08-01T19:26:21Z",
    "category": "Utilities",
    "category_id": "6002",
-   "rank": 95,
+   "rank": 98,
    "region": "cn",
    "chart": "free",
-   "age_days": 3320,
+   "age_days": 3321,
    "freshly_verified": false,
    "brand_new": false,
    "is_game": false
+  },
+  {
+   "id": "6502927070",
+   "bundleId": "com.dzhong.fhjc",
+   "name": "繁花剧场-全网追短剧必备神器app",
+   "developer": "Beijing Fast Reading Technology Co., Ltd.",
+   "releaseDate": "2024-07-11T07:00:00Z",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 100,
+   "region": "cn",
+   "chart": "free",
+   "age_days": 785,
+   "freshly_verified": false,
+   "brand_new": false,
+   "is_game": false
+  },
+  {
+   "id": "6762255813",
+   "bundleId": "jp.co.sundenshi.toaru2s",
+   "name": "スマスロ とある魔術の禁書目録2",
+   "developer": "SUNSOFT",
+   "releaseDate": "2026-09-02T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 88,
+   "region": "jp",
+   "chart": "grossing"
+  },
+  {
+   "id": "1606356401",
+   "bundleId": "com.HoYoverse.Nap",
+   "name": "ゼンレスゾーンゼロ - アニバーサリー",
+   "developer": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2024-07-02T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 93,
+   "region": "jp",
+   "chart": "grossing"
   },
   {
    "id": "521055533",
    "bundleId": "jp.co.i-bec.happyhills",
    "name": "出会い・出会い系はハッピー｜マッチングアプリ｜マッチング",
    "developer": "株式会社アイベック",
-   "releaseDate": "2012-06-21T04:11:31Z",
-   "category": "Social Networking",
+   "releaseDate": "2012-06-20T21:11:31-07:00",
+   "category": "ソーシャルネットワーキング",
    "category_id": "6005",
-   "rank": 96,
+   "rank": 95,
    "region": "jp",
-   "chart": "grossing",
-   "age_days": 5188,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
+   "chart": "grossing"
   },
   {
-   "id": "6759427578",
-   "bundleId": "com.shiromofufactory.dungeonantiqua2",
-   "name": "Dungeon Antiqua 2",
-   "developer": "合同会社しろもふファクトリー",
-   "releaseDate": "2026-03-06T08:00:00Z",
-   "category": "Games",
+   "id": "1211123727",
+   "bundleId": "jp.saka.keyaki",
+   "name": "放置少女 - 百花繚乱の萌姫たち",
+   "developer": "C4 CONNECT K.K.",
+   "releaseDate": "2017-03-22T17:42:41-07:00",
+   "category": "ゲーム",
    "category_id": "6014",
-   "rank": 87,
+   "rank": 98,
    "region": "jp",
-   "chart": "paid",
-   "age_days": 182,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": true
+   "chart": "grossing"
   },
   {
-   "id": "336577502",
-   "bundleId": "com.yourcompany.imJugglerEX",
-   "name": "アイムジャグラーＥＸ",
-   "developer": "Kita Denshi Corporation",
-   "releaseDate": "2009-11-11T08:00:00Z",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 88,
+   "id": "365235835",
+   "bundleId": "com.sidefeed.TCViewer",
+   "name": "ツイキャス・ビュワー",
+   "developer": "MOI CORPORATION",
+   "releaseDate": "2010-05-10T20:18:17-07:00",
+   "category": "エンターテインメント",
+   "category_id": "6016",
+   "rank": 100,
    "region": "jp",
-   "chart": "paid",
-   "age_days": 6141,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": true
+   "chart": "grossing"
   },
   {
    "id": "1432582444",
    "bundleId": "com.bilingirl.travel",
    "name": "旅行英会話 - Help me Travel",
    "developer": "バイリンガール",
-   "releaseDate": "2018-09-27T15:58:56Z",
-   "category": "Travel",
+   "releaseDate": "2018-09-27T08:58:56-07:00",
+   "category": "旅行",
    "category_id": "6003",
-   "rank": 96,
+   "rank": 72,
    "region": "jp",
-   "chart": "paid",
-   "age_days": 2899,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
+   "chart": "paid"
   },
   {
-   "id": "1361473095",
-   "bundleId": "com.xd.musedash",
-   "name": "MuseDash",
-   "developer": "peropero",
-   "releaseDate": "2018-06-14T07:00:00Z",
-   "category": "Games",
+   "id": "1094038347",
+   "bundleId": "com.omolgamestudio.TheElevator",
+   "name": "君しかいない",
+   "developer": "Danil Malinov",
+   "releaseDate": "2016-10-05T14:20:42-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 84,
+   "region": "jp",
+   "chart": "paid"
+  },
+  {
+   "id": "1449584007",
+   "bundleId": "com.elf-audio.koala",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "releaseDate": "2019-02-28T10:02:40-07:00",
+   "category": "ミュージック",
+   "category_id": "6011",
+   "rank": 89,
+   "region": "jp",
+   "chart": "paid"
+  },
+  {
+   "id": "1492041539",
+   "bundleId": "com.square-enix.FFPR6",
+   "name": "FINAL FANTASY VI",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2022-02-23T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 93,
+   "region": "jp",
+   "chart": "paid"
+  },
+  {
+   "id": "6759427578",
+   "bundleId": "com.shiromofufactory.dungeonantiqua2",
+   "name": "Dungeon Antiqua 2",
+   "developer": "合同会社しろもふファクトリー",
+   "releaseDate": "2026-03-06T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 94,
+   "region": "jp",
+   "chart": "paid"
+  },
+  {
+   "id": "336577502",
+   "bundleId": "com.yourcompany.imJugglerEX",
+   "name": "アイムジャグラーＥＸ",
+   "developer": "Kita Denshi Corporation",
+   "releaseDate": "2009-11-11T00:00:00-07:00",
+   "category": "ゲーム",
    "category_id": "6014",
    "rank": 98,
    "region": "jp",
-   "chart": "paid",
-   "age_days": 3004,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": true
+   "chart": "paid"
+  },
+  {
+   "id": "763692274",
+   "bundleId": "com.rockstargames.gta3sa",
+   "name": "Grand Theft Auto: San Andreas",
+   "developer": "Rockstar Games",
+   "releaseDate": "2013-12-12T00:00:00-07:00",
+   "category": "ゲーム",
+   "category_id": "6014",
+   "rank": 99,
+   "region": "jp",
+   "chart": "paid"
   },
   {
    "id": "1495930546",
    "bundleId": "jp.co.rakuten.fashion",
    "name": "Rakuten Fashion ファッション通販も楽天で！",
    "developer": "Rakuten Group, Inc.",
-   "releaseDate": "2020-06-28T07:00:00Z",
-   "category": "Shopping",
+   "releaseDate": "2020-06-28T00:00:00-07:00",
+   "category": "ショッピング",
    "category_id": "6024",
-   "rank": 94,
+   "rank": 90,
    "region": "jp",
-   "chart": "free",
-   "age_days": 2259,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
+   "chart": "free"
   },
   {
    "id": "878577184",
    "bundleId": "zzkko.com.ZZKKO",
    "name": "SHEIN - オンラインショッピング",
    "developer": "ROADGET BUSINESS PTE. LTD.",
-   "releaseDate": "2014-05-20T03:45:36Z",
-   "category": "Shopping",
+   "releaseDate": "2014-05-19T20:45:36-07:00",
+   "category": "ショッピング",
    "category_id": "6024",
-   "rank": 95,
+   "rank": 92,
    "region": "jp",
-   "chart": "free",
-   "age_days": 4490,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
+   "chart": "free"
   },
   {
    "id": "1303314426",
    "bundleId": "com.asoview.app",
    "name": "アソビュー！：休日の便利でお得な遊び予約アプリ",
    "developer": "ASOVIEW Inc.",
-   "releaseDate": "2022-08-02T07:00:00Z",
-   "category": "Travel",
+   "releaseDate": "2022-08-02T00:00:00-07:00",
+   "category": "旅行",
    "category_id": "6003",
-   "rank": 96,
+   "rank": 95,
    "region": "jp",
-   "chart": "free",
-   "age_days": 1494,
-   "freshly_verified": false,
-   "brand_new": false,
-   "is_game": false
+   "chart": "free"
   },
   {
-   "id": "465887673",
-   "bundleId": "jp.eplus.1st-app",
-   "name": "e＋(イープラス)　チケット・ニュース・スマチケ",
-   "developer": "eplus inc.",
-   "releaseDate": "2011-10-26T00:00:00-07:00",
-   "category": "エンターテインメント",
-   "category_id": "6016",
-   "rank": 97,
+   "id": "6670324846",
+   "bundleId": "ai.x.GrokApp",
+   "name": "Grok 生成AI",
+   "developer": "X Corp.",
+   "releaseDate": "2025-01-18T00:00:00-07:00",
+   "category": "仕事効率化",
+   "category_id": "6007",
+   "rank": 96,
    "region": "jp",
    "chart": "free"
   },
@@ -378,19 +558,31 @@
    "releaseDate": "2013-07-21T22:11:05-07:00",
    "category": "ショッピング",
    "category_id": "6024",
-   "rank": 99,
+   "rank": 97,
    "region": "jp",
    "chart": "free"
   },
   {
-   "id": "351785536",
-   "bundleId": "jp.co.jal.dom",
-   "name": "JAL",
-   "developer": "Japan Airlines Co., Ltd.",
-   "releaseDate": "2010-02-14T17:57:04-07:00",
-   "category": "旅行",
-   "category_id": "6003",
-   "rank": 100,
+   "id": "436672029",
+   "bundleId": "com.alibaba.iAliexpress",
+   "name": "AliExpress Shopping App",
+   "developer": "Alibaba",
+   "releaseDate": "2011-05-26T19:51:53-07:00",
+   "category": "ショッピング",
+   "category_id": "6024",
+   "rank": 98,
+   "region": "jp",
+   "chart": "free"
+  },
+  {
+   "id": "465887673",
+   "bundleId": "jp.eplus.1st-app",
+   "name": "e＋(イープラス)　チケット・ニュース・スマチケ",
+   "developer": "eplus inc.",
+   "releaseDate": "2011-10-26T00:00:00-07:00",
+   "category": "エンターテインメント",
+   "category_id": "6016",
+   "rank": 99,
    "region": "jp",
    "chart": "free"
   },
@@ -402,7 +594,7 @@
    "releaseDate": "2024-11-05T00:00:00-07:00",
    "category": "게임",
    "category_id": "6014",
-   "rank": 87,
+   "rank": 86,
    "region": "kr",
    "chart": "grossing"
   },
@@ -414,9 +606,33 @@
    "releaseDate": "2022-02-21T00:00:00-07:00",
    "category": "게임",
    "category_id": "6014",
-   "rank": 99,
+   "rank": 92,
    "region": "kr",
    "chart": "grossing"
+  },
+  {
+   "id": "973113361",
+   "bundleId": "com.rummikub",
+   "name": "Rummikub®",
+   "developer": "Kinkajoo Ltd",
+   "releaseDate": "2015-04-01T11:52:37-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 81,
+   "region": "kr",
+   "chart": "paid"
+  },
+  {
+   "id": "6453697787",
+   "bundleId": "com.smallcamera.imnegative.I-m-Negative",
+   "name": "네거티브 - 필름 룩 필터.",
+   "developer": "스몰캐머러",
+   "releaseDate": "2023-07-29T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 83,
+   "region": "kr",
+   "chart": "paid"
   },
   {
    "id": "700637744",
@@ -426,7 +642,7 @@
    "releaseDate": "2013-11-12T20:15:59-07:00",
    "category": "게임",
    "category_id": "6014",
-   "rank": 73,
+   "rank": 84,
    "region": "kr",
    "chart": "paid"
   },
@@ -438,7 +654,19 @@
    "releaseDate": "2020-02-27T00:00:00-07:00",
    "category": "사진 및 비디오",
    "category_id": "6008",
-   "rank": 78,
+   "rank": 88,
+   "region": "kr",
+   "chart": "paid"
+  },
+  {
+   "id": "6786132527",
+   "bundleId": "com.ricecookey.wakbuball",
+   "name": "왁뿌볼 빠자작!",
+   "developer": "Tae Yong Park",
+   "releaseDate": "2026-07-13T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 93,
    "region": "kr",
    "chart": "paid"
   },
@@ -450,64 +678,28 @@
    "releaseDate": "2024-09-22T00:00:00-07:00",
    "category": "게임",
    "category_id": "6014",
-   "rank": 84,
+   "rank": 94,
    "region": "kr",
    "chart": "paid"
   },
   {
-   "id": "973113361",
-   "bundleId": "com.rummikub",
-   "name": "Rummikub®",
-   "developer": "Kinkajoo Ltd",
-   "releaseDate": "2015-04-01T11:52:37-07:00",
+   "id": "1459831585",
+   "bundleId": "com.Level5.LT2RKR",
+   "name": "레이튼 교수와 악마의 상자 모바일 HD 리마스터",
+   "developer": "Level-5 Inc.",
+   "releaseDate": "2019-06-20T12:53:19-07:00",
    "category": "게임",
    "category_id": "6014",
-   "rank": 88,
+   "rank": 95,
    "region": "kr",
    "chart": "paid"
   },
   {
-   "id": "6761327593",
-   "bundleId": "com.theweirdbyte.virtucamera2",
-   "name": "VirtuCamera 2",
-   "developer": "The Weird Byte SL",
-   "releaseDate": "2026-04-23T00:00:00-07:00",
-   "category": "그래픽 및 디자인",
-   "category_id": "6027",
-   "rank": 89,
-   "region": "kr",
-   "chart": "paid"
-  },
-  {
-   "id": "6443677513",
-   "bundleId": "com.aone.Keka-iOS",
-   "name": "Keka •",
-   "developer": "Jorge Garcia Armero",
-   "releaseDate": "2023-01-05T00:00:00-07:00",
-   "category": "유틸리티",
-   "category_id": "6002",
-   "rank": 90,
-   "region": "kr",
-   "chart": "paid"
-  },
-  {
-   "id": "6446826650",
-   "bundleId": "net.kairosoft.iOS.towns",
-   "name": "섬도시 스토리",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2023-06-02T00:00:00-07:00",
-   "category": "게임",
-   "category_id": "6014",
-   "rank": 93,
-   "region": "kr",
-   "chart": "paid"
-  },
-  {
-   "id": "1476649036",
-   "bundleId": "com.tipsworks.ios.pascalswager",
-   "name": "Pascal's Wager",
-   "developer": "Giant Global",
-   "releaseDate": "2020-01-15T00:00:00-07:00",
+   "id": "1605095285",
+   "bundleId": "jp.co.kodansha.bokura",
+   "name": "違う冬のぼくら",
+   "developer": "Kodansha Ltd.",
+   "releaseDate": "2023-08-08T00:00:00-07:00",
    "category": "게임",
    "category_id": "6014",
    "rank": 97,
@@ -522,7 +714,7 @@
    "releaseDate": "2025-06-27T00:00:00-07:00",
    "category": "사진 및 비디오",
    "category_id": "6008",
-   "rank": 64,
+   "rank": 58,
    "region": "kr",
    "chart": "free"
   },
@@ -532,6 +724,18 @@
    "name": "ReelShort - 드라마 & TV 실시간",
    "developer": "NewLeaf Publishing",
    "releaseDate": "2022-08-07T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 70,
+   "region": "kr",
+   "chart": "free"
+  },
+  {
+   "id": "6445905219",
+   "bundleId": "com.storymatrix.drama",
+   "name": "DramaBox - 영화와 숏폼 드라마",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
    "category": "엔터테인먼트",
    "category_id": "6016",
    "rank": 78,
@@ -546,19 +750,7 @@
    "releaseDate": "2017-05-30T18:35:48-07:00",
    "category": "엔터테인먼트",
    "category_id": "6016",
-   "rank": 93,
-   "region": "kr",
-   "chart": "free"
-  },
-  {
-   "id": "6445905219",
-   "bundleId": "com.storymatrix.drama",
-   "name": "DramaBox - 영화와 숏폼 드라마",
-   "developer": "STORYMATRIX PTE. LTD.",
-   "releaseDate": "2023-04-18T00:00:00-07:00",
-   "category": "엔터테인먼트",
-   "category_id": "6016",
-   "rank": 97,
+   "rank": 81,
    "region": "kr",
    "chart": "free"
   },
@@ -570,7 +762,31 @@
    "releaseDate": "2009-10-09T12:50:00-07:00",
    "category": "뉴스",
    "category_id": "6009",
-   "rank": 98,
+   "rank": 87,
+   "region": "kr",
+   "chart": "free"
+  },
+  {
+   "id": "789634744",
+   "bundleId": "kr.co.29cm.App29CM",
+   "name": "29CM",
+   "developer": "29CM",
+   "releaseDate": "2014-01-19T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 94,
+   "region": "kr",
+   "chart": "free"
+  },
+  {
+   "id": "284882215",
+   "bundleId": "com.facebook.Facebook",
+   "name": "Facebook",
+   "developer": "Meta Platforms, Inc.",
+   "releaseDate": "2019-02-05T00:00:00-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 96,
    "region": "kr",
    "chart": "free"
   },
@@ -582,7 +798,7 @@
    "releaseDate": "2019-02-12T00:00:00-07:00",
    "category": "유틸리티",
    "category_id": "6002",
-   "rank": 100,
+   "rank": 98,
    "region": "kr",
    "chart": "free"
   },
@@ -594,7 +810,7 @@
    "releaseDate": "2021-02-25T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 90,
+   "rank": 84,
    "region": "tw",
    "chart": "grossing"
   },
@@ -606,7 +822,7 @@
    "releaseDate": "2013-11-27T17:59:01-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 93,
+   "rank": 88,
    "region": "tw",
    "chart": "grossing"
   },
@@ -618,21 +834,21 @@
    "releaseDate": "2019-01-17T00:58:18-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 95,
+   "rank": 99,
    "region": "tw",
    "chart": "grossing"
   },
   {
-   "id": "6502623166",
-   "bundleId": "ximi.ios.wx4.w.app",
-   "name": "金武江湖 - 單機金庸群俠傳復刻",
-   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
-   "releaseDate": "2024-05-31T00:00:00-07:00",
+   "id": "6759824994",
+   "bundleId": "com.fox.jstwios",
+   "name": "青丘世界：緣起",
+   "developer": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED",
+   "releaseDate": "2026-05-27T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 51,
+   "rank": 100,
    "region": "tw",
-   "chart": "paid"
+   "chart": "grossing"
   },
   {
    "id": "1093131935",
@@ -642,7 +858,7 @@
    "releaseDate": "2016-03-27T11:02:38-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 64,
+   "rank": 40,
    "region": "tw",
    "chart": "paid"
   },
@@ -654,7 +870,43 @@
    "releaseDate": "2012-02-17T16:24:35-07:00",
    "category": "音樂",
    "category_id": "6011",
-   "rank": 66,
+   "rank": 41,
+   "region": "tw",
+   "chart": "paid"
+  },
+  {
+   "id": "6502623166",
+   "bundleId": "ximi.ios.wx4.w.app",
+   "name": "金武江湖 - 單機金庸群俠傳復刻",
+   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
+   "releaseDate": "2024-05-31T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 47,
+   "region": "tw",
+   "chart": "paid"
+  },
+  {
+   "id": "378503081",
+   "bundleId": "cz.acrobits.softphone.business",
+   "name": "Groundwire: VoIP SIP Softphone",
+   "developer": "Acrobits",
+   "releaseDate": "2010-08-17T18:22:30-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 76,
+   "region": "tw",
+   "chart": "paid"
+  },
+  {
+   "id": "6473001577",
+   "bundleId": "com.aerofly.aerofly-fs-g1-ios",
+   "name": "Aerofly FS Global",
+   "developer": "IPACS",
+   "releaseDate": "2023-12-11T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 79,
    "region": "tw",
    "chart": "paid"
   },
@@ -666,66 +918,78 @@
    "releaseDate": "2024-07-25T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 73,
+   "rank": 81,
    "region": "tw",
    "chart": "paid"
   },
   {
-   "id": "983145797",
-   "bundleId": "tw.superime.Chaozhuyin",
-   "name": "超注音",
-   "developer": "Chih Chao Yu",
-   "releaseDate": "2015-05-30T04:20:29-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 86,
-   "region": "tw",
-   "chart": "paid"
-  },
-  {
-   "id": "1601177112",
-   "bundleId": "net.kairosoft.iOS.convenience",
-   "name": "便利商店開業日記",
+   "id": "6446826650",
+   "bundleId": "net.kairosoft.iOS.towns",
+   "name": "創造都市島物語",
    "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2022-03-29T00:00:00-07:00",
+   "releaseDate": "2023-06-02T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 88,
+   "rank": 87,
    "region": "tw",
    "chart": "paid"
   },
   {
-   "id": "435871950",
-   "bundleId": "com.smoothlandon.happycow",
-   "name": "HappyCow - Vegan Food Near You",
-   "developer": "HappyCow",
-   "releaseDate": "2011-05-12T00:00:00-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
+   "id": "304731501",
+   "bundleId": "com.frozenape.tempo",
+   "name": "Tempo - Metronome 節拍器",
+   "developer": "Frozen Ape Pte. Ltd.",
+   "releaseDate": "2009-02-12T20:54:12-07:00",
+   "category": "音樂",
+   "category_id": "6011",
    "rank": 89,
    "region": "tw",
    "chart": "paid"
   },
   {
-   "id": "1296085645",
-   "bundleId": "com.aracer.smart.pro",
-   "name": "aRacerSmart",
-   "developer": "ARACER SPEEDTEK INC.",
-   "releaseDate": "2017-10-18T19:59:09-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 93,
+   "id": "6756371706",
+   "bundleId": "com.perry.minesweeper",
+   "name": "踩地雷：無猜無廣告",
+   "developer": "哲庆 史",
+   "releaseDate": "2026-06-12T00:00:00-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
+   "rank": 90,
    "region": "tw",
    "chart": "paid"
   },
   {
-   "id": "6742526717",
-   "bundleId": "com.tikbrowse.watchtube",
-   "name": "WatchTube for YouTube",
-   "developer": "Nathan Jackson",
-   "releaseDate": "2025-04-09T00:00:00-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
+   "id": "1435461053",
+   "bundleId": "com.hg.titp",
+   "name": "This Is the Police",
+   "developer": "THQ Nordic Mobile GmbH",
+   "releaseDate": "2018-12-12T05:56:15-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 91,
+   "region": "tw",
+   "chart": "paid"
+  },
+  {
+   "id": "1597748322",
+   "bundleId": "dev.damonbauer.EvenSpacing",
+   "name": "均勻間距計算器",
+   "developer": "Damon Bauer",
+   "releaseDate": "2021-11-30T00:00:00-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 92,
+   "region": "tw",
+   "chart": "paid"
+  },
+  {
+   "id": "6782926999",
+   "bundleId": "com.duhao.apps.seriesCharacterMapAlt",
+   "name": "小说角色关系卡专业版2026",
+   "developer": "Nanjing Yunxiaochuang Technology Co., Ltd",
+   "releaseDate": "2026-06-24T00:00:00-07:00",
+   "category": "書籍",
+   "category_id": "6018",
    "rank": 94,
    "region": "tw",
    "chart": "paid"
@@ -738,7 +1002,7 @@
    "releaseDate": "2026-03-15T00:00:00-07:00",
    "category": "財經",
    "category_id": "6015",
-   "rank": 75,
+   "rank": 6,
    "region": "tw",
    "chart": "free"
   },
@@ -750,43 +1014,7 @@
    "releaseDate": "2010-10-06T01:12:41-07:00",
    "category": "照片和影片",
    "category_id": "6008",
-   "rank": 92,
-   "region": "tw",
-   "chart": "free"
-  },
-  {
-   "id": "324684580",
-   "bundleId": "com.spotify.client",
-   "name": "Spotify - 音樂和 Podcast",
-   "developer": "Spotify",
-   "releaseDate": "2013-09-23T09:28:51-07:00",
-   "category": "音樂",
-   "category_id": "6011",
-   "rank": 97,
-   "region": "tw",
-   "chart": "free"
-  },
-  {
-   "id": "1632018849",
-   "bundleId": "video.player.music.stream.ios",
-   "name": "Bubble Player: 多媒體日記小助手,無限制播放器",
-   "developer": "Cheuk Ling So",
-   "releaseDate": "2023-07-21T00:00:00-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
-   "rank": 98,
-   "region": "tw",
-   "chart": "free"
-  },
-  {
-   "id": "1017492454",
-   "bundleId": "com.google.ios.youtubemusic",
-   "name": "YouTube Music",
-   "developer": "Google",
-   "releaseDate": "2019-11-05T00:00:00-07:00",
-   "category": "音樂",
-   "category_id": "6011",
-   "rank": 99,
+   "rank": 89,
    "region": "tw",
    "chart": "free"
   },
@@ -798,9 +1026,129 @@
    "releaseDate": "2010-09-03T20:48:51-07:00",
    "category": "購物",
    "category_id": "6024",
-   "rank": 100,
+   "rank": 90,
    "region": "tw",
    "chart": "free"
+  },
+  {
+   "id": "1017492454",
+   "bundleId": "com.google.ios.youtubemusic",
+   "name": "YouTube Music",
+   "developer": "Google",
+   "releaseDate": "2019-11-05T00:00:00-07:00",
+   "category": "音樂",
+   "category_id": "6011",
+   "rank": 91,
+   "region": "tw",
+   "chart": "free"
+  },
+  {
+   "id": "324684580",
+   "bundleId": "com.spotify.client",
+   "name": "Spotify - 音樂和 Podcast",
+   "developer": "Spotify",
+   "releaseDate": "2013-09-23T09:28:51-07:00",
+   "category": "音樂",
+   "category_id": "6011",
+   "rank": 92,
+   "region": "tw",
+   "chart": "free"
+  },
+  {
+   "id": "6455938273",
+   "bundleId": "so.lingji",
+   "name": "先知命局-陪你找到人生方向",
+   "developer": "Faith Onnet Limited",
+   "releaseDate": "2023-08-01T00:00:00-07:00",
+   "category": "生活風格",
+   "category_id": "6012",
+   "rank": 95,
+   "region": "tw",
+   "chart": "free"
+  },
+  {
+   "id": "1632018849",
+   "bundleId": "video.player.music.stream.ios",
+   "name": "Bubble Player: 多媒體日記小助手,無限制播放器",
+   "developer": "Cheuk Ling So",
+   "releaseDate": "2023-07-21T00:00:00-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
+   "rank": 96,
+   "region": "tw",
+   "chart": "free"
+  },
+  {
+   "id": "535886823",
+   "bundleId": "com.google.chrome.ios",
+   "name": "Google Chrome",
+   "developer": "Google",
+   "releaseDate": "2012-06-28T12:57:38-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 98,
+   "region": "tw",
+   "chart": "free"
+  },
+  {
+   "id": "1546947240",
+   "bundleId": "com.hzjuzhi.FloatingClock",
+   "name": "懸浮時鐘",
+   "developer": "Hangzhou OrangeJuice Technology Co., Ltd.",
+   "releaseDate": "2021-03-15T00:00:00-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 99,
+   "region": "tw",
+   "chart": "free"
+  },
+  {
+   "id": "501306812",
+   "bundleId": "com.igs.mjstar31",
+   "name": "麻將明星3缺1",
+   "developer": "International Games System Co., Ltd.",
+   "releaseDate": "2012-04-04T23:55:54-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 76,
+   "region": "hk",
+   "chart": "grossing"
+  },
+  {
+   "id": "1077137248",
+   "bundleId": "sg.bigo.live",
+   "name": "BIGO LIVE 直播 - live現場直播交友平台",
+   "developer": "BIGO TECHNOLOGY PTE. LTD.",
+   "releaseDate": "2016-03-11T16:35:29-07:00",
+   "category": "社交網絡",
+   "category_id": "6005",
+   "rank": 88,
+   "region": "hk",
+   "chart": "grossing"
+  },
+  {
+   "id": "1621328561",
+   "bundleId": "com.scopely.monopolygo",
+   "name": "MONOPOLY GO! (大富翁 GO!)",
+   "developer": "Scopely, Inc.",
+   "releaseDate": "2023-04-11T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 91,
+   "region": "hk",
+   "chart": "grossing"
+  },
+  {
+   "id": "6475757306",
+   "bundleId": "com.superplaystudios.disneysolitairedreams",
+   "name": "Disney Solitaire",
+   "developer": "SuperPlay",
+   "releaseDate": "2025-04-16T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 92,
+   "region": "hk",
+   "chart": "grossing"
   },
   {
    "id": "638689075",
@@ -815,6 +1163,18 @@
    "chart": "grossing"
   },
   {
+   "id": "1356980152",
+   "bundleId": "slots.games.vegas.night.casino",
+   "name": "大福Online-老虎機、捕魚、推幣機、刮刮樂、拉霸 娛樂城",
+   "developer": "SpinX Games Limited",
+   "releaseDate": "2018-03-16T12:39:21-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 98,
+   "region": "hk",
+   "chart": "grossing"
+  },
+  {
    "id": "850251209",
    "bundleId": "jp.co.mixi.monsterstrikeTW",
    "name": "怪物彈珠",
@@ -822,28 +1182,16 @@
    "releaseDate": "2015-03-11T19:26:48-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 97,
-   "region": "hk",
-   "chart": "grossing"
-  },
-  {
-   "id": "1077137248",
-   "bundleId": "sg.bigo.live",
-   "name": "BIGO LIVE 直播 - live現場直播交友平台",
-   "developer": "BIGO TECHNOLOGY PTE. LTD.",
-   "releaseDate": "2016-03-11T16:35:29-07:00",
-   "category": "社交網絡",
-   "category_id": "6005",
    "rank": 99,
    "region": "hk",
    "chart": "grossing"
   },
   {
-   "id": "1020109860",
-   "bundleId": "com.igs.fafafa",
-   "name": "金猴爺老虎機-線上老虎機遊戲",
-   "developer": "International Games System Co., Ltd.",
-   "releaseDate": "2015-10-16T20:58:04-07:00",
+   "id": "1643509748",
+   "bundleId": "com.merge.cooking.theme.restaurant.food",
+   "name": "摩奇料理 主題餐廳",
+   "developer": "Happibits",
+   "releaseDate": "2022-12-16T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 100,
@@ -858,7 +1206,7 @@
    "releaseDate": "2024-12-02T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 42,
+   "rank": 47,
    "region": "hk",
    "chart": "paid"
   },
@@ -870,163 +1218,7 @@
    "releaseDate": "2026-07-02T00:00:00-07:00",
    "category": "健康與健身",
    "category_id": "6013",
-   "rank": 47,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "1003788343",
-   "bundleId": "com.winopera.climavinea",
-   "name": "ClimaVinea",
-   "developer": "VIAVINEA",
-   "releaseDate": "2015-07-02T07:32:48-07:00",
-   "category": "生活風格",
-   "category_id": "6012",
-   "rank": 52,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "6746705608",
-   "bundleId": "com.tantsissa.AutoSnore",
-   "name": "AutoSnore: 鼾聲記錄工具",
-   "developer": "Tantsissa",
-   "releaseDate": "2025-11-02T00:00:00-07:00",
-   "category": "醫藥",
-   "category_id": "6020",
-   "rank": 56,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "1262474519",
-   "bundleId": "com.gabama.monoposto",
-   "name": "Monoposto",
-   "developer": "Marco Pesce",
-   "releaseDate": "2017-08-01T11:13:16-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 59,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "6473001577",
-   "bundleId": "com.aerofly.aerofly-fs-g1-ios",
-   "name": "Aerofly FS Global",
-   "developer": "IPACS",
-   "releaseDate": "2023-12-11T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 61,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "6447483394",
-   "bundleId": "com.yima.ZipymLite",
-   "name": "Zipym Lite",
-   "developer": "北京伊码网络科技有限公司",
-   "releaseDate": "2023-04-09T00:00:00-07:00",
-   "category": "生產力",
-   "category_id": "6007",
-   "rank": 68,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "6787897705",
-   "bundleId": "jp.co.colorfulpalette.volcano",
-   "name": "火山的女兒",
-   "developer": "株式会社 Colorful Palette",
-   "releaseDate": "2026-07-30T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 69,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "862972069",
-   "bundleId": "com.square-enix.dq8",
-   "name": "DRAGON QUEST VIII",
-   "developer": "SQUARE ENIX",
-   "releaseDate": "2016-04-05T01:24:53-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 80,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "1439262206",
-   "bundleId": "com.direwolfdigital.root",
-   "name": "Root Board Game",
-   "developer": "Dire Wolf Digital",
-   "releaseDate": "2020-09-24T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 82,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "351850196",
-   "bundleId": "com.firm13.chineseastrology.F13CACalendarPurpleWhiteFlyingStar",
-   "name": "紫白飛星萬年曆 - 十三行作品",
-   "developer": "Firm 13 Limited",
-   "releaseDate": "2010-01-25T18:54:16-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 84,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "955298695",
-   "bundleId": "me.huanghai.shangHanLunTab",
-   "name": "伤寒论查阅",
-   "developer": "海 黄",
-   "releaseDate": "2015-01-11T11:04:07-07:00",
-   "category": "醫藥",
-   "category_id": "6020",
-   "rank": 86,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "6746227550",
-   "bundleId": "cn.algobear.math-bear-pro",
-   "name": "算算熊 Pro - 口算听算练习伙伴",
-   "developer": "博 吴",
-   "releaseDate": "2025-06-03T00:00:00-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 88,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "837860959",
-   "bundleId": "nz.co.codepoint.minimetro",
-   "name": "迷你地鐵",
-   "developer": "Dinosaur Polo Club",
-   "releaseDate": "2015-12-25T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 91,
-   "region": "hk",
-   "chart": "paid"
-  },
-  {
-   "id": "6752353634",
-   "bundleId": "com.unziparchive.zipunzip",
-   "name": "秒速解壓縮檔案 - ZIP RAR 7Z",
-   "developer": "Tsz Chung Chau",
-   "releaseDate": "2025-09-15T00:00:00-07:00",
-   "category": "生產力",
-   "category_id": "6007",
-   "rank": 93,
+   "rank": 53,
    "region": "hk",
    "chart": "paid"
   },
@@ -1038,9 +1230,261 @@
    "releaseDate": "2019-10-11T00:00:00-07:00",
    "category": "工具程式",
    "category_id": "6002",
+   "rank": 55,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6785550835",
+   "bundleId": "com.tszchungchau.loficam",
+   "name": "LomoHi 菲林相機",
+   "developer": "Tsz Chung Chau",
+   "releaseDate": "2026-07-07T00:00:00-07:00",
+   "category": "相片與影片",
+   "category_id": "6008",
+   "rank": 59,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "1003788343",
+   "bundleId": "com.winopera.climavinea",
+   "name": "ClimaVinea",
+   "developer": "VIAVINEA",
+   "releaseDate": "2015-07-02T07:32:48-07:00",
+   "category": "生活風格",
+   "category_id": "6012",
+   "rank": 63,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "456976375",
+   "bundleId": "com.kairosoft.gm46E",
+   "name": "衝刺！賽車物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2011-09-08T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 64,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "435871950",
+   "bundleId": "com.smoothlandon.happycow",
+   "name": "HappyCow - Vegan Food Near You",
+   "developer": "HappyCow",
+   "releaseDate": "2011-05-12T00:00:00-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 66,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6762182398",
+   "bundleId": "com.ndemiccreations.aftersc",
+   "name": "After Inc. Scenario Creator",
+   "developer": "Ndemic Creations",
+   "releaseDate": "2026-08-30T00:00:00-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 69,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "961339405",
+   "bundleId": "com.nobstudio.prisonLifeRPG",
+   "name": "監獄人生 RPG",
+   "developer": "Nob Studio PTE. LTD.",
+   "releaseDate": "2015-02-25T11:56:41-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 70,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6746705608",
+   "bundleId": "com.tantsissa.AutoSnore",
+   "name": "AutoSnore: 鼾聲記錄工具",
+   "developer": "Tantsissa",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "category": "醫藥",
+   "category_id": "6020",
+   "rank": 71,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "1262474519",
+   "bundleId": "com.gabama.monoposto",
+   "name": "Monoposto",
+   "developer": "Marco Pesce",
+   "releaseDate": "2017-08-01T11:13:16-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 74,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6447483394",
+   "bundleId": "com.yima.ZipymLite",
+   "name": "Zipym Lite",
+   "developer": "北京伊码网络科技有限公司",
+   "releaseDate": "2023-04-09T00:00:00-07:00",
+   "category": "生產力",
+   "category_id": "6007",
+   "rank": 79,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6787897705",
+   "bundleId": "jp.co.colorfulpalette.volcano",
+   "name": "火山的女兒",
+   "developer": "株式会社 Colorful Palette",
+   "releaseDate": "2026-07-30T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 80,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6749560544",
+   "bundleId": "net.kairosoft.iOS.demoncastle",
+   "name": "魔王城物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2025-11-25T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 86,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6775108560",
+   "bundleId": "com.futterby.FSDReady",
+   "name": "消防處投考全攻略",
+   "developer": "SUET MUI NG",
+   "releaseDate": "2026-06-03T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 91,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "507937883",
+   "bundleId": "com.snkplaymore.KOFi2012001",
+   "name": "THE KING OF FIGHTERS-i 2012",
+   "developer": "SNK CORPORATION",
+   "releaseDate": "2014-09-11T21:50:10-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 92,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6752695239",
+   "bundleId": "net.kairosoft.iOS.airship",
+   "name": "飛空艇探險物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2026-02-11T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 93,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "6755030141",
+   "bundleId": "jp.ne.phoenixx.dungeonraze",
+   "name": "DUNGEON RAZE",
+   "developer": "Phoenixx Inc.",
+   "releaseDate": "2026-06-17T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 94,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "862972069",
+   "bundleId": "com.square-enix.dq8",
+   "name": "DRAGON QUEST VIII",
+   "developer": "SQUARE ENIX",
+   "releaseDate": "2016-04-05T01:24:53-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 95,
    "region": "hk",
    "chart": "paid"
+  },
+  {
+   "id": "6760838876",
+   "bundleId": "com.seancho.Oldi",
+   "name": "Oldi - Phone Camera",
+   "developer": "Sean Cho",
+   "releaseDate": "2026-03-20T00:00:00-07:00",
+   "category": "相片與影片",
+   "category_id": "6008",
+   "rank": 96,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "364876095",
+   "bundleId": "4GU63N96WE.com.p5sys.jumpdesktop",
+   "name": "Jump Desktop (RDP, VNC, Fluid)",
+   "developer": "Phase Five Systems",
+   "releaseDate": "2010-04-01T11:37:48-07:00",
+   "category": "商業",
+   "category_id": "6000",
+   "rank": 98,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "1439262206",
+   "bundleId": "com.direwolfdigital.root",
+   "name": "Root Board Game",
+   "developer": "Dire Wolf Digital",
+   "releaseDate": "2020-09-24T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 99,
+   "region": "hk",
+   "chart": "paid"
+  },
+  {
+   "id": "1436799971",
+   "bundleId": "com.czzhao.binance",
+   "name": "幣安 - 買比特幣，就用全球第一投資理財首選加密貨幣交易所",
+   "developer": "Binance Switzerland AG",
+   "releaseDate": "2018-10-06T12:55:47-07:00",
+   "category": "理財",
+   "category_id": "6015",
+   "rank": 93,
+   "region": "hk",
+   "chart": "free"
+  },
+  {
+   "id": "443904275",
+   "bundleId": "jp.naver.line",
+   "name": "LINE",
+   "developer": "LINE Corporation",
+   "releaseDate": "2011-06-22T23:26:02-07:00",
+   "category": "社交網絡",
+   "category_id": "6005",
+   "rank": 94,
+   "region": "hk",
+   "chart": "free"
   },
   {
    "id": "6737597349",
@@ -1055,16 +1499,16 @@
    "chart": "free"
   },
   {
-   "id": "1436799971",
-   "bundleId": "com.czzhao.binance",
-   "name": "幣安 - 買比特幣，就用全球第一投資理財首選加密貨幣交易所",
-   "developer": "Binance Switzerland AG",
-   "releaseDate": "2018-10-06T12:55:47-07:00",
-   "category": "理財",
-   "category_id": "6015",
-   "rank": 99,
-   "region": "hk",
-   "chart": "free"
+   "id": "6752886832",
+   "bundleId": "com.fatr.global",
+   "name": "Hotel Legacy: Merge Game",
+   "developer": "Century Games Innovation Pte. Ltd.",
+   "releaseDate": "2026-01-14T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 90,
+   "region": "gb",
+   "chart": "grossing"
   },
   {
    "id": "1371565796",
@@ -1074,19 +1518,7 @@
    "releaseDate": "2019-03-01T08:53:43-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 92,
-   "region": "gb",
-   "chart": "grossing"
-  },
-  {
-   "id": "6752886832",
-   "bundleId": "com.fatr.global",
-   "name": "Hotel Legacy: Merge Game",
-   "developer": "Century Games Innovation Pte. Ltd.",
-   "releaseDate": "2026-01-14T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 94,
+   "rank": 93,
    "region": "gb",
    "chart": "grossing"
   },
@@ -1098,7 +1530,7 @@
    "releaseDate": "2014-12-12T00:55:29-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 62,
+   "rank": 54,
    "region": "gb",
    "chart": "paid"
   },
@@ -1110,7 +1542,7 @@
    "releaseDate": "2026-07-02T00:00:00-07:00",
    "category": "Graphics & Design",
    "category_id": "6027",
-   "rank": 73,
+   "rank": 57,
    "region": "gb",
    "chart": "paid"
   },
@@ -1122,7 +1554,7 @@
    "releaseDate": "2012-09-20T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 86,
+   "rank": 62,
    "region": "gb",
    "chart": "paid"
   },
@@ -1134,31 +1566,43 @@
    "releaseDate": "2025-11-14T00:00:00-07:00",
    "category": "Photo & Video",
    "category_id": "6008",
-   "rank": 90,
+   "rank": 80,
    "region": "gb",
    "chart": "paid"
   },
   {
-   "id": "6780478751",
-   "bundleId": "com.wildinart.dartfordbearhunt",
-   "name": "Dartford Bear Hunt",
-   "developer": "Wild In Art Ltd.",
-   "releaseDate": "2026-07-15T00:00:00-07:00",
-   "category": "Graphics & Design",
-   "category_id": "6027",
-   "rank": 92,
+   "id": "1340469417",
+   "bundleId": "com.myfussyeater.myfussyeater",
+   "name": "My Fussy Eater",
+   "developer": "Ciara Mullan",
+   "releaseDate": "2018-01-30T22:09:40-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 81,
    "region": "gb",
    "chart": "paid"
   },
   {
-   "id": "378503081",
-   "bundleId": "cz.acrobits.softphone.business",
-   "name": "Groundwire: VoIP SIP Softphone",
-   "developer": "Acrobits",
-   "releaseDate": "2010-08-17T18:22:30-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 97,
+   "id": "598581396",
+   "bundleId": "com.ironhidegames.frontiers",
+   "name": "Kingdom Rush Frontiers TD",
+   "developer": "Ironhide S.A.",
+   "releaseDate": "2013-06-06T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 94,
+   "region": "gb",
+   "chart": "paid"
+  },
+  {
+   "id": "6760473513",
+   "bundleId": "com.pohl.CaravanAssistant",
+   "name": "Camping Assistant: Level",
+   "developer": "Marco Pohl",
+   "releaseDate": "2026-03-17T00:00:00-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
+   "rank": 95,
    "region": "gb",
    "chart": "paid"
   },
@@ -1170,7 +1614,55 @@
    "releaseDate": "2023-08-15T00:00:00-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 73,
+   "rank": 74,
+   "region": "gb",
+   "chart": "free"
+  },
+  {
+   "id": "1001501844",
+   "bundleId": "com.deliveroo.orderapp",
+   "name": "Deliveroo: Food & Shopping",
+   "developer": "Deliveroo",
+   "releaseDate": "2015-07-02T10:11:16-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 78,
+   "region": "gb",
+   "chart": "free"
+  },
+  {
+   "id": "566347057",
+   "bundleId": "com.justeat.JUSTEAT",
+   "name": "Just Eat: Food and Shops",
+   "developer": "Just-Eat.com",
+   "releaseDate": "2012-11-01T00:00:00-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 81,
+   "region": "gb",
+   "chart": "free"
+  },
+  {
+   "id": "1058959277",
+   "bundleId": "com.ubercab.UberEats",
+   "name": "Uber Eats: Food & Groceries",
+   "developer": "Uber Technologies, Inc.",
+   "releaseDate": "2016-06-06T14:35:56-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 90,
+   "region": "gb",
+   "chart": "free"
+  },
+  {
+   "id": "908071717",
+   "bundleId": "uk.co.showmyhomework.SMHW",
+   "name": "Satchel One",
+   "developer": "TeacherCentric Ltd",
+   "releaseDate": "2014-08-21T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 94,
    "region": "gb",
    "chart": "free"
   },
@@ -1182,45 +1674,9 @@
    "releaseDate": "2014-06-21T21:48:46-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 95,
-   "region": "gb",
-   "chart": "free"
-  },
-  {
-   "id": "567457151",
-   "bundleId": "uk.co.ee.MyEE",
-   "name": "EE: Mobile, broadband & tech",
-   "developer": "EE LIMITED",
-   "releaseDate": "2012-10-30T00:00:00-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
-   "rank": 100,
-   "region": "gb",
-   "chart": "free"
-  },
-  {
-   "id": "587366035",
-   "bundleId": "com.picsart.studio",
-   "name": "Picsart: KI Bilder bearbeiten",
-   "developer": "PicsArt, Inc.",
-   "releaseDate": "2013-01-02T14:14:40-07:00",
-   "category": "Foto und Video",
-   "category_id": "6008",
-   "rank": 95,
-   "region": "de",
-   "chart": "grossing"
-  },
-  {
-   "id": "1119988075",
-   "bundleId": "de.exaring.waipu",
-   "name": "waipu.tv - Live TV Streaming",
-   "developer": "EXARING AG",
-   "releaseDate": "2016-09-29T11:31:18-07:00",
-   "category": "Unterhaltung",
-   "category_id": "6016",
    "rank": 97,
-   "region": "de",
-   "chart": "grossing"
+   "region": "gb",
+   "chart": "free"
   },
   {
    "id": "1625657880",
@@ -1230,7 +1686,31 @@
    "releaseDate": "2023-06-29T00:00:00-07:00",
    "category": "Unterhaltung",
    "category_id": "6016",
-   "rank": 100,
+   "rank": 79,
+   "region": "de",
+   "chart": "grossing"
+  },
+  {
+   "id": "1098157959",
+   "bundleId": "com.topgamesinc.evony",
+   "name": "Evony",
+   "developer": "TOP GAMES INC.",
+   "releaseDate": "2016-09-02T07:24:01-07:00",
+   "category": "Spiele",
+   "category_id": "6014",
+   "rank": 93,
+   "region": "de",
+   "chart": "grossing"
+  },
+  {
+   "id": "587366035",
+   "bundleId": "com.picsart.studio",
+   "name": "Picsart: KI Bilder bearbeiten",
+   "developer": "PicsArt, Inc.",
+   "releaseDate": "2013-01-02T14:14:40-07:00",
+   "category": "Foto und Video",
+   "category_id": "6008",
+   "rank": 98,
    "region": "de",
    "chart": "grossing"
   },
@@ -1242,43 +1722,7 @@
    "releaseDate": "2014-11-02T15:26:12-07:00",
    "category": "Dienst­programme",
    "category_id": "6002",
-   "rank": 67,
-   "region": "de",
-   "chart": "paid"
-  },
-  {
-   "id": "1089994995",
-   "bundleId": "ch.swift.species.mushroom",
-   "name": "Pilze 123",
-   "developer": "Swift Management AG",
-   "releaseDate": "2016-05-12T03:08:12-07:00",
-   "category": "Nachschlagewerke",
-   "category_id": "6006",
-   "rank": 75,
-   "region": "de",
-   "chart": "paid"
-  },
-  {
-   "id": "1261834568",
-   "bundleId": "com.nekki.shadowfight.paid",
-   "name": "Shadow Fight 2 Special Edition",
-   "developer": "Nekki Limited",
-   "releaseDate": "2017-08-22T00:37:44-07:00",
-   "category": "Spiele",
-   "category_id": "6014",
-   "rank": 86,
-   "region": "de",
-   "chart": "paid"
-  },
-  {
-   "id": "286070473",
-   "bundleId": "de.meyer-solutions.Fahrtenbuch",
-   "name": "Fahrtenbuch",
-   "developer": "Stefan Meyer",
-   "releaseDate": "2019-02-05T00:00:00-07:00",
-   "category": "Wirtschaft",
-   "category_id": "6000",
-   "rank": 87,
+   "rank": 66,
    "region": "de",
    "chart": "paid"
   },
@@ -1290,30 +1734,78 @@
    "releaseDate": "2009-10-25T00:00:00-07:00",
    "category": "Spiele",
    "category_id": "6014",
-   "rank": 89,
+   "rank": 72,
    "region": "de",
    "chart": "paid"
   },
   {
-   "id": "6473792079",
-   "bundleId": "com.keepinmind.archaeologiemuseum",
-   "name": "Ötzi Audio Guide",
-   "developer": "Museo Archeologico dell’Alto Adige",
-   "releaseDate": "2024-04-03T00:00:00-07:00",
-   "category": "Bildung",
-   "category_id": "6017",
-   "rank": 92,
+   "id": "6443923265",
+   "bundleId": "com.gsetech.gseiptv2",
+   "name": "GSE SMART IPTV PRO",
+   "developer": "droidvision",
+   "releaseDate": "2022-11-14T00:00:00-07:00",
+   "category": "Unterhaltung",
+   "category_id": "6016",
+   "rank": 80,
    "region": "de",
    "chart": "paid"
   },
   {
-   "id": "1439187947",
-   "bundleId": "com.ndemiccreations.peaceinc",
-   "name": "Rebel Inc.",
-   "developer": "Ndemic Creations",
-   "releaseDate": "2018-12-04T16:56:29-07:00",
+   "id": "453571750",
+   "bundleId": "com.nynix.animatedknots3d",
+   "name": "Knoten 3D  (Knots 3D)",
+   "developer": "Nynix",
+   "releaseDate": "2011-09-09T20:05:03-07:00",
+   "category": "Nachschlagewerke",
+   "category_id": "6006",
+   "rank": 90,
+   "region": "de",
+   "chart": "paid"
+  },
+  {
+   "id": "1089994995",
+   "bundleId": "ch.swift.species.mushroom",
+   "name": "Pilze 123",
+   "developer": "Swift Management AG",
+   "releaseDate": "2016-05-12T03:08:12-07:00",
+   "category": "Nachschlagewerke",
+   "category_id": "6006",
+   "rank": 91,
+   "region": "de",
+   "chart": "paid"
+  },
+  {
+   "id": "941143328",
+   "bundleId": "com.scottgames.fnaf2",
+   "name": "Five Nights at Freddy's 2",
+   "developer": "CLICKTEAM LLC USA",
+   "releaseDate": "2014-11-19T21:08:48-07:00",
    "category": "Spiele",
    "category_id": "6014",
+   "rank": 93,
+   "region": "de",
+   "chart": "paid"
+  },
+  {
+   "id": "1458368189",
+   "bundleId": "com.abus.ipcam.pro",
+   "name": "Link Station Pro",
+   "developer": "ABUS Security Center GmbH & Co. KG",
+   "releaseDate": "2019-08-30T00:00:00-07:00",
+   "category": "Dienst­programme",
+   "category_id": "6002",
+   "rank": 94,
+   "region": "de",
+   "chart": "paid"
+  },
+  {
+   "id": "6799527183",
+   "bundleId": "MIMA-Foto.Fotografenwetter",
+   "name": "Fotografenwetter",
+   "developer": "Frank Deubert",
+   "releaseDate": "2026-08-20T00:00:00-07:00",
+   "category": "Foto und Video",
+   "category_id": "6008",
    "rank": 95,
    "region": "de",
    "chart": "paid"
@@ -1331,16 +1823,28 @@
    "chart": "paid"
   },
   {
-   "id": "459189186",
-   "bundleId": "net.machinarium.Machinarium",
-   "name": "Machinarium",
-   "developer": "Amanita Design s.r.o.",
-   "releaseDate": "2011-09-08T00:00:00-07:00",
-   "category": "Spiele",
-   "category_id": "6014",
-   "rank": 98,
+   "id": "6757082762",
+   "bundleId": "sgr.Dartsreak",
+   "name": "DartStreak",
+   "developer": "Louis Seiger",
+   "releaseDate": "2026-01-07T00:00:00-07:00",
+   "category": "Sport",
+   "category_id": "6004",
+   "rank": 97,
    "region": "de",
    "chart": "paid"
+  },
+  {
+   "id": "419724490",
+   "bundleId": "com.yourdelivery.lieferando",
+   "name": "Lieferando.de",
+   "developer": "Takeaway.com Central Core B.V.",
+   "releaseDate": "2011-02-17T16:52:26-07:00",
+   "category": "Essen und Trinken",
+   "category_id": "6023",
+   "rank": 37,
+   "region": "de",
+   "chart": "free"
   },
   {
    "id": "6802580875",
@@ -1355,18 +1859,6 @@
    "chart": "free"
   },
   {
-   "id": "419724490",
-   "bundleId": "com.yourdelivery.lieferando",
-   "name": "Lieferando.de",
-   "developer": "Takeaway.com Central Core B.V.",
-   "releaseDate": "2011-02-17T16:52:26-07:00",
-   "category": "Essen und Trinken",
-   "category_id": "6023",
-   "rank": 76,
-   "region": "de",
-   "chart": "free"
-  },
-  {
    "id": "6806293534",
    "bundleId": "de.pixelgarage.app",
    "name": "Pixel Garage – Dein Pixel-Auto",
@@ -1374,7 +1866,7 @@
    "releaseDate": "2026-09-02T00:00:00-07:00",
    "category": "Unterhaltung",
    "category_id": "6016",
-   "rank": 88,
+   "rank": 72,
    "region": "de",
    "chart": "free"
   },
@@ -1386,7 +1878,31 @@
    "releaseDate": "2021-10-20T00:00:00-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 93,
+   "rank": 88,
+   "region": "de",
+   "chart": "free"
+  },
+  {
+   "id": "1199780189",
+   "bundleId": "com.limebike",
+   "name": "Lime - #RideGreen",
+   "developer": "Neutron Holdings. Inc.",
+   "releaseDate": "2017-07-28T21:50:18-07:00",
+   "category": "Reisen",
+   "category_id": "6003",
+   "rank": 96,
+   "region": "de",
+   "chart": "free"
+  },
+  {
+   "id": "310633997",
+   "bundleId": "net.whatsapp.WhatsApp",
+   "name": "WhatsApp Messenger",
+   "developer": "WhatsApp Inc.",
+   "releaseDate": "2009-05-03T19:43:49-07:00",
+   "category": "Soziale Netze",
+   "category_id": "6005",
+   "rank": 98,
    "region": "de",
    "chart": "free"
   },
@@ -1418,7 +1934,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 89,
+   "rank": 75,
    "developer_app_count": 37,
    "is_indie": false,
    "tier": "brand"
@@ -1456,7 +1972,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 30,
+   "rank": 36,
    "developer_app_count": 5,
    "is_indie": false,
    "tier": "studio"
@@ -1475,7 +1991,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 77,
+   "rank": 85,
    "developer_app_count": 13,
    "is_indie": false,
    "tier": "brand"
@@ -1494,7 +2010,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 24,
+   "rank": 26,
    "developer_app_count": 1,
    "is_indie": true,
    "tier": "indie"
@@ -1513,7 +2029,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 80,
+   "rank": 88,
    "developer_app_count": 34,
    "is_indie": false,
    "tier": "brand"
@@ -1551,7 +2067,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 82,
+   "rank": 78,
    "developer_app_count": 1,
    "is_indie": true,
    "tier": "indie"
@@ -1570,7 +2086,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 89,
+   "rank": 100,
    "tier": null
   },
   {
@@ -1604,24 +2120,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 5,
-   "tier": null
-  },
-  {
-   "id": "6759263107",
-   "name": "Autodarts: Darts Scorer",
-   "developer": "Autodarts GmbH",
-   "url": "https://apps.apple.com/gb/app/autodarts-darts-scorer/id6759263107",
-   "category": "Sports",
-   "category_id": "6004",
-   "is_game": false,
-   "releaseDate": "2026-09-02",
-   "age_days": 2,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "free",
-   "rank": 98,
+   "rank": 4,
    "tier": null
   },
   {
@@ -1655,7 +2154,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "free",
-   "rank": 88,
+   "rank": 72,
    "tier": null
   },
   {
@@ -1672,7 +2171,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 8,
+   "rank": 9,
    "tier": null
   },
   {
@@ -1689,7 +2188,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 52,
+   "rank": 50,
    "tier": null
   },
   {
@@ -1706,7 +2205,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 72,
+   "rank": 76,
    "tier": null
   },
   {
@@ -1740,7 +2239,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 87,
+   "rank": 89,
    "tier": null
   },
   {
@@ -1757,7 +2256,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 65,
+   "rank": 63,
    "tier": null
   },
   {
@@ -1774,7 +2273,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 81,
+   "rank": 91,
    "tier": null
   },
   {
@@ -1791,24 +2290,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 68,
-   "tier": null
-  },
-  {
-   "id": "6795320999",
-   "name": "CanPhone",
-   "developer": "Hubei Qiyu Interactive Information Technology Co., Ltd",
-   "url": "https://apps.apple.com/cn/app/canphone/id6795320999",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-08-31",
-   "age_days": 4,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "cn",
-   "chart": "paid",
-   "rank": 91,
+   "rank": 79,
    "tier": null
   },
   {
@@ -1825,7 +2307,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 68,
+   "rank": 77,
    "tier": null
   },
   {
@@ -1833,7 +2315,7 @@
    "name": "After Inc. Scenario Creator",
    "developer": "Ndemic Creations",
    "url": "https://apps.apple.com/hk/app/after-inc-scenario-creator/id6762182398",
-   "category": "Utilities",
+   "category": "工具程式",
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-08-30",
@@ -1842,24 +2324,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 92,
-   "tier": null
-  },
-  {
-   "id": "6762182398",
-   "name": "After Inc. Scenario Creator",
-   "developer": "Ndemic Creations",
-   "url": "https://apps.apple.com/gb/app/after-inc-scenario-creator/id6762182398",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-08-30",
-   "age_days": 5,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 85,
+   "rank": 32,
    "tier": null
   },
   {
@@ -1876,7 +2341,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 75,
+   "rank": 72,
    "tier": null
   },
   {
@@ -1910,7 +2375,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 64,
+   "rank": 76,
    "tier": null
   },
   {
@@ -1927,7 +2392,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 52,
+   "rank": 53,
    "tier": null
   },
   {
@@ -1944,7 +2409,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 11,
+   "rank": 10,
    "tier": null
   },
   {
@@ -1961,7 +2426,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 17,
+   "rank": 12,
    "tier": null
   },
   {
@@ -1978,7 +2443,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 17,
+   "rank": 16,
    "tier": null
   },
   {
@@ -1995,7 +2460,24 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 23,
+   "rank": 19,
+   "tier": null
+  },
+  {
+   "id": "6801987923",
+   "name": "말메모 - 실시간 전사,녹음,요약",
+   "developer": "hyeonmin kim",
+   "url": "https://apps.apple.com/kr/app/%EB%A7%90%EB%A9%94%EB%AA%A8-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%A0%84%EC%82%AC-%EB%85%B9%EC%9D%8C-%EC%9A%94%EC%95%BD/id6801987923",
+   "category": "Productivity",
+   "category_id": "6007",
+   "is_game": false,
+   "releaseDate": "2026-08-27",
+   "age_days": 8,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 59,
    "tier": null
   },
   {
@@ -2029,7 +2511,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 23,
+   "rank": 22,
    "tier": null
   },
   {
@@ -2046,7 +2528,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 88,
+   "rank": 98,
    "tier": null
   },
   {
@@ -2063,7 +2545,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 33,
+   "rank": 35,
    "tier": null
   },
   {
@@ -2080,7 +2562,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 81,
+   "rank": 94,
    "tier": null
   },
   {
@@ -2097,24 +2579,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 96,
-   "tier": null
-  },
-  {
-   "id": "6794137719",
-   "name": "Super 606 Drums - Drum Machine",
-   "developer": "AudioKit Pro",
-   "url": "https://apps.apple.com/de/app/super-606-drums-drum-machine/id6794137719",
-   "category": "Music",
-   "category_id": "6011",
-   "is_game": false,
-   "releaseDate": "2026-08-25",
-   "age_days": 10,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "de",
-   "chart": "paid",
-   "rank": 89,
+   "rank": 86,
    "tier": null
   },
   {
@@ -2135,23 +2600,6 @@
    "tier": "brand"
   },
   {
-   "id": "6801659619",
-   "name": "20 Shot",
-   "developer": "Andrew Horsley",
-   "url": "https://apps.apple.com/gb/app/20-shot/id6801659619",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-08-23",
-   "age_days": 12,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 86,
-   "tier": null
-  },
-  {
    "id": "6760122905",
    "name": "江城创业记",
    "developer": "BD Games",
@@ -2165,7 +2613,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 47,
+   "rank": 44,
    "tier": null
   },
   {
@@ -2182,7 +2630,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 89,
+   "rank": 96,
    "tier": null
   },
   {
@@ -2199,7 +2647,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 69,
+   "rank": 72,
    "tier": null
   },
   {
@@ -2233,24 +2681,41 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 5,
+   "rank": 6,
    "tier": null
   },
   {
-   "id": "6764310415",
-   "name": "Wobbly Life",
-   "developer": "CURVE DIGITAL PUBLISHING LIMITED",
-   "url": null,
-   "category": "Games",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-08-20T00:00:00-07:00",
+   "id": "6802547078",
+   "name": "社署投考全攻略 SWDReady",
+   "developer": "SUET MUI NG",
+   "url": "https://apps.apple.com/hk/app/%E7%A4%BE%E7%BD%B2%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5-swdready/id6802547078",
+   "category": "Education",
+   "category_id": "6017",
+   "is_game": false,
+   "releaseDate": "2026-08-21",
+   "age_days": 14,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 53,
+   "tier": null
+  },
+  {
+   "id": "6799726353",
+   "name": "Embroidery Grove Companion",
+   "developer": "Cassie Edgar",
+   "url": "https://apps.apple.com/us/app/embroidery-grove-companion/id6799726353",
+   "category": "Graphics & Design",
+   "category_id": "6027",
+   "is_game": false,
+   "releaseDate": "2026-08-20",
    "age_days": 15,
    "brand_new": true,
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 96,
+   "rank": 99,
    "tier": null
   },
   {
@@ -2267,7 +2732,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 57,
+   "rank": 58,
    "tier": null
   },
   {
@@ -2284,7 +2749,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 42,
+   "rank": 43,
    "tier": null
   },
   {
@@ -2301,7 +2766,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 83,
+   "rank": 68,
    "tier": null
   },
   {
@@ -2318,7 +2783,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 19,
+   "rank": 20,
    "tier": null
   },
   {
@@ -2326,7 +2791,7 @@
    "name": "Fotografenwetter",
    "developer": "Frank Deubert",
    "url": "https://apps.apple.com/de/app/fotografenwetter/id6799527183",
-   "category": "Photo & Video",
+   "category": "Foto und Video",
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-08-20",
@@ -2335,7 +2800,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 86,
+   "rank": 56,
    "tier": "brand"
   },
   {
@@ -2352,7 +2817,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 25,
+   "rank": 24,
    "tier": null
   },
   {
@@ -2386,7 +2851,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 82,
+   "rank": 79,
    "tier": "brand"
   },
   {
@@ -2403,7 +2868,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 85,
+   "rank": 81,
    "tier": null
   },
   {
@@ -2420,7 +2885,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 6,
+   "rank": 5,
    "tier": "brand"
   },
   {
@@ -2454,7 +2919,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 97,
+   "rank": 55,
    "tier": null
   },
   {
@@ -2488,7 +2953,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 10,
+   "rank": 12,
    "tier": null
   },
   {
@@ -2522,7 +2987,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 14,
+   "rank": 15,
    "tier": null
   },
   {
@@ -2539,7 +3004,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 32,
+   "rank": 38,
    "tier": null
   },
   {
@@ -2556,7 +3021,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 40,
+   "rank": 46,
    "tier": null
   },
   {
@@ -2573,7 +3038,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "grossing",
-   "rank": 66,
+   "rank": 67,
    "tier": null
   },
   {
@@ -2590,25 +3055,8 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "grossing",
-   "rank": 88,
+   "rank": 87,
    "tier": "brand"
-  },
-  {
-   "id": "6783288687",
-   "name": "Legends of Amberland - RPG",
-   "developer": "Bartlomiej Mamzer",
-   "url": null,
-   "category": "ゲーム",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-08-18T00:00:00-07:00",
-   "age_days": 17,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "jp",
-   "chart": "paid",
-   "rank": 95,
-   "tier": null
   },
   {
    "id": "6762803589",
@@ -2641,7 +3089,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 63,
+   "rank": 61,
    "tier": null
   },
   {
@@ -2658,7 +3106,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 4,
+   "rank": 5,
    "tier": null
   },
   {
@@ -2675,7 +3123,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 49,
+   "rank": 47,
    "tier": null
   },
   {
@@ -2692,7 +3140,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 59,
+   "rank": 64,
    "tier": null
   },
   {
@@ -2709,7 +3157,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 42,
+   "rank": 45,
    "tier": null
   },
   {
@@ -2726,7 +3174,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 41,
+   "rank": 43,
    "tier": null
   },
   {
@@ -2743,7 +3191,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 79,
+   "rank": 67,
    "tier": null
   },
   {
@@ -2777,7 +3225,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 17,
+   "rank": 19,
    "tier": null
   },
   {
@@ -2794,7 +3242,24 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 38,
+   "rank": 37,
+   "tier": null
+  },
+  {
+   "id": "6794107437",
+   "name": "Cruiseman's Garage - The App",
+   "developer": "Bob Lepp",
+   "url": "https://apps.apple.com/us/app/cruisemans-garage-the-app/id6794107437",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-08-13",
+   "age_days": 22,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 93,
    "tier": null
   },
   {
@@ -2828,7 +3293,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 31,
+   "rank": 33,
    "tier": null
   },
   {
@@ -2845,7 +3310,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 3,
+   "rank": 4,
    "tier": null
   },
   {
@@ -2862,7 +3327,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 7,
+   "rank": 9,
    "tier": null
   },
   {
@@ -2879,7 +3344,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 53,
+   "rank": 63,
    "tier": null
   },
   {
@@ -2896,7 +3361,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 4,
+   "rank": 5,
    "tier": null
   },
   {
@@ -2913,7 +3378,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 27,
+   "rank": 29,
    "tier": null
   },
   {
@@ -2947,7 +3412,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 27,
+   "rank": 28,
    "tier": null
   },
   {
@@ -2964,7 +3429,24 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 72,
+   "rank": 66,
+   "tier": null
+  },
+  {
+   "id": "6748305249",
+   "name": "搞鬼M",
+   "developer": "掘夢網股份有限公司",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-08-12T00:00:00-07:00",
+   "age_days": 23,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "grossing",
+   "rank": 91,
    "tier": null
   },
   {
@@ -2981,7 +3463,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 79,
+   "rank": 86,
    "tier": null
   },
   {
@@ -3015,7 +3497,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 72,
+   "rank": 69,
    "tier": null
   },
   {
@@ -3032,7 +3514,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 56,
+   "rank": 61,
    "tier": null
   },
   {
@@ -3049,7 +3531,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 44,
+   "rank": 45,
    "tier": null
   },
   {
@@ -3066,7 +3548,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 68,
+   "rank": 80,
    "tier": null
   },
   {
@@ -3100,7 +3582,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 45,
+   "rank": 42,
    "tier": null
   },
   {
@@ -3117,24 +3599,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 30,
-   "tier": null
-  },
-  {
-   "id": "6770125662",
-   "name": "OwnTime.",
-   "developer": "Sta Labs FlexCo",
-   "url": "https://apps.apple.com/us/app/owntime/id6770125662",
-   "category": "Productivity",
-   "category_id": "6007",
-   "is_game": false,
-   "releaseDate": "2026-08-05",
-   "age_days": 30,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "us",
-   "chart": "paid",
-   "rank": 97,
+   "rank": 28,
    "tier": null
   },
   {
@@ -3168,7 +3633,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "grossing",
-   "rank": 48,
+   "rank": 51,
    "tier": "brand"
   },
   {
@@ -3185,24 +3650,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 78,
-   "tier": null
-  },
-  {
-   "id": "6796377018",
-   "name": "Little Layers Baby Weather",
-   "developer": "Opticode Ltd",
-   "url": "https://apps.apple.com/gb/app/little-layers-baby-weather/id6796377018",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "is_game": false,
-   "releaseDate": "2026-08-05",
-   "age_days": 30,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 84,
+   "rank": 83,
    "tier": null
   },
   {
@@ -3219,7 +3667,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 78,
+   "rank": 92,
    "tier": null
   },
   {
@@ -3236,7 +3684,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 87,
+   "rank": 84,
    "tier": null
   },
   {
@@ -3253,7 +3701,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 76,
+   "rank": 73,
    "tier": null
   },
   {
@@ -3270,7 +3718,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 36,
+   "rank": 38,
    "tier": null
   },
   {
@@ -3287,7 +3735,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 36,
+   "rank": 39,
    "tier": null
   },
   {
@@ -3304,7 +3752,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 16,
+   "rank": 19,
    "tier": null
   },
   {
@@ -3321,7 +3769,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 22,
+   "rank": 20,
    "tier": null
   },
   {
@@ -3338,7 +3786,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 23,
+   "rank": 22,
    "tier": null
   },
   {
@@ -3372,7 +3820,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "grossing",
-   "rank": 63,
+   "rank": 66,
    "tier": null
   },
   {
@@ -3389,7 +3837,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 59,
+   "rank": 45,
    "tier": null
   },
   {
@@ -3406,7 +3854,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 45,
+   "rank": 47,
    "tier": null
   },
   {
@@ -3423,7 +3871,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 26,
+   "rank": 31,
    "tier": null
   },
   {
@@ -3440,7 +3888,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 69,
+   "rank": 80,
    "tier": null
   },
   {
@@ -3457,7 +3905,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 43,
+   "rank": 52,
    "tier": null
   },
   {
@@ -3474,7 +3922,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 76,
+   "rank": 69,
    "tier": null
   },
   {
@@ -3491,7 +3939,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 18,
+   "rank": 17,
    "tier": null
   },
   {
@@ -3508,7 +3956,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 34,
+   "rank": 40,
    "tier": null
   },
   {
@@ -3525,24 +3973,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 75,
-   "tier": null
-  },
-  {
-   "id": "6749251466",
-   "name": "薑餅人放置大戰爭 - 餅乾養成RPG",
-   "developer": "Devsisters",
-   "url": null,
-   "category": "遊戲",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-07-29T00:00:00-07:00",
-   "age_days": 37,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "grossing",
-   "rank": 98,
+   "rank": 76,
    "tier": null
   },
   {
@@ -3559,7 +3990,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "free",
-   "rank": 75,
+   "rank": 64,
    "tier": null
   },
   {
@@ -3576,7 +4007,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 64,
+   "rank": 59,
    "tier": null
   },
   {
@@ -3610,7 +4041,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 41,
+   "rank": 43,
    "tier": null
   },
   {
@@ -3627,7 +4058,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 56,
+   "rank": 57,
    "tier": null
   },
   {
@@ -3644,7 +4075,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "grossing",
-   "rank": 21,
+   "rank": 23,
    "tier": null
   },
   {
@@ -3661,7 +4092,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 77,
+   "rank": 73,
    "tier": null
   },
   {
@@ -3678,7 +4109,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 96,
+   "rank": 65,
    "tier": null
   },
   {
@@ -3695,7 +4126,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 33,
+   "rank": 42,
    "tier": null
   },
   {
@@ -3712,7 +4143,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 70,
+   "rank": 81,
    "tier": null
   },
   {
@@ -3729,7 +4160,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 71,
+   "rank": 81,
    "tier": null
   },
   {
@@ -3763,7 +4194,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 28,
+   "rank": 31,
    "tier": "brand"
   },
   {
@@ -3780,7 +4211,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "free",
-   "rank": 29,
+   "rank": 32,
    "tier": null
   },
   {
@@ -3831,24 +4262,24 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 28,
+   "rank": 26,
    "tier": null
   },
   {
-   "id": "6789723496",
-   "name": "まもるくん：スマホ置き忘れ防止",
-   "developer": "KAZUTO MATSUBARA",
-   "url": "https://apps.apple.com/jp/app/%E3%81%BE%E3%82%82%E3%82%8B%E3%81%8F%E3%82%93-%E3%82%B9%E3%83%9E%E3%83%9B%E7%BD%AE%E3%81%8D%E5%BF%98%E3%82%8C%E9%98%B2%E6%AD%A2/id6789723496",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-07-15",
+   "id": "6473898665",
+   "name": "The Rise of the Golden Idol",
+   "developer": "Playstack Ltd",
+   "url": null,
+   "category": "게임",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-07-15T00:00:00-07:00",
    "age_days": 51,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "jp",
+   "region": "kr",
    "chart": "paid",
-   "rank": 87,
+   "rank": 98,
    "tier": null
   },
   {
@@ -3882,7 +4313,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 55,
+   "rank": 62,
    "tier": null
   },
   {
@@ -3899,7 +4330,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 49,
+   "rank": 57,
    "tier": null
   },
   {
@@ -3916,14 +4347,14 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 50,
+   "rank": 53,
    "tier": null
   },
   {
    "id": "6785557805",
    "name": "Antizuck Smart Glasses Scanner",
    "developer": "Albert Pariente Cohen",
-   "url": "https://apps.apple.com/us/app/antizuck-smart-glasses-scanner/id6785557805",
+   "url": "https://apps.apple.com/de/app/antizuck-smart-glasses-scanner/id6785557805",
    "category": "Utilities",
    "category_id": "6002",
    "is_game": false,
@@ -3931,9 +4362,9 @@
    "age_days": 52,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "us",
+   "region": "de",
    "chart": "paid",
-   "rank": 99,
+   "rank": 86,
    "tier": null
   },
   {
@@ -3950,7 +4381,7 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 78,
+   "rank": 84,
    "tier": null
   },
   {
@@ -3967,7 +4398,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 51,
+   "rank": 66,
    "tier": null
   },
   {
@@ -4001,7 +4432,24 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 75,
+   "rank": 83,
+   "tier": null
+  },
+  {
+   "id": "6786132527",
+   "name": "왁뿌볼 빠자작!",
+   "developer": "Tae Yong Park",
+   "url": null,
+   "category": "게임",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-07-13T00:00:00-07:00",
+   "age_days": 53,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 93,
    "tier": null
   },
   {
@@ -4018,7 +4466,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 61,
+   "rank": 69,
    "tier": null
   },
   {
@@ -4052,7 +4500,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 46,
+   "rank": 51,
    "tier": null
   },
   {
@@ -4069,7 +4517,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "free",
-   "rank": 37,
+   "rank": 40,
    "tier": null
   },
   {
@@ -4086,7 +4534,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 73,
+   "rank": 68,
    "tier": null
   },
   {
@@ -4103,7 +4551,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 78,
+   "rank": 91,
    "tier": null
   },
   {
@@ -4120,7 +4568,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 100,
+   "rank": 95,
    "tier": null
   },
   {
@@ -4128,7 +4576,7 @@
    "name": "LomoHi 菲林相機",
    "developer": "Tsz Chung Chau",
    "url": "https://apps.apple.com/hk/app/lomohi-%E8%8F%B2%E6%9E%97%E7%9B%B8%E6%A9%9F/id6785550835",
-   "category": "Photo & Video",
+   "category": "相片與影片",
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-07-07",
@@ -4137,7 +4585,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 49,
+   "rank": 24,
    "tier": null
   },
   {
@@ -4171,7 +4619,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 73,
+   "rank": 65,
    "tier": null
   },
   {
@@ -4188,7 +4636,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 68,
+   "rank": 71,
    "tier": null
   },
   {
@@ -4205,7 +4653,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 68,
+   "rank": 57,
    "tier": null
   },
   {
@@ -4239,7 +4687,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 14,
+   "rank": 13,
    "tier": null
   },
   {
@@ -4256,7 +4704,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 18,
+   "rank": 20,
    "tier": null
   },
   {
@@ -4273,7 +4721,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 20,
+   "rank": 22,
    "tier": null
   },
   {
@@ -4290,7 +4738,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 37,
+   "rank": 28,
    "tier": null
   },
   {
@@ -4307,7 +4755,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 80,
+   "rank": 90,
    "tier": null
   },
   {
@@ -4324,7 +4772,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 55,
+   "rank": 64,
    "tier": null
   },
   {
@@ -4341,7 +4789,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 18,
+   "rank": 17,
    "tier": null
   },
   {
@@ -4375,7 +4823,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 12,
+   "rank": 13,
    "tier": null
   },
   {
@@ -4392,7 +4840,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 60,
+   "rank": 52,
    "tier": null
   },
   {
@@ -4426,7 +4874,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 4,
+   "rank": 5,
    "tier": null
   },
   {
@@ -4443,7 +4891,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 5,
+   "rank": 6,
    "tier": null
   },
   {
@@ -4460,7 +4908,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 30,
+   "rank": 31,
    "tier": null
   },
   {
@@ -4477,7 +4925,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 76,
+   "rank": 88,
    "tier": null
   },
   {
@@ -4494,24 +4942,24 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 62,
+   "rank": 71,
    "tier": null
   },
   {
-   "id": "6762765238",
-   "name": "JUMP 全明星亂鬥",
-   "developer": "Tadpole Entertainment Company Limited",
-   "url": null,
-   "category": "遊戲",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-06-24T00:00:00-07:00",
+   "id": "6782926999",
+   "name": "小说角色关系卡专业版2026",
+   "developer": "Nanjing Yunxiaochuang Technology Co., Ltd",
+   "url": "https://apps.apple.com/tw/app/%E5%B0%8F%E8%AF%B4%E8%A7%92%E8%89%B2%E5%85%B3%E7%B3%BB%E5%8D%A1%E4%B8%93%E4%B8%9A%E7%89%882026/id6782926999",
+   "category": "書籍",
+   "category_id": "6018",
+   "is_game": false,
+   "releaseDate": "2026-06-24",
    "age_days": 72,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "hk",
-   "chart": "grossing",
-   "rank": 93,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 32,
    "tier": null
   },
   {
@@ -4528,7 +4976,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 8,
+   "rank": 10,
    "tier": null
   },
   {
@@ -4545,7 +4993,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 29,
+   "rank": 30,
    "tier": null
   },
   {
@@ -4562,7 +5010,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 74,
+   "rank": 82,
    "tier": null
   },
   {
@@ -4579,7 +5027,24 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 95,
+   "rank": 54,
+   "tier": null
+  },
+  {
+   "id": "6755030141",
+   "name": "DUNGEON RAZE",
+   "developer": "Phoenixx Inc.",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-06-17T00:00:00-07:00",
+   "age_days": 79,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 94,
    "tier": null
   },
   {
@@ -4596,7 +5061,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 89,
+   "rank": 75,
    "tier": "brand"
   },
   {
@@ -4613,7 +5078,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 35,
+   "rank": 31,
    "tier": null
   },
   {
@@ -4630,7 +5095,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "free",
-   "rank": 62,
+   "rank": 57,
    "tier": null
   },
   {
@@ -4647,7 +5112,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 10,
+   "rank": 13,
    "tier": null
   },
   {
@@ -4664,7 +5129,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 62,
+   "rank": 59,
    "tier": "brand"
   },
   {
@@ -4681,7 +5146,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 44,
+   "rank": 48,
    "tier": null
   },
   {
@@ -4698,7 +5163,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 57,
+   "rank": 59,
    "tier": null
   },
   {
@@ -4706,7 +5171,7 @@
    "name": "踩地雷：無猜無廣告",
    "developer": "哲庆 史",
    "url": "https://apps.apple.com/tw/app/%E8%B8%A9%E5%9C%B0%E9%9B%B7-%E7%84%A1%E7%8C%9C%E7%84%A1%E5%BB%A3%E5%91%8A/id6756371706",
-   "category": "Entertainment",
+   "category": "娛樂",
    "category_id": "6016",
    "is_game": false,
    "releaseDate": "2026-06-12",
@@ -4715,7 +5180,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 73,
+   "rank": 30,
    "tier": null
   },
   {
@@ -4732,7 +5197,7 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 52,
+   "rank": 53,
    "tier": null
   },
   {
@@ -4766,7 +5231,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 10,
+   "rank": 8,
    "tier": null
   },
   {
@@ -4783,7 +5248,7 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "grossing",
-   "rank": 81,
+   "rank": 84,
    "tier": "brand"
   },
   {
@@ -4819,7 +5284,7 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 30,
+   "rank": 36,
    "developer_app_count": 5,
    "is_indie": false,
    "tier": "studio",
@@ -4827,12 +5292,12 @@
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 30
+     "rank": 36
     },
     {
      "region": "us",
      "chart": "paid",
-     "rank": 89
+     "rank": 75
     }
    ],
    "region_count": 2
@@ -4878,7 +5343,7 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 77,
+   "rank": 85,
    "developer_app_count": 13,
    "is_indie": false,
    "tier": "brand",
@@ -4886,7 +5351,7 @@
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 77
+     "rank": 85
     }
    ],
    "region_count": 1
@@ -4905,7 +5370,7 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 24,
+   "rank": 26,
    "developer_app_count": 1,
    "is_indie": true,
    "tier": "indie",
@@ -4913,7 +5378,7 @@
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 24
+     "rank": 26
     }
    ],
    "region_count": 1
@@ -4932,7 +5397,7 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 80,
+   "rank": 88,
    "developer_app_count": 34,
    "is_indie": false,
    "tier": "brand",
@@ -4940,7 +5405,7 @@
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 80
+     "rank": 88
     }
    ],
    "region_count": 1
@@ -4986,7 +5451,7 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 82,
+   "rank": 78,
    "developer_app_count": 1,
    "is_indie": true,
    "tier": "indie",
@@ -4994,7 +5459,7 @@
     {
      "region": "de",
      "chart": "paid",
-     "rank": 82
+     "rank": 78
     }
    ],
    "region_count": 1
@@ -5013,13 +5478,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 89,
+   "rank": 100,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 89
+     "rank": 100
     }
    ],
    "region_count": 1
@@ -5063,38 +5528,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 5,
+   "rank": 4,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "free",
-     "rank": 5
-    }
-   ],
-   "region_count": 1
-  },
-  {
-   "id": "6759263107",
-   "name": "Autodarts: Darts Scorer",
-   "developer": "Autodarts GmbH",
-   "url": "https://apps.apple.com/gb/app/autodarts-darts-scorer/id6759263107",
-   "category": "Sports",
-   "category_id": "6004",
-   "is_game": false,
-   "releaseDate": "2026-09-02",
-   "age_days": 2,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "free",
-   "rank": 98,
-   "tier": null,
-   "appearances": [
-    {
-     "region": "gb",
-     "chart": "free",
-     "rank": 98
+     "rank": 4
     }
    ],
    "region_count": 1
@@ -5138,13 +5578,13 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "free",
-   "rank": 88,
+   "rank": 72,
    "tier": null,
    "appearances": [
     {
      "region": "de",
      "chart": "free",
-     "rank": 88
+     "rank": 72
     }
    ],
    "region_count": 1
@@ -5163,13 +5603,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 8,
+   "rank": 9,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 8
+     "rank": 9
     }
    ],
    "region_count": 1
@@ -5188,18 +5628,18 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 52,
+   "rank": 50,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 52
+     "rank": 50
     },
     {
      "region": "de",
      "chart": "paid",
-     "rank": 68
+     "rank": 79
     }
    ],
    "region_count": 2
@@ -5218,13 +5658,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 72,
+   "rank": 76,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "grossing",
-     "rank": 72
+     "rank": 76
     }
    ],
    "region_count": 1
@@ -5243,13 +5683,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 65,
+   "rank": 63,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 65
+     "rank": 63
     },
     {
      "region": "kr",
@@ -5259,7 +5699,7 @@
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 87
+     "rank": 89
     }
    ],
    "region_count": 3
@@ -5278,36 +5718,11 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 81,
-   "tier": null,
-   "appearances": [
-    {
-     "region": "gb",
-     "chart": "paid",
-     "rank": 81
-    }
-   ],
-   "region_count": 1
-  },
-  {
-   "id": "6795320999",
-   "name": "CanPhone",
-   "developer": "Hubei Qiyu Interactive Information Technology Co., Ltd",
-   "url": "https://apps.apple.com/cn/app/canphone/id6795320999",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-08-31",
-   "age_days": 4,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "cn",
-   "chart": "paid",
    "rank": 91,
    "tier": null,
    "appearances": [
     {
-     "region": "cn",
+     "region": "gb",
      "chart": "paid",
      "rank": 91
     }
@@ -5328,13 +5743,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 68,
+   "rank": 77,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 68
+     "rank": 77
     }
    ],
    "region_count": 1
@@ -5343,36 +5758,31 @@
    "id": "6762182398",
    "name": "After Inc. Scenario Creator",
    "developer": "Ndemic Creations",
-   "url": "https://apps.apple.com/de/app/after-inc-scenario-creator/id6762182398",
-   "category": "Utilities",
+   "url": "https://apps.apple.com/hk/app/after-inc-scenario-creator/id6762182398",
+   "category": "工具程式",
    "category_id": "6002",
    "is_game": false,
    "releaseDate": "2026-08-30",
    "age_days": 5,
    "brand_new": true,
    "freshly_verified": true,
-   "region": "de",
+   "region": "hk",
    "chart": "paid",
-   "rank": 75,
+   "rank": 32,
    "tier": null,
    "appearances": [
     {
-     "region": "de",
-     "chart": "paid",
-     "rank": 75
-    },
-    {
-     "region": "gb",
-     "chart": "paid",
-     "rank": 85
-    },
-    {
      "region": "hk",
      "chart": "paid",
-     "rank": 92
+     "rank": 32
+    },
+    {
+     "region": "de",
+     "chart": "paid",
+     "rank": 72
     }
    ],
-   "region_count": 3
+   "region_count": 2
   },
   {
    "id": "6800214956",
@@ -5413,13 +5823,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 64,
+   "rank": 76,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 64
+     "rank": 76
     }
    ],
    "region_count": 1
@@ -5438,28 +5848,28 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 11,
+   "rank": 10,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 11
+     "rank": 10
     },
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 17
+     "rank": 16
     },
     {
      "region": "kr",
      "chart": "grossing",
-     "rank": 52
+     "rank": 53
     },
     {
      "region": "jp",
      "chart": "grossing",
-     "rank": 63
+     "rank": 66
     }
    ],
    "region_count": 4
@@ -5478,13 +5888,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 17,
+   "rank": 12,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 17
+     "rank": 12
     }
    ],
    "region_count": 1
@@ -5503,13 +5913,38 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 23,
+   "rank": 19,
    "tier": null,
    "appearances": [
     {
      "region": "us",
      "chart": "paid",
-     "rank": 23
+     "rank": 19
+    }
+   ],
+   "region_count": 1
+  },
+  {
+   "id": "6801987923",
+   "name": "말메모 - 실시간 전사,녹음,요약",
+   "developer": "hyeonmin kim",
+   "url": "https://apps.apple.com/kr/app/%EB%A7%90%EB%A9%94%EB%AA%A8-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%A0%84%EC%82%AC-%EB%85%B9%EC%9D%8C-%EC%9A%94%EC%95%BD/id6801987923",
+   "category": "Productivity",
+   "category_id": "6007",
+   "is_game": false,
+   "releaseDate": "2026-08-27",
+   "age_days": 8,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 59,
+   "tier": null,
+   "appearances": [
+    {
+     "region": "kr",
+     "chart": "paid",
+     "rank": 59
     }
    ],
    "region_count": 1
@@ -5539,7 +5974,7 @@
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 23
+     "rank": 22
     }
    ],
    "region_count": 2
@@ -5558,13 +5993,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 88,
+   "rank": 98,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 88
+     "rank": 98
     }
    ],
    "region_count": 1
@@ -5583,13 +6018,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 33,
+   "rank": 35,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 33
+     "rank": 35
     }
    ],
    "region_count": 1
@@ -5608,21 +6043,16 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 81,
+   "rank": 94,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 81
-    },
-    {
-     "region": "de",
-     "chart": "paid",
-     "rank": 89
+     "rank": 94
     }
    ],
-   "region_count": 2
+   "region_count": 1
   },
   {
    "id": "6804184566",
@@ -5638,13 +6068,13 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 96,
+   "rank": 86,
    "tier": null,
    "appearances": [
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 96
+     "rank": 86
     }
    ],
    "region_count": 1
@@ -5675,31 +6105,6 @@
    "region_count": 1
   },
   {
-   "id": "6801659619",
-   "name": "20 Shot",
-   "developer": "Andrew Horsley",
-   "url": "https://apps.apple.com/gb/app/20-shot/id6801659619",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "is_game": false,
-   "releaseDate": "2026-08-23",
-   "age_days": 12,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 86,
-   "tier": null,
-   "appearances": [
-    {
-     "region": "gb",
-     "chart": "paid",
-     "rank": 86
-    }
-   ],
-   "region_count": 1
-  },
-  {
    "id": "6760122905",
    "name": "江城创业记",
    "developer": "BD Games",
@@ -5713,13 +6118,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 47,
+   "rank": 44,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 47
+     "rank": 44
     }
    ],
    "region_count": 1
@@ -5738,18 +6143,18 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 69,
+   "rank": 72,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 69
+     "rank": 72
     },
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 89
+     "rank": 96
     }
    ],
    "region_count": 2
@@ -5793,51 +6198,66 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 5,
+   "rank": 6,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 5
+     "rank": 6
     }
    ],
    "region_count": 1
   },
   {
-   "id": "6764310415",
-   "name": "Wobbly Life",
-   "developer": "CURVE DIGITAL PUBLISHING LIMITED",
-   "url": null,
-   "category": "Spiele",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-08-20T00:00:00-07:00",
-   "age_days": 15,
+   "id": "6802547078",
+   "name": "社署投考全攻略 SWDReady",
+   "developer": "SUET MUI NG",
+   "url": "https://apps.apple.com/hk/app/%E7%A4%BE%E7%BD%B2%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5-swdready/id6802547078",
+   "category": "Education",
+   "category_id": "6017",
+   "is_game": false,
+   "releaseDate": "2026-08-21",
+   "age_days": 14,
    "brand_new": true,
    "freshly_verified": true,
-   "region": "de",
+   "region": "hk",
    "chart": "paid",
-   "rank": 25,
+   "rank": 53,
    "tier": null,
    "appearances": [
     {
-     "region": "de",
+     "region": "hk",
      "chart": "paid",
-     "rank": 25
-    },
-    {
-     "region": "gb",
-     "chart": "paid",
-     "rank": 83
-    },
+     "rank": 53
+    }
+   ],
+   "region_count": 1
+  },
+  {
+   "id": "6799726353",
+   "name": "Embroidery Grove Companion",
+   "developer": "Cassie Edgar",
+   "url": "https://apps.apple.com/us/app/embroidery-grove-companion/id6799726353",
+   "category": "Graphics & Design",
+   "category_id": "6027",
+   "is_game": false,
+   "releaseDate": "2026-08-20",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 99,
+   "tier": null,
+   "appearances": [
     {
      "region": "us",
      "chart": "paid",
-     "rank": 96
+     "rank": 99
     }
    ],
-   "region_count": 3
+   "region_count": 1
   },
   {
    "id": "6759154440",
@@ -5853,13 +6273,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 57,
+   "rank": 58,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 57
+     "rank": 58
     }
    ],
    "region_count": 1
@@ -5878,16 +6298,46 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 42,
+   "rank": 43,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 42
+     "rank": 43
     }
    ],
    "region_count": 1
+  },
+  {
+   "id": "6764310415",
+   "name": "Wobbly Life",
+   "developer": "CURVE DIGITAL PUBLISHING LIMITED",
+   "url": null,
+   "category": "Spiele",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-08-20T00:00:00-07:00",
+   "age_days": 15,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "de",
+   "chart": "paid",
+   "rank": 24,
+   "tier": null,
+   "appearances": [
+    {
+     "region": "de",
+     "chart": "paid",
+     "rank": 24
+    },
+    {
+     "region": "gb",
+     "chart": "paid",
+     "rank": 68
+    }
+   ],
+   "region_count": 2
   },
   {
    "id": "6754172711",
@@ -5903,13 +6353,13 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 19,
+   "rank": 20,
    "tier": null,
    "appearances": [
     {
      "region": "de",
      "chart": "paid",
-     "rank": 19
+     "rank": 20
     }
    ],
    "region_count": 1
@@ -5919,7 +6369,7 @@
    "name": "Fotografenwetter",
    "developer": "Frank Deubert",
    "url": "https://apps.apple.com/de/app/fotografenwetter/id6799527183",
-   "category": "Photo & Video",
+   "category": "Foto und Video",
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-08-20",
@@ -5928,13 +6378,13 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 86,
+   "rank": 56,
    "tier": "brand",
    "appearances": [
     {
      "region": "de",
      "chart": "paid",
-     "rank": 86
+     "rank": 56
     }
    ],
    "region_count": 1
@@ -5964,52 +6414,52 @@
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 32
+     "rank": 38
     },
     {
      "region": "de",
      "chart": "paid",
-     "rank": 40
-    },
-    {
-     "region": "jp",
-     "chart": "paid",
-     "rank": 85
+     "rank": 46
     },
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 97
+     "rank": 55
+    },
+    {
+     "region": "jp",
+     "chart": "paid",
+     "rank": 81
     }
    ],
    "region_count": 5
   },
   {
    "id": "6760401505",
-   "name": "奇幻生活ｉ",
+   "name": "ファンタジーライフｉ",
    "developer": "Level-5 Inc.",
    "url": null,
-   "category": "遊戲",
+   "category": "ゲーム",
    "category_id": "6014",
    "is_game": true,
    "releaseDate": "2026-08-19T00:00:00-07:00",
    "age_days": 16,
    "brand_new": true,
    "freshly_verified": true,
-   "region": "tw",
+   "region": "jp",
    "chart": "paid",
    "rank": 5,
    "tier": "brand",
    "appearances": [
     {
-     "region": "tw",
+     "region": "jp",
      "chart": "paid",
      "rank": 5
     },
     {
-     "region": "jp",
+     "region": "tw",
      "chart": "paid",
-     "rank": 6
+     "rank": 5
     },
     {
      "region": "hk",
@@ -6019,7 +6469,7 @@
     {
      "region": "us",
      "chart": "paid",
-     "rank": 82
+     "rank": 79
     }
    ],
    "region_count": 4
@@ -6063,18 +6513,18 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 10,
+   "rank": 12,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 10
+     "rank": 12
     },
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 14
+     "rank": 15
     }
    ],
    "region_count": 2
@@ -6093,13 +6543,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "grossing",
-   "rank": 66,
+   "rank": 67,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "grossing",
-     "rank": 66
+     "rank": 67
     }
    ],
    "region_count": 1
@@ -6118,38 +6568,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "grossing",
-   "rank": 88,
+   "rank": 87,
    "tier": "brand",
    "appearances": [
     {
      "region": "cn",
      "chart": "grossing",
-     "rank": 88
-    }
-   ],
-   "region_count": 1
-  },
-  {
-   "id": "6783288687",
-   "name": "Legends of Amberland - RPG",
-   "developer": "Bartlomiej Mamzer",
-   "url": null,
-   "category": "ゲーム",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-08-18T00:00:00-07:00",
-   "age_days": 17,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "jp",
-   "chart": "paid",
-   "rank": 95,
-   "tier": null,
-   "appearances": [
-    {
-     "region": "jp",
-     "chart": "paid",
-     "rank": 95
+     "rank": 87
     }
    ],
    "region_count": 1
@@ -6179,22 +6604,22 @@
     {
      "region": "de",
      "chart": "paid",
-     "rank": 42
+     "rank": 45
     },
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 49
-    },
-    {
-     "region": "gb",
-     "chart": "paid",
-     "rank": 59
+     "rank": 47
     },
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 63
+     "rank": 61
+    },
+    {
+     "region": "gb",
+     "chart": "paid",
+     "rank": 64
     }
    ],
    "region_count": 5
@@ -6213,13 +6638,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 4,
+   "rank": 5,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 4
+     "rank": 5
     }
    ],
    "region_count": 1
@@ -6238,18 +6663,18 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 41,
+   "rank": 43,
    "tier": null,
    "appearances": [
     {
      "region": "us",
      "chart": "paid",
-     "rank": 41
+     "rank": 43
     },
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 79
+     "rank": 67
     }
    ],
    "region_count": 2
@@ -6293,13 +6718,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 17,
+   "rank": 19,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 17
+     "rank": 19
     }
    ],
    "region_count": 1
@@ -6318,13 +6743,38 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 38,
+   "rank": 37,
    "tier": null,
    "appearances": [
     {
      "region": "us",
      "chart": "paid",
-     "rank": 38
+     "rank": 37
+    }
+   ],
+   "region_count": 1
+  },
+  {
+   "id": "6794107437",
+   "name": "Cruiseman's Garage - The App",
+   "developer": "Bob Lepp",
+   "url": "https://apps.apple.com/us/app/cruisemans-garage-the-app/id6794107437",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "is_game": false,
+   "releaseDate": "2026-08-13",
+   "age_days": 22,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "us",
+   "chart": "paid",
+   "rank": 93,
+   "tier": null,
+   "appearances": [
+    {
+     "region": "us",
+     "chart": "paid",
+     "rank": 93
     }
    ],
    "region_count": 1
@@ -6343,33 +6793,28 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 3,
+   "rank": 4,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 3
+     "rank": 4
     },
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 4
+     "rank": 5
     },
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 7
+     "rank": 9
     },
     {
      "region": "de",
      "chart": "paid",
-     "rank": 27
-    },
-    {
-     "region": "jp",
-     "chart": "paid",
-     "rank": 31
+     "rank": 28
     },
     {
      "region": "gb",
@@ -6380,6 +6825,11 @@
      "region": "us",
      "chart": "paid",
      "rank": 32
+    },
+    {
+     "region": "jp",
+     "chart": "paid",
+     "rank": 33
     }
    ],
    "region_count": 7
@@ -6398,13 +6848,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 53,
+   "rank": 63,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 53
+     "rank": 63
     }
    ],
    "region_count": 1
@@ -6423,13 +6873,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 27,
+   "rank": 29,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 27
+     "rank": 29
     }
    ],
    "region_count": 1
@@ -6448,21 +6898,46 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 72,
+   "rank": 66,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 72
+     "rank": 66
     },
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 79
+     "rank": 86
     }
    ],
    "region_count": 2
+  },
+  {
+   "id": "6748305249",
+   "name": "搞鬼M",
+   "developer": "掘夢網股份有限公司",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-08-12T00:00:00-07:00",
+   "age_days": 23,
+   "brand_new": true,
+   "freshly_verified": true,
+   "region": "tw",
+   "chart": "grossing",
+   "rank": 91,
+   "tier": null,
+   "appearances": [
+    {
+     "region": "tw",
+     "chart": "grossing",
+     "rank": 91
+    }
+   ],
+   "region_count": 1
   },
   {
    "id": "6762023973",
@@ -6503,18 +6978,18 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 56,
+   "rank": 61,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 56
+     "rank": 61
     },
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 72
+     "rank": 69
     }
    ],
    "region_count": 2
@@ -6533,13 +7008,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 44,
+   "rank": 45,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 44
+     "rank": 45
     }
    ],
    "region_count": 1
@@ -6558,13 +7033,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 68,
+   "rank": 80,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 68
+     "rank": 80
     }
    ],
    "region_count": 1
@@ -6608,13 +7083,13 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 45,
+   "rank": 42,
    "tier": null,
    "appearances": [
     {
      "region": "us",
      "chart": "paid",
-     "rank": 45
+     "rank": 42
     }
    ],
    "region_count": 1
@@ -6633,51 +7108,16 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 30,
+   "rank": 28,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "free",
-     "rank": 30
+     "rank": 28
     }
    ],
    "region_count": 1
-  },
-  {
-   "id": "6770125662",
-   "name": "OwnTime.",
-   "developer": "Sta Labs FlexCo",
-   "url": "https://apps.apple.com/gb/app/owntime/id6770125662",
-   "category": "Productivity",
-   "category_id": "6007",
-   "is_game": false,
-   "releaseDate": "2026-08-05",
-   "age_days": 30,
-   "brand_new": true,
-   "freshly_verified": true,
-   "region": "gb",
-   "chart": "paid",
-   "rank": 78,
-   "tier": null,
-   "appearances": [
-    {
-     "region": "gb",
-     "chart": "paid",
-     "rank": 78
-    },
-    {
-     "region": "de",
-     "chart": "paid",
-     "rank": 78
-    },
-    {
-     "region": "us",
-     "chart": "paid",
-     "rank": 97
-    }
-   ],
-   "region_count": 3
   },
   {
    "id": "6762605506",
@@ -6718,24 +7158,24 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "grossing",
-   "rank": 48,
+   "rank": 51,
    "tier": "brand",
    "appearances": [
     {
      "region": "jp",
      "chart": "grossing",
-     "rank": 48
+     "rank": 51
     }
    ],
    "region_count": 1
   },
   {
-   "id": "6796377018",
-   "name": "Little Layers Baby Weather",
-   "developer": "Opticode Ltd",
-   "url": "https://apps.apple.com/gb/app/little-layers-baby-weather/id6796377018",
-   "category": "Lifestyle",
-   "category_id": "6012",
+   "id": "6770125662",
+   "name": "OwnTime.",
+   "developer": "Sta Labs FlexCo",
+   "url": "https://apps.apple.com/gb/app/owntime/id6770125662",
+   "category": "Productivity",
+   "category_id": "6007",
    "is_game": false,
    "releaseDate": "2026-08-05",
    "age_days": 30,
@@ -6743,16 +7183,21 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 84,
+   "rank": 83,
    "tier": null,
    "appearances": [
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 84
+     "rank": 83
+    },
+    {
+     "region": "de",
+     "chart": "paid",
+     "rank": 92
     }
    ],
-   "region_count": 1
+   "region_count": 2
   },
   {
    "id": "6760777178",
@@ -6768,13 +7213,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 87,
+   "rank": 84,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 87
+     "rank": 84
     }
    ],
    "region_count": 1
@@ -6793,13 +7238,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 76,
+   "rank": 73,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "free",
-     "rank": 76
+     "rank": 73
     }
    ],
    "region_count": 1
@@ -6818,18 +7263,18 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 36,
+   "rank": 38,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 36
+     "rank": 38
     },
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 36
+     "rank": 39
     }
    ],
    "region_count": 2
@@ -6848,13 +7293,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 16,
+   "rank": 19,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 16
+     "rank": 19
     }
    ],
    "region_count": 1
@@ -6873,13 +7318,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 22,
+   "rank": 20,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 22
+     "rank": 20
     }
    ],
    "region_count": 1
@@ -6898,28 +7343,28 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 23,
+   "rank": 22,
    "tier": null,
    "appearances": [
     {
      "region": "us",
      "chart": "paid",
-     "rank": 23
+     "rank": 22
     },
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 26
+     "rank": 31
     },
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 43
+     "rank": 52
     },
     {
      "region": "de",
      "chart": "paid",
-     "rank": 76
+     "rank": 69
     }
    ],
    "region_count": 4
@@ -6963,18 +7408,18 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 59,
+   "rank": 45,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 59
+     "rank": 45
     },
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 69
+     "rank": 80
     }
    ],
    "region_count": 2
@@ -6993,13 +7438,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 45,
+   "rank": 47,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 45
+     "rank": 47
     }
    ],
    "region_count": 1
@@ -7018,26 +7463,21 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 18,
+   "rank": 17,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "grossing",
-     "rank": 18
+     "rank": 17
     },
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 75
-    },
-    {
-     "region": "hk",
-     "chart": "grossing",
-     "rank": 98
+     "rank": 76
     }
    ],
-   "region_count": 3
+   "region_count": 2
   },
   {
    "id": "6793892368",
@@ -7053,13 +7493,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 34,
+   "rank": 40,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "free",
-     "rank": 34
+     "rank": 40
     }
    ],
    "region_count": 1
@@ -7078,13 +7518,13 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "free",
-   "rank": 75,
+   "rank": 64,
    "tier": null,
    "appearances": [
     {
      "region": "gb",
      "chart": "free",
-     "rank": 75
+     "rank": 64
     }
    ],
    "region_count": 1
@@ -7103,13 +7543,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 64,
+   "rank": 59,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "grossing",
-     "rank": 64
+     "rank": 59
     }
    ],
    "region_count": 1
@@ -7153,13 +7593,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 41,
+   "rank": 43,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 41
+     "rank": 43
     }
    ],
    "region_count": 1
@@ -7178,13 +7618,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 56,
+   "rank": 57,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 56
+     "rank": 57
     }
    ],
    "region_count": 1
@@ -7203,13 +7643,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "grossing",
-   "rank": 21,
+   "rank": 23,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "grossing",
-     "rank": 21
+     "rank": 23
     }
    ],
    "region_count": 1
@@ -7228,13 +7668,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "grossing",
-   "rank": 77,
+   "rank": 73,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 77
+     "rank": 73
     }
    ],
    "region_count": 1
@@ -7253,23 +7693,23 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 33,
+   "rank": 42,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 33
-    },
-    {
-     "region": "hk",
-     "chart": "paid",
-     "rank": 70
+     "rank": 42
     },
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 96
+     "rank": 65
+    },
+    {
+     "region": "hk",
+     "chart": "paid",
+     "rank": 81
     }
    ],
    "region_count": 3
@@ -7288,13 +7728,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 71,
+   "rank": 81,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 71
+     "rank": 81
     }
    ],
    "region_count": 1
@@ -7313,13 +7753,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "grossing",
-   "rank": 28,
+   "rank": 31,
    "tier": "brand",
    "appearances": [
     {
      "region": "hk",
      "chart": "grossing",
-     "rank": 28
+     "rank": 31
     },
     {
      "region": "tw",
@@ -7343,13 +7783,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "free",
-   "rank": 29,
+   "rank": 32,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "free",
-     "rank": 29
+     "rank": 32
     }
    ],
    "region_count": 1
@@ -7418,38 +7858,38 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 28,
+   "rank": 26,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 28
+     "rank": 26
     }
    ],
    "region_count": 1
   },
   {
-   "id": "6789723496",
-   "name": "まもるくん：スマホ置き忘れ防止",
-   "developer": "KAZUTO MATSUBARA",
-   "url": "https://apps.apple.com/jp/app/%E3%81%BE%E3%82%82%E3%82%8B%E3%81%8F%E3%82%93-%E3%82%B9%E3%83%9E%E3%83%9B%E7%BD%AE%E3%81%8D%E5%BF%98%E3%82%8C%E9%98%B2%E6%AD%A2/id6789723496",
-   "category": "Utilities",
-   "category_id": "6002",
-   "is_game": false,
-   "releaseDate": "2026-07-15",
+   "id": "6473898665",
+   "name": "The Rise of the Golden Idol",
+   "developer": "Playstack Ltd",
+   "url": null,
+   "category": "게임",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-07-15T00:00:00-07:00",
    "age_days": 51,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "jp",
+   "region": "kr",
    "chart": "paid",
-   "rank": 87,
+   "rank": 98,
    "tier": null,
    "appearances": [
     {
-     "region": "jp",
+     "region": "kr",
      "chart": "paid",
-     "rank": 87
+     "rank": 98
     }
    ],
    "region_count": 1
@@ -7493,18 +7933,18 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 49,
+   "rank": 57,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 49
+     "rank": 57
     },
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 55
+     "rank": 62
     }
    ],
    "region_count": 2
@@ -7523,13 +7963,13 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 50,
+   "rank": 53,
    "tier": null,
    "appearances": [
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 50
+     "rank": 53
     }
    ],
    "region_count": 1
@@ -7538,7 +7978,7 @@
    "id": "6785557805",
    "name": "Antizuck Smart Glasses Scanner",
    "developer": "Albert Pariente Cohen",
-   "url": "https://apps.apple.com/us/app/antizuck-smart-glasses-scanner/id6785557805",
+   "url": "https://apps.apple.com/de/app/antizuck-smart-glasses-scanner/id6785557805",
    "category": "Utilities",
    "category_id": "6002",
    "is_game": false,
@@ -7546,15 +7986,15 @@
    "age_days": 52,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "us",
+   "region": "de",
    "chart": "paid",
-   "rank": 99,
+   "rank": 86,
    "tier": null,
    "appearances": [
     {
-     "region": "us",
+     "region": "de",
      "chart": "paid",
-     "rank": 99
+     "rank": 86
     }
    ],
    "region_count": 1
@@ -7573,13 +8013,13 @@
    "freshly_verified": true,
    "region": "us",
    "chart": "paid",
-   "rank": 78,
+   "rank": 84,
    "tier": null,
    "appearances": [
     {
      "region": "us",
      "chart": "paid",
-     "rank": 78
+     "rank": 84
     }
    ],
    "region_count": 1
@@ -7598,13 +8038,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 51,
+   "rank": 66,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 51
+     "rank": 66
     }
    ],
    "region_count": 1
@@ -7648,13 +8088,38 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 75,
+   "rank": 83,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 75
+     "rank": 83
+    }
+   ],
+   "region_count": 1
+  },
+  {
+   "id": "6786132527",
+   "name": "왁뿌볼 빠자작!",
+   "developer": "Tae Yong Park",
+   "url": null,
+   "category": "게임",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-07-13T00:00:00-07:00",
+   "age_days": 53,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "kr",
+   "chart": "paid",
+   "rank": 93,
+   "tier": null,
+   "appearances": [
+    {
+     "region": "kr",
+     "chart": "paid",
+     "rank": 93
     }
    ],
    "region_count": 1
@@ -7673,13 +8138,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 61,
+   "rank": 69,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 61
+     "rank": 69
     }
    ],
    "region_count": 1
@@ -7723,13 +8188,13 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 46,
+   "rank": 51,
    "tier": null,
    "appearances": [
     {
      "region": "de",
      "chart": "paid",
-     "rank": 46
+     "rank": 51
     }
    ],
    "region_count": 1
@@ -7748,13 +8213,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "free",
-   "rank": 37,
+   "rank": 40,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "free",
-     "rank": 37
+     "rank": 40
     }
    ],
    "region_count": 1
@@ -7773,13 +8238,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 73,
+   "rank": 68,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 73
+     "rank": 68
     }
    ],
    "region_count": 1
@@ -7798,13 +8263,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 78,
+   "rank": 91,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 78
+     "rank": 91
     }
    ],
    "region_count": 1
@@ -7834,7 +8299,7 @@
     {
      "region": "tw",
      "chart": "grossing",
-     "rank": 100
+     "rank": 95
     }
    ],
    "region_count": 2
@@ -7844,7 +8309,7 @@
    "name": "LomoHi 菲林相機",
    "developer": "Tsz Chung Chau",
    "url": "https://apps.apple.com/hk/app/lomohi-%E8%8F%B2%E6%9E%97%E7%9B%B8%E6%A9%9F/id6785550835",
-   "category": "Photo & Video",
+   "category": "相片與影片",
    "category_id": "6008",
    "is_game": false,
    "releaseDate": "2026-07-07",
@@ -7853,13 +8318,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 49,
+   "rank": 24,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 49
+     "rank": 24
     }
    ],
    "region_count": 1
@@ -7878,13 +8343,13 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 73,
+   "rank": 65,
    "tier": null,
    "appearances": [
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 73
+     "rank": 65
     }
    ],
    "region_count": 1
@@ -7903,13 +8368,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 68,
+   "rank": 71,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 68
+     "rank": 71
     }
    ],
    "region_count": 1
@@ -7928,13 +8393,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 68,
+   "rank": 57,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 68
+     "rank": 57
     }
    ],
    "region_count": 1
@@ -7978,13 +8443,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 14,
+   "rank": 13,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 14
+     "rank": 13
     }
    ],
    "region_count": 1
@@ -7996,31 +8461,6 @@
    "url": "https://apps.apple.com/hk/app/%E6%87%B2%E6%95%99%E7%BD%B2%E6%8A%95%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5-csdready/id6785542417",
    "category": "教育",
    "category_id": "6017",
-   "is_game": false,
-   "releaseDate": "2026-07-02",
-   "age_days": 64,
-   "brand_new": false,
-   "freshly_verified": true,
-   "region": "hk",
-   "chart": "paid",
-   "rank": 18,
-   "tier": null,
-   "appearances": [
-    {
-     "region": "hk",
-     "chart": "paid",
-     "rank": 18
-    }
-   ],
-   "region_count": 1
-  },
-  {
-   "id": "6785227314",
-   "name": "护眼计时",
-   "developer": "殊 姜",
-   "url": "https://apps.apple.com/hk/app/%E6%8A%A4%E7%9C%BC%E8%AE%A1%E6%97%B6/id6785227314",
-   "category": "健康與健身",
-   "category_id": "6013",
    "is_game": false,
    "releaseDate": "2026-07-02",
    "age_days": 64,
@@ -8040,6 +8480,31 @@
    "region_count": 1
   },
   {
+   "id": "6785227314",
+   "name": "护眼计时",
+   "developer": "殊 姜",
+   "url": "https://apps.apple.com/hk/app/%E6%8A%A4%E7%9C%BC%E8%AE%A1%E6%97%B6/id6785227314",
+   "category": "健康與健身",
+   "category_id": "6013",
+   "is_game": false,
+   "releaseDate": "2026-07-02",
+   "age_days": 64,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 22,
+   "tier": null,
+   "appearances": [
+    {
+     "region": "hk",
+     "chart": "paid",
+     "rank": 22
+    }
+   ],
+   "region_count": 1
+  },
+  {
    "id": "6762812850",
    "name": "St Luke's Guiding Lights",
    "developer": "Wild In Art Ltd.",
@@ -8053,13 +8518,13 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 37,
+   "rank": 28,
    "tier": null,
    "appearances": [
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 37
+     "rank": 28
     }
    ],
    "region_count": 1
@@ -8078,13 +8543,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 80,
+   "rank": 90,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 80
+     "rank": 90
     }
    ],
    "region_count": 1
@@ -8103,13 +8568,13 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "paid",
-   "rank": 55,
+   "rank": 64,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 55
+     "rank": 64
     }
    ],
    "region_count": 1
@@ -8128,13 +8593,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "free",
-   "rank": 18,
+   "rank": 17,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "free",
-     "rank": 18
+     "rank": 17
     }
    ],
    "region_count": 1
@@ -8189,17 +8654,17 @@
     {
      "region": "tw",
      "chart": "paid",
-     "rank": 4
+     "rank": 5
     },
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 5
+     "rank": 6
     },
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 12
+     "rank": 13
     }
    ],
    "region_count": 4
@@ -8218,13 +8683,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 60,
+   "rank": 52,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 60
+     "rank": 52
     }
    ],
    "region_count": 1
@@ -8243,13 +8708,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 30,
+   "rank": 31,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 30
+     "rank": 31
     }
    ],
    "region_count": 1
@@ -8268,13 +8733,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 76,
+   "rank": 88,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 76
+     "rank": 88
     }
    ],
    "region_count": 1
@@ -8293,38 +8758,38 @@
    "freshly_verified": true,
    "region": "gb",
    "chart": "paid",
-   "rank": 62,
+   "rank": 71,
    "tier": null,
    "appearances": [
     {
      "region": "gb",
      "chart": "paid",
-     "rank": 62
+     "rank": 71
     }
    ],
    "region_count": 1
   },
   {
-   "id": "6762765238",
-   "name": "JUMP 全明星亂鬥",
-   "developer": "Tadpole Entertainment Company Limited",
-   "url": null,
-   "category": "遊戲",
-   "category_id": "6014",
-   "is_game": true,
-   "releaseDate": "2026-06-24T00:00:00-07:00",
+   "id": "6782926999",
+   "name": "小说角色关系卡专业版2026",
+   "developer": "Nanjing Yunxiaochuang Technology Co., Ltd",
+   "url": "https://apps.apple.com/tw/app/%E5%B0%8F%E8%AF%B4%E8%A7%92%E8%89%B2%E5%85%B3%E7%B3%BB%E5%8D%A1%E4%B8%93%E4%B8%9A%E7%89%882026/id6782926999",
+   "category": "書籍",
+   "category_id": "6018",
+   "is_game": false,
+   "releaseDate": "2026-06-24",
    "age_days": 72,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "hk",
-   "chart": "grossing",
-   "rank": 93,
+   "region": "tw",
+   "chart": "paid",
+   "rank": 32,
    "tier": null,
    "appearances": [
     {
-     "region": "hk",
-     "chart": "grossing",
-     "rank": 93
+     "region": "tw",
+     "chart": "paid",
+     "rank": 32
     }
    ],
    "region_count": 1
@@ -8343,13 +8808,13 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 8,
+   "rank": 10,
    "tier": null,
    "appearances": [
     {
      "region": "de",
      "chart": "paid",
-     "rank": 8
+     "rank": 10
     }
    ],
    "region_count": 1
@@ -8368,13 +8833,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 29,
+   "rank": 30,
    "tier": null,
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 29
+     "rank": 30
     }
    ],
    "region_count": 1
@@ -8393,13 +8858,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 74,
+   "rank": 82,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 74
+     "rank": 82
     }
    ],
    "region_count": 1
@@ -8418,13 +8883,38 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "paid",
-   "rank": 95,
+   "rank": 54,
    "tier": null,
    "appearances": [
     {
      "region": "kr",
      "chart": "paid",
-     "rank": 95
+     "rank": 54
+    }
+   ],
+   "region_count": 1
+  },
+  {
+   "id": "6755030141",
+   "name": "DUNGEON RAZE",
+   "developer": "Phoenixx Inc.",
+   "url": null,
+   "category": "遊戲",
+   "category_id": "6014",
+   "is_game": true,
+   "releaseDate": "2026-06-17T00:00:00-07:00",
+   "age_days": 79,
+   "brand_new": false,
+   "freshly_verified": true,
+   "region": "hk",
+   "chart": "paid",
+   "rank": 94,
+   "tier": null,
+   "appearances": [
+    {
+     "region": "hk",
+     "chart": "paid",
+     "rank": 94
     }
    ],
    "region_count": 1
@@ -8443,13 +8933,13 @@
    "freshly_verified": true,
    "region": "kr",
    "chart": "grossing",
-   "rank": 89,
+   "rank": 75,
    "tier": "brand",
    "appearances": [
     {
      "region": "kr",
      "chart": "grossing",
-     "rank": 89
+     "rank": 75
     }
    ],
    "region_count": 1
@@ -8468,18 +8958,18 @@
    "freshly_verified": true,
    "region": "tw",
    "chart": "free",
-   "rank": 35,
+   "rank": 31,
    "tier": null,
    "appearances": [
     {
      "region": "tw",
      "chart": "free",
-     "rank": 35
+     "rank": 31
     },
     {
      "region": "hk",
      "chart": "free",
-     "rank": 62
+     "rank": 57
     }
    ],
    "region_count": 2
@@ -8498,13 +8988,13 @@
    "freshly_verified": true,
    "region": "hk",
    "chart": "paid",
-   "rank": 10,
+   "rank": 13,
    "tier": null,
    "appearances": [
     {
      "region": "hk",
      "chart": "paid",
-     "rank": 10
+     "rank": 13
     }
    ],
    "region_count": 1
@@ -8523,43 +9013,43 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "paid",
-   "rank": 62,
+   "rank": 59,
    "tier": "brand",
    "appearances": [
     {
      "region": "jp",
      "chart": "paid",
-     "rank": 62
+     "rank": 59
     }
    ],
    "region_count": 1
   },
   {
    "id": "6756371706",
-   "name": "逻辑训练-扫雷无广告·2048·数独·藏哪了经典版",
+   "name": "踩地雷：無猜無廣告",
    "developer": "哲庆 史",
-   "url": "https://apps.apple.com/cn/app/%E9%80%BB%E8%BE%91%E8%AE%AD%E7%BB%83-%E6%89%AB%E9%9B%B7%E6%97%A0%E5%B9%BF%E5%91%8A-2048-%E6%95%B0%E7%8B%AC-%E8%97%8F%E5%93%AA%E4%BA%86%E7%BB%8F%E5%85%B8%E7%89%88/id6756371706",
-   "category": "Entertainment",
+   "url": "https://apps.apple.com/tw/app/%E8%B8%A9%E5%9C%B0%E9%9B%B7-%E7%84%A1%E7%8C%9C%E7%84%A1%E5%BB%A3%E5%91%8A/id6756371706",
+   "category": "娛樂",
    "category_id": "6016",
    "is_game": false,
    "releaseDate": "2026-06-12",
    "age_days": 84,
    "brand_new": false,
    "freshly_verified": true,
-   "region": "cn",
+   "region": "tw",
    "chart": "paid",
-   "rank": 44,
+   "rank": 30,
    "tier": null,
    "appearances": [
     {
-     "region": "cn",
-     "chart": "paid",
-     "rank": 44
-    },
-    {
      "region": "tw",
      "chart": "paid",
-     "rank": 73
+     "rank": 30
+    },
+    {
+     "region": "cn",
+     "chart": "paid",
+     "rank": 48
     }
    ],
    "region_count": 2
@@ -8578,13 +9068,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 57,
+   "rank": 59,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 57
+     "rank": 59
     }
    ],
    "region_count": 1
@@ -8603,13 +9093,13 @@
    "freshly_verified": true,
    "region": "cn",
    "chart": "paid",
-   "rank": 52,
+   "rank": 53,
    "tier": null,
    "appearances": [
     {
      "region": "cn",
      "chart": "paid",
-     "rank": 52
+     "rank": 53
     }
    ],
    "region_count": 1
@@ -8628,13 +9118,13 @@
    "freshly_verified": true,
    "region": "de",
    "chart": "paid",
-   "rank": 10,
+   "rank": 8,
    "tier": null,
    "appearances": [
     {
      "region": "de",
      "chart": "paid",
-     "rank": 10
+     "rank": 8
     },
     {
      "region": "gb",
@@ -8658,13 +9148,13 @@
    "freshly_verified": true,
    "region": "jp",
    "chart": "grossing",
-   "rank": 81,
+   "rank": 84,
    "tier": "brand",
    "appearances": [
     {
      "region": "jp",
      "chart": "grossing",
-     "rank": 81
+     "rank": 84
     }
    ],
    "region_count": 1

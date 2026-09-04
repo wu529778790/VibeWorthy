@@ -31,6 +31,16 @@
    "rank": 3
   },
   {
+   "id": "547702041",
+   "bundleId": "com.cardify.tinder",
+   "name": "Tinder Dating App: Meet & Date",
+   "developer": "Tinder LLC",
+   "releaseDate": "2012-08-02T18:43:39-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "rank": 4
+  },
+  {
    "id": "1446075923",
    "bundleId": "com.disney.disneyplus",
    "name": "Disney+",
@@ -38,7 +48,7 @@
    "releaseDate": "2020-03-23T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "288429040",
@@ -48,16 +58,6 @@
    "releaseDate": "2019-02-03T00:00:00-07:00",
    "category": "Business",
    "category_id": "6000",
-   "rank": 5
-  },
-  {
-   "id": "547702041",
-   "bundleId": "com.cardify.tinder",
-   "name": "Tinder Dating App: Meet & Date",
-   "developer": "Tinder LLC",
-   "releaseDate": "2012-08-02T18:43:39-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
    "rank": 6
   },
   {
@@ -131,6 +131,16 @@
    "rank": 13
   },
   {
+   "id": "1482155847",
+   "bundleId": "com.dreamgames.royalmatch",
+   "name": "Royal Match",
+   "developer": "Dream Games",
+   "releaseDate": "2020-07-21T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 14
+  },
+  {
    "id": "426826309",
    "bundleId": "com.strava.stravaride",
    "name": "Strava: Run, Bike, Walk",
@@ -138,7 +148,7 @@
    "releaseDate": "2011-03-23T19:04:17-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "510855668",
@@ -148,27 +158,7 @@
    "releaseDate": "2012-09-18T06:55:56-07:00",
    "category": "Music",
    "category_id": "6011",
-   "rank": 15
-  },
-  {
-   "id": "1482155847",
-   "bundleId": "com.dreamgames.royalmatch",
-   "name": "Royal Match",
-   "developer": "Dream Games",
-   "releaseDate": "2020-07-21T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
    "rank": 16
-  },
-  {
-   "id": "512266300",
-   "bundleId": "com.bskyb.nowtv",
-   "name": "NOW: TV, Movies, Live Sport",
-   "developer": "Sky UK Limited",
-   "releaseDate": "2012-08-01T02:41:38-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 17
   },
   {
    "id": "1094591345",
@@ -178,6 +168,16 @@
    "releaseDate": "2016-07-14T01:43:27-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 17
+  },
+  {
+   "id": "512266300",
+   "bundleId": "com.bskyb.nowtv",
+   "name": "NOW: TV, Movies, Live Sport",
+   "developer": "Sky UK Limited",
+   "releaseDate": "2012-08-01T02:41:38-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 18
   },
   {
@@ -191,6 +191,16 @@
    "rank": 19
   },
   {
+   "id": "1621328561",
+   "bundleId": "com.scopely.monopolygo",
+   "name": "MONOPOLY GO!",
+   "developer": "Scopely, Inc.",
+   "releaseDate": "2023-04-11T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 20
+  },
+  {
    "id": "336353151",
    "bundleId": "com.soundcloud.TouchApp",
    "name": "SoundCloud: The Music You Love",
@@ -198,7 +208,7 @@
    "releaseDate": "2009-11-03T10:42:46-07:00",
    "category": "Music",
    "category_id": "6011",
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "545519333",
@@ -208,27 +218,7 @@
    "releaseDate": "2017-12-06T03:28:23-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 21
-  },
-  {
-   "id": "897446215",
-   "bundleId": "com.canva.canvaeditor",
-   "name": "Canva: AI Video & Photo Editor",
-   "developer": "Canva",
-   "releaseDate": "2014-10-15T03:23:37-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
    "rank": 22
-  },
-  {
-   "id": "6445905219",
-   "bundleId": "com.storymatrix.drama",
-   "name": "DramaBox - Stream Drama Shorts",
-   "developer": "STORYMATRIX PTE. LTD.",
-   "releaseDate": "2023-04-18T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 23
   },
   {
    "id": "319881193",
@@ -238,7 +228,27 @@
    "releaseDate": "2009-06-24T18:15:02-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 23
+  },
+  {
+   "id": "6445905219",
+   "bundleId": "com.storymatrix.drama",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 24
+  },
+  {
+   "id": "897446215",
+   "bundleId": "com.canva.canvaeditor",
+   "name": "Canva: AI Video & Photo Editor",
+   "developer": "Canva",
+   "releaseDate": "2014-10-15T03:23:37-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 25
   },
   {
    "id": "6670324846",
@@ -248,7 +258,7 @@
    "releaseDate": "2025-02-19T00:00:00-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 25
+   "rank": 26
   },
   {
    "id": "1594204443",
@@ -258,37 +268,7 @@
    "releaseDate": "2021-12-11T00:00:00-07:00",
    "category": "Health & Fitness",
    "category_id": "6013",
-   "rank": 26
-  },
-  {
-   "id": "1621328561",
-   "bundleId": "com.scopely.monopolygo",
-   "name": "MONOPOLY GO!",
-   "developer": "Scopely, Inc.",
-   "releaseDate": "2023-04-11T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
    "rank": 27
-  },
-  {
-   "id": "1038369065",
-   "bundleId": "org.iggymedia.periodtracker",
-   "name": "Flo: Period & Cycle Health",
-   "developer": "FLO HEALTH UK LIMITED",
-   "releaseDate": "2015-10-03T15:28:36-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 28
-  },
-  {
-   "id": "6739554056",
-   "bundleId": "com.run.tower.defense",
-   "name": "Kingshot",
-   "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2025-02-22T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 29
   },
   {
    "id": "930441707",
@@ -298,37 +278,17 @@
    "releaseDate": "2014-11-18T18:18:55-07:00",
    "category": "Lifestyle",
    "category_id": "6012",
-   "rank": 30
+   "rank": 28
   },
   {
-   "id": "329913454",
-   "bundleId": "com.crunchyroll.iphone",
-   "name": "Crunchyroll",
-   "developer": "Crunchyroll, LLC",
-   "releaseDate": "2009-12-20T16:15:50-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 31
-  },
-  {
-   "id": "1180884341",
-   "bundleId": "io.faceapp.ios",
-   "name": "FaceApp: Perfect Face Editor",
-   "developer": "FaceApp Technology Limited",
-   "releaseDate": "2017-01-24T06:13:07-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 32
-  },
-  {
-   "id": "384830320",
-   "bundleId": "com.life360.safetymap",
-   "name": "Life360: Family Safety & GPS",
-   "developer": "Life360",
-   "releaseDate": "2010-08-09T19:06:42-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 33
+   "id": "1038369065",
+   "bundleId": "org.iggymedia.periodtracker",
+   "name": "Flo: Period & Cycle Health",
+   "developer": "FLO HEALTH UK LIMITED",
+   "releaseDate": "2015-10-03T15:28:36-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 29
   },
   {
    "id": "1521236603",
@@ -338,37 +298,47 @@
    "releaseDate": "2020-07-10T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 30
+  },
+  {
+   "id": "6739554056",
+   "bundleId": "com.run.tower.defense",
+   "name": "Kingshot",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2025-02-22T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 31
+  },
+  {
+   "id": "329913454",
+   "bundleId": "com.crunchyroll.iphone",
+   "name": "Crunchyroll",
+   "developer": "Crunchyroll, LLC",
+   "releaseDate": "2009-12-20T16:15:50-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 32
+  },
+  {
+   "id": "1180884341",
+   "bundleId": "io.faceapp.ios",
+   "name": "FaceApp: Perfect Face Editor",
+   "developer": "FaceApp Technology Limited",
+   "releaseDate": "2017-01-24T06:13:07-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 33
+  },
+  {
+   "id": "384830320",
+   "bundleId": "com.life360.safetymap",
+   "name": "Life360: Family Safety & GPS",
+   "developer": "Life360",
+   "releaseDate": "2010-08-09T19:06:42-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
    "rank": 34
-  },
-  {
-   "id": "1017492454",
-   "bundleId": "com.google.ios.youtubemusic",
-   "name": "YouTube Music",
-   "developer": "Google",
-   "releaseDate": "2018-06-22T05:21:21-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 35
-  },
-  {
-   "id": "444924121",
-   "bundleId": "com.nutratech.nutracheck.app",
-   "name": "Calorie Counter +",
-   "developer": "NutraTech Ltd",
-   "releaseDate": "2011-07-30T13:30:18-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 36
-  },
-  {
-   "id": "327630330",
-   "bundleId": "com.getdropbox.Dropbox",
-   "name": "Dropbox: Cloud File Storage",
-   "developer": "Dropbox, Inc.",
-   "releaseDate": "2009-09-29T13:44:23-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 37
   },
   {
    "id": "1623318294",
@@ -378,27 +348,17 @@
    "releaseDate": "2022-06-02T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 38
+   "rank": 35
   },
   {
-   "id": "1340650234",
-   "bundleId": "com.cbs.canada.app",
-   "name": "Paramount+",
-   "developer": "Paramount Global Streaming International LLC",
-   "releaseDate": "2022-06-21T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 39
-  },
-  {
-   "id": "341232718",
-   "bundleId": "com.myfitnesspal.mfp",
-   "name": "MyFitnessPal: Calorie Counter",
-   "developer": "MyFitnessPal, Inc.",
-   "releaseDate": "2009-12-07T18:04:45-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 40
+   "id": "1017492454",
+   "bundleId": "com.google.ios.youtubemusic",
+   "name": "YouTube Music",
+   "developer": "Google",
+   "releaseDate": "2018-06-22T05:21:21-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 36
   },
   {
    "id": "1606549505",
@@ -408,7 +368,37 @@
    "releaseDate": "2023-04-03T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 41
+   "rank": 37
+  },
+  {
+   "id": "1340650234",
+   "bundleId": "com.cbs.canada.app",
+   "name": "Paramount+",
+   "developer": "Paramount Global Streaming International LLC",
+   "releaseDate": "2022-06-21T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 38
+  },
+  {
+   "id": "444924121",
+   "bundleId": "com.nutratech.nutracheck.app",
+   "name": "Calorie Counter +",
+   "developer": "NutraTech Ltd",
+   "releaseDate": "2011-07-30T13:30:18-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 39
+  },
+  {
+   "id": "327630330",
+   "bundleId": "com.getdropbox.Dropbox",
+   "name": "Dropbox: Cloud File Storage",
+   "developer": "Dropbox, Inc.",
+   "releaseDate": "2009-09-29T13:44:23-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 40
   },
   {
    "id": "446079916",
@@ -418,7 +408,7 @@
    "releaseDate": "2011-06-30T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 42
+   "rank": 41
   },
   {
    "id": "686449807",
@@ -428,14 +418,24 @@
    "releaseDate": "2013-08-13T17:12:31-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 42
+  },
+  {
+   "id": "341232718",
+   "bundleId": "com.myfitnesspal.mfp",
+   "name": "MyFitnessPal: Calorie Counter",
+   "developer": "MyFitnessPal, Inc.",
+   "releaseDate": "2009-12-07T18:04:45-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 43
   },
   {
-   "id": "6443575749",
-   "bundleId": "com.gof.global",
-   "name": "Whiteout Survival",
-   "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2022-12-02T00:00:00-07:00",
+   "id": "638689075",
+   "bundleId": "com.playrix.township-ios",
+   "name": "Township",
+   "developer": "Playrix",
+   "releaseDate": "2013-10-23T10:29:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 44
@@ -451,34 +451,14 @@
    "rank": 45
   },
   {
-   "id": "638689075",
-   "bundleId": "com.playrix.township-ios",
-   "name": "Township",
-   "developer": "Playrix",
-   "releaseDate": "2013-10-23T10:29:00-07:00",
+   "id": "6443575749",
+   "bundleId": "com.gof.global",
+   "name": "Whiteout Survival",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2022-12-02T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 46
-  },
-  {
-   "id": "405075943",
-   "bundleId": "com.alltrails.AllTrails",
-   "name": "AllTrails: Hike, Run & Walk",
-   "developer": "AllTrails, Inc.",
-   "releaseDate": "2010-12-20T00:00:00-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 47
-  },
-  {
-   "id": "1149994032",
-   "bundleId": "com.lightricks.Facetune2",
-   "name": "Facetune: Video & Photo Editor",
-   "developer": "Lightricks Ltd.",
-   "releaseDate": "2016-11-24T15:31:38-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 48
   },
   {
    "id": "6471045672",
@@ -488,17 +468,27 @@
    "releaseDate": "2024-01-18T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 49
+   "rank": 47
   },
   {
-   "id": "529479190",
-   "bundleId": "com.supercell.magic",
-   "name": "Clash of Clans",
-   "developer": "Supercell",
-   "releaseDate": "2012-08-02T01:24:58-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 50
+   "id": "405075943",
+   "bundleId": "com.alltrails.AllTrails",
+   "name": "AllTrails: Hike, Run & Walk",
+   "developer": "AllTrails, Inc.",
+   "releaseDate": "2010-12-20T00:00:00-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 48
+  },
+  {
+   "id": "1149994032",
+   "bundleId": "com.lightricks.Facetune2",
+   "name": "Facetune: Video & Photo Editor",
+   "developer": "Lightricks Ltd.",
+   "releaseDate": "2016-11-24T15:31:38-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 49
   },
   {
    "id": "1105855019",
@@ -508,17 +498,17 @@
    "releaseDate": "2016-08-24T21:13:46-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 51
+   "rank": 50
   },
   {
-   "id": "1569379048",
-   "bundleId": "com.wetransfer.transfer",
-   "name": "WeTransfer: Transfer Files",
-   "developer": "Wetransfer B.V.",
-   "releaseDate": "2021-10-12T00:00:00-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 52
+   "id": "529479190",
+   "bundleId": "com.supercell.magic",
+   "name": "Clash of Clans",
+   "developer": "Supercell",
+   "releaseDate": "2012-08-02T01:24:58-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 51
   },
   {
    "id": "6475757306",
@@ -528,6 +518,16 @@
    "releaseDate": "2025-04-17T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 52
+  },
+  {
+   "id": "409128287",
+   "bundleId": "uk.co.guardian.iphone2",
+   "name": "The Guardian - UK & World News",
+   "developer": "Guardian News and Media Limited",
+   "releaseDate": "2011-01-18T16:15:00-07:00",
+   "category": "News",
+   "category_id": "6009",
    "rank": 53
   },
   {
@@ -541,13 +541,13 @@
    "rank": 54
   },
   {
-   "id": "409128287",
-   "bundleId": "uk.co.guardian.iphone2",
-   "name": "The Guardian - UK & World News",
-   "developer": "Guardian News and Media Limited",
-   "releaseDate": "2011-01-18T16:15:00-07:00",
-   "category": "News",
-   "category_id": "6009",
+   "id": "1569379048",
+   "bundleId": "com.wetransfer.transfer",
+   "name": "WeTransfer: Transfer Files",
+   "developer": "Wetransfer B.V.",
+   "releaseDate": "2021-10-12T00:00:00-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
    "rank": 55
   },
   {
@@ -571,16 +571,6 @@
    "rank": 57
   },
   {
-   "id": "462638897",
-   "bundleId": "com.fitbit.FitbitMobile",
-   "name": "Google Health (Fitbit)",
-   "developer": "Google",
-   "releaseDate": "2012-01-02T16:33:17-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 58
-  },
-  {
    "id": "1472718009",
    "bundleId": "com.tplink.tapo",
    "name": "TP-Link Tapo",
@@ -588,37 +578,7 @@
    "releaseDate": "2019-09-16T00:00:00-07:00",
    "category": "Lifestyle",
    "category_id": "6012",
-   "rank": 59
-  },
-  {
-   "id": "978307846",
-   "bundleId": "uk.os.osmaps",
-   "name": "OS Maps: Walk, Hike, Run, Bike",
-   "developer": "Ordnance Survey",
-   "releaseDate": "2015-06-10T00:00:00-07:00",
-   "category": "Navigation",
-   "category_id": "6010",
-   "rank": 60
-  },
-  {
-   "id": "835599320",
-   "bundleId": "com.zhiliaoapp.musically",
-   "name": "TikTok - Videos, Music & LIVE",
-   "developer": "TikTok Ltd.",
-   "releaseDate": "2014-04-02T15:44:45-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 61
-  },
-  {
-   "id": "307569751",
-   "bundleId": "com.magmic.NYTCrosswords09",
-   "name": "NYT Games: Wordle & Crossword",
-   "developer": "The New York Times Company",
-   "releaseDate": "2009-03-26T19:01:58-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 62
+   "rank": 58
   },
   {
    "id": "887914690",
@@ -628,7 +588,27 @@
    "releaseDate": "2014-06-28T22:07:31-07:00",
    "category": "Lifestyle",
    "category_id": "6012",
-   "rank": 63
+   "rank": 59
+  },
+  {
+   "id": "835599320",
+   "bundleId": "com.zhiliaoapp.musically",
+   "name": "TikTok - Videos, Music & LIVE",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2014-04-02T15:44:45-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 60
+  },
+  {
+   "id": "462638897",
+   "bundleId": "com.fitbit.FitbitMobile",
+   "name": "Google Health (Fitbit)",
+   "developer": "Google",
+   "releaseDate": "2012-01-02T16:33:17-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
+   "rank": 61
   },
   {
    "id": "6752672568",
@@ -638,7 +618,7 @@
    "releaseDate": "2025-10-07T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 64
+   "rank": 62
   },
   {
    "id": "1038653883",
@@ -648,27 +628,27 @@
    "releaseDate": "2015-10-11T20:11:03-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 63
+  },
+  {
+   "id": "978307846",
+   "bundleId": "uk.os.osmaps",
+   "name": "OS Maps: Walk, Hike, Run, Bike",
+   "developer": "Ordnance Survey",
+   "releaseDate": "2015-06-10T00:00:00-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 64
+  },
+  {
+   "id": "307569751",
+   "bundleId": "com.magmic.NYTCrosswords09",
+   "name": "NYT Games: Wordle & Crossword",
+   "developer": "The New York Times Company",
+   "releaseDate": "2009-03-26T19:01:58-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 65
-  },
-  {
-   "id": "586447913",
-   "bundleId": "com.microsoft.Office.Word",
-   "name": "Microsoft Word",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2014-03-27T12:38:37-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 66
-  },
-  {
-   "id": "1252497129",
-   "bundleId": "cn.danatech.xingseus",
-   "name": "PictureThis - Plant Identifier",
-   "developer": "Glority Global Group Ltd.",
-   "releaseDate": "2017-09-25T00:43:04-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 67
   },
   {
    "id": "1176027022",
@@ -678,16 +658,36 @@
    "releaseDate": "2017-01-11T09:21:21-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 66
+  },
+  {
+   "id": "1098157959",
+   "bundleId": "com.topgamesinc.evony",
+   "name": "Evony",
+   "developer": "TOP GAMES INC.",
+   "releaseDate": "2016-04-26T19:06:23-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 67
+  },
+  {
+   "id": "6745761596",
+   "bundleId": "com.moonactive.cmboard",
+   "name": "Coin Master - Board Adventure",
+   "developer": "Moon Active",
+   "releaseDate": "2025-09-16T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 68
   },
   {
-   "id": "333903271",
-   "bundleId": "com.atebits.Tweetie2",
-   "name": "X",
-   "developer": "X Corp.",
-   "releaseDate": "2009-10-09T12:50:00-07:00",
-   "category": "News",
-   "category_id": "6009",
+   "id": "1195621598",
+   "bundleId": "com.playrix.gardenscapes-sweethome",
+   "name": "Homescapes: Match 3 Games",
+   "developer": "Playrix",
+   "releaseDate": "2017-09-19T03:45:36-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 69
   },
   {
@@ -701,16 +701,6 @@
    "rank": 70
   },
   {
-   "id": "1195621598",
-   "bundleId": "com.playrix.gardenscapes-sweethome",
-   "name": "Homescapes: Match 3 Games",
-   "developer": "Playrix",
-   "releaseDate": "2017-09-19T03:45:36-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 71
-  },
-  {
    "id": "985746746",
    "bundleId": "com.hammerandchisel.discord",
    "name": "Discord – Talk, Play, Hang Out",
@@ -718,37 +708,27 @@
    "releaseDate": "2015-05-21T00:08:40-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 71
+  },
+  {
+   "id": "333903271",
+   "bundleId": "com.atebits.Tweetie2",
+   "name": "X",
+   "developer": "X Corp.",
+   "releaseDate": "2009-10-09T12:50:00-07:00",
+   "category": "News",
+   "category_id": "6009",
    "rank": 72
   },
   {
-   "id": "6503272652",
-   "bundleId": "com.readygo.barrel.ios",
-   "name": "Last Z: Survival Shooter",
-   "developer": "Omnilojo Pte Ltd",
-   "releaseDate": "2025-04-24T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "586447913",
+   "bundleId": "com.microsoft.Office.Word",
+   "name": "Microsoft Word",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2014-03-27T12:38:37-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
    "rank": 73
-  },
-  {
-   "id": "6745761596",
-   "bundleId": "com.moonactive.cmboard",
-   "name": "Coin Master - Board Adventure",
-   "developer": "Moon Active",
-   "releaseDate": "2025-09-16T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 74
-  },
-  {
-   "id": "1098157959",
-   "bundleId": "com.topgamesinc.evony",
-   "name": "Evony",
-   "developer": "TOP GAMES INC.",
-   "releaseDate": "2016-04-26T19:06:23-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 75
   },
   {
    "id": "1636235979",
@@ -758,7 +738,37 @@
    "releaseDate": "2022-09-18T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
+   "rank": 74
+  },
+  {
+   "id": "1252497129",
+   "bundleId": "cn.danatech.xingseus",
+   "name": "PictureThis - Plant Identifier",
+   "developer": "Glority Global Group Ltd.",
+   "releaseDate": "2017-09-25T00:43:04-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 75
+  },
+  {
+   "id": "6503272652",
+   "bundleId": "com.readygo.barrel.ios",
+   "name": "Last Z: Survival Shooter",
+   "developer": "Omnilojo Pte Ltd",
+   "releaseDate": "2025-04-24T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 76
+  },
+  {
+   "id": "1484468651",
+   "bundleId": "com.superplaystudios.dicedreams",
+   "name": "Dice Dreams™",
+   "developer": "SuperPlay",
+   "releaseDate": "2020-02-05T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 77
   },
   {
    "id": "951937596",
@@ -768,7 +778,7 @@
    "releaseDate": "2015-01-28T21:22:59-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 77
+   "rank": 78
   },
   {
    "id": "998411110",
@@ -778,16 +788,6 @@
    "releaseDate": "2015-10-07T22:51:37-07:00",
    "category": "Photo & Video",
    "category_id": "6008",
-   "rank": 78
-  },
-  {
-   "id": "1666653815",
-   "bundleId": "com.wbd.stream",
-   "name": "HBO Max: Watch Movies & TV",
-   "developer": "WarnerMedia Global Digital Services, LLC",
-   "releaseDate": "2026-03-26T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
    "rank": 79
   },
   {
@@ -801,26 +801,6 @@
    "rank": 80
   },
   {
-   "id": "1484468651",
-   "bundleId": "com.superplaystudios.dicedreams",
-   "name": "Dice Dreams™",
-   "developer": "SuperPlay",
-   "releaseDate": "2020-02-05T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 81
-  },
-  {
-   "id": "6618142292",
-   "bundleId": "com.mf.cola",
-   "name": "Flambé®: Merge and Cook",
-   "developer": "Microfun Limited",
-   "releaseDate": "2024-10-14T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 82
-  },
-  {
    "id": "6751056652",
    "bundleId": "com.loomgames.pixelflow",
    "name": "Pixel Flow!",
@@ -828,7 +808,7 @@
    "releaseDate": "2025-10-06T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 83
+   "rank": 81
   },
   {
    "id": "1452906710",
@@ -838,14 +818,34 @@
    "releaseDate": "2019-06-12T16:45:17-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 82
+  },
+  {
+   "id": "6756058501",
+   "bundleId": "com.moonactive.jellybusters",
+   "name": "Jelly Busters: Puzzle Game",
+   "developer": "Moon Active",
+   "releaseDate": "2026-01-26T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 83
+  },
+  {
+   "id": "6618142292",
+   "bundleId": "com.mf.cola",
+   "name": "Flambé®: Merge and Cook",
+   "developer": "Microfun Limited",
+   "releaseDate": "2024-10-14T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 84
   },
   {
-   "id": "363590051",
-   "bundleId": "com.netflix.Netflix",
-   "name": "Netflix",
-   "developer": "Netflix, Inc.",
-   "releaseDate": "2012-01-08T16:42:13-07:00",
+   "id": "1666653815",
+   "bundleId": "com.wbd.stream",
+   "name": "HBO Max: Watch Movies & TV",
+   "developer": "WarnerMedia Global Digital Services, LLC",
+   "releaseDate": "2026-03-26T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
    "rank": 85
@@ -861,16 +861,6 @@
    "rank": 86
   },
   {
-   "id": "6756058501",
-   "bundleId": "com.moonactive.jellybusters",
-   "name": "Jelly Busters: Puzzle Game",
-   "developer": "Moon Active",
-   "releaseDate": "2026-01-26T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 87
-  },
-  {
    "id": "1274132545",
    "bundleId": "com.totalbattle",
    "name": "Total Battle: Strategy Games",
@@ -878,27 +868,7 @@
    "releaseDate": "2018-09-01T01:26:38-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 88
-  },
-  {
-   "id": "6448176203",
-   "bundleId": "com.newreading.goodreels",
-   "name": "GoodShort - Short Dramas Hub",
-   "developer": "SINGAPORE NEW READING TECHNOLOGY PTE. LTD.",
-   "releaseDate": "2023-06-12T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 89
-  },
-  {
-   "id": "329218549",
-   "bundleId": "com.chess.iphone",
-   "name": "Chess.com - Play and Learn",
-   "developer": "Chess.com",
-   "releaseDate": "2009-10-28T20:18:55-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 90
+   "rank": 87
   },
   {
    "id": "6449094229",
@@ -908,27 +878,17 @@
    "releaseDate": "2023-08-29T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 91
+   "rank": 88
   },
   {
-   "id": "1371565796",
-   "bundleId": "com.plarium.raidlegends",
-   "name": "RAID: Shadow Legends",
-   "developer": "Plarium Global Ltd",
-   "releaseDate": "2019-03-01T08:53:43-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 92
-  },
-  {
-   "id": "694831622",
-   "bundleId": "com.logicalengine.qsei",
-   "name": "Invoice Simple - Receipt Maker",
-   "developer": "Zenvoice Inc.",
-   "releaseDate": "2013-09-17T18:16:13-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 93
+   "id": "363590051",
+   "bundleId": "com.netflix.Netflix",
+   "name": "Netflix",
+   "developer": "Netflix, Inc.",
+   "releaseDate": "2012-01-08T16:42:13-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 89
   },
   {
    "id": "6752886832",
@@ -938,16 +898,56 @@
    "releaseDate": "2026-01-14T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 90
+  },
+  {
+   "id": "6448176203",
+   "bundleId": "com.newreading.goodreels",
+   "name": "GoodShort - Short Dramas Hub",
+   "developer": "SINGAPORE NEW READING TECHNOLOGY PTE. LTD.",
+   "releaseDate": "2023-06-12T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 91
+  },
+  {
+   "id": "329218549",
+   "bundleId": "com.chess.iphone",
+   "name": "Chess.com - Play and Learn",
+   "developer": "Chess.com",
+   "releaseDate": "2009-10-28T20:18:55-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 92
+  },
+  {
+   "id": "1371565796",
+   "bundleId": "com.plarium.raidlegends",
+   "name": "RAID: Shadow Legends",
+   "developer": "Plarium Global Ltd",
+   "releaseDate": "2019-03-01T08:53:43-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 93
+  },
+  {
+   "id": "1229016807",
+   "bundleId": "com.supercell.laser",
+   "name": "Brawl Stars",
+   "developer": "Supercell",
+   "releaseDate": "2018-12-13T01:14:36-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 94
   },
   {
-   "id": "552602056",
-   "bundleId": "com.ClassDojo",
-   "name": "ClassDojo",
-   "developer": "ClassDojo, Inc.",
-   "releaseDate": "2012-09-10T00:00:00-07:00",
-   "category": "Education",
-   "category_id": "6017",
+   "id": "6503603603",
+   "bundleId": "com.cedargames.mysterytown",
+   "name": "Mystery Town: Merge Games",
+   "developer": "Cedar Games Studio",
+   "releaseDate": "2024-07-16T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 95
   },
   {
@@ -961,26 +961,6 @@
    "rank": 96
   },
   {
-   "id": "1229016807",
-   "bundleId": "com.supercell.laser",
-   "name": "Brawl Stars",
-   "developer": "Supercell",
-   "releaseDate": "2018-12-13T01:14:36-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 97
-  },
-  {
-   "id": "469337564",
-   "bundleId": "com.adobe.Adobe-Reader",
-   "name": "Adobe Acrobat Reader: Edit PDF",
-   "developer": "Adobe Inc.",
-   "releaseDate": "2011-10-17T00:00:00-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 98
-  },
-  {
    "id": "6758667154",
    "bundleId": "com.vibeshort.visualnovel.ios",
    "name": "VibeShort: AI Short Dramas",
@@ -988,16 +968,36 @@
    "releaseDate": "2026-02-25T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
+   "rank": 97
+  },
+  {
+   "id": "6443755785",
+   "bundleId": "com.mf.cupcake",
+   "name": "Seaside Escape®: Merge & Story",
+   "developer": "Microfun Limited",
+   "releaseDate": "2022-10-19T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 98
+  },
+  {
+   "id": "552602056",
+   "bundleId": "com.ClassDojo",
+   "name": "ClassDojo",
+   "developer": "ClassDojo, Inc.",
+   "releaseDate": "2012-09-10T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
    "rank": 99
   },
   {
-   "id": "6503603603",
-   "bundleId": "com.cedargames.mysterytown",
-   "name": "Mystery Town: Merge Games",
-   "developer": "Cedar Games Studio",
-   "releaseDate": "2024-07-16T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "694831622",
+   "bundleId": "com.logicalengine.qsei",
+   "name": "Invoice Simple - Receipt Maker",
+   "developer": "Zenvoice Inc.",
+   "releaseDate": "2013-09-17T18:16:13-07:00",
+   "category": "Business",
+   "category_id": "6000",
    "rank": 100
   }
  ],
@@ -1083,21 +1083,21 @@
    "rank": 8
   },
   {
-   "id": "6761129391",
-   "bundleId": "com.brewisapps.FullConfidence",
-   "name": "No. 10: Full Confidence",
-   "developer": "Sleepy Boy Studios Ltd",
-   "releaseDate": "2026-05-20T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 9
-  },
-  {
    "id": "623592465",
    "bundleId": "com.wb.Ellen.HeadsUp",
    "name": "Heads Up!",
    "developer": "Warner Bros.",
    "releaseDate": "2013-05-02T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 9
+  },
+  {
+   "id": "6761129391",
+   "bundleId": "com.brewisapps.FullConfidence",
+   "name": "No. 10: Full Confidence",
+   "developer": "Sleepy Boy Studios Ltd",
+   "releaseDate": "2026-05-20T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 10
@@ -1143,16 +1143,6 @@
    "rank": 14
   },
   {
-   "id": "373493387",
-   "bundleId": "net.ichi2.anki",
-   "name": "AnkiMobile Flashcards",
-   "developer": "Anki Software, LLC",
-   "releaseDate": "2010-05-26T21:04:06-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 15
-  },
-  {
    "id": "1596736236",
    "bundleId": "com.rovio.abclassic22",
    "name": "Red's First Flight",
@@ -1160,17 +1150,17 @@
    "releaseDate": "2022-03-31T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 16
+   "rank": 15
   },
   {
-   "id": "6502453075",
-   "bundleId": "com.playstack.balatropremium",
-   "name": "Balatro",
-   "developer": "Playstack Ltd",
-   "releaseDate": "2024-09-26T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 17
+   "id": "373493387",
+   "bundleId": "net.ichi2.anki",
+   "name": "AnkiMobile Flashcards",
+   "developer": "Anki Software, LLC",
+   "releaseDate": "2010-05-26T21:04:06-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 16
   },
   {
    "id": "1118115766",
@@ -1178,6 +1168,16 @@
    "name": "Bloons TD 6",
    "developer": "Ninja Kiwi",
    "releaseDate": "2018-06-14T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 17
+  },
+  {
+   "id": "6502453075",
+   "bundleId": "com.playstack.balatropremium",
+   "name": "Balatro",
+   "developer": "Playstack Ltd",
+   "releaseDate": "2024-09-26T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 18
@@ -1223,6 +1223,16 @@
    "rank": 22
   },
   {
+   "id": "1631859420",
+   "bundleId": "com.ndemiccreations.survivors",
+   "name": "After Inc.",
+   "developer": "Ndemic Creations",
+   "releaseDate": "2024-11-26T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 23
+  },
+  {
    "id": "1114320457",
    "bundleId": "com.natalie.babyled",
    "name": "Baby Led Weaning Recipes",
@@ -1230,7 +1240,7 @@
    "releaseDate": "2016-05-17T07:42:58-07:00",
    "category": "Lifestyle",
    "category_id": "6012",
-   "rank": 23
+   "rank": 24
   },
   {
    "id": "763692274",
@@ -1238,16 +1248,6 @@
    "name": "Grand Theft Auto: San Andreas",
    "developer": "Rockstar Games",
    "releaseDate": "2013-12-12T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 24
-  },
-  {
-   "id": "1631859420",
-   "bundleId": "com.ndemiccreations.survivors",
-   "name": "After Inc.",
-   "developer": "Ndemic Creations",
-   "releaseDate": "2024-11-26T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 25
@@ -1263,16 +1263,6 @@
    "rank": 26
   },
   {
-   "id": "1491530147",
-   "bundleId": "com.humblebundle.slaythespire",
-   "name": "Slay the Spire",
-   "developer": "Balor Games",
-   "releaseDate": "2020-06-13T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 27
-  },
-  {
    "id": "586149216",
    "bundleId": "com.Monash.FODMAP",
    "name": "Monash FODMAP Diet",
@@ -1280,16 +1270,26 @@
    "releaseDate": "2012-12-17T10:43:36-07:00",
    "category": "Medical",
    "category_id": "6020",
+   "rank": 27
+  },
+  {
+   "id": "1491530147",
+   "bundleId": "com.humblebundle.slaythespire",
+   "name": "Slay the Spire",
+   "developer": "Balor Games",
+   "releaseDate": "2020-06-13T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 28
   },
   {
-   "id": "582584117",
-   "bundleId": ".com.solocator.solocator",
-   "name": "Solocator - GPS Field Camera",
-   "developer": "Civi Corp",
-   "releaseDate": "2012-12-09T07:12:33-07:00",
-   "category": "Navigation",
-   "category_id": "6010",
+   "id": "1264568098",
+   "bundleId": "com.literacyshed.spellingsshed",
+   "name": "Spelling Shed",
+   "developer": "Education Shed Ltd",
+   "releaseDate": "2017-07-28T09:50:20-07:00",
+   "category": "Education",
+   "category_id": "6017",
    "rank": 29
   },
   {
@@ -1313,54 +1313,14 @@
    "rank": 31
   },
   {
-   "id": "522687241",
-   "bundleId": "com.tso.highwaycode",
-   "name": "The Official DVSA Highway Code",
-   "developer": "TSO (The Stationery Office)",
-   "releaseDate": "2012-05-14T00:00:00-07:00",
-   "category": "Education",
-   "category_id": "6017",
+   "id": "582584117",
+   "bundleId": ".com.solocator.solocator",
+   "name": "Solocator - GPS Field Camera",
+   "developer": "Civi Corp",
+   "releaseDate": "2012-12-09T07:12:33-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
    "rank": 32
-  },
-  {
-   "id": "575154654",
-   "bundleId": "me.pou.app",
-   "name": "Pou",
-   "developer": "Zakeh Limited",
-   "releaseDate": "2012-11-26T11:41:27-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 33
-  },
-  {
-   "id": "963034692",
-   "bundleId": "com.streaksapp.streak",
-   "name": "Streaks",
-   "developer": "Crunchy Bagel",
-   "releaseDate": "2015-05-31T19:53:36-07:00",
-   "category": "Health & Fitness",
-   "category_id": "6013",
-   "rank": 34
-  },
-  {
-   "id": "1040137269",
-   "bundleId": "com.barnstormgames.countdown",
-   "name": "Countdown - The Official TV Show App",
-   "developer": "Barnstorm Games",
-   "releaseDate": "2015-12-16T15:34:17-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 35
-  },
-  {
-   "id": "563718995",
-   "bundleId": "com.ninjakiwi.bloonstd5",
-   "name": "Bloons TD 5",
-   "developer": "Ninja Kiwi",
-   "releaseDate": "2012-11-15T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 36
   },
   {
    "id": "1505636751",
@@ -1370,6 +1330,46 @@
    "releaseDate": "2021-01-19T00:00:00-07:00",
    "category": "Social Networking",
    "category_id": "6005",
+   "rank": 33
+  },
+  {
+   "id": "1040137269",
+   "bundleId": "com.barnstormgames.countdown",
+   "name": "Countdown - The Official TV Show App",
+   "developer": "Barnstorm Games",
+   "releaseDate": "2015-12-16T15:34:17-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 34
+  },
+  {
+   "id": "522687241",
+   "bundleId": "com.tso.highwaycode",
+   "name": "The Official DVSA Highway Code",
+   "developer": "TSO (The Stationery Office)",
+   "releaseDate": "2012-05-14T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 35
+  },
+  {
+   "id": "1093131935",
+   "bundleId": "com.sofarsogood.incredibox",
+   "name": "Incredibox",
+   "developer": "So Far So Good",
+   "releaseDate": "2016-03-27T11:02:38-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 36
+  },
+  {
+   "id": "575154654",
+   "bundleId": "me.pou.app",
+   "name": "Pou",
+   "developer": "Zakeh Limited",
+   "releaseDate": "2012-11-26T11:41:27-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 37
   },
   {
@@ -1383,33 +1383,33 @@
    "rank": 38
   },
   {
-   "id": "6449003064",
-   "bundleId": "com.goblintools",
-   "name": "Goblin Tools",
-   "developer": "Skyhook",
-   "releaseDate": "2023-05-31T00:00:00-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
+   "id": "1001893116",
+   "bundleId": "uk.co.topmarks.hitthebutton",
+   "name": "Hit the Button Maths",
+   "developer": "Topmarks Online Ltd",
+   "releaseDate": "2015-08-25T03:16:33-07:00",
+   "category": "Education",
+   "category_id": "6017",
    "rank": 39
   },
   {
-   "id": "1093131935",
-   "bundleId": "com.sofarsogood.incredibox",
-   "name": "Incredibox",
-   "developer": "So Far So Good",
-   "releaseDate": "2016-03-27T11:02:38-07:00",
+   "id": "563718995",
+   "bundleId": "com.ninjakiwi.bloonstd5",
+   "name": "Bloons TD 5",
+   "developer": "Ninja Kiwi",
+   "releaseDate": "2012-11-15T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 40
   },
   {
-   "id": "992140496",
-   "bundleId": "com.undergroundcreative.footballchairmanpro",
-   "name": "Football Chairman Pro",
-   "developer": "Underground Creative",
-   "releaseDate": "2015-06-18T04:35:37-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "963034692",
+   "bundleId": "com.streaksapp.streak",
+   "name": "Streaks",
+   "developer": "Crunchy Bagel",
+   "releaseDate": "2015-05-31T19:53:36-07:00",
+   "category": "Health & Fitness",
+   "category_id": "6013",
    "rank": 41
   },
   {
@@ -1423,44 +1423,14 @@
    "rank": 42
   },
   {
-   "id": "6753077755",
-   "bundleId": "com.bscotch.hmd",
-   "name": "How Many Dudes?",
-   "developer": "Butterscotch Shenanigans, Inc.",
-   "releaseDate": "2026-07-30T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "6449003064",
+   "bundleId": "com.goblintools",
+   "name": "Goblin Tools",
+   "developer": "Skyhook",
+   "releaseDate": "2023-05-31T00:00:00-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
    "rank": 43
-  },
-  {
-   "id": "6748056918",
-   "bundleId": "com.giants-software.fs26",
-   "name": "Farming Simulator 26 Mobile",
-   "developer": "GIANTS Software GmbH",
-   "releaseDate": "2026-05-19T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 44
-  },
-  {
-   "id": "640364616",
-   "bundleId": "com.505games.terraria",
-   "name": "Terraria",
-   "developer": "505 Games (US), Inc.",
-   "releaseDate": "2013-08-28T18:48:49-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 45
-  },
-  {
-   "id": "1264568098",
-   "bundleId": "com.literacyshed.spellingsshed",
-   "name": "Spelling Shed",
-   "developer": "Education Shed Ltd",
-   "releaseDate": "2017-07-28T09:50:20-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 46
   },
   {
    "id": "929618748",
@@ -1470,7 +1440,17 @@
    "releaseDate": "2014-10-31T00:00:00-07:00",
    "category": "Medical",
    "category_id": "6020",
-   "rank": 47
+   "rank": 44
+  },
+  {
+   "id": "6748056918",
+   "bundleId": "com.giants-software.fs26",
+   "name": "Farming Simulator 26 Mobile",
+   "developer": "GIANTS Software GmbH",
+   "releaseDate": "2026-05-19T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 45
   },
   {
    "id": "435871950",
@@ -1480,7 +1460,17 @@
    "releaseDate": "2011-05-11T17:50:51-07:00",
    "category": "Travel",
    "category_id": "6003",
-   "rank": 48
+   "rank": 46
+  },
+  {
+   "id": "640364616",
+   "bundleId": "com.505games.terraria",
+   "name": "Terraria",
+   "developer": "505 Games (US), Inc.",
+   "releaseDate": "2013-08-28T18:48:49-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 47
   },
   {
    "id": "824305459",
@@ -1490,36 +1480,46 @@
    "releaseDate": "2014-02-26T15:08:16-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 48
+  },
+  {
+   "id": "992140496",
+   "bundleId": "com.undergroundcreative.footballchairmanpro",
+   "name": "Football Chairman Pro",
+   "developer": "Underground Creative",
+   "releaseDate": "2015-06-18T04:35:37-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 49
   },
   {
-   "id": "1001893116",
-   "bundleId": "uk.co.topmarks.hitthebutton",
-   "name": "Hit the Button Maths",
-   "developer": "Topmarks Online Ltd",
-   "releaseDate": "2015-08-25T03:16:33-07:00",
-   "category": "Education",
-   "category_id": "6017",
+   "id": "357421934",
+   "bundleId": "ch.peakfinder.peakfinder-alps",
+   "name": "PeakFinder",
+   "developer": "PeakFinder GmbH",
+   "releaseDate": "2010-03-12T00:00:00-07:00",
+   "category": "Travel",
+   "category_id": "6003",
    "rank": 50
   },
   {
-   "id": "578448682",
-   "bundleId": "com.rockstargames.gta3vc",
-   "name": "Grand Theft Auto: Vice City",
-   "developer": "Rockstar Games",
-   "releaseDate": "2012-12-06T00:00:00-07:00",
+   "id": "1298425485",
+   "bundleId": "com.barnstormgames.tenable",
+   "name": "Tenable",
+   "developer": "Barnstorm Games",
+   "releaseDate": "2018-04-21T15:06:36-07:00",
    "category": "Games",
    "category_id": "6014",
    "rank": 51
   },
   {
-   "id": "578665578",
-   "bundleId": "ch.threema.iapp",
-   "name": "Threema. The Secure Messenger",
-   "developer": "Threema GmbH",
-   "releaseDate": "2012-12-28T03:53:33-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
+   "id": "6753077755",
+   "bundleId": "com.bscotch.hmd",
+   "name": "How Many Dudes?",
+   "developer": "Butterscotch Shenanigans, Inc.",
+   "releaseDate": "2026-07-30T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
    "rank": 52
   },
   {
@@ -1533,86 +1533,6 @@
    "rank": 53
   },
   {
-   "id": "1553774029",
-   "bundleId": "com.avalonuk.taskmaster",
-   "name": "Taskmaster The App",
-   "developer": "Avalon Television",
-   "releaseDate": "2021-09-22T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 54
-  },
-  {
-   "id": "562989701",
-   "bundleId": "com.nekki.vector.iphone",
-   "name": "Vector Classic",
-   "developer": "Nekki Limited",
-   "releaseDate": "2012-10-20T16:21:27-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 55
-  },
-  {
-   "id": "912536422",
-   "bundleId": "com.scottgames.fivenights",
-   "name": "Five Nights at Freddy's",
-   "developer": "CLICKTEAM LLC USA",
-   "releaseDate": "2014-09-11T11:53:09-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 56
-  },
-  {
-   "id": "904237743",
-   "bundleId": "com.culturedcode.ThingsiPhone",
-   "name": "Things 3",
-   "developer": "Cultured Code GmbH & Co. KG",
-   "releaseDate": "2017-05-18T08:10:30-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 57
-  },
-  {
-   "id": "284942719",
-   "bundleId": "com.universalis.universalis",
-   "name": "Universalis",
-   "developer": "Universalis Publishing",
-   "releaseDate": "2019-01-31T00:00:00-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "rank": 58
-  },
-  {
-   "id": "6762803589",
-   "bundleId": "com.Friedemann.SlotsAndDaggers",
-   "name": "Slots & Daggers",
-   "developer": "Future Friends Games",
-   "releaseDate": "2026-08-17T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 59
-  },
-  {
-   "id": "1298425485",
-   "bundleId": "com.barnstormgames.tenable",
-   "name": "Tenable",
-   "developer": "Barnstorm Games",
-   "releaseDate": "2018-04-21T15:06:36-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 60
-  },
-  {
-   "id": "1522259939",
-   "bundleId": "wales.gov.snowdonia.paths",
-   "name": "Llwybrau'r Wyddfa",
-   "developer": "Snowdonia National Park Authority",
-   "releaseDate": "2020-07-16T00:00:00-07:00",
-   "category": "Navigation",
-   "category_id": "6010",
-   "rank": 61
-  },
-  {
    "id": "935216956",
    "bundleId": "co.3909.papersplease",
    "name": "Papers, Please",
@@ -1620,107 +1540,27 @@
    "releaseDate": "2014-12-12T00:55:29-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 62
+   "rank": 54
   },
   {
-   "id": "1303222868",
-   "bundleId": "com.hindsightlabs.paprika.ios.v3",
-   "name": "Paprika Recipe Manager 3",
-   "developer": "Hindsight Labs LLC",
-   "releaseDate": "2017-11-15T03:55:29-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 63
-  },
-  {
-   "id": "6800616114",
-   "bundleId": "com.talaschlossberg.InkSynth",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "releaseDate": "2026-08-19T00:00:00-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 64
-  },
-  {
-   "id": "1444761746",
-   "bundleId": "it.rortos.realflightsimulator",
-   "name": "RFS - Real Flight Simulator",
-   "developer": "RORTOS SRL",
-   "releaseDate": "2019-07-23T00:00:00-07:00",
+   "id": "578448682",
+   "bundleId": "com.rockstargames.gta3vc",
+   "name": "Grand Theft Auto: Vice City",
+   "developer": "Rockstar Games",
+   "releaseDate": "2012-12-06T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 65
+   "rank": 55
   },
   {
-   "id": "405835358",
-   "bundleId": "com.kvurd.milgps",
-   "name": "MilGPS",
-   "developer": "Cascode Labs Pty Ltd",
-   "releaseDate": "2010-12-01T15:24:59-07:00",
-   "category": "Navigation",
-   "category_id": "6010",
-   "rank": 66
-  },
-  {
-   "id": "835895351",
-   "bundleId": "com.barnstormgames.tippingpoint",
-   "name": "Tipping Point",
-   "developer": "Barnstorm Games",
-   "releaseDate": "2014-03-29T23:50:45-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 67
-  },
-  {
-   "id": "1113930361",
-   "bundleId": "co.spurry.liukpaid",
-   "name": "Life in the UK 2026 Test Prep",
-   "developer": "Spurry Inc.",
-   "releaseDate": "2016-05-16T12:58:12-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 68
-  },
-  {
-   "id": "1449584007",
-   "bundleId": "com.elf-audio.koala",
-   "name": "Koala Sampler • Beat Maker",
-   "developer": "Mazbox Limited",
-   "releaseDate": "2019-02-28T10:02:40-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 69
-  },
-  {
-   "id": "1669418935",
-   "bundleId": "com.ha.fish.life",
-   "name": "How To Catch a Fish Simulator",
-   "developer": "Muhammad Abdullah Jakhar",
-   "releaseDate": "2023-07-31T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 70
-  },
-  {
-   "id": "596026805",
-   "bundleId": "com.photopills.photopills",
-   "name": "PhotoPills",
-   "developer": "PhotoPills S.L.",
-   "releaseDate": "2013-03-21T00:00:00-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 71
-  },
-  {
-   "id": "6747752407",
-   "bundleId": "com.strayfawnstudio.gambonanza",
-   "name": "Gambonanza",
-   "developer": "Stray Fawn Studio",
-   "releaseDate": "2026-05-01T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 72
+   "id": "578665578",
+   "bundleId": "ch.threema.iapp",
+   "name": "Threema. The Secure Messenger",
+   "developer": "Threema GmbH",
+   "releaseDate": "2012-12-28T03:53:33-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 56
   },
   {
    "id": "6762812850",
@@ -1730,127 +1570,47 @@
    "releaseDate": "2026-07-02T00:00:00-07:00",
    "category": "Graphics & Design",
    "category_id": "6027",
-   "rank": 73
+   "rank": 57
   },
   {
-   "id": "357421934",
-   "bundleId": "ch.peakfinder.peakfinder-alps",
-   "name": "PeakFinder",
-   "developer": "PeakFinder GmbH",
-   "releaseDate": "2010-03-12T00:00:00-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 74
+   "id": "912536422",
+   "bundleId": "com.scottgames.fivenights",
+   "name": "Five Nights at Freddy's",
+   "developer": "CLICKTEAM LLC USA",
+   "releaseDate": "2014-09-11T11:53:09-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 58
   },
   {
-   "id": "894811756",
-   "bundleId": "com.belleautechnologies.promptsmart",
-   "name": "PromptSmart Pro - Teleprompter",
-   "developer": "PromptSmart",
-   "releaseDate": "2014-08-13T18:27:37-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 75
+   "id": "904237743",
+   "bundleId": "com.culturedcode.ThingsiPhone",
+   "name": "Things 3",
+   "developer": "Cultured Code GmbH & Co. KG",
+   "releaseDate": "2017-05-18T08:10:30-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 59
   },
   {
-   "id": "1633243177",
-   "bundleId": "com.ableton.note",
-   "name": "Ableton Note",
-   "developer": "Ableton AG",
-   "releaseDate": "2022-10-18T00:00:00-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 76
-  },
-  {
-   "id": "1019610471",
-   "bundleId": "com.tso.hazard-perception",
-   "name": "DVSA Hazard Perception",
-   "developer": "TSO (The Stationery Office)",
-   "releaseDate": "2015-08-05T15:48:38-07:00",
+   "id": "1113930361",
+   "bundleId": "co.spurry.liukpaid",
+   "name": "Life in the UK 2026 Test Prep",
+   "developer": "Spurry Inc.",
+   "releaseDate": "2016-05-16T12:58:12-07:00",
    "category": "Education",
    "category_id": "6017",
-   "rank": 77
+   "rank": 60
   },
   {
-   "id": "1479608271",
-   "bundleId": "com.rdamato.watchgames",
-   "name": "Arcadia - Watch Games",
-   "developer": "Raffaele D'Amato",
-   "releaseDate": "2019-12-18T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 78
-  },
-  {
-   "id": "6757541297",
-   "bundleId": "unity.Steve-Gabry.Sally-Face",
-   "name": "Sally Face",
-   "developer": "Portable Moose LLC",
-   "releaseDate": "2026-08-16T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 79
-  },
-  {
-   "id": "1258572600",
-   "bundleId": "com.toisc.curriculumforexcellencewithbenchmarks",
-   "name": "CfEApp with Benchmarks",
-   "developer": "Maurice Randall",
-   "releaseDate": "2017-07-14T01:06:06-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 80
-  },
-  {
-   "id": "1461751938",
-   "bundleId": "com.appmaster.cakemaker",
-   "name": "Purple Place - Classic Games",
-   "developer": "Semyon Popov",
-   "releaseDate": "2019-05-17T15:03:24-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 81
-  },
-  {
-   "id": "1181449615",
-   "bundleId": "uk.co.focusmm.TC-Theory-CPC",
-   "name": "Driver CPC Case Studies Test",
-   "developer": "Imagitech Ltd",
-   "releaseDate": "2017-02-09T17:10:59-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 82
-  },
-  {
-   "id": "6764310415",
-   "bundleId": "com.rubberbandgames.wobblylife",
-   "name": "Wobbly Life",
-   "developer": "CURVE DIGITAL PUBLISHING LIMITED",
-   "releaseDate": "2026-08-20T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
-   "rank": 83
-  },
-  {
-   "id": "692081019",
-   "bundleId": "com.yorkshiredales.threepeaks",
-   "name": "Yorkshire Three Peaks",
-   "developer": "Yorkshire Dales National Park Authority",
-   "releaseDate": "2013-09-11T07:27:27-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 84
-  },
-  {
-   "id": "335709058",
-   "bundleId": "com.leftbrainrightbrain.stylebook",
-   "name": "Stylebook",
-   "developer": "left brain / right brain, LLC",
-   "releaseDate": "2009-10-28T22:13:08-07:00",
-   "category": "Lifestyle",
-   "category_id": "6012",
-   "rank": 85
+   "id": "1303222868",
+   "bundleId": "com.hindsightlabs.paprika.ios.v3",
+   "name": "Paprika Recipe Manager 3",
+   "developer": "Hindsight Labs LLC",
+   "releaseDate": "2017-11-15T03:55:29-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 61
   },
   {
    "id": "554937499",
@@ -1860,7 +1620,237 @@
    "releaseDate": "2012-09-20T00:00:00-07:00",
    "category": "Games",
    "category_id": "6014",
-   "rank": 86
+   "rank": 62
+  },
+  {
+   "id": "6747752407",
+   "bundleId": "com.strayfawnstudio.gambonanza",
+   "name": "Gambonanza",
+   "developer": "Stray Fawn Studio",
+   "releaseDate": "2026-05-01T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 63
+  },
+  {
+   "id": "6762803589",
+   "bundleId": "com.Friedemann.SlotsAndDaggers",
+   "name": "Slots & Daggers",
+   "developer": "Future Friends Games",
+   "releaseDate": "2026-08-17T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 64
+  },
+  {
+   "id": "1553774029",
+   "bundleId": "com.avalonuk.taskmaster",
+   "name": "Taskmaster The App",
+   "developer": "Avalon Television",
+   "releaseDate": "2021-09-22T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 65
+  },
+  {
+   "id": "1019610471",
+   "bundleId": "com.tso.hazard-perception",
+   "name": "DVSA Hazard Perception",
+   "developer": "TSO (The Stationery Office)",
+   "releaseDate": "2015-08-05T15:48:38-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 66
+  },
+  {
+   "id": "6757541297",
+   "bundleId": "unity.Steve-Gabry.Sally-Face",
+   "name": "Sally Face",
+   "developer": "Portable Moose LLC",
+   "releaseDate": "2026-08-16T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 67
+  },
+  {
+   "id": "6764310415",
+   "bundleId": "com.rubberbandgames.wobblylife",
+   "name": "Wobbly Life",
+   "developer": "CURVE DIGITAL PUBLISHING LIMITED",
+   "releaseDate": "2026-08-20T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 68
+  },
+  {
+   "id": "1444761746",
+   "bundleId": "it.rortos.realflightsimulator",
+   "name": "RFS - Real Flight Simulator",
+   "developer": "RORTOS SRL",
+   "releaseDate": "2019-07-23T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 69
+  },
+  {
+   "id": "562989701",
+   "bundleId": "com.nekki.vector.iphone",
+   "name": "Vector Classic",
+   "developer": "Nekki Limited",
+   "releaseDate": "2012-10-20T16:21:27-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 70
+  },
+  {
+   "id": "405835358",
+   "bundleId": "com.kvurd.milgps",
+   "name": "MilGPS",
+   "developer": "Cascode Labs Pty Ltd",
+   "releaseDate": "2010-12-01T15:24:59-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 71
+  },
+  {
+   "id": "284942719",
+   "bundleId": "com.universalis.universalis",
+   "name": "Universalis",
+   "developer": "Universalis Publishing",
+   "releaseDate": "2019-01-31T00:00:00-07:00",
+   "category": "Lifestyle",
+   "category_id": "6012",
+   "rank": 72
+  },
+  {
+   "id": "835895351",
+   "bundleId": "com.barnstormgames.tippingpoint",
+   "name": "Tipping Point",
+   "developer": "Barnstorm Games",
+   "releaseDate": "2014-03-29T23:50:45-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 73
+  },
+  {
+   "id": "1522259939",
+   "bundleId": "wales.gov.snowdonia.paths",
+   "name": "Llwybrau'r Wyddfa",
+   "developer": "Snowdonia National Park Authority",
+   "releaseDate": "2020-07-16T00:00:00-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 74
+  },
+  {
+   "id": "1479608271",
+   "bundleId": "com.rdamato.watchgames",
+   "name": "Arcadia - Watch Games",
+   "developer": "Raffaele D'Amato",
+   "releaseDate": "2019-12-18T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 75
+  },
+  {
+   "id": "1258572600",
+   "bundleId": "com.toisc.curriculumforexcellencewithbenchmarks",
+   "name": "CfEApp with Benchmarks",
+   "developer": "Maurice Randall",
+   "releaseDate": "2017-07-14T01:06:06-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 76
+  },
+  {
+   "id": "6800616114",
+   "bundleId": "com.talaschlossberg.InkSynth",
+   "name": "play_music_theory",
+   "developer": "TALA RAE SCHLOSSBERG",
+   "releaseDate": "2026-08-19T00:00:00-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 77
+  },
+  {
+   "id": "6468845068",
+   "bundleId": "com.rockstargames.gtasa.de",
+   "name": "GTA: San Andreas – Definitive",
+   "developer": "Rockstar Games",
+   "releaseDate": "2023-12-14T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 78
+  },
+  {
+   "id": "6466648716",
+   "bundleId": "uk.gov.dft.knowyourtrafficsigns",
+   "name": "DfT Know Your Traffic Signs",
+   "developer": "TSO (The Stationery Office)",
+   "releaseDate": "2024-02-27T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 79
+  },
+  {
+   "id": "6748837351",
+   "bundleId": "com.momentinc.procamera",
+   "name": "Moment Pro Camera II",
+   "developer": "Moment Inc.",
+   "releaseDate": "2025-11-14T00:00:00-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 80
+  },
+  {
+   "id": "1340469417",
+   "bundleId": "com.myfussyeater.myfussyeater",
+   "name": "My Fussy Eater",
+   "developer": "Ciara Mullan",
+   "releaseDate": "2018-01-30T22:09:40-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 81
+  },
+  {
+   "id": "1461751938",
+   "bundleId": "com.appmaster.cakemaker",
+   "name": "Purple Place - Classic Games",
+   "developer": "Semyon Popov",
+   "releaseDate": "2019-05-17T15:03:24-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 82
+  },
+  {
+   "id": "1181449615",
+   "bundleId": "uk.co.focusmm.TC-Theory-CPC",
+   "name": "Driver CPC Case Studies Test",
+   "developer": "Imagitech Ltd",
+   "releaseDate": "2017-02-09T17:10:59-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 83
+  },
+  {
+   "id": "1449584007",
+   "bundleId": "com.elf-audio.koala",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "releaseDate": "2019-02-28T10:02:40-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 84
+  },
+  {
+   "id": "596026805",
+   "bundleId": "com.photopills.photopills",
+   "name": "PhotoPills",
+   "developer": "PhotoPills S.L.",
+   "releaseDate": "2013-03-21T00:00:00-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 85
   },
   {
    "id": "6746699177",
@@ -1870,6 +1860,16 @@
    "releaseDate": "2025-07-22T00:00:00-07:00",
    "category": "Music",
    "category_id": "6011",
+   "rank": 86
+  },
+  {
+   "id": "654608885",
+   "bundleId": "com.homeanddry.HomeAndDryGmap",
+   "name": "Home and Dry",
+   "developer": "MetDesk",
+   "releaseDate": "2013-06-10T17:28:36-07:00",
+   "category": "Weather",
+   "category_id": "6001",
    "rank": 87
   },
   {
@@ -1883,66 +1883,6 @@
    "rank": 88
   },
   {
-   "id": "6466648716",
-   "bundleId": "uk.gov.dft.knowyourtrafficsigns",
-   "name": "DfT Know Your Traffic Signs",
-   "developer": "TSO (The Stationery Office)",
-   "releaseDate": "2024-02-27T00:00:00-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 89
-  },
-  {
-   "id": "6748837351",
-   "bundleId": "com.momentinc.procamera",
-   "name": "Moment Pro Camera II",
-   "developer": "Moment Inc.",
-   "releaseDate": "2025-11-14T00:00:00-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 90
-  },
-  {
-   "id": "654608885",
-   "bundleId": "com.homeanddry.HomeAndDryGmap",
-   "name": "Home and Dry",
-   "developer": "MetDesk",
-   "releaseDate": "2013-06-10T17:28:36-07:00",
-   "category": "Weather",
-   "category_id": "6001",
-   "rank": 91
-  },
-  {
-   "id": "6780478751",
-   "bundleId": "com.wildinart.dartfordbearhunt",
-   "name": "Dartford Bear Hunt",
-   "developer": "Wild In Art Ltd.",
-   "releaseDate": "2026-07-15T00:00:00-07:00",
-   "category": "Graphics & Design",
-   "category_id": "6027",
-   "rank": 92
-  },
-  {
-   "id": "286215117",
-   "bundleId": "com.yourcompany.Clinometer",
-   "name": "Clinometer + bubble level",
-   "developer": "Peter Breitling",
-   "releaseDate": "2019-02-07T00:00:00-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
-   "rank": 93
-  },
-  {
-   "id": "432850619",
-   "bundleId": "com.imageline.FLStudioMobileHD",
-   "name": "FL Studio Mobile",
-   "developer": "Image Line Software",
-   "releaseDate": "2011-06-21T00:00:00-07:00",
-   "category": "Music",
-   "category_id": "6011",
-   "rank": 94
-  },
-  {
    "id": "904278510",
    "bundleId": "com.squareenixmontreal.hitmansniper",
    "name": "Hitman Sniper",
@@ -1950,27 +1890,77 @@
    "releaseDate": "2015-06-03T15:29:32-07:00",
    "category": "Games",
    "category_id": "6014",
+   "rank": 89
+  },
+  {
+   "id": "894811756",
+   "bundleId": "com.belleautechnologies.promptsmart",
+   "name": "PromptSmart Pro - Teleprompter",
+   "developer": "PromptSmart",
+   "releaseDate": "2014-08-13T18:27:37-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 90
+  },
+  {
+   "id": "6547834967",
+   "bundleId": "com.nintendo.zasa",
+   "name": "Animal Crossing: Pocket Camp C",
+   "developer": "Nintendo Co., Ltd.",
+   "releaseDate": "2024-12-02T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 91
+  },
+  {
+   "id": "1633243177",
+   "bundleId": "com.ableton.note",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "releaseDate": "2022-10-18T00:00:00-07:00",
+   "category": "Music",
+   "category_id": "6011",
+   "rank": 92
+  },
+  {
+   "id": "6739263703",
+   "bundleId": "se.unoraab.unora",
+   "name": "Unora",
+   "developer": "Beyond Logic AB",
+   "releaseDate": "2025-05-02T00:00:00-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 93
+  },
+  {
+   "id": "598581396",
+   "bundleId": "com.ironhidegames.frontiers",
+   "name": "Kingdom Rush Frontiers TD",
+   "developer": "Ironhide S.A.",
+   "releaseDate": "2013-06-06T00:00:00-07:00",
+   "category": "Games",
+   "category_id": "6014",
+   "rank": 94
+  },
+  {
+   "id": "6760473513",
+   "bundleId": "com.pohl.CaravanAssistant",
+   "name": "Camping Assistant: Level",
+   "developer": "Marco Pohl",
+   "releaseDate": "2026-03-17T00:00:00-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
    "rank": 95
   },
   {
-   "id": "6468845068",
-   "bundleId": "com.rockstargames.gtasa.de",
-   "name": "GTA: San Andreas – Definitive",
-   "developer": "Rockstar Games",
-   "releaseDate": "2023-12-14T00:00:00-07:00",
-   "category": "Games",
-   "category_id": "6014",
+   "id": "692081019",
+   "bundleId": "com.yorkshiredales.threepeaks",
+   "name": "Yorkshire Three Peaks",
+   "developer": "Yorkshire Dales National Park Authority",
+   "releaseDate": "2013-09-11T07:27:27-07:00",
+   "category": "Travel",
+   "category_id": "6003",
    "rank": 96
-  },
-  {
-   "id": "378503081",
-   "bundleId": "cz.acrobits.softphone.business",
-   "name": "Groundwire: VoIP SIP Softphone",
-   "developer": "Acrobits",
-   "releaseDate": "2010-08-17T18:22:30-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 97
   }
  ],
  "free": [
@@ -2105,6 +2095,16 @@
    "rank": 13
   },
   {
+   "id": "1018656220",
+   "bundleId": "com.edukey.students",
+   "name": "ClassCharts Students",
+   "developer": "TES Global",
+   "releaseDate": "2015-08-20T14:15:34-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 14
+  },
+  {
    "id": "1223471316",
    "bundleId": "com.jadedlabs.arrive",
    "name": "Shop: All your favorite brands",
@@ -2112,17 +2112,17 @@
    "releaseDate": "2018-09-23T09:04:30-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 14
+   "rank": 15
   },
   {
-   "id": "6473753684",
-   "bundleId": "com.anthropic.claude",
-   "name": "Claude by Anthropic",
-   "developer": "Anthropic PBC",
-   "releaseDate": "2024-05-01T00:00:00-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 15
+   "id": "384830320",
+   "bundleId": "com.life360.safetymap",
+   "name": "Life360: Family Safety & GPS",
+   "developer": "Life360",
+   "releaseDate": "2010-08-09T19:06:42-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 16
   },
   {
    "id": "1052238659",
@@ -2132,16 +2132,6 @@
    "releaseDate": "2016-02-04T07:43:22-07:00",
    "category": "Finance",
    "category_id": "6015",
-   "rank": 16
-  },
-  {
-   "id": "1018656220",
-   "bundleId": "com.edukey.students",
-   "name": "ClassCharts Students",
-   "developer": "TES Global",
-   "releaseDate": "2015-08-20T14:15:34-07:00",
-   "category": "Education",
-   "category_id": "6017",
    "rank": 17
   },
   {
@@ -2155,34 +2145,14 @@
    "rank": 18
   },
   {
-   "id": "384830320",
-   "bundleId": "com.life360.safetymap",
-   "name": "Life360: Family Safety & GPS",
-   "developer": "Life360",
-   "releaseDate": "2010-08-09T19:06:42-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 19
-  },
-  {
-   "id": "924620788",
-   "bundleId": "com.google.Classroom",
-   "name": "Google Classroom",
-   "developer": "Google",
-   "releaseDate": "2015-01-13T00:00:00-07:00",
-   "category": "Education",
-   "category_id": "6017",
-   "rank": 20
-  },
-  {
-   "id": "6477489729",
-   "bundleId": "com.google.gemini",
-   "name": "Google Gemini",
-   "developer": "Google",
-   "releaseDate": "2024-11-13T00:00:00-07:00",
+   "id": "6473753684",
+   "bundleId": "com.anthropic.claude",
+   "name": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "releaseDate": "2024-05-01T00:00:00-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 21
+   "rank": 19
   },
   {
    "id": "389581236",
@@ -2192,7 +2162,7 @@
    "releaseDate": "2010-09-09T00:00:00-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 22
+   "rank": 20
   },
   {
    "id": "368677368",
@@ -2202,7 +2172,17 @@
    "releaseDate": "2010-05-20T20:11:23-07:00",
    "category": "Travel",
    "category_id": "6003",
-   "rank": 23
+   "rank": 21
+  },
+  {
+   "id": "924620788",
+   "bundleId": "com.google.Classroom",
+   "name": "Google Classroom",
+   "developer": "Google",
+   "releaseDate": "2015-01-13T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 22
   },
   {
    "id": "599608562",
@@ -2212,6 +2192,16 @@
    "releaseDate": "2013-02-13T19:44:58-07:00",
    "category": "Shopping",
    "category_id": "6024",
+   "rank": 23
+  },
+  {
+   "id": "6477489729",
+   "bundleId": "com.google.gemini",
+   "name": "Google Gemini",
+   "developer": "Google",
+   "releaseDate": "2024-11-13T00:00:00-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
    "rank": 24
   },
   {
@@ -2245,16 +2235,6 @@
    "rank": 27
   },
   {
-   "id": "514561561",
-   "bundleId": "uk.gov.hmrc.TaxCalc",
-   "name": "HMRC",
-   "developer": "HMRC",
-   "releaseDate": "2012-05-28T00:00:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 28
-  },
-  {
    "id": "585027354",
    "bundleId": "com.google.Maps",
    "name": "Google Maps",
@@ -2262,17 +2242,17 @@
    "releaseDate": "2012-12-12T20:21:00-07:00",
    "category": "Navigation",
    "category_id": "6010",
-   "rank": 29
+   "rank": 28
   },
   {
-   "id": "1098233626",
-   "bundleId": "uk.co.greggs.app",
-   "name": "Greggs App - Food & Drink",
-   "developer": "Greggs",
-   "releaseDate": "2016-05-11T13:54:11-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 30
+   "id": "514561561",
+   "bundleId": "uk.gov.hmrc.TaxCalc",
+   "name": "HMRC",
+   "developer": "HMRC",
+   "releaseDate": "2012-05-28T00:00:00-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 29
   },
   {
    "id": "422689480",
@@ -2282,17 +2262,7 @@
    "releaseDate": "2011-11-02T10:13:30-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 31
-  },
-  {
-   "id": "388497605",
-   "bundleId": "com.google.Authenticator",
-   "name": "Google Authenticator",
-   "developer": "Google",
-   "releaseDate": "2010-09-20T00:29:36-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
-   "rank": 32
+   "rank": 30
   },
   {
    "id": "932493382",
@@ -2302,6 +2272,26 @@
    "releaseDate": "2015-03-01T06:54:14-07:00",
    "category": "Finance",
    "category_id": "6015",
+   "rank": 31
+  },
+  {
+   "id": "1500855883",
+   "bundleId": "com.lemon.lvoverseas",
+   "name": "CapCut: Photo & Video Editor",
+   "developer": "Bytedance Pte. Ltd",
+   "releaseDate": "2020-04-14T00:00:00-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 32
+  },
+  {
+   "id": "284815942",
+   "bundleId": "com.google.GoogleMobile",
+   "name": "Google - More ways to search",
+   "developer": "Google",
+   "releaseDate": "2019-02-12T00:00:00-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
    "rank": 33
   },
   {
@@ -2315,24 +2305,14 @@
    "rank": 34
   },
   {
-   "id": "284815942",
-   "bundleId": "com.google.GoogleMobile",
-   "name": "Google - More ways to search",
-   "developer": "Google",
-   "releaseDate": "2019-02-12T00:00:00-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
+   "id": "1098233626",
+   "bundleId": "uk.co.greggs.app",
+   "name": "Greggs App - Food & Drink",
+   "developer": "Greggs",
+   "releaseDate": "2016-05-11T13:54:11-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
    "rank": 35
-  },
-  {
-   "id": "1500855883",
-   "bundleId": "com.lemon.lvoverseas",
-   "name": "CapCut: Photo & Video Editor",
-   "developer": "Bytedance Pte. Ltd",
-   "releaseDate": "2020-04-14T00:00:00-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 36
   },
   {
    "id": "6744360580",
@@ -2342,7 +2322,7 @@
    "releaseDate": "2026-01-28T00:00:00-07:00",
    "category": "Education",
    "category_id": "6017",
-   "rank": 37
+   "rank": 36
   },
   {
    "id": "1673567402",
@@ -2352,87 +2332,17 @@
    "releaseDate": "2024-04-13T00:00:00-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 38
+   "rank": 37
   },
   {
-   "id": "1238611143",
-   "bundleId": "com.lidl.eci.lidl.plus",
-   "name": "Lidl Plus",
-   "developer": "Lidl Digital International GmbH & Co. KG",
-   "releaseDate": "2020-08-04T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 39
-  },
-  {
-   "id": "309735670",
-   "bundleId": "com.indeed.JobSearch",
-   "name": "Indeed Job Search",
-   "developer": "Indeed Inc.",
-   "releaseDate": "2010-01-28T15:08:49-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 40
-  },
-  {
-   "id": "675033630",
-   "bundleId": "ee.mtakso.client",
-   "name": "Bolt: Request a Ride",
-   "developer": "BOLT TECHNOLOGY OU",
-   "releaseDate": "2013-07-23T21:44:15-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 41
-  },
-  {
-   "id": "342898717",
-   "bundleId": "com.ctt.co.uk.ringgo",
-   "name": "RingGo: Mobile Car Parking App",
-   "developer": "RingGo Ltd",
-   "releaseDate": "2009-12-16T16:32:40-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 42
-  },
-  {
-   "id": "323229106",
-   "bundleId": "com.waze.iphone",
-   "name": "Waze Navigation & Live Traffic",
-   "developer": "Waze Inc.",
-   "releaseDate": "2009-08-01T14:14:40-07:00",
-   "category": "Navigation",
-   "category_id": "6010",
-   "rank": 43
-  },
-  {
-   "id": "586447913",
-   "bundleId": "com.microsoft.Office.Word",
-   "name": "Microsoft Word",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2014-03-27T12:38:37-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 44
-  },
-  {
-   "id": "686449807",
-   "bundleId": "ph.telegra.Telegraph",
-   "name": "Telegram Messenger",
-   "developer": "Telegram FZ-LLC",
-   "releaseDate": "2013-08-13T17:12:31-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 45
-  },
-  {
-   "id": "535886823",
-   "bundleId": "com.google.chrome.ios",
-   "name": "Google Chrome",
+   "id": "388497605",
+   "bundleId": "com.google.Authenticator",
+   "name": "Google Authenticator",
    "developer": "Google",
-   "releaseDate": "2012-06-28T12:57:38-07:00",
+   "releaseDate": "2010-09-20T00:29:36-07:00",
    "category": "Utilities",
    "category_id": "6002",
-   "rank": 46
+   "rank": 38
   },
   {
    "id": "1018655566",
@@ -2442,17 +2352,27 @@
    "releaseDate": "2015-08-20T13:34:51-07:00",
    "category": "Education",
    "category_id": "6017",
-   "rank": 47
+   "rank": 39
   },
   {
-   "id": "6446901002",
-   "bundleId": "com.burbn.barcelona",
-   "name": "Threads",
-   "developer": "Instagram, Inc.",
-   "releaseDate": "2023-07-05T00:00:00-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 48
+   "id": "1238611143",
+   "bundleId": "com.lidl.eci.lidl.plus",
+   "name": "Lidl Plus",
+   "developer": "Lidl Digital International GmbH & Co. KG",
+   "releaseDate": "2020-08-04T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 40
+  },
+  {
+   "id": "309735670",
+   "bundleId": "com.indeed.JobSearch",
+   "name": "Indeed Job Search",
+   "developer": "Indeed Inc.",
+   "releaseDate": "2010-01-28T15:08:49-07:00",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 41
   },
   {
    "id": "1060683933",
@@ -2462,6 +2382,76 @@
    "releaseDate": "2015-12-08T08:11:45-07:00",
    "category": "Food & Drink",
    "category_id": "6023",
+   "rank": 42
+  },
+  {
+   "id": "675033630",
+   "bundleId": "ee.mtakso.client",
+   "name": "Bolt: Request a Ride",
+   "developer": "BOLT TECHNOLOGY OU",
+   "releaseDate": "2013-07-23T21:44:15-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 43
+  },
+  {
+   "id": "323229106",
+   "bundleId": "com.waze.iphone",
+   "name": "Waze Navigation & Live Traffic",
+   "developer": "Waze Inc.",
+   "releaseDate": "2009-08-01T14:14:40-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 44
+  },
+  {
+   "id": "342898717",
+   "bundleId": "com.ctt.co.uk.ringgo",
+   "name": "RingGo: Mobile Car Parking App",
+   "developer": "RingGo Ltd",
+   "releaseDate": "2009-12-16T16:32:40-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 45
+  },
+  {
+   "id": "385266473",
+   "bundleId": "com.nectar.universal",
+   "name": "Nectar: Shop & Collect Points",
+   "developer": "Nectar 360 Ltd",
+   "releaseDate": "2010-08-16T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 46
+  },
+  {
+   "id": "586447913",
+   "bundleId": "com.microsoft.Office.Word",
+   "name": "Microsoft Word",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2014-03-27T12:38:37-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 47
+  },
+  {
+   "id": "686449807",
+   "bundleId": "ph.telegra.Telegraph",
+   "name": "Telegram Messenger",
+   "developer": "Telegram FZ-LLC",
+   "releaseDate": "2013-08-13T17:12:31-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 48
+  },
+  {
+   "id": "535886823",
+   "bundleId": "com.google.chrome.ios",
+   "name": "Google Chrome",
+   "developer": "Google",
+   "releaseDate": "2012-06-28T12:57:38-07:00",
+   "category": "Utilities",
+   "category_id": "6002",
    "rank": 49
   },
   {
@@ -2485,24 +2475,14 @@
    "rank": 51
   },
   {
-   "id": "1411737922",
-   "bundleId": "com.ctrip.ct.Trainpal",
-   "name": "TrainPal: Cheap train tickets",
-   "developer": "Trainpal B.V.",
-   "releaseDate": "2018-08-04T08:07:31-07:00",
-   "category": "Travel",
-   "category_id": "6003",
+   "id": "6446901002",
+   "bundleId": "com.burbn.barcelona",
+   "name": "Threads",
+   "developer": "Instagram, Inc.",
+   "releaseDate": "2023-07-05T00:00:00-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
    "rank": 52
-  },
-  {
-   "id": "448474183",
-   "bundleId": "com.verrus.paybyphone",
-   "name": "PayByPhone Parking",
-   "developer": "PayByPhone Technologies Inc.",
-   "releaseDate": "2011-07-15T13:38:09-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 53
   },
   {
    "id": "1641486558",
@@ -2512,16 +2492,26 @@
    "releaseDate": "2022-08-31T00:00:00-07:00",
    "category": "Shopping",
    "category_id": "6024",
+   "rank": 53
+  },
+  {
+   "id": "448474183",
+   "bundleId": "com.verrus.paybyphone",
+   "name": "PayByPhone Parking",
+   "developer": "PayByPhone Technologies Inc.",
+   "releaseDate": "2011-07-15T13:38:09-07:00",
+   "category": "Travel",
+   "category_id": "6003",
    "rank": 54
   },
   {
-   "id": "385266473",
-   "bundleId": "com.nectar.universal",
-   "name": "Nectar: Shop & Collect Points",
-   "developer": "Nectar 360 Ltd",
-   "releaseDate": "2010-08-16T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
+   "id": "1411737922",
+   "bundleId": "com.ctrip.ct.Trainpal",
+   "name": "TrainPal: Cheap train tickets",
+   "developer": "Trainpal B.V.",
+   "releaseDate": "2018-08-04T08:07:31-07:00",
+   "category": "Travel",
+   "category_id": "6003",
    "rank": 55
   },
   {
@@ -2535,6 +2525,16 @@
    "rank": 56
   },
   {
+   "id": "401626263",
+   "bundleId": "com.airbnb.app",
+   "name": "Airbnb",
+   "developer": "Airbnb, Inc.",
+   "releaseDate": "2010-11-10T12:28:11-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 57
+  },
+  {
    "id": "1558240027",
    "bundleId": "com.facebook.stellaapp",
    "name": "Meta AI",
@@ -2542,7 +2542,7 @@
    "releaseDate": "2021-09-09T00:00:00-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 57
+   "rank": 58
   },
   {
    "id": "1288723196",
@@ -2552,16 +2552,6 @@
    "releaseDate": "2017-11-30T00:21:03-07:00",
    "category": "Utilities",
    "category_id": "6002",
-   "rank": 58
-  },
-  {
-   "id": "401626263",
-   "bundleId": "com.airbnb.app",
-   "name": "Airbnb",
-   "developer": "Airbnb, Inc.",
-   "releaseDate": "2010-11-10T12:28:11-07:00",
-   "category": "Travel",
-   "category_id": "6003",
    "rank": 59
   },
   {
@@ -2575,16 +2565,6 @@
    "rank": 60
   },
   {
-   "id": "657878530",
-   "bundleId": "com.what3words.ios.what3words",
-   "name": "what3words: Navigation & Maps",
-   "developer": "what3words Ltd.",
-   "releaseDate": "2013-07-01T03:57:55-07:00",
-   "category": "Navigation",
-   "category_id": "6010",
-   "rank": 61
-  },
-  {
    "id": "538410698",
    "bundleId": "com.marksandspencer.public.retail.iphoneApp",
    "name": "M&S - Fashion, Food & Homeware",
@@ -2592,7 +2572,7 @@
    "releaseDate": "2012-07-03T13:53:00-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 62
+   "rank": 61
   },
   {
    "id": "436672029",
@@ -2602,17 +2582,7 @@
    "releaseDate": "2011-05-26T19:51:53-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 63
-  },
-  {
-   "id": "705079381",
-   "bundleId": "com.getyourguide.mobile.GetYourGuide",
-   "name": "GetYourGuide: Plan & Book",
-   "developer": "GetYourGuide",
-   "releaseDate": "2013-09-19T13:15:38-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 64
+   "rank": 62
   },
   {
    "id": "367003839",
@@ -2622,97 +2592,7 @@
    "releaseDate": "2010-04-14T11:30:24-07:00",
    "category": "Travel",
    "category_id": "6003",
-   "rank": 65
-  },
-  {
-   "id": "483568103",
-   "bundleId": "com.mttnow.iphone.easyjet",
-   "name": "easyJet: Travel App",
-   "developer": "easyJet Airline Company Limited",
-   "releaseDate": "2011-12-08T09:31:43-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 66
-  },
-  {
-   "id": "566325832",
-   "bundleId": "com.avuscapital.trading212",
-   "name": "Trading 212",
-   "developer": "Trading 212",
-   "releaseDate": "2012-10-08T23:11:18-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 67
-  },
-  {
-   "id": "1115120118",
-   "bundleId": "com.klarna.app",
-   "name": "Klarna: Smarter everyday money",
-   "developer": "Klarna Bank AB",
-   "releaseDate": "2016-06-22T06:33:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 68
-  },
-  {
-   "id": "994482161",
-   "bundleId": "com.studentbeans.studentbeans",
-   "name": "Student Beans: Uni Discounts",
-   "developer": "The Beans Group",
-   "releaseDate": "2016-04-11T13:09:05-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 69
-  },
-  {
-   "id": "334855322",
-   "bundleId": "com.monitise.matm.Monitise-iPhone-NatWest-EN-GB",
-   "name": "NatWest Mobile Banking",
-   "developer": "National Westminster Bank plc",
-   "releaseDate": "2009-11-01T00:00:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 70
-  },
-  {
-   "id": "1295066030",
-   "bundleId": "com.hastingsdirect.mobile",
-   "name": "Hastings Direct Insurance",
-   "developer": "Hastings Direct Limited",
-   "releaseDate": "2018-08-06T07:04:21-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 71
-  },
-  {
-   "id": "507874739",
-   "bundleId": "com.google.Drive",
-   "name": "Google Drive – online backup",
-   "developer": "Google",
-   "releaseDate": "2012-06-28T10:40:50-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 72
-  },
-  {
-   "id": "6449736895",
-   "bundleId": "com.jd.loyaltyapp",
-   "name": "JD STATUS",
-   "developer": "JD Sports Fashion Plc",
-   "releaseDate": "2023-08-15T00:00:00-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 73
-  },
-  {
-   "id": "6504849169",
-   "bundleId": "com.netshort.abroad",
-   "name": "NetShort - Popular Dramas & TV",
-   "developer": "NETSTORY PTE. LTD.",
-   "releaseDate": "2024-07-13T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 74
+   "rank": 63
   },
   {
    "id": "6788413784",
@@ -2722,17 +2602,77 @@
    "releaseDate": "2026-07-29T00:00:00-07:00",
    "category": "Travel",
    "category_id": "6003",
-   "rank": 75
+   "rank": 64
   },
   {
-   "id": "288429040",
-   "bundleId": "com.linkedin.LinkedIn",
-   "name": "LinkedIn: Community & Career",
-   "developer": "LinkedIn Corporation",
-   "releaseDate": "2019-02-03T00:00:00-07:00",
-   "category": "Business",
-   "category_id": "6000",
-   "rank": 76
+   "id": "994482161",
+   "bundleId": "com.studentbeans.studentbeans",
+   "name": "Student Beans: Uni Discounts",
+   "developer": "The Beans Group",
+   "releaseDate": "2016-04-11T13:09:05-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 65
+  },
+  {
+   "id": "657878530",
+   "bundleId": "com.what3words.ios.what3words",
+   "name": "what3words: Navigation & Maps",
+   "developer": "what3words Ltd.",
+   "releaseDate": "2013-07-01T03:57:55-07:00",
+   "category": "Navigation",
+   "category_id": "6010",
+   "rank": 66
+  },
+  {
+   "id": "483568103",
+   "bundleId": "com.mttnow.iphone.easyjet",
+   "name": "easyJet: Travel App",
+   "developer": "easyJet Airline Company Limited",
+   "releaseDate": "2011-12-08T09:31:43-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 67
+  },
+  {
+   "id": "705079381",
+   "bundleId": "com.getyourguide.mobile.GetYourGuide",
+   "name": "GetYourGuide: Plan & Book",
+   "developer": "GetYourGuide",
+   "releaseDate": "2013-09-19T13:15:38-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 68
+  },
+  {
+   "id": "1115120118",
+   "bundleId": "com.klarna.app",
+   "name": "Klarna: Smarter everyday money",
+   "developer": "Klarna Bank AB",
+   "releaseDate": "2016-06-22T06:33:00-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 69
+  },
+  {
+   "id": "1295066030",
+   "bundleId": "com.hastingsdirect.mobile",
+   "name": "Hastings Direct Insurance",
+   "developer": "Hastings Direct Limited",
+   "releaseDate": "2018-08-06T07:04:21-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 70
+  },
+  {
+   "id": "334855322",
+   "bundleId": "com.monitise.matm.Monitise-iPhone-NatWest-EN-GB",
+   "name": "NatWest Mobile Banking",
+   "developer": "National Westminster Bank plc",
+   "releaseDate": "2009-11-01T00:00:00-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 71
   },
   {
    "id": "835599320",
@@ -2742,7 +2682,27 @@
    "releaseDate": "2014-04-02T15:44:45-07:00",
    "category": "Entertainment",
    "category_id": "6016",
-   "rank": 77
+   "rank": 72
+  },
+  {
+   "id": "566325832",
+   "bundleId": "com.avuscapital.trading212",
+   "name": "Trading 212",
+   "developer": "Trading 212",
+   "releaseDate": "2012-10-08T23:11:18-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 73
+  },
+  {
+   "id": "6449736895",
+   "bundleId": "com.jd.loyaltyapp",
+   "name": "JD STATUS",
+   "developer": "JD Sports Fashion Plc",
+   "releaseDate": "2023-08-15T00:00:00-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
+   "rank": 74
   },
   {
    "id": "542355130",
@@ -2752,157 +2712,17 @@
    "releaseDate": "2012-11-14T00:00:00-07:00",
    "category": "Finance",
    "category_id": "6015",
-   "rank": 78
+   "rank": 75
   },
   {
-   "id": "477537958",
-   "bundleId": "com.microsoft.skydrive",
-   "name": "Microsoft OneDrive",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2011-12-13T09:02:43-07:00",
+   "id": "507874739",
+   "bundleId": "com.google.Drive",
+   "name": "Google Drive – online backup",
+   "developer": "Google",
+   "releaseDate": "2012-06-28T10:40:50-07:00",
    "category": "Productivity",
    "category_id": "6007",
-   "rank": 79
-  },
-  {
-   "id": "1499149941",
-   "bundleId": "com.starbucks.uk",
-   "name": "Starbucks UK",
-   "developer": "Starbucks Coffee Company",
-   "releaseDate": "2020-03-12T00:00:00-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 80
-  },
-  {
-   "id": "541164041",
-   "bundleId": "com.microsoft.officemobile",
-   "name": "Microsoft Copilot",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2013-06-18T08:45:39-07:00",
-   "category": "Productivity",
-   "category_id": "6007",
-   "rank": 81
-  },
-  {
-   "id": "6670430706",
-   "bundleId": "com.dramabuzz.app",
-   "name": "DramaWave - Dramas & Reels",
-   "developer": "SKYWORK AI PTE LTD",
-   "releaseDate": "2024-09-23T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 82
-  },
-  {
-   "id": "679805463",
-   "bundleId": "com.axs.AXSMobile",
-   "name": "AXS Tickets",
-   "developer": "AXS",
-   "releaseDate": "2013-08-25T00:00:00-07:00",
-   "category": "Entertainment",
-   "category_id": "6016",
-   "rank": 83
-  },
-  {
-   "id": "1114748256",
-   "bundleId": "uk.co.creditexpert.companion",
-   "name": "Experian: Credit Score",
-   "developer": "Experian Ltd.",
-   "releaseDate": "2016-06-26T22:46:14-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 84
-  },
-  {
-   "id": "6761268192",
-   "bundleId": "com.Parent.payai",
-   "name": "Parent Pay - School Finance AI",
-   "developer": "Hayk Martirosyan",
-   "releaseDate": "2026-03-28T00:00:00-07:00",
-   "category": "Graphics & Design",
-   "category_id": "6027",
-   "rank": 85
-  },
-  {
-   "id": "681752345",
-   "bundleId": "com.ctrip.EBooking",
-   "name": "Trip.com: Flight, Hotel, Train",
-   "developer": "Trip.com Travel Singapore Pte. Ltd.",
-   "releaseDate": "2013-08-05T09:28:36-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 86
-  },
-  {
-   "id": "389801252",
-   "bundleId": "com.burbn.instagram",
-   "name": "Instagram",
-   "developer": "Instagram, Inc.",
-   "releaseDate": "2010-10-06T01:12:41-07:00",
-   "category": "Photo & Video",
-   "category_id": "6008",
-   "rank": 87
-  },
-  {
-   "id": "1241984225",
-   "bundleId": "de.aestimium.EmpfohlenApp",
-   "name": "Testerup: Test & Earn Rewards",
-   "developer": "aestimium GmbH",
-   "releaseDate": "2017-12-21T15:17:46-07:00",
-   "category": "Finance",
-   "category_id": "6015",
-   "rank": 88
-  },
-  {
-   "id": "578627826",
-   "bundleId": "uk.co.costa.club",
-   "name": "Costa Coffee Club",
-   "developer": "Costa Coffee",
-   "releaseDate": "2012-12-06T00:00:00-07:00",
-   "category": "Food & Drink",
-   "category_id": "6023",
-   "rank": 89
-  },
-  {
-   "id": "519652671",
-   "bundleId": "com.parkatmyhouse.pamhv1",
-   "name": "JustPark Parking",
-   "developer": "JustPark Parking Ltd",
-   "releaseDate": "2012-04-23T14:40:56-07:00",
-   "category": "Travel",
-   "category_id": "6003",
-   "rank": 90
-  },
-  {
-   "id": "335187483",
-   "bundleId": "com.amazon.AmazonUK",
-   "name": "Amazon Shopping",
-   "developer": "Amazon",
-   "releaseDate": "2009-10-23T18:13:17-07:00",
-   "category": "Shopping",
-   "category_id": "6024",
-   "rank": 91
-  },
-  {
-   "id": "310633997",
-   "bundleId": "net.whatsapp.WhatsApp",
-   "name": "WhatsApp Messenger",
-   "developer": "WhatsApp Inc.",
-   "releaseDate": "2009-05-03T19:43:49-07:00",
-   "category": "Social Networking",
-   "category_id": "6005",
-   "rank": 92
-  },
-  {
-   "id": "333903271",
-   "bundleId": "com.atebits.Tweetie2",
-   "name": "X",
-   "developer": "X Corp.",
-   "releaseDate": "2009-10-09T12:50:00-07:00",
-   "category": "News",
-   "category_id": "6009",
-   "rank": 93
+   "rank": 76
   },
   {
    "id": "1082476620",
@@ -2912,17 +2732,117 @@
    "releaseDate": "2017-03-13T21:14:22-07:00",
    "category": "Food & Drink",
    "category_id": "6023",
-   "rank": 94
+   "rank": 77
   },
   {
-   "id": "880993267",
-   "bundleId": "com.boots.ukmobileapp",
-   "name": "Boots: Beauty & Pharmacy",
-   "developer": "Boots",
-   "releaseDate": "2014-06-21T21:48:46-07:00",
+   "id": "1001501844",
+   "bundleId": "com.deliveroo.orderapp",
+   "name": "Deliveroo: Food & Shopping",
+   "developer": "Deliveroo",
+   "releaseDate": "2015-07-02T10:11:16-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 78
+  },
+  {
+   "id": "679805463",
+   "bundleId": "com.axs.AXSMobile",
+   "name": "AXS Tickets",
+   "developer": "AXS",
+   "releaseDate": "2013-08-25T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 79
+  },
+  {
+   "id": "389801252",
+   "bundleId": "com.burbn.instagram",
+   "name": "Instagram",
+   "developer": "Instagram, Inc.",
+   "releaseDate": "2010-10-06T01:12:41-07:00",
+   "category": "Photo & Video",
+   "category_id": "6008",
+   "rank": 80
+  },
+  {
+   "id": "566347057",
+   "bundleId": "com.justeat.JUSTEAT",
+   "name": "Just Eat: Food and Shops",
+   "developer": "Just-Eat.com",
+   "releaseDate": "2012-11-01T00:00:00-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 81
+  },
+  {
+   "id": "288429040",
+   "bundleId": "com.linkedin.LinkedIn",
+   "name": "LinkedIn: Community & Career",
+   "developer": "LinkedIn Corporation",
+   "releaseDate": "2019-02-03T00:00:00-07:00",
+   "category": "Business",
+   "category_id": "6000",
+   "rank": 82
+  },
+  {
+   "id": "335187483",
+   "bundleId": "com.amazon.AmazonUK",
+   "name": "Amazon Shopping",
+   "developer": "Amazon",
+   "releaseDate": "2009-10-23T18:13:17-07:00",
    "category": "Shopping",
    "category_id": "6024",
-   "rank": 95
+   "rank": 83
+  },
+  {
+   "id": "6761268192",
+   "bundleId": "com.Parent.payai",
+   "name": "Parent Pay - School Finance AI",
+   "developer": "Hayk Martirosyan",
+   "releaseDate": "2026-03-28T00:00:00-07:00",
+   "category": "Graphics & Design",
+   "category_id": "6027",
+   "rank": 84
+  },
+  {
+   "id": "6504849169",
+   "bundleId": "com.netshort.abroad",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "releaseDate": "2024-07-13T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
+   "rank": 85
+  },
+  {
+   "id": "541164041",
+   "bundleId": "com.microsoft.officemobile",
+   "name": "Microsoft Copilot",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2013-06-18T08:45:39-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 86
+  },
+  {
+   "id": "310633997",
+   "bundleId": "net.whatsapp.WhatsApp",
+   "name": "WhatsApp Messenger",
+   "developer": "WhatsApp Inc.",
+   "releaseDate": "2009-05-03T19:43:49-07:00",
+   "category": "Social Networking",
+   "category_id": "6005",
+   "rank": 87
+  },
+  {
+   "id": "1499149941",
+   "bundleId": "com.starbucks.uk",
+   "name": "Starbucks UK",
+   "developer": "Starbucks Coffee Company",
+   "releaseDate": "2020-03-12T00:00:00-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 88
   },
   {
    "id": "284882215",
@@ -2932,7 +2852,57 @@
    "releaseDate": "2019-02-05T00:00:00-07:00",
    "category": "Social Networking",
    "category_id": "6005",
-   "rank": 96
+   "rank": 89
+  },
+  {
+   "id": "1058959277",
+   "bundleId": "com.ubercab.UberEats",
+   "name": "Uber Eats: Food & Groceries",
+   "developer": "Uber Technologies, Inc.",
+   "releaseDate": "2016-06-06T14:35:56-07:00",
+   "category": "Food & Drink",
+   "category_id": "6023",
+   "rank": 90
+  },
+  {
+   "id": "1114748256",
+   "bundleId": "uk.co.creditexpert.companion",
+   "name": "Experian: Credit Score",
+   "developer": "Experian Ltd.",
+   "releaseDate": "2016-06-26T22:46:14-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 91
+  },
+  {
+   "id": "477537958",
+   "bundleId": "com.microsoft.skydrive",
+   "name": "Microsoft OneDrive",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2011-12-13T09:02:43-07:00",
+   "category": "Productivity",
+   "category_id": "6007",
+   "rank": 92
+  },
+  {
+   "id": "681752345",
+   "bundleId": "com.ctrip.EBooking",
+   "name": "Trip.com: Flight, Hotel, Train",
+   "developer": "Trip.com Travel Singapore Pte. Ltd.",
+   "releaseDate": "2013-08-05T09:28:36-07:00",
+   "category": "Travel",
+   "category_id": "6003",
+   "rank": 93
+  },
+  {
+   "id": "908071717",
+   "bundleId": "uk.co.showmyhomework.SMHW",
+   "name": "Satchel One",
+   "developer": "TeacherCentric Ltd",
+   "releaseDate": "2014-08-21T00:00:00-07:00",
+   "category": "Education",
+   "category_id": "6017",
+   "rank": 94
   },
   {
    "id": "324684580",
@@ -2942,36 +2912,56 @@
    "releaseDate": "2009-09-06T17:00:24-07:00",
    "category": "Music",
    "category_id": "6011",
+   "rank": 95
+  },
+  {
+   "id": "1241984225",
+   "bundleId": "de.aestimium.EmpfohlenApp",
+   "name": "Testerup: Test & Earn Rewards",
+   "developer": "aestimium GmbH",
+   "releaseDate": "2017-12-21T15:17:46-07:00",
+   "category": "Finance",
+   "category_id": "6015",
+   "rank": 96
+  },
+  {
+   "id": "880993267",
+   "bundleId": "com.boots.ukmobileapp",
+   "name": "Boots: Beauty & Pharmacy",
+   "developer": "Boots",
+   "releaseDate": "2014-06-21T21:48:46-07:00",
+   "category": "Shopping",
+   "category_id": "6024",
    "rank": 97
   },
   {
-   "id": "6759263107",
-   "bundleId": "com.autodarts.play",
-   "name": "Autodarts: Darts Scorer",
-   "developer": "Autodarts GmbH",
-   "releaseDate": "2026-09-02T00:00:00-07:00",
-   "category": "Sports",
-   "category_id": "6004",
+   "id": "333903271",
+   "bundleId": "com.atebits.Tweetie2",
+   "name": "X",
+   "developer": "X Corp.",
+   "releaseDate": "2009-10-09T12:50:00-07:00",
+   "category": "News",
+   "category_id": "6009",
    "rank": 98
   },
   {
-   "id": "283646709",
-   "bundleId": "com.yourcompany.PPClient",
-   "name": "PayPal - Send, Manage, Pay",
-   "developer": "PayPal, Inc.",
-   "releaseDate": "2019-02-03T00:00:00-07:00",
-   "category": "Finance",
-   "category_id": "6015",
+   "id": "519652671",
+   "bundleId": "com.parkatmyhouse.pamhv1",
+   "name": "JustPark Parking",
+   "developer": "JustPark Parking Ltd",
+   "releaseDate": "2012-04-23T14:40:56-07:00",
+   "category": "Travel",
+   "category_id": "6003",
    "rank": 99
   },
   {
-   "id": "567457151",
-   "bundleId": "uk.co.ee.MyEE",
-   "name": "EE: Mobile, broadband & tech",
-   "developer": "EE LIMITED",
-   "releaseDate": "2012-10-30T00:00:00-07:00",
-   "category": "Utilities",
-   "category_id": "6002",
+   "id": "6670430706",
+   "bundleId": "com.dramabuzz.app",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "releaseDate": "2024-09-23T00:00:00-07:00",
+   "category": "Entertainment",
+   "category_id": "6016",
    "rank": 100
   }
  ]

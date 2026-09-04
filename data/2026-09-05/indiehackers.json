@@ -1,8 +1,56 @@
 {
- "fetched_at": "2026-09-04T18:09:59.355Z",
+ "fetched_at": "2026-09-04T22:14:13.285Z",
  "compared_against": "2026-09-04T16:08:25.402Z",
  "verification": "self-reported",
  "latest": [
+  {
+   "slug": "my-portal",
+   "name": "my-Portal",
+   "tagline": "Real time data and portfolio management",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/my-portal"
+  },
+  {
+   "slug": "auditai",
+   "name": "AuditAI",
+   "tagline": "Google knows you - does AI?",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/auditai"
+  },
+  {
+   "slug": "mivee",
+   "name": "Mivee",
+   "tagline": "Calorie & protein tracker with AI food scanning",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/mivee"
+  },
+  {
+   "slug": "grading-hunt",
+   "name": "Grading Hunt",
+   "tagline": "Finding the most worth-it Pokemon cards to send to grading",
+   "revenue_monthly": 20,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/grading-hunt"
+  },
+  {
+   "slug": "upcard",
+   "name": "UpCard",
+   "tagline": "Digital Loyalty Cards",
+   "revenue_monthly": null,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/upcard"
+  },
+  {
+   "slug": "traffix-ads",
+   "name": "TRAFFIX ADS",
+   "tagline": "TraffixAds.com - is an Official Telegram Ads reseller",
+   "revenue_monthly": 150000,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/traffix-ads"
+  },
   {
    "slug": "tokpayoutcalculator",
    "name": "TokPayoutCalculator",
@@ -98,57 +146,64 @@
    "revenue_monthly": 0,
    "verification": "self-reported",
    "url": "https://www.indiehackers.com/product/stride-coach"
-  },
-  {
-   "slug": "programmers-venture",
-   "name": "Programmers Venture",
-   "tagline": "AI-Native & Custom Software Engineering Agency for Startups",
-   "revenue_monthly": 5000,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/programmers-venture"
-  },
-  {
-   "slug": "clippanda",
-   "name": "clippanda",
-   "tagline": "Download any public video in true source quality",
-   "revenue_monthly": 500,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/clippanda"
-  },
-  {
-   "slug": "desh-via",
-   "name": "Desh Via",
-   "tagline": "Indian social media platform.",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/desh-via"
-  },
-  {
-   "slug": "reportly",
-   "name": "Reportly",
-   "tagline": "Automated AI reporting for marketing agencies",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/reportly"
-  },
-  {
-   "slug": "iplogs",
-   "name": "IPLogs",
-   "tagline": "Free VPN, proxy & Tor detection API with transparent IP inte",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/iplogs"
-  },
-  {
-   "slug": "resumeatlas-3",
-   "name": "Resumeatlas",
-   "tagline": "One workspace to build, ATS-check and tailor your resume",
-   "revenue_monthly": null,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/resumeatlas-3"
   }
  ],
  "signals": {
-  "new_faces": []
+  "new_faces": [
+   {
+    "slug": "my-portal",
+    "name": "my-Portal",
+    "tagline": "Real time data and portfolio management",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/my-portal",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "auditai",
+    "name": "AuditAI",
+    "tagline": "Google knows you - does AI?",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/auditai",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "mivee",
+    "name": "Mivee",
+    "tagline": "Calorie & protein tracker with AI food scanning",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/mivee",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "grading-hunt",
+    "name": "Grading Hunt",
+    "tagline": "Finding the most worth-it Pokemon cards to send to grading",
+    "revenue_monthly": 20,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/grading-hunt",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "upcard",
+    "name": "UpCard",
+    "tagline": "Digital Loyalty Cards",
+    "revenue_monthly": null,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/upcard",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "traffix-ads",
+    "name": "TRAFFIX ADS",
+    "tagline": "TraffixAds.com - is an Official Telegram Ads reseller",
+    "revenue_monthly": 150000,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/traffix-ads",
+    "signal": "new_in_listing"
+   }
+  ]
  }
 }

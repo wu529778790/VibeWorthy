@@ -154,25 +154,25 @@
 | 2 | [e＋(イープラス)　チケット・ニュース・スマチケ](https://apps.apple.com/jp/app/id465887673) | エンターテインメント | 跨区机会：日本区在榜，未上架：德国 | free 榜 #97（日本） |
 | 2 | [フリマアプリはメルカリ - メルペイのスマホ決済でもっとお得](https://apps.apple.com/jp/app/id667861049) | ショッピング | 跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国 | free 榜 #99（日本） |
 
-## 👀 Show HN · 最近 24h（28 条，按热度）
+## 👀 Show HN · 最近 24h（29 条，按热度）
 
 | 项目 | 一句话 | 分/评 | 链接 |
 |---|---|---|---|
-| Show HN: Prices.eu.org | [HN](https://news.ycombinator.com/item?id=49562157) | 14 / 8 | [产品](https://prices.eu.org/) |
+| Show HN: Open-Source eInk Bike Computer | [HN](https://news.ycombinator.com/item?id=49567437) | 41 / 11 | [产品](https://opentrailpaper.com) |
+| Show HN: Prices.eu.org | [HN](https://news.ycombinator.com/item?id=49562157) | 15 / 8 | [产品](https://prices.eu.org/) |
 | Show HN: Interactive map of the Japanese address system | [HN](https://news.ycombinator.com/item?id=49561280) | 8 / 2 | [产品](https://japanmap.fyi) |
-| Show HN: Bridle: hand your agent's context to a coworker's agent | [HN](https://news.ycombinator.com/item?id=49553877) | 6 / 0 | [产品](https://www.bridle.network/) |
 | Show HN: Give every agent the right data, access and context to get work done | [HN](https://news.ycombinator.com/item?id=49565399) | 5 / 0 | [产品](https://lanes.sh/showcase/agentic-fleet) |
 | Show HN: SiteTweak – a browser extension to modify any website | [HN](https://news.ycombinator.com/item?id=49564393) | 5 / 0 | [产品](https://chromewebstore.google.com/detail/sitetweak-edit-any-site-w/jnhmhgddbeljneddgcpglgchbdheakbk) |
 | Show HN: Agent Sandboxes with GPUs from $0.20/hr | [HN](https://news.ycombinator.com/item?id=49563492) | 5 / 0 | [产品](https://tama.computer/) |
+| Show HN: TERMy – A fast terminal assistant that does not use LLMs | [HN](https://news.ycombinator.com/item?id=49562219) | 5 / 1 | [产品](https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md) |
 | Show HN: Aurict – An open-source Terminal AI | [HN](https://news.ycombinator.com/item?id=49561903) | 5 / 2 | [产品](https://github.com/aurict/aurict) |
 | Show HN: Word42, a wordprocessor inspired by MS Word and Abiword | [HN](https://news.ycombinator.com/item?id=49560595) | 5 / 0 | [产品](https://word42.org/) |
 | Show HN: Sirenfall, a civil defense siren synthesized in Web Audio | [HN](https://news.ycombinator.com/item?id=49556678) | 5 / 1 | [产品](https://sirenfall.live/) |
+| Show HN: Devbar – Point at what to change. Leave a comment. Your agent ships it | [HN](https://news.ycombinator.com/item?id=49555267) | 5 / 5 | [产品](https://devbar.sh) |
 | Show HN: Declick – Turn an OpenAPI Spec, MCP Server or SQLite DB into a CLI | [HN](https://news.ycombinator.com/item?id=49564984) | 4 / 2 | [产品](https://github.com/ucsandman/declick) |
 | Show HN: Million Bricks – a 3D tower of one million bricks you can buy for $10 | [HN](https://news.ycombinator.com/item?id=49563463) | 4 / 6 | [产品](https://www.millionbrickshomepage.com) |
 | Show HN: Photosynthesis – iPhone app captures from 2 lenses, stitches to 1 photo | [HN](https://news.ycombinator.com/item?id=49558529) | 4 / 0 | [产品](https://apps.apple.com/us/app/photosynthesis-2-lens-camera/id6780102370) |
 | Show HN: We built client-side AST SEO audits for a Next.js CMS to avoid LLM lag | [HN](https://news.ycombinator.com/item?id=49555956) | 4 / 0 | [产品](https://github.com/nextblock-cms/nextblock) |
-| Show HN: Devbar – Point at what to change. Leave a comment. Your agent ships it | [HN](https://news.ycombinator.com/item?id=49555267) | 4 / 5 | [产品](https://devbar.sh) |
-| Show HN: Ephemerals – Disposable Cloud Dev Environments | [HN](https://news.ycombinator.com/item?id=49567206) | 3 / 0 | [产品](https://ephemerals.dev/) |
 
 ## 💰 TrustMRR · 验证收入的 Web 产品（新面孔 1 / 收入变动 0）
 

@@ -61,8 +61,8 @@
 - [Programmers Venture](https://www.indiehackers.com/product/programmers-venture)（IH 自报） $5,000/mo · AI-Native & Custom Software Engineering Agency for Startups
 - [clippanda](https://www.indiehackers.com/product/clippanda)（IH 自报） $500/mo · Download any public video in true source quality
 - [Show HN: The cheapest GPU cloud – H100s at $2.04/HR, H200s at $3/HR](https://compute.cheap/)（Show HN 42 分）
+- [Show HN: Open-Source eInk Bike Computer](https://opentrailpaper.com)（Show HN 41 分）
 - [Show HN: I built a version of Omarchy that runs on Apple Silicon](https://github.com/themartiano/try-omarchy)（Show HN 22 分）
-- [Show HN: Prices.eu.org](https://prices.eu.org/)（Show HN 14 分）
+- [Show HN: Prices.eu.org](https://prices.eu.org/)（Show HN 15 分）
 - [Show HN: I built my first MCP to manage Google Ads](https://adchestra.com/)（Show HN 11 分）
-- [Show HN: Moon – track your mood and see what fills and drains it](https://moonapp.lv)（Show HN 9 分）
 - [GPT-6 Astra](https://www.producthunt.com/products/openai)（Product Hunt）OpenAI's most capable model for end-to-end work

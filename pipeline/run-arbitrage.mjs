@@ -3,9 +3,46 @@
 // 注意：查不到 ≠ 没人搬运过（可能下架/改名），产出为候选线索，需人工复核。
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { lookup, isGameGenre } from "./lib/itunes.mjs";
+import { lookup, searchApps, daysSince, isGameGenre } from "./lib/itunes.mjs";
 import { brandTier } from "./lib/brands.mjs";
 import { REGIONS, REGION_CCS, REGION_LABELS } from "./regions.mjs";
+
+// 名称里没有检索价值的词（拿去搜国区只会带偏结果）
+const NAME_STOPWORDS = new Set([
+  "pro", "hd", "lite", "plus", "premium", "app", "free", "game", "games",
+  "mobile", "the", "a", "an", "for", "my", "me", "of",
+]);
+
+function nameTokens(name) {
+  return String(name ?? "")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]+/gu, " ")
+    .split(/\s+/)
+    .filter((t) => t && !NAME_STOPWORDS.has(t));
+}
+
+// 克隆检测 v1：进国候选“未上架国区”≠ 国区没有同概念产品（README：未上架的最大原因
+// 往往是已有本土克隆但名字不同）。按名称关键词搜国区、留同品类结果作“疑似同类”
+// （本土克隆或本土竞品），供人工复核。v1 只搜 App Store 国区（零新增依赖）；
+// 安卓市场/小程序对齐是 v2，等 v1 的命中率被人肉复核过再决定。
+export async function findCnSimilar(app) {
+  const tokens = nameTokens(app.name);
+  if (!tokens.length) return [];
+  // CJK 名称天然整名为一词，直接整名搜；拉丁名取信息量最大的前 3 个词
+  const term = tokens.slice(0, 3).join(" ");
+  const results = await searchApps(term, "cn", 25);
+  const srcTokens = new Set(tokens);
+  const sameGenre = (r) =>
+    (app.category_id != null && r.genre_id != null && r.genre_id === app.category_id) ||
+    (app.category_id == null && app.is_game != null && r.genre_id != null && isGameGenre(r.genre_id) === app.is_game);
+  return results
+    .filter((r) => r.id !== String(app.id) && sameGenre(r))
+    .map((r) => ({ ...r, age_days: daysSince(r.releaseDate), name_overlap: nameTokens(r.name ?? "").filter((t) => srcTokens.has(t)).length }))
+    // 名称无重合的大厂产品基本是同品类噪音（比如搜索词撞上大厂同类），只留名称沾边的大厂
+    .filter((r) => r.name_overlap > 0 || brandTier(r.developer, null) !== "brand")
+    .sort((a, b) => b.name_overlap - a.name_overlap || (a.age_days ?? 9999) - (b.age_days ?? 9999))
+    .slice(0, 3);
+}
 
 export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {}) {
   const dataDir = join(dataRoot, today);
@@ -80,11 +117,17 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {})
     }
     score = Math.min(10, score);
     const gameNote = app.is_game === true && matrix.cn?.available === false ? "（游戏进国需版号，难度高）" : "";
+    // 克隆检测 v1：只对未上架国区的候选做（每候选 1 次搜索请求），失败不影响主流程
+    let cnSimilar = null;
+    if (matrix.cn?.available === false) {
+      try { cnSimilar = await findCnSimilar(app); } catch { /* 检索失败则跳过 */ }
+    }
     let hint = null;
     if (missing.length) {
       if (direction === "in") hint = `进国候选${gameNote}：美区在榜，未上架：${missingNames}`;
       else if (direction === "out") hint = `出海候选：中国区在榜，未上架：${missingNames}`;
       else hint = `跨区机会：${REGION_LABELS[app.region] ?? app.region}区在榜，未上架：${missingNames}`;
+      if (cnSimilar?.length) hint += `；国区疑似同类：${cnSimilar.map((s) => s.name).join("、")}`;
     }
     results.push({
       id: app.id,
@@ -99,6 +142,7 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {})
       releaseDate: app.releaseDate ?? null,
       age_days: app.age_days ?? null,
       regions: matrix,
+      cn_similar: cnSimilar,
       arbitrage_hint: hint,
       missing_regions: missing.map((r) => r.cc),
       caveat: "未上架≠没人搬运过（可能下架/改名），需人工复核",

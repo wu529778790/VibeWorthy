@@ -89,6 +89,22 @@ export async function searchDeveloperApps(name, cc = "us") {
   };
 }
 
+// 关键词搜索某区域 App Store（克隆检测 v1：拿国区同品类结果做“疑似同类”比对）
+export async function searchApps(term, cc, limit = 25) {
+  const j = await fetchJson(
+    `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&country=${cc}&entity=software&limit=${limit}`,
+  );
+  return (j?.results ?? []).map((r) => ({
+    id: String(r.trackId),
+    name: r.trackName ?? null,
+    developer: r.artistName ?? null,
+    releaseDate: r.releaseDate ?? null,
+    genre: r.primaryGenreName ?? null,
+    genre_id: r.primaryGenreId != null ? String(r.primaryGenreId) : null,
+    url: r.trackViewUrl ?? null,
+  }));
+}
+
 export function daysSince(isoDate) {
   if (!isoDate) return null;
   const then = new Date(isoDate).getTime();

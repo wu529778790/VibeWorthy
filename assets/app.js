@@ -88,6 +88,7 @@ async function loadDay(date) {
       is_game: r.is_game ?? null,
       is_indie: r.is_indie ?? null,
       direction: r.direction ?? "cross",
+      cn_similar: r.cn_similar ?? null,
       score: r.score ?? 0,
     });
   }
@@ -210,6 +211,12 @@ function rowHtml(a) {
     const regionLinks = (a.links ?? [])
       .map((cc) => `<a class="region-link" href="https://apps.apple.com/${cc}/app/id${esc(a.id)}" target="_blank" rel="noopener">${esc(REGION_MAP[cc]?.label ?? cc)}</a>`)
       .join(" ");
+    // 克隆检测 v1：进国候选附国区“疑似同类”（本土克隆或竞品，需人工复核）
+    const similar = dir === "in" && Array.isArray(a.cn_similar) ? a.cn_similar : [];
+    const similarLinks = similar.length
+      ? `<span class="region-links">国区疑似同类：${similar.map((s) =>
+          `<a href="${esc(s.url ?? `https://apps.apple.com/cn/app/id${s.id}`)}" target="_blank" rel="noopener" title="${esc(s.developer ?? "")}">${esc(s.name)}</a>`).join("、")}</span>`
+      : "";
     const dirTag = dir === "in" ? `<span class="tag fresh">搬进${homeLabel()}</span>` : dir === "out" ? `<span class="tag new">搬出${homeLabel()}</span>` : `<span class="tag self">跨区</span>`;
     return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
       <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a> ${gameTag(a)} ${brandTag(a)} ${indieHtml(a)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${score}</span></div>
@@ -217,7 +224,7 @@ function rowHtml(a) {
       <div class="c-dev" title="${esc(a.developer ?? "-")}">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${esc(a.evidence)}</div>
       <div class="c-age">${dirTag}</div>
-      <div class="c-hint ${dir === "out" ? "cn" : ""}">${esc(hintOf(a, dir))}${regionLinks ? `<span class="region-links">已上架：${regionLinks}</span>` : ""}</div>
+      <div class="c-hint ${dir === "out" ? "cn" : ""}">${esc(hintOf(a, dir))}${similarLinks}${regionLinks ? `<span class="region-links">已上架：${regionLinks}</span>` : ""}</div>
     </div>`;
   }
   return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">

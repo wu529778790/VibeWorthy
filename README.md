@@ -29,7 +29,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 - `data/<日期>/charts-{区域}.json` — 每日榜单快照：畅销/付费/免费 × 8 个热门区域（美/中/日/韩/台/港/英/德，区域配置在 `pipeline/regions.mjs`，比对依赖历史，从第一天开始积累）
 - `data/<日期>/new-entrants.json` — 榜单新面孔（对比上一快照日）+ 全区域年轻 App 扫描（含上架天数、≤90天 🔥 / ≤30天 🆕、疑似 indie 标记）
-- `data/<日期>/arbitrage.json` — 管道 C：8 区上架矩阵 + 搬运机会候选（进国/出海/跨区机会）
+- `data/<日期>/arbitrage.json` — 管道 C：8 区上架矩阵 + 搬运机会候选（进国/出海/跨区机会）+ 进国候选的国区“疑似同类”检索（克隆检测 v1：App Store 国区关键词搜索，启发式结果需人工复核；安卓市场/小程序对齐是 v2）
 - `data/<日期>/show-hn.json` — Show HN 最近 24h（管道 A 的 Web 半边）
 - `data/<日期>/trustmrr.json` — TrustMRR 每日摘要 + 增量信号（新面孔 / 收入显著变动，diff 基线）
 - `data/<日期>/indiehackers.json` — Indie Hackers 最新列表（自报收入）+ 新面孔 diff

@@ -80,6 +80,7 @@
      "name": "MLB"
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
@@ -130,6 +131,7 @@
      "name": "Skylight App"
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
@@ -180,6 +182,7 @@
      "name": "趣智校园"
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
@@ -223,7 +226,42 @@
      "available": false
     }
    },
-   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
+   "cn_similar": [
+    {
+     "id": "1462856270",
+     "name": "PJ（ピージェイ）-マッチングアプリPJで恋活/婚活/出会い",
+     "developer": "ECLIPSE, INC. (Tokyo)",
+     "releaseDate": "2019-11-17T08:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/pj-%E3%83%94%E3%83%BC%E3%82%B8%E3%82%A7%E3%82%A4-%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%97%E3%83%AApj%E3%81%A7%E6%81%8B%E6%B4%BB-%E5%A9%9A%E6%B4%BB-%E5%87%BA%E4%BC%9A%E3%81%84/id1462856270?uo=4",
+     "age_days": 2483,
+     "name_overlap": 1
+    },
+    {
+     "id": "852801905",
+     "name": "マッチングアプリ タップル",
+     "developer": "Tapple, Inc.",
+     "releaseDate": "2014-05-12T12:22:58Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%97%E3%83%AA-%E3%82%BF%E3%83%83%E3%83%97%E3%83%AB/id852801905?uo=4",
+     "age_days": 4498,
+     "name_overlap": 1
+    },
+    {
+     "id": "1181714424",
+     "name": "出会い系なら【アポる】",
+     "developer": "Daichi Iwashita",
+     "releaseDate": "2016-12-15T09:36:45Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/%E5%87%BA%E4%BC%9A%E3%81%84%E7%B3%BB%E3%81%AA%E3%82%89-%E3%82%A2%E3%83%9D%E3%82%8B/id1181714424?uo=4",
+     "age_days": 3550,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：PJ（ピージェイ）-マッチングアプリPJで恋活/婚活/出会い、マッチングアプリ タップル、出会い系なら【アポる】",
    "missing_regions": [
     "us",
     "cn",
@@ -281,6 +319,7 @@
      "name": "旅行英会話 - Help me Travel"
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
@@ -324,7 +363,20 @@
      "available": false
     }
    },
-   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
+   "cn_similar": [
+    {
+     "id": "1190037209",
+     "name": "楽天リーベイツ: お買い物でポイント高還元",
+     "developer": "Rakuten Group, Inc.",
+     "releaseDate": "2020-12-16T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%BC%E3%83%99%E3%82%A4%E3%83%84-%E3%81%8A%E8%B2%B7%E3%81%84%E7%89%A9%E3%81%A7%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E9%AB%98%E9%82%84%E5%85%83/id1190037209?uo=4",
+     "age_days": 2088,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：楽天リーベイツ: お買い物でポイント高還元",
    "missing_regions": [
     "us",
     "cn",
@@ -381,6 +433,7 @@
      "name": "SHEIN - Shopping Online"
     }
    },
+   "cn_similar": [],
    "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
    "missing_regions": [
     "cn"
@@ -433,6 +486,7 @@
      "name": "アソビュー！：休日の便利でお得な遊び予約アプリ"
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
@@ -482,6 +536,7 @@
      "available": false
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": "跨区机会：日本区在榜，未上架：德国",
    "missing_regions": [
     "de"
@@ -527,6 +582,7 @@
      "available": false
     }
    },
+   "cn_similar": [],
    "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
    "missing_regions": [
     "us",
@@ -585,6 +641,7 @@
      "name": "Japan Airlines"
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
@@ -628,6 +685,7 @@
      "available": false
     }
    },
+   "cn_similar": [],
    "arbitrage_hint": "跨区机会：韩国区在榜，未上架：美国/中国/日本/台湾/香港/英国/德国",
    "missing_regions": [
     "us",
@@ -685,7 +743,31 @@
      "name": "ReelShort - Stream Drama & TV"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "cn_similar": [
+    {
+     "id": "6736356559",
+     "name": "DramaTV - 畅享精彩短剧",
+     "developer": "DramaTV",
+     "releaseDate": "2025-01-08T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramatv-%E7%95%85%E4%BA%AB%E7%B2%BE%E5%BD%A9%E7%9F%AD%E5%89%A7/id6736356559?uo=4",
+     "age_days": 604,
+     "name_overlap": 0
+    },
+    {
+     "id": "6503421271",
+     "name": "Vigloo - Premier Short Dramas",
+     "developer": "Spoonlabs, Inc.",
+     "releaseDate": "2024-06-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
+     "age_days": 796,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaTV - 畅享精彩短剧、Vigloo - Premier Short Dramas",
    "missing_regions": [
     "cn"
    ],
@@ -736,6 +818,7 @@
      "name": "DramaBox - Filme und Dramen"
     }
    },
+   "cn_similar": [],
    "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
    "missing_regions": [
     "cn"
@@ -788,6 +871,7 @@
      "name": "X"
     }
    },
+   "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"

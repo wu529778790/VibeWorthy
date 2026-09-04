@@ -178,7 +178,7 @@ async function writeReport(today, b, c, w = {}) {
   lines.push(
     "",
     "---",
-    "_未上架 ≠ 没人搬运过（可能下架/改名），候选需人工复核。管道 C 的“进国候选”多数来自大厂在榜 App，重点看其中 indie / 新面孔。_",
+    "_未上架 ≠ 没人搬运过（可能下架/改名），候选需人工复核。管道 C 的“进国候选”多数来自大厂在榜 App，重点看其中 indie / 新面孔。进国候选附国区“疑似同类”（App Store 国区关键词检索的启发式结果，需人工确认是否真克隆）。_",
     "",
   );
   await writeFile(join(DATA_ROOT, today, "report.md"), lines.join("\n"));

@@ -1,8 +1,64 @@
 {
- "fetched_at": "2026-09-03T18:11:51.011Z",
+ "fetched_at": "2026-09-04T02:14:32.302Z",
  "compared_against": null,
  "verification": "self-reported",
  "latest": [
+  {
+   "slug": "tweetdelete",
+   "name": "TweetDelete",
+   "tagline": "Clean, filter, and control your digital footprint.",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/tweetdelete"
+  },
+  {
+   "slug": "the-automation-quotient-scorecard",
+   "name": "The Automation Quotient Scorecard",
+   "tagline": "Score your idea before you build it",
+   "revenue_monthly": null,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/the-automation-quotient-scorecard"
+  },
+  {
+   "slug": "opine",
+   "name": "Opine",
+   "tagline": "Anon. poll-based social media; organize the world's opinions",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/opine"
+  },
+  {
+   "slug": "eu-ai-act-governance-cockpit",
+   "name": "EU AI Act Governance Cockpit",
+   "tagline": "Notion + n8n workspace for EU AI Act Article 50 compliance",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/eu-ai-act-governance-cockpit"
+  },
+  {
+   "slug": "automind-ai",
+   "name": "Automind Ai",
+   "tagline": "AutoMind is priced at $45k based on IP and future potential,",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/automind-ai"
+  },
+  {
+   "slug": "tableai",
+   "name": "TableAI",
+   "tagline": "Restaurant operations on WhatsApp. No app to install.",
+   "revenue_monthly": 20000,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/tableai"
+  },
+  {
+   "slug": "optimalcentral",
+   "name": "OptimalCentral",
+   "tagline": "Operating system for your Amazon business",
+   "revenue_monthly": null,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/optimalcentral"
+  },
   {
    "slug": "tripora-ai-3",
    "name": "Tripora AI",
@@ -90,66 +146,73 @@
    "revenue_monthly": 3000,
    "verification": "self-reported",
    "url": "https://www.indiehackers.com/product/minimax-h3"
-  },
-  {
-   "slug": "bookai",
-   "name": "BookAI",
-   "tagline": "AI-powered accounting software for small businesses",
-   "revenue_monthly": null,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/bookai"
-  },
-  {
-   "slug": "iscribby",
-   "name": "iScribby",
-   "tagline": "Draw on screen from anywhere",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/iscribby"
-  },
-  {
-   "slug": "resumio",
-   "name": "Resumio",
-   "tagline": "Create your resume and store locally in JSON format",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/resumio"
-  },
-  {
-   "slug": "dividend-stacker",
-   "name": "Dividend Stacker",
-   "tagline": "Free calculators, calendar & alerts for high-yield ETFs",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/dividend-stacker"
-  },
-  {
-   "slug": "dockamp-webstack-manager",
-   "name": "DockAMP",
-   "tagline": "Web interface to manage webstacks in docker",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/dockamp-webstack-manager"
-  },
-  {
-   "slug": "stet",
-   "name": "STET",
-   "tagline": "AI Agent Visual Platform",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/stet"
-  },
-  {
-   "slug": "cadencz",
-   "name": "Cadencz",
-   "tagline": "Generate a week of social content. Schedule it across every",
-   "revenue_monthly": 1000,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/cadencz"
   }
  ],
  "signals": {
   "new_faces": [
+   {
+    "slug": "tweetdelete",
+    "name": "TweetDelete",
+    "tagline": "Clean, filter, and control your digital footprint.",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/tweetdelete",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "the-automation-quotient-scorecard",
+    "name": "The Automation Quotient Scorecard",
+    "tagline": "Score your idea before you build it",
+    "revenue_monthly": null,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/the-automation-quotient-scorecard",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "opine",
+    "name": "Opine",
+    "tagline": "Anon. poll-based social media; organize the world's opinions",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/opine",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "eu-ai-act-governance-cockpit",
+    "name": "EU AI Act Governance Cockpit",
+    "tagline": "Notion + n8n workspace for EU AI Act Article 50 compliance",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/eu-ai-act-governance-cockpit",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "automind-ai",
+    "name": "Automind Ai",
+    "tagline": "AutoMind is priced at $45k based on IP and future potential,",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/automind-ai",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "tableai",
+    "name": "TableAI",
+    "tagline": "Restaurant operations on WhatsApp. No app to install.",
+    "revenue_monthly": 20000,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/tableai",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "optimalcentral",
+    "name": "OptimalCentral",
+    "tagline": "Operating system for your Amazon business",
+    "revenue_monthly": null,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/optimalcentral",
+    "signal": "new_in_listing"
+   },
    {
     "slug": "tripora-ai-3",
     "name": "Tripora AI",
@@ -247,69 +310,6 @@
     "revenue_monthly": 3000,
     "verification": "self-reported",
     "url": "https://www.indiehackers.com/product/minimax-h3",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "bookai",
-    "name": "BookAI",
-    "tagline": "AI-powered accounting software for small businesses",
-    "revenue_monthly": null,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/bookai",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "iscribby",
-    "name": "iScribby",
-    "tagline": "Draw on screen from anywhere",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/iscribby",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "resumio",
-    "name": "Resumio",
-    "tagline": "Create your resume and store locally in JSON format",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/resumio",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "dividend-stacker",
-    "name": "Dividend Stacker",
-    "tagline": "Free calculators, calendar & alerts for high-yield ETFs",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/dividend-stacker",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "dockamp-webstack-manager",
-    "name": "DockAMP",
-    "tagline": "Web interface to manage webstacks in docker",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/dockamp-webstack-manager",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "stet",
-    "name": "STET",
-    "tagline": "AI Agent Visual Platform",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/stet",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "cadencz",
-    "name": "Cadencz",
-    "tagline": "Generate a week of social content. Schedule it across every",
-    "revenue_monthly": 1000,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/cadencz",
     "signal": "new_in_listing"
    }
   ]

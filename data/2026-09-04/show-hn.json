@@ -1,7 +1,7 @@
 {
  "window_hours": 24,
  "min_points": 3,
- "scanned": 161,
+ "scanned": 150,
  "items": [
   {
    "id": "49545411",
@@ -9,8 +9,8 @@
    "url": "https://compute.cheap/",
    "hn_url": "https://news.ycombinator.com/item?id=49545411",
    "author": "EmiCorleone",
-   "points": 43,
-   "comments": 17,
+   "points": 50,
+   "comments": 20,
    "created_at": "2026-09-03T02:50:47Z",
    "source": "show_hn"
   },
@@ -20,20 +20,9 @@
    "url": "https://adchestra.com/",
    "hn_url": "https://news.ycombinator.com/item?id=49548962",
    "author": "MichalKrk",
-   "points": 13,
+   "points": 14,
    "comments": 10,
    "created_at": "2026-09-03T12:11:44Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49543217",
-   "name": "Show HN: Open source ML programming language playground",
-   "url": "https://sw-ml-study.github.io/sw-mlpl/",
-   "hn_url": "https://news.ycombinator.com/item?id=49543217",
-   "author": "softwarewright",
-   "points": 10,
-   "comments": 0,
-   "created_at": "2026-09-02T22:05:31Z",
    "source": "show_hn"
   },
   {
@@ -42,9 +31,42 @@
    "url": "https://aietalks.com/",
    "hn_url": "https://news.ycombinator.com/item?id=49550578",
    "author": "strickvl",
-   "points": 9,
+   "points": 10,
    "comments": 2,
    "created_at": "2026-09-03T14:43:32Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49550931",
+   "name": "Show HN: Ardent, a code-first agent for non-engineering work",
+   "url": "https://ardent.ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=49550931",
+   "author": "nkohari",
+   "points": 9,
+   "comments": 2,
+   "created_at": "2026-09-03T15:01:24Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49550515",
+   "name": "Show HN: Real-time AI news aggregator with daily digest",
+   "url": "https://aibriefs.news",
+   "hn_url": "https://news.ycombinator.com/item?id=49550515",
+   "author": "michelmi",
+   "points": 9,
+   "comments": 13,
+   "created_at": "2026-09-03T14:39:27Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49550479",
+   "name": "Show HN: I made a word building game supporting anagrams and one handed use",
+   "url": "https://news.ycombinator.com/item?id=49550479",
+   "hn_url": "https://news.ycombinator.com/item?id=49550479",
+   "author": "busymom0",
+   "points": 9,
+   "comments": 1,
+   "created_at": "2026-09-03T14:37:21Z",
    "source": "show_hn"
   },
   {
@@ -59,36 +81,25 @@
    "source": "show_hn"
   },
   {
-   "id": "49543617",
-   "name": "Show HN: Every AI agrees with you. This writes your startup's obituary instead",
-   "url": "https://theyfell.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=49543617",
-   "author": "kyleclouthier",
-   "points": 9,
-   "comments": 7,
-   "created_at": "2026-09-02T22:45:39Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49550931",
-   "name": "Show HN: Ardent, a code-first agent for non-engineering work",
-   "url": "https://ardent.ai/",
-   "hn_url": "https://news.ycombinator.com/item?id=49550931",
-   "author": "nkohari",
-   "points": 7,
-   "comments": 2,
-   "created_at": "2026-09-03T15:01:24Z",
-   "source": "show_hn"
-  },
-  {
    "id": "49549760",
    "name": "Show HN: Litelink – local-first, embedded stream capture into Iceberg tables",
    "url": "https://github.com/nhobin219/litelink",
    "hn_url": "https://news.ycombinator.com/item?id=49549760",
    "author": "jnbh",
-   "points": 7,
+   "points": 8,
    "comments": 2,
    "created_at": "2026-09-03T13:36:00Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49553343",
+   "name": "Show HN: MCP Tool Definition Quality Score (TDQS) Spec",
+   "url": "https://tdqs.dev",
+   "hn_url": "https://news.ycombinator.com/item?id=49553343",
+   "author": "punkpeye",
+   "points": 7,
+   "comments": 0,
+   "created_at": "2026-09-03T17:12:00Z",
    "source": "show_hn"
   },
   {
@@ -97,20 +108,9 @@
    "url": "https://context.apimatic.io/",
    "hn_url": "https://news.ycombinator.com/item?id=49552209",
    "author": "sohaibtariq",
-   "points": 6,
+   "points": 7,
    "comments": 1,
    "created_at": "2026-09-03T16:00:26Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49550515",
-   "name": "Show HN: Real-time AI news aggregator with daily digest",
-   "url": "https://aibriefs.news",
-   "hn_url": "https://news.ycombinator.com/item?id=49550515",
-   "author": "michelmi",
-   "points": 6,
-   "comments": 6,
-   "created_at": "2026-09-03T14:39:27Z",
    "source": "show_hn"
   },
   {
@@ -125,6 +125,28 @@
    "source": "show_hn"
   },
   {
+   "id": "49553877",
+   "name": "Show HN: Bridle: hand your agent's context to a coworker's agent",
+   "url": "https://www.bridle.network/",
+   "hn_url": "https://news.ycombinator.com/item?id=49553877",
+   "author": "withoutshape",
+   "points": 5,
+   "comments": 0,
+   "created_at": "2026-09-03T17:48:22Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49553092",
+   "name": "Show HN: A gravity simulator where forces propagate at the speed of light",
+   "url": "https://github.com/alessandro-pioli/AstroCausal_Engine",
+   "hn_url": "https://news.ycombinator.com/item?id=49553092",
+   "author": "alessandropioli",
+   "points": 5,
+   "comments": 0,
+   "created_at": "2026-09-03T16:54:08Z",
+   "source": "show_hn"
+  },
+  {
    "id": "49550460",
    "name": "Show HN: ForkForensics – recovers a deleted GitHub repo's history from forks",
    "url": "https://github.com/siris9476/forkforensics",
@@ -136,36 +158,47 @@
    "source": "show_hn"
   },
   {
-   "id": "49544338",
-   "name": "Show HN: Redactle LLM Leaderboard",
-   "url": "https://redactle.net/llm-leaderboard",
-   "hn_url": "https://news.ycombinator.com/item?id=49544338",
-   "author": "pampas",
-   "points": 5,
-   "comments": 1,
-   "created_at": "2026-09-03T00:11:55Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49543967",
-   "name": "Show HN: Slop University",
-   "url": "https://slop.university/",
-   "hn_url": "https://news.ycombinator.com/item?id=49543967",
-   "author": "benswift",
-   "points": 5,
+   "id": "49556678",
+   "name": "Show HN: Sirenfall, a civil defense siren synthesized in Web Audio",
+   "url": "https://sirenfall.live/",
+   "hn_url": "https://news.ycombinator.com/item?id=49556678",
+   "author": "beeswaxpat",
+   "points": 4,
    "comments": 0,
-   "created_at": "2026-09-02T23:21:41Z",
+   "created_at": "2026-09-03T20:44:48Z",
    "source": "show_hn"
   },
   {
-   "id": "49540277",
-   "name": "Show HN: Codeknow – Architecture health scores for any codebase, no LLM needed",
-   "url": "https://github.com/asalsali/codeknow",
-   "hn_url": "https://news.ycombinator.com/item?id=49540277",
-   "author": "alexjsalsali",
-   "points": 5,
+   "id": "49555956",
+   "name": "Show HN: We built client-side AST SEO audits for a Next.js CMS to avoid LLM lag",
+   "url": "https://github.com/nextblock-cms/nextblock",
+   "hn_url": "https://news.ycombinator.com/item?id=49555956",
+   "author": "nextblock",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-03T19:59:19Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49553359",
+   "name": "Show HN: Model – A Minimal Python ORM for MySQL and SQLite",
+   "url": "https://github.com/el1s7/model",
+   "hn_url": "https://news.ycombinator.com/item?id=49553359",
+   "author": "el1s7",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-03T17:13:33Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49550904",
+   "name": "Show HN: Mainly – Self-hosted mail client built for multiple domains",
+   "url": "https://mainly.crnst8.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=49550904",
+   "author": "flowerpil",
+   "points": 4,
    "comments": 2,
-   "created_at": "2026-09-02T18:21:21Z",
+   "created_at": "2026-09-03T15:00:21Z",
    "source": "show_hn"
   },
   {
@@ -177,6 +210,28 @@
    "points": 4,
    "comments": 1,
    "created_at": "2026-09-03T14:09:53Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49550126",
+   "name": "Show HN: Keydris - Check what an agent is allowed to do before it runs",
+   "url": "https://keydris.com",
+   "hn_url": "https://news.ycombinator.com/item?id=49550126",
+   "author": "ahmed89",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-03T14:08:01Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49550016",
+   "name": "Show HN: A benchmark for flight search intent",
+   "url": "https://fjmatrix.github.io/flight-search-intent-eval/",
+   "hn_url": "https://news.ycombinator.com/item?id=49550016",
+   "author": "rabbit_1",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-03T13:59:00Z",
    "source": "show_hn"
   },
   {
@@ -224,113 +279,58 @@
    "source": "show_hn"
   },
   {
-   "id": "49540894",
-   "name": "Show HN: Cinderella – value a half-finished GitHub repo",
-   "url": "https://cinderella.fyi/worth",
-   "hn_url": "https://news.ycombinator.com/item?id=49540894",
-   "author": "toddy_flogsit",
-   "points": 4,
-   "comments": 1,
-   "created_at": "2026-09-02T19:06:30Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49540561",
-   "name": "Show HN: Arbitale – emergent choose your own adventure game",
-   "url": "https://www.arbitale.com",
-   "hn_url": "https://news.ycombinator.com/item?id=49540561",
-   "author": "ezclap",
-   "points": 4,
-   "comments": 1,
-   "created_at": "2026-09-02T18:42:26Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49553343",
-   "name": "Show HN: MCP Tool Definition Quality Score (TDQS) Spec",
-   "url": "https://tdqs.dev",
-   "hn_url": "https://news.ycombinator.com/item?id=49553343",
-   "author": "punkpeye",
+   "id": "49558529",
+   "name": "Show HN: Photosynthesis – iPhone app captures from 2 lenses, stitches to 1 photo",
+   "url": "https://apps.apple.com/us/app/photosynthesis-2-lens-camera/id6780102370",
+   "hn_url": "https://news.ycombinator.com/item?id=49558529",
+   "author": "sajomes",
    "points": 3,
    "comments": 0,
-   "created_at": "2026-09-03T17:12:00Z",
+   "created_at": "2026-09-03T23:26:46Z",
    "source": "show_hn"
   },
   {
-   "id": "49550904",
-   "name": "Show HN: Mainly – Self-hosted mail client built for multiple domains",
-   "url": "https://mainly.crnst8.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=49550904",
-   "author": "flowerpil",
-   "points": 3,
-   "comments": 0,
-   "created_at": "2026-09-03T15:00:21Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49550126",
-   "name": "Show HN: Keydris - Check what an agent is allowed to do before it runs",
-   "url": "https://keydris.com",
-   "hn_url": "https://news.ycombinator.com/item?id=49550126",
-   "author": "ahmed89",
-   "points": 3,
-   "comments": 0,
-   "created_at": "2026-09-03T14:08:01Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49550066",
-   "name": "Show HN: VT Code – My attempt at building a coding-agent harness",
-   "url": "https://github.com/vinhnx/VTCode",
-   "hn_url": "https://news.ycombinator.com/item?id=49550066",
-   "author": "vinhnx",
-   "points": 3,
-   "comments": 1,
-   "created_at": "2026-09-03T14:03:24Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49550016",
-   "name": "Show HN: A benchmark for flight search intent",
-   "url": "https://fjmatrix.github.io/flight-search-intent-eval/",
-   "hn_url": "https://news.ycombinator.com/item?id=49550016",
-   "author": "rabbit_1",
-   "points": 3,
-   "comments": 0,
-   "created_at": "2026-09-03T13:59:00Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49549747",
-   "name": "Show HN: Pangolin – SSO and WireGuard instead of API keys for LLM access",
-   "url": "https://github.com/fosrl/pangolin",
-   "hn_url": "https://news.ycombinator.com/item?id=49549747",
-   "author": "miloschwartz",
-   "points": 3,
-   "comments": 1,
-   "created_at": "2026-09-03T13:35:01Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49549643",
-   "name": "Show HN: Royalty free UI avatars for Figma/React",
-   "url": "https://radianui.com/resources/avatar",
-   "hn_url": "https://news.ycombinator.com/item?id=49549643",
-   "author": "Ashmit72",
-   "points": 3,
-   "comments": 0,
-   "created_at": "2026-09-03T13:27:19Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49549107",
-   "name": "Show HN: Hot. Dog. Bench. Mark. The AI benchmark we deserve",
-   "url": "https://hotdogbenchmark.lol/",
-   "hn_url": "https://news.ycombinator.com/item?id=49549107",
-   "author": "naniel",
+   "id": "49557694",
+   "name": "Show HN: We replaced the pelican benchmark with a hippo",
+   "url": "https://hippo.ryansailab.com",
+   "hn_url": "https://news.ycombinator.com/item?id=49557694",
+   "author": "codemax98",
    "points": 3,
    "comments": 2,
-   "created_at": "2026-09-03T12:28:21Z",
+   "created_at": "2026-09-03T21:57:25Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49557688",
+   "name": "Show HN: DrawDB Pro – design database schemas for your team and agents",
+   "url": "https://www.drawdb.app/",
+   "hn_url": "https://news.ycombinator.com/item?id=49557688",
+   "author": "1ilit",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-09-03T21:56:51Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49555267",
+   "name": "Show HN: Devbar – Point at what to change. Leave a comment. Your agent ships it",
+   "url": "https://devbar.sh",
+   "hn_url": "https://news.ycombinator.com/item?id=49555267",
+   "author": "linesofcode",
+   "points": 3,
+   "comments": 3,
+   "created_at": "2026-09-03T19:19:42Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49553980",
+   "name": "Show HN: MesaOS – An operating system written from scratch in Rust",
+   "url": "https://github.com/crackanimad0r/MesaOS",
+   "hn_url": "https://news.ycombinator.com/item?id=49553980",
+   "author": "crackanimador",
+   "points": 3,
+   "comments": 9,
+   "created_at": "2026-09-03T17:56:50Z",
    "source": "show_hn"
   }
  ]

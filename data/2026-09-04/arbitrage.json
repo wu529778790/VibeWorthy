@@ -35,282 +35,231 @@
  ],
  "candidates": [
   {
-   "id": "497716362",
-   "name": "TonalEnergy Tuner & Metronome",
-   "developer": "TonalEnergy, Inc",
-   "category": "Music",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2012-02-17T16:24:35-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #13（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "TonalEnergy 调音器—节拍器"
-    },
-    "jp": {
-     "available": true,
-     "name": "TonalEnergyチューナーとメトロノーム"
-    },
-    "kr": {
-     "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
-    },
-    "tw": {
-     "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
-    },
-    "hk": {
-     "available": true,
-     "name": "TonalEnergy 調音器—節拍器"
-    },
-    "gb": {
-     "available": true,
-     "name": "TonalEnergy Tuner & Metronome"
-    },
-    "de": {
-     "available": true,
-     "name": "TonalEnergy Stimmgerät & Metro"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "916366645",
-   "name": "Procreate Pocket",
-   "developer": "Savage Interactive Pty Ltd",
-   "category": "Graphics & Design",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2014-12-17T14:48:10-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #15（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "jp": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "kr": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "tw": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "hk": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "gb": {
-     "available": true,
-     "name": "Procreate Pocket"
-    },
-    "de": {
-     "available": true,
-     "name": "Procreate Pocket"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6800616114",
-   "name": "play_music_theory",
-   "developer": "TALA RAE SCHLOSSBERG",
-   "category": "Music",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2026-08-19T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #24（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "jp": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "kr": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "tw": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "hk": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "gb": {
-     "available": true,
-     "name": "play_music_theory"
-    },
-    "de": {
-     "available": true,
-     "name": "play_music_theory"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "379485721",
-   "name": "Blood Type Diet®",
-   "developer": "D'Adamo Personalized Nutrition®",
-   "category": "Health & Fitness",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2010-07-06T15:43:41-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #28（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "jp": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "kr": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "tw": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "hk": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "gb": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    },
-    "de": {
-     "available": true,
-     "name": "Blood Type Diet®"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1303222868",
-   "name": "Paprika Recipe Manager 3",
-   "developer": "Hindsight Labs LLC",
-   "category": "Food & Drink",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2017-11-15T03:55:29-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #31（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Paprika食谱管理3"
-    },
-    "jp": {
-     "available": true,
-     "name": "Paprika レシピ・マネージャー３"
-    },
-    "kr": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "tw": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "hk": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "gb": {
-     "available": true,
-     "name": "Paprika Recipe Manager 3"
-    },
-    "de": {
-     "available": true,
-     "name": "Paprika Rezept-Manager 3"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "288419283",
-   "name": "RadarScope",
-   "developer": "Base Velocity, LLC",
-   "category": "Weather",
+   "id": "363590051",
+   "name": "Netflix",
+   "developer": "Netflix, Inc.",
+   "category": "Entertainment",
    "is_game": false,
    "is_indie": null,
    "score": 5,
    "direction": "in",
    "source_region": "us",
-   "releaseDate": "2019-02-12T00:00:00-07:00",
-   "age_days": null,
+   "releaseDate": "2010-04-01T20:41:34Z",
+   "age_days": 5999,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #32（美国）"
+     "evidence": "grossing 榜 #96（美国）"
     },
     "cn": {
      "available": false
     },
     "jp": {
      "available": true,
-     "name": "RadarScope"
+     "name": "Netflix"
     },
     "kr": {
      "available": true,
-     "name": "RadarScope"
+     "name": "Netflix"
+    },
+    "tw": {
+     "available": true,
+     "name": "Netflix"
+    },
+    "hk": {
+     "available": true,
+     "name": "Netflix"
+    },
+    "gb": {
+     "available": true,
+     "name": "Netflix"
+    },
+    "de": {
+     "available": true,
+     "name": "Netflix"
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "360256797",
+   "name": "10bii Financial Calculator",
+   "developer": "K2 Cashflow, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-10-04T21:57:03Z",
+   "age_days": 5813,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #46（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "jp": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "kr": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "tw": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "hk": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "gb": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "de": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6153,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #77（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2281,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1175031995",
+   "name": "My Lightning Tracker Pro",
+   "developer": "JRustonApps B.V.",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-11-16T15:56:17Z",
+   "age_days": 3578,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
     },
     "tw": {
      "available": false
@@ -320,265 +269,118 @@
     },
     "gb": {
      "available": true,
-     "name": "RadarScope"
+     "name": "My Lightning Tracker Pro"
     },
     "de": {
      "available": true,
-     "name": "RadarScope"
+     "name": "Mein Blitz-Tracker Pro"
     }
    },
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港",
    "missing_regions": [
     "cn",
+    "jp",
+    "kr",
     "tw",
     "hk"
    ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "405835358",
-   "name": "MilGPS",
-   "developer": "Cascode Labs Pty Ltd",
-   "category": "Navigation",
+   "id": "894811756",
+   "name": "PromptSmart Pro - Teleprompter",
+   "developer": "PromptSmart",
+   "category": "Photo & Video",
    "is_game": false,
    "is_indie": null,
-   "score": 3,
-   "direction": "cross",
+   "score": 4,
+   "direction": "in",
    "source_region": "us",
-   "releaseDate": "2010-12-01T15:24:59-07:00",
-   "age_days": null,
+   "releaseDate": "2014-08-14T01:27:37Z",
+   "age_days": 4404,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #36（美国）"
+     "evidence": "paid 榜 #92（美国）"
     },
     "cn": {
-     "available": true,
-     "name": "MilGPS"
+     "available": false
     },
     "jp": {
-     "available": true,
-     "name": "MilGPS"
+     "available": false
     },
     "kr": {
-     "available": true,
-     "name": "MilGPS"
+     "available": false
     },
     "tw": {
-     "available": true,
-     "name": "MilGPS"
+     "available": false
     },
     "hk": {
-     "available": true,
-     "name": "MilGPS"
+     "available": false
     },
     "gb": {
      "available": true,
-     "name": "MilGPS"
+     "name": "PromptSmart Pro - Teleprompter"
     },
     "de": {
-     "available": true,
-     "name": "MilGPS"
+     "available": false
     }
    },
-   "arbitrage_hint": null,
-   "missing_regions": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "404990064",
-   "name": "SkyView®",
-   "developer": "Terminal Eleven LLC",
-   "category": "Education",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2010-12-10T14:27:03-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #37（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "jp": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "kr": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "tw": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "hk": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "gb": {
-     "available": true,
-     "name": "SkyView®"
-    },
-    "de": {
-     "available": true,
-     "name": "SkyView®"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "586149216",
-   "name": "Monash FODMAP Diet",
-   "developer": "Monash University",
-   "category": "Medical",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2012-12-17T10:43:36-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #40（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "jp": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "kr": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "tw": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "hk": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "gb": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    },
-    "de": {
-     "available": true,
-     "name": "Monash FODMAP Diet"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "963034692",
-   "name": "Streaks",
-   "developer": "Crunchy Bagel",
-   "category": "Health & Fitness",
-   "is_game": false,
-   "is_indie": null,
-   "score": 3,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2015-05-31T19:53:36-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #41（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Streaks"
-    },
-    "jp": {
-     "available": true,
-     "name": "Streaks"
-    },
-    "kr": {
-     "available": true,
-     "name": "Streaks"
-    },
-    "tw": {
-     "available": true,
-     "name": "Streaks"
-    },
-    "hk": {
-     "available": true,
-     "name": "Streaks"
-    },
-    "gb": {
-     "available": true,
-     "name": "Streaks"
-    },
-    "de": {
-     "available": true,
-     "name": "Streaks"
-    }
-   },
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1010311475",
-   "name": "QuickBend: Conduit Bending",
-   "developer": "Bret Hardman",
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
    "category": "Productivity",
    "is_game": false,
    "is_indie": null,
-   "score": 3,
+   "score": 2,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2015-07-28T09:04:32-07:00",
-   "age_days": null,
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5609,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #42（美国）"
+     "evidence": "paid 榜 #96（美国）"
     },
     "cn": {
      "available": true,
-     "name": "QuickBend: Conduit Bending"
+     "name": "Site Audit Pro"
     },
     "jp": {
      "available": true,
-     "name": "QuickBend: Conduit Bending"
+     "name": "Site Audit Pro"
     },
     "kr": {
      "available": true,
-     "name": "QuickBend: Conduit Bending"
+     "name": "Site Audit Pro"
     },
     "tw": {
      "available": true,
-     "name": "QuickBend: Conduit Bending"
+     "name": "Site Audit Pro"
     },
     "hk": {
      "available": true,
-     "name": "QuickBend: Conduit Bending"
+     "name": "Site Audit Pro"
     },
     "gb": {
      "available": true,
-     "name": "QuickBend: Conduit Bending"
+     "name": "Site Audit Pro"
     },
     "de": {
      "available": true,
-     "name": "QuickBend: Conduit Bending"
+     "name": "Site Audit Pro"
     }
    },
    "arbitrage_hint": null,
@@ -586,207 +388,409 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1406710800",
-   "name": "Stardew Valley",
-   "developer": "ConcernedApe",
-   "category": "Games",
-   "is_game": true,
+   "id": "601159497",
+   "name": "ecMobile",
+   "developer": "e-Courier, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-02-16T00:22:27Z",
+   "age_days": 4948,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5334,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #68（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6471,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "535509415",
+   "name": "Costco",
+   "developer": "Costco Wholesale Corporation",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-07-06T15:08:48Z",
+   "age_days": 5172,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5375,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "327228455",
+   "name": "Chipotle",
+   "developer": "Chipotle Mexican Grill",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-08-25T02:35:35Z",
+   "age_days": 6218,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "542613198",
+   "name": "BAND - App for all groups",
+   "developer": "NAVER Corp.",
+   "category": "Social Networking",
+   "is_game": false,
    "is_indie": null,
    "score": 5,
    "direction": "in",
    "source_region": "us",
-   "releaseDate": "2018-10-24T00:00:00-07:00",
-   "age_days": null,
+   "releaseDate": "2012-08-07T10:52:32Z",
+   "age_days": 5140,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #11（美国）"
+     "evidence": "free 榜 #98（美国）"
     },
     "cn": {
      "available": false
     },
     "jp": {
      "available": true,
-     "name": "Stardew Valley 「スターデューバレー」"
+     "name": "BAND"
     },
     "kr": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "밴드-모임이 쉬워진다!"
     },
     "tw": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "BAND"
     },
     "hk": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "BAND"
     },
     "gb": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "BAND - App for all groups"
     },
     "de": {
      "available": true,
-     "name": "Stardew Valley"
+     "name": "BAND - App for all groups"
     }
    },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
    "missing_regions": [
     "cn"
    ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "824305459",
-   "name": "Papa's Freezeria To Go!",
-   "developer": "Flipline Studios",
-   "category": "Games",
-   "is_game": true,
+   "id": "490179405",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "category": "Business",
+   "is_game": false,
    "is_indie": null,
-   "score": 5,
-   "direction": "in",
+   "score": 2,
+   "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2014-02-26T15:08:16-07:00",
-   "age_days": null,
+   "releaseDate": "2012-01-06T19:59:32Z",
+   "age_days": 5354,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #16（美国）"
+     "evidence": "free 榜 #100（美国）"
     },
     "cn": {
-     "available": false
+     "available": true,
+     "name": "Okta Verify"
     },
     "jp": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "Okta Verify"
     },
     "kr": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "Okta Verify"
     },
     "tw": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "Okta Verify"
     },
     "hk": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "Okta Verify"
     },
     "gb": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "Okta Verify"
     },
     "de": {
      "available": true,
-     "name": "Papa's Freezeria To Go!"
+     "name": "Okta Verify"
     }
    },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1461751938",
-   "name": "Purple Place - Classic Games",
-   "developer": "Semyon Popov",
-   "category": "Games",
-   "is_game": true,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2019-05-17T15:03:24-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #17（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Purple Place - Classic Games"
-    },
-    "kr": {
-     "available": true,
-     "name": "Purple Place - Classic Games"
-    },
-    "tw": {
-     "available": true,
-     "name": "Purple Place - Classic Games"
-    },
-    "hk": {
-     "available": true,
-     "name": "Purple Place - Classic Games"
-    },
-    "gb": {
-     "available": true,
-     "name": "Purple Place - Classic Games"
-    },
-    "de": {
-     "available": true,
-     "name": "Purple Place - Classic Games"
-    }
-   },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6758328352",
-   "name": "Scritchy Scratchy",
-   "developer": "Funday Games ApS",
-   "category": "Games",
-   "is_game": true,
-   "is_indie": null,
-   "score": 5,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2026-03-18T00:00:00-07:00",
-   "age_days": null,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #18（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Scritchy Scratchy"
-    },
-    "kr": {
-     "available": true,
-     "name": "Scritchy Scratchy"
-    },
-    "tw": {
-     "available": true,
-     "name": "Scritchy Scratchy"
-    },
-    "hk": {
-     "available": true,
-     "name": "Scritchy Scratchy"
-    },
-    "gb": {
-     "available": true,
-     "name": "Scritchy Scratchy"
-    },
-    "de": {
-     "available": true,
-     "name": "Scritchy Scratchy"
-    }
-   },
-   "arbitrage_hint": "进国候选（游戏进国需版号，难度高）：美区在榜，未上架：中国",
-   "missing_regions": [
-    "cn"
-   ],
+   "arbitrage_hint": null,
+   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

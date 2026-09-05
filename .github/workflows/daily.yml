@@ -26,6 +26,9 @@ jobs:
       - run: node pipeline/run-all.mjs
         env:
           TRUSTMRR_API_KEY: ${{ secrets.TRUSTMRR_API_KEY }}
+          # Turso 历史库(可选):留空则跳过入库与库上聚合,insights 回退本地文件聚合
+          TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+          TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
       # 不用 git-auto-commit：它只 fetch 不 rebase，管道运行期间若有人推代码会 non-fast-forward 失败。
       # 这里先 rebase 到最新 main 再推，跑 12 分钟也能安全落库。
       - name: Commit and push data

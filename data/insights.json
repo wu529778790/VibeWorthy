@@ -1,0 +1,2837 @@
+{
+ "generated_at": "2026-09-05T04:03:14.952Z",
+ "as_of": "2026-09-05",
+ "window_days": 28,
+ "source": "turso",
+ "verdict_label": {
+  "build": "建议做",
+  "watch": "继续观察",
+  "skip": "仅记录"
+ },
+ "verdicts": {
+  "app:6764310415": {
+   "v": "watch",
+   "why": "≤30 天新 App 连续 3 天在榜(de paid #24)"
+  },
+  "app:6737597349": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6504849169": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1633243177": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:598581396": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6445905219": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6746705608": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6749560544": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1449584007": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:554937499": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:837860959": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1094038347": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1114127463": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6670190133": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1476649036": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6670324846": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:363590051": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1621065119": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:324684580": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1098157959": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:335709058": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:894811756": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:1642601792": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:432850619": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:378503081": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:321369231": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6778029370": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6805551476": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6803520068": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6776989370": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6763393160": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6759263107": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6759667009": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6799752217": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6764247964": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6780387121": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6795320999": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6804568449": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6762182398": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6800214956": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6799366732": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6741567125": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6801989232": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6793744610": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6778309357": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6802565793": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6802250148": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6794137719": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6801659619": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6760122905": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6803310427": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6745190566": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6801799964": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6759154440": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6802031722": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6754172711": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6800616114": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6801787689": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6761587218": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6756961871": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6783288687": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6762803589": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6801980968": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6757541297": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6794272967": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6797274503": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6748751735": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6760700928": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6797458927": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6742777315": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6748305249": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6762023973": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6758373798": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6793950109": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6797827645": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6768917844": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6786316806": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6792978953": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6770125662": {
+   "v": "skip",
+   "why": "首日冲榜,持续性未确认"
+  },
+  "app:6760777178": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6792431474": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6764482952": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6793052963": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6794754217": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6753077755": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6789872736": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6787897705": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6793255843": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6749251466": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6793892368": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6788413784": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6762442041": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6792072690": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6786938491": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6787857278": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6756641135": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6756641249": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6474194438": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6786810709": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6762959682": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6757729278": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6779987526": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6772103820": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6789723496": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6758200096": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6786115854": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6780478751": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6785557805": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6787942323": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6790034925": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6790176176": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6785438432": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6781998623": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6787380177": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6754014411": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6785533800": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6779936477": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6756707358": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6776153321": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6783653484": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6786246807": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6766455615": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6779939767": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6785542417": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6762812850": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6784084452": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6783366739": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6761046326": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6763737180": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6757693216": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6759634099": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6746944662": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6782311773": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6762765238": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6777932800": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6760749740": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6782233144": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6781601630": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6776477513": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6779676299": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6756371706": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6761920228": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6761360838": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "app:6778099993": {
+   "v": "skip",
+   "why": "持续性不足(在榜 2 天)"
+  },
+  "web:trustmrr:stack-influence": {
+   "v": "build",
+   "why": "近 30 天验证收入 $965,373(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:le19emetrou": {
+   "v": "build",
+   "why": "近 30 天验证收入 $842(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:currency-converter-1": {
+   "v": "build",
+   "why": "近 30 天验证收入 $1,116(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:tdd": {
+   "v": "build",
+   "why": "近 30 天验证收入 $2,504(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:supaste": {
+   "v": "build",
+   "why": "近 30 天验证收入 $2,903(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:stealth-company-17": {
+   "v": "build",
+   "why": "近 30 天验证收入 $857,622(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:yew": {
+   "v": "build",
+   "why": "近 30 天验证收入 $115,286(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:dataexpert-techcreator": {
+   "v": "build",
+   "why": "近 30 天验证收入 $158,455(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:avenue-ticketing-inc": {
+   "v": "build",
+   "why": "近 30 天验证收入 $502,645(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:llm-gateway": {
+   "v": "build",
+   "why": "近 30 天验证收入 $251,768(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:indexsy-consulting-ltd": {
+   "v": "build",
+   "why": "近 30 天验证收入 $123,495(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:comp-ai": {
+   "v": "build",
+   "why": "近 30 天验证收入 $703,483(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:anonymous-startup": {
+   "v": "build",
+   "why": "近 30 天验证收入 $486,690(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:hypeproxies": {
+   "v": "build",
+   "why": "近 30 天验证收入 $333,879(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:myplots": {
+   "v": "build",
+   "why": "近 30 天验证收入 $337,959(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:gumroad": {
+   "v": "build",
+   "why": "近 30 天验证收入 $7,143,938(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:stan": {
+   "v": "build",
+   "why": "近 30 天验证收入 $2,844,652(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:easytools-sp-z-o-o": {
+   "v": "build",
+   "why": "近 30 天验证收入 $2,703,570(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:brand-on-demand-inc": {
+   "v": "build",
+   "why": "近 30 天验证收入 $985,051(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:chatbase": {
+   "v": "build",
+   "why": "近 30 天验证收入 $865,869(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:stealth-company-37": {
+   "v": "build",
+   "why": "近 30 天验证收入 $608,017(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:divine-widgets": {
+   "v": "build",
+   "why": "近 30 天验证收入 $6,215(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:insect-bite-id": {
+   "v": "build",
+   "why": "近 30 天验证收入 $3,855(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:anonymous-startup-46": {
+   "v": "build",
+   "why": "近 30 天验证收入 $3,698(支付渠道验证),规模已起"
+  },
+  "web:trustmrr:quran-unlock": {
+   "v": "build",
+   "why": "近 30 天验证收入 $676(支付渠道验证),规模已起"
+  },
+  "web:indiehackers:formind": {
+   "v": "watch",
+   "why": "自报收入 $500/mo(未验证),可作线索"
+  },
+  "web:indiehackers:scanara": {
+   "v": "watch",
+   "why": "自报收入 $8,000/mo(未验证),可作线索"
+  },
+  "web:indiehackers:programmers-venture": {
+   "v": "watch",
+   "why": "自报收入 $5,000/mo(未验证),可作线索"
+  },
+  "web:indiehackers:clippanda": {
+   "v": "watch",
+   "why": "自报收入 $500/mo(未验证),可作线索"
+  },
+  "web:trustmrr:beroomie-rooms-roommates": {
+   "v": "watch",
+   "why": "验证收入 $229/30天——关注能否连续增长"
+  },
+  "web:trustmrr:localdock": {
+   "v": "watch",
+   "why": "验证收入 $272/30天——关注能否连续增长"
+  },
+  "web:indiehackers:dwellshift": {
+   "v": "watch",
+   "why": "自报收入 $2,434/mo(未验证),可作线索"
+  },
+  "web:indiehackers:huluflow": {
+   "v": "watch",
+   "why": "自报收入 $10,000/mo(未验证),可作线索"
+  },
+  "web:indiehackers:traffix-ads": {
+   "v": "watch",
+   "why": "自报收入 $150,000/mo(未验证),可作线索"
+  },
+  "web:show_hn:49562157": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49561280": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49565399": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49564393": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49563492": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49561903": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49560595": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49556678": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49564984": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49563463": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49558529": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49555956": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49555267": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49566216": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49564974": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49564588": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49563992": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49563913": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49563390": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49562246": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49561949": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49561299": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49560962": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:indiehackers:tokpayoutcalculator": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:missive-2": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:cometflow-space": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:editpdfly": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:sajutong": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:tam": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:hookpilot": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:leadtrapper": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:deepreachai": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:stride-coach": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:desh-via": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:reportly": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:iplogs": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:resumeatlas-3": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:producthunt:1240758": {
+   "v": "skip",
+   "why": "发布信号,无收入证据"
+  },
+  "web:show_hn:49545411": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49539913": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49548962": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49548821": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49543617": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49543217": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49550578": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49539043": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49552209": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49550931": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49549760": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49548526": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49539671": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49550460": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49544338": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49543967": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49540277": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49539954": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49550515": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49550141": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49549487": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49549111": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49549079": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49545945": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49540894": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49540561": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49539792": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49539359": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49539111": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49550904": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:trustmrr:analythos": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:autovod": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:thehundred": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:decoai": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:pray-screen-time-quran-focus": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:emmitech": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:show_hn:49553343": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49553877": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49553092": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49553252": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49553359": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49553255": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49552687": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:trustmrr:mapster": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:kinectnovaai": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:ddmarketer": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:trustmrr:mort": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:show_hn:49557694": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49557688": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49567437": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49562219": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49565243": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49571537": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49571563": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49568379": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49571566": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49568876": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49567346": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49567206": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49572780": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49571102": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49569940": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49569723": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49568932": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49565530": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49564980": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:show_hn:49564921": {
+   "v": "skip",
+   "why": "热度不足"
+  },
+  "web:trustmrr:search-your-screen": {
+   "v": "skip",
+   "why": "验证收入尚小"
+  },
+  "web:indiehackers:revertix": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:the-savor-method": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:oddinote": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:my-portal": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:auditai": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:mivee": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:grading-hunt": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  },
+  "web:indiehackers:upcard": {
+   "v": "skip",
+   "why": "自报收入低或未知"
+  }
+ },
+ "apps": [
+  {
+   "id": "6764310415",
+   "days": 3,
+   "best_rank": 24,
+   "region": "de",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 24,
+   "latest_age": 15,
+   "is_indie": 0,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "Wobbly Life",
+   "category": "Spiele",
+   "best_region": "de",
+   "verdict": "watch",
+   "why": "≤30 天新 App 连续 3 天在榜(de paid #24)",
+   "url": "https://apps.apple.com/de/app/id6764310415"
+  },
+  {
+   "id": "6737597349",
+   "days": 2,
+   "best_rank": 93,
+   "region": "hk",
+   "chart": "free",
+   "brand_new": false,
+   "latest_rank": 93,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "DeepSeek - AI 智能助手",
+   "category": "生產力",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/hk/app/id6737597349"
+  },
+  {
+   "id": "6504849169",
+   "days": 2,
+   "best_rank": 70,
+   "region": "gb",
+   "chart": "free",
+   "brand_new": false,
+   "latest_rank": 70,
+   "latest_age": 783,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-04",
+   "name": "NetShort - Popular Dramas & TV",
+   "category": "Entertainment",
+   "best_region": "gb",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/gb/app/id6504849169"
+  },
+  {
+   "id": "1633243177",
+   "days": 2,
+   "best_rank": 81,
+   "region": "de",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 81,
+   "latest_age": 1416,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-04",
+   "name": "Ableton Note",
+   "category": "Musik",
+   "best_region": "de",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/de/app/id1633243177"
+  },
+  {
+   "id": "598581396",
+   "days": 2,
+   "best_rank": 71,
+   "region": "kr",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 71,
+   "latest_age": 4837,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-04",
+   "name": "Kingdom Rush Frontiers TD",
+   "category": "게임",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/kr/app/id598581396"
+  },
+  {
+   "id": "6445905219",
+   "days": 2,
+   "best_rank": 52,
+   "region": "kr",
+   "chart": "free",
+   "brand_new": false,
+   "latest_rank": 52,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "DramaBox - 영화와 숏폼 드라마",
+   "category": "엔터테인먼트",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/kr/app/id6445905219"
+  },
+  {
+   "id": "6746705608",
+   "days": 2,
+   "best_rank": 66,
+   "region": "hk",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 83,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "AutoSnore: 鼾聲記錄工具",
+   "category": "醫藥",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/hk/app/id6746705608"
+  },
+  {
+   "id": "6749560544",
+   "days": 2,
+   "best_rank": 56,
+   "region": "hk",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 56,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "魔王城物語",
+   "category": "遊戲",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/hk/app/id6749560544"
+  },
+  {
+   "id": "1449584007",
+   "days": 2,
+   "best_rank": 83,
+   "region": "jp",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 83,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Koala Sampler • Beat Maker",
+   "category": "ミュージック",
+   "best_region": "jp",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/jp/app/id1449584007"
+  },
+  {
+   "id": "554937499",
+   "days": 2,
+   "best_rank": 77,
+   "region": "gb",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 77,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Earn to Die",
+   "category": "Games",
+   "best_region": "gb",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/gb/app/id554937499"
+  },
+  {
+   "id": "837860959",
+   "days": 2,
+   "best_rank": 41,
+   "region": "hk",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 65,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "迷你地鐵",
+   "category": "遊戲",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/hk/app/id837860959"
+  },
+  {
+   "id": "1094038347",
+   "days": 2,
+   "best_rank": 48,
+   "region": "jp",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 95,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "君しかいない",
+   "category": "ゲーム",
+   "best_region": "jp",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/jp/app/id1094038347"
+  },
+  {
+   "id": "1114127463",
+   "days": 2,
+   "best_rank": 66,
+   "region": "kr",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 97,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Reigns",
+   "category": "게임",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/kr/app/id1114127463"
+  },
+  {
+   "id": "6670190133",
+   "days": 2,
+   "best_rank": 68,
+   "region": "kr",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 88,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "도라에몽의 팥빵 가게 스토리",
+   "category": "게임",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/kr/app/id6670190133"
+  },
+  {
+   "id": "1476649036",
+   "days": 2,
+   "best_rank": 90,
+   "region": "kr",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 97,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Pascal's Wager",
+   "category": "게임",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/kr/app/id1476649036"
+  },
+  {
+   "id": "6670324846",
+   "days": 2,
+   "best_rank": 79,
+   "region": "jp",
+   "chart": "free",
+   "brand_new": false,
+   "latest_rank": 94,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Grok 生成AI",
+   "category": "仕事効率化",
+   "best_region": "jp",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/jp/app/id6670324846"
+  },
+  {
+   "id": "363590051",
+   "days": 2,
+   "best_rank": 79,
+   "region": "us",
+   "chart": "grossing",
+   "brand_new": false,
+   "latest_rank": 98,
+   "latest_age": 6000,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "Netflix",
+   "category": "Entertainment",
+   "best_region": "us",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/us/app/id363590051"
+  },
+  {
+   "id": "1621065119",
+   "days": 2,
+   "best_rank": 36,
+   "region": "tw",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 86,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "逆轉裁判123成步堂精選集",
+   "category": "遊戲",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/tw/app/id1621065119"
+  },
+  {
+   "id": "324684580",
+   "days": 2,
+   "best_rank": 90,
+   "region": "tw",
+   "chart": "free",
+   "brand_new": false,
+   "latest_rank": 92,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Spotify - 音樂和 Podcast",
+   "category": "音樂",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/tw/app/id324684580"
+  },
+  {
+   "id": "1098157959",
+   "days": 2,
+   "best_rank": 77,
+   "region": "de",
+   "chart": "grossing",
+   "brand_new": false,
+   "latest_rank": 88,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Evony",
+   "category": "Spiele",
+   "best_region": "de",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/de/app/id1098157959"
+  },
+  {
+   "id": "335709058",
+   "days": 2,
+   "best_rank": 73,
+   "region": "us",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 76,
+   "latest_age": 6154,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "Stylebook",
+   "category": "Lifestyle",
+   "best_region": "us",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/us/app/id335709058"
+  },
+  {
+   "id": "894811756",
+   "days": 2,
+   "best_rank": 81,
+   "region": "us",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 86,
+   "latest_age": 4405,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "PromptSmart Pro - Teleprompter",
+   "category": "Photo & Video",
+   "best_region": "us",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/us/app/id894811756"
+  },
+  {
+   "id": "1642601792",
+   "days": 2,
+   "best_rank": 85,
+   "region": "de",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 97,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "The Past Within",
+   "category": "Spiele",
+   "best_region": "de",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/de/app/id1642601792"
+  },
+  {
+   "id": "432850619",
+   "days": 2,
+   "best_rank": 91,
+   "region": "de",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 91,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "FL Studio Mobile",
+   "category": "Musik",
+   "best_region": "de",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/de/app/id432850619"
+  },
+  {
+   "id": "378503081",
+   "days": 2,
+   "best_rank": 72,
+   "region": "tw",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 83,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "Groundwire: VoIP SIP Softphone",
+   "category": "生產力工具",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/tw/app/id378503081"
+  },
+  {
+   "id": "321369231",
+   "days": 2,
+   "best_rank": 86,
+   "region": "gb",
+   "chart": "paid",
+   "brand_new": false,
+   "latest_rank": 86,
+   "latest_age": null,
+   "is_indie": null,
+   "is_game": null,
+   "latest_day": "2026-09-05",
+   "name": "WORMS",
+   "category": "Games",
+   "best_region": "gb",
+   "verdict": "skip",
+   "why": "持续性不足(在榜 2 天)",
+   "url": "https://apps.apple.com/gb/app/id321369231"
+  },
+  {
+   "id": "6778029370",
+   "days": 2,
+   "best_rank": 22,
+   "region": "hk",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 22,
+   "latest_age": 0,
+   "is_indie": 0,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "九格生死战",
+   "category": "遊戲",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/hk/app/id6778029370"
+  },
+  {
+   "id": "6805551476",
+   "days": 2,
+   "best_rank": 20,
+   "region": "tw",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 27,
+   "latest_age": 2,
+   "is_indie": 1,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "馬克 01",
+   "category": "健康與健身",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/tw/app/id6805551476"
+  },
+  {
+   "id": "6803520068",
+   "days": 2,
+   "best_rank": 9,
+   "region": "de",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 9,
+   "latest_age": 2,
+   "is_indie": 0,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "Ameline PWN Generator",
+   "category": "Lifestyle",
+   "best_region": "de",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/de/app/id6803520068"
+  },
+  {
+   "id": "6776989370",
+   "days": 2,
+   "best_rank": 68,
+   "region": "de",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 85,
+   "latest_age": 2,
+   "is_indie": 1,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "MotionCam Pro: RAW Capture",
+   "category": "Photo & Video",
+   "best_region": "de",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/de/app/id6776989370"
+  },
+  {
+   "id": "6763393160",
+   "days": 2,
+   "best_rank": 3,
+   "region": "kr",
+   "chart": "free",
+   "brand_new": true,
+   "latest_rank": 3,
+   "latest_age": 3,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "Chipotle 한국",
+   "category": "음식 및 음료",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/kr/app/id6763393160"
+  },
+  {
+   "id": "6759263107",
+   "days": 2,
+   "best_rank": 79,
+   "region": "gb",
+   "chart": "free",
+   "brand_new": true,
+   "latest_rank": 98,
+   "latest_age": 2,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "Autodarts: Darts Scorer",
+   "category": "Sports",
+   "best_region": "gb",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/gb/app/id6759263107"
+  },
+  {
+   "id": "6759667009",
+   "days": 2,
+   "best_rank": 8,
+   "region": "jp",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 8,
+   "latest_age": 3,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "超増税都市",
+   "category": "ゲーム",
+   "best_region": "jp",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/jp/app/id6759667009"
+  },
+  {
+   "id": "6799752217",
+   "days": 2,
+   "best_rank": 36,
+   "region": "kr",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 36,
+   "latest_age": 3,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "Zad Archery: Idle RPG",
+   "category": "게임",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/kr/app/id6799752217"
+  },
+  {
+   "id": "6764247964",
+   "days": 2,
+   "best_rank": 71,
+   "region": "kr",
+   "chart": "grossing",
+   "brand_new": true,
+   "latest_rank": 78,
+   "latest_age": 3,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "로그W: 리메인즈 오브 갓",
+   "category": "게임",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/kr/app/id6764247964"
+  },
+  {
+   "id": "6780387121",
+   "days": 2,
+   "best_rank": 67,
+   "region": "hk",
+   "chart": "grossing",
+   "brand_new": true,
+   "latest_rank": 67,
+   "latest_age": 3,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "瘋狂水世界",
+   "category": "遊戲",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/hk/app/id6780387121"
+  },
+  {
+   "id": "6795320999",
+   "days": 2,
+   "best_rank": 91,
+   "region": "cn",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 91,
+   "latest_age": 4,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "CanPhone",
+   "category": "Utilities",
+   "best_region": "cn",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/cn/app/id6795320999"
+  },
+  {
+   "id": "6804568449",
+   "days": 2,
+   "best_rank": 57,
+   "region": "tw",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 88,
+   "latest_age": 6,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "Gimme Sunshine",
+   "category": "Health & Fitness",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/tw/app/id6804568449"
+  },
+  {
+   "id": "6762182398",
+   "days": 2,
+   "best_rank": 38,
+   "region": "hk",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 38,
+   "latest_age": 6,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "After Inc. Scenario Creator",
+   "category": "工具程式",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/hk/app/id6762182398"
+  },
+  {
+   "id": "6800214956",
+   "days": 2,
+   "best_rank": 37,
+   "region": "cn",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 37,
+   "latest_age": 8,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "钱包续航",
+   "category": "财务",
+   "best_region": "cn",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/cn/app/id6800214956"
+  },
+  {
+   "id": "6799366732",
+   "days": 2,
+   "best_rank": 63,
+   "region": "jp",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 69,
+   "latest_age": 7,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "宵闇のレリクス",
+   "category": "ゲーム",
+   "best_region": "jp",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/jp/app/id6799366732"
+  },
+  {
+   "id": "6741567125",
+   "days": 2,
+   "best_rank": 11,
+   "region": "tw",
+   "chart": "grossing",
+   "brand_new": true,
+   "latest_rank": 12,
+   "latest_age": 7,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "塔塔冒險隊",
+   "category": "遊戲",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/tw/app/id6741567125"
+  },
+  {
+   "id": "6801989232",
+   "days": 2,
+   "best_rank": 12,
+   "region": "hk",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 12,
+   "latest_age": 8,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "的士及網約車綜合練習",
+   "category": "教育",
+   "best_region": "hk",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/hk/app/id6801989232"
+  },
+  {
+   "id": "6793744610",
+   "days": 2,
+   "best_rank": 20,
+   "region": "gb",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 78,
+   "latest_age": 4,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "2AM CAM",
+   "category": "Photo & Video",
+   "best_region": "gb",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/gb/app/id6793744610"
+  },
+  {
+   "id": "6778309357",
+   "days": 2,
+   "best_rank": 6,
+   "region": "tw",
+   "chart": "grossing",
+   "brand_new": true,
+   "latest_rank": 6,
+   "latest_age": 8,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "嘎嘎特攻",
+   "category": "遊戲",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/tw/app/id6778309357"
+  },
+  {
+   "id": "6802565793",
+   "days": 2,
+   "best_rank": 88,
+   "region": "cn",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 88,
+   "latest_age": 10,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "我不想当班主任-班主任工作台&教师工作台&班级管理",
+   "category": "Utilities",
+   "best_region": "cn",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/cn/app/id6802565793"
+  },
+  {
+   "id": "6802250148",
+   "days": 2,
+   "best_rank": 33,
+   "region": "kr",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 33,
+   "latest_age": 10,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "Island Survival : Castaway",
+   "category": "게임",
+   "best_region": "kr",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/kr/app/id6802250148"
+  },
+  {
+   "id": "6794137719",
+   "days": 2,
+   "best_rank": 75,
+   "region": "tw",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 81,
+   "latest_age": 10,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "Super 606 Drums - Drum Machine",
+   "category": "Music",
+   "best_region": "tw",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/tw/app/id6794137719"
+  },
+  {
+   "id": "6801659619",
+   "days": 2,
+   "best_rank": 70,
+   "region": "gb",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 86,
+   "latest_age": 12,
+   "is_indie": null,
+   "is_game": 0,
+   "latest_day": "2026-09-05",
+   "name": "20 Shot",
+   "category": "Photo & Video",
+   "best_region": "gb",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/gb/app/id6801659619"
+  },
+  {
+   "id": "6760122905",
+   "days": 2,
+   "best_rank": 46,
+   "region": "cn",
+   "chart": "paid",
+   "brand_new": true,
+   "latest_rank": 49,
+   "latest_age": 13,
+   "is_indie": null,
+   "is_game": 1,
+   "latest_day": "2026-09-05",
+   "name": "江城创业记",
+   "category": "游戏",
+   "best_region": "cn",
+   "verdict": "skip",
+   "why": "首日冲榜,持续性未确认",
+   "url": "https://apps.apple.com/cn/app/id6760122905"
+  }
+ ],
+ "web": [
+  {
+   "source": "trustmrr",
+   "external_id": "stack-influence",
+   "days": 2,
+   "first_day": "2026-09-03",
+   "revenue": 965373.47,
+   "points": 0,
+   "name": "Stack Influence",
+   "url": "https://trustmrr.com/startup/stack-influence",
+   "category": "Marketing",
+   "tagline": "Micro Creator marketing platform for eComm brands.",
+   "last_day": "2026-09-05",
+   "revenue_delta": 0.20218240083867667,
+   "verdict": "build",
+   "why": "近 30 天验证收入 $965,373(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "le19emetrou",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 842.2720182448828,
+   "points": 0,
+   "name": "le19emetrou",
+   "url": "https://trustmrr.com/startup/le19emetrou",
+   "category": "E-commerce",
+   "tagline": "The 19emetrou is a ready-to-scale e-commerce brand built around a unique, highly attractive golf bottle opener. Strong market traction has already been demonstrated in France, with a ROAS of 14. The b",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $842(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "currency-converter-1",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 1116.03,
+   "points": 0,
+   "name": "Dolar App",
+   "url": "https://trustmrr.com/startup/currency-converter-1",
+   "category": "Fintech",
+   "tagline": "Stay informed and make better decisions with real-time updates and analysis of the dollar exchange rate in the US and Latin America.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $1,116(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "tdd",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 2504.27,
+   "points": 0,
+   "name": "TDD - Tracking Device Detector",
+   "url": "https://trustmrr.com/startup/tdd",
+   "category": "Security",
+   "tagline": "Scan any room for hidden cameras and tracking devices with 4 detection tools. Detect Bluetooth trackers, find spy cameras, and protect your privacy wherever you go.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $2,504(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "supaste",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 2903.4,
+   "points": 0,
+   "name": "Supaste",
+   "url": "https://trustmrr.com/startup/supaste",
+   "category": "Productivity",
+   "tagline": "Supaste saves your clipboard and screenshots in a beautiful visual history, automatically grouped by type, app, and custom categories, so you can search, find, and paste anything back in seconds.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $2,903(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "stealth-company-17",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 857621.6111514034,
+   "points": 0,
+   "name": "Anonymous startup",
+   "url": "https://trustmrr.com/startup/stealth-company-17",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $857,622(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "yew",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 115286.4,
+   "points": 0,
+   "name": "yew",
+   "url": "https://trustmrr.com/startup/yew",
+   "category": "SaaS",
+   "tagline": "AI-powered Cronus Zen scripts for every game you play — lifetime updates included.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $115,286(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "dataexpert-techcreator",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 158455.2121655145,
+   "points": 0,
+   "name": "DataExpert / TechCreator",
+   "url": "https://trustmrr.com/startup/dataexpert-techcreator",
+   "category": "Education",
+   "tagline": "DataExpert.io is a data engineering education company that empowers data engineers to level up their skills and become content creators as well!",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $158,455(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "avenue-ticketing-inc",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 502645.14,
+   "points": 0,
+   "name": "Avenue Ticketing, Inc.",
+   "url": "https://trustmrr.com/startup/avenue-ticketing-inc",
+   "category": "Entertainment",
+   "tagline": "Modern tech-enabled ticketing/going-out platform, being able to book events, movies and restaurant tables.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $502,645(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "llm-gateway",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 251767.86,
+   "points": 0,
+   "name": "LLM Gateway",
+   "url": "https://trustmrr.com/startup/llm-gateway",
+   "category": "Artificial Intelligence",
+   "tagline": "LLM Gateway is an open-source API gateway for Large Language Models (LLMs). It acts as a middleware between your applications and various LLM providers, allowing you to: - Route requests to multiple L",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $251,768(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "indexsy-consulting-ltd",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 123495.27,
+   "points": 0,
+   "name": "Indexsy",
+   "url": "https://trustmrr.com/startup/indexsy-consulting-ltd",
+   "category": "Marketing",
+   "tagline": "Buy seo services from us",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $123,495(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "comp-ai",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 703483.47,
+   "points": 0,
+   "name": "Comp AI",
+   "url": "https://trustmrr.com/startup/comp-ai",
+   "category": "Artificial Intelligence",
+   "tagline": "The fastest way to get compliant with cyber security frameworks like SOC 2 and ISO 27001.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $703,483(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "anonymous-startup",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 486690.28,
+   "points": 0,
+   "name": "Anonymous startup",
+   "url": "https://trustmrr.com/startup/anonymous-startup",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $486,690(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "hypeproxies",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 333879.31,
+   "points": 0,
+   "name": "HypeProxies",
+   "url": "https://trustmrr.com/startup/hypeproxies",
+   "category": "Security",
+   "tagline": "The fastest proxy infrastructure with unlimited bandwidth. Purpose-built for data collection and web scraping at scale. Over $100M in e-commerce purchases through our proxy software.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $333,879(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "myplots",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 337959.12,
+   "points": 0,
+   "name": "MyPlots",
+   "url": "https://trustmrr.com/startup/myplots",
+   "category": "SaaS",
+   "tagline": "Discover the events worth showing up for, grab your tickets in seconds, and host your own — all on the platform built for real-life moments.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $337,959(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "gumroad",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 7143937.999999995,
+   "points": 0,
+   "name": "Gumroad",
+   "url": "https://trustmrr.com/startup/gumroad",
+   "category": "E-commerce",
+   "tagline": "Go from 0 to $1",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $7,143,938(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "stan",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 2844651.94697744,
+   "points": 0,
+   "name": "Stan",
+   "url": "https://trustmrr.com/startup/stan",
+   "category": "Content Creation",
+   "tagline": "Stan enables people to make living and work for themselves.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $2,844,652(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "easytools-sp-z-o-o",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 2703570.4649458947,
+   "points": 0,
+   "name": "easytools",
+   "url": "https://trustmrr.com/startup/easytools-sp-z-o-o",
+   "category": "E-commerce",
+   "tagline": "Sell digital products easier than ever before",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $2,703,570(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "brand-on-demand-inc",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 985050.97,
+   "points": 0,
+   "name": "Brand On Demand, Inc.",
+   "url": "https://trustmrr.com/startup/brand-on-demand-inc",
+   "category": "E-commerce",
+   "tagline": "Supliful is an all-in-one platform for Creators to launch and operate a scalable CPG brand. Our approach unifies the entire business cycle – from product selection all the way through e-commerce enabl",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $985,051(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "chatbase",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 865869.17,
+   "points": 0,
+   "name": "Chatbase",
+   "url": "https://trustmrr.com/startup/chatbase",
+   "tagline": "Create an AI chatbot for your business. Charge during checkout.",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $865,869(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "stealth-company-37",
+   "days": 1,
+   "first_day": "2026-09-03",
+   "revenue": 608016.77,
+   "points": 0,
+   "name": "Anonymous startup",
+   "url": "https://trustmrr.com/startup/stealth-company-37",
+   "last_day": "2026-09-03",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $608,017(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "divine-widgets",
+   "days": 1,
+   "first_day": "2026-09-04",
+   "revenue": 6215.39,
+   "points": 0,
+   "name": "Divine Widgets",
+   "url": "https://trustmrr.com/startup/divine-widgets",
+   "tagline": "Christian Bible Widget App for Women",
+   "last_day": "2026-09-04",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $6,215(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "insect-bite-id",
+   "days": 1,
+   "first_day": "2026-09-04",
+   "revenue": 3855.38,
+   "points": 0,
+   "name": "Insect Bite ID",
+   "url": "https://trustmrr.com/startup/insect-bite-id",
+   "category": "Artificial Intelligence",
+   "tagline": "Snap a photo to identify insect bites in seconds with AI. Get confidence scores, bite care advice, and track bites over time for extra peace of mind.",
+   "last_day": "2026-09-04",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $3,855(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "anonymous-startup-46",
+   "days": 1,
+   "first_day": "2026-09-04",
+   "revenue": 3698.15,
+   "points": 0,
+   "name": "Anonymous startup",
+   "url": "https://trustmrr.com/startup/anonymous-startup-46",
+   "last_day": "2026-09-04",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $3,698(支付渠道验证),规模已起"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "quran-unlock",
+   "days": 1,
+   "first_day": "2026-09-04",
+   "revenue": 675.79,
+   "points": 0,
+   "name": "Quran Unlock",
+   "url": "https://trustmrr.com/startup/quran-unlock",
+   "category": "Mobile Apps",
+   "tagline": "Read Quran to Unlock Apps",
+   "last_day": "2026-09-04",
+   "verdict": "build",
+   "why": "近 30 天验证收入 $676(支付渠道验证),规模已起"
+  },
+  {
+   "source": "indiehackers",
+   "external_id": "formind",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": 500,
+   "points": 0,
+   "name": "Formind",
+   "url": "https://www.indiehackers.com/product/formind",
+   "tagline": "Convert any photo to clean line drawing",
+   "last_day": "2026-09-05",
+   "verdict": "watch",
+   "why": "自报收入 $500/mo(未验证),可作线索"
+  },
+  {
+   "source": "indiehackers",
+   "external_id": "scanara",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": 8000,
+   "points": 0,
+   "name": "Scanara",
+   "url": "https://www.indiehackers.com/product/scanara",
+   "tagline": "EU Ai Act mapped to your codebase",
+   "last_day": "2026-09-05",
+   "verdict": "watch",
+   "why": "自报收入 $8,000/mo(未验证),可作线索"
+  },
+  {
+   "source": "indiehackers",
+   "external_id": "programmers-venture",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": 5000,
+   "points": 0,
+   "name": "Programmers Venture",
+   "url": "https://www.indiehackers.com/product/programmers-venture",
+   "tagline": "AI-Native & Custom Software Engineering Agency for Startups",
+   "last_day": "2026-09-05",
+   "verdict": "watch",
+   "why": "自报收入 $5,000/mo(未验证),可作线索"
+  },
+  {
+   "source": "indiehackers",
+   "external_id": "clippanda",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": 500,
+   "points": 0,
+   "name": "clippanda",
+   "url": "https://www.indiehackers.com/product/clippanda",
+   "tagline": "Download any public video in true source quality",
+   "last_day": "2026-09-05",
+   "verdict": "watch",
+   "why": "自报收入 $500/mo(未验证),可作线索"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "beroomie-rooms-roommates",
+   "days": 1,
+   "first_day": "2026-09-04",
+   "revenue": 229.33,
+   "points": 0,
+   "name": "BeRoomie - Rooms & Roommates",
+   "url": "https://trustmrr.com/startup/beroomie-rooms-roommates",
+   "last_day": "2026-09-04",
+   "verdict": "watch",
+   "why": "验证收入 $229/30天——关注能否连续增长"
+  },
+  {
+   "source": "trustmrr",
+   "external_id": "localdock",
+   "days": 1,
+   "first_day": "2026-09-04",
+   "revenue": 272.25,
+   "points": 0,
+   "name": "Localdock",
+   "url": "https://trustmrr.com/startup/localdock",
+   "category": "Developer Tools",
+   "tagline": "Localdock license for one device",
+   "last_day": "2026-09-04",
+   "verdict": "watch",
+   "why": "验证收入 $272/30天——关注能否连续增长"
+  },
+  {
+   "source": "indiehackers",
+   "external_id": "dwellshift",
+   "days": 1,
+   "first_day": "2026-09-05",
+   "revenue": 2434,
+   "points": 0,
+   "name": "DwellShift",
+   "url": "https://www.indiehackers.com/product/dwellshift",
+   "tagline": "Turn Any Room Into a Space You Love with AI Room Design",
+   "last_day": "2026-09-05",
+   "verdict": "watch",
+   "why": "自报收入 $2,434/mo(未验证),可作线索"
+  },
+  {
+   "source": "indiehackers",
+   "external_id": "huluflow",
+   "days": 1,
+   "first_day": "2026-09-05",
+   "revenue": 10000,
+   "points": 0,
+   "name": "HuluFlow",
+   "url": "https://www.indiehackers.com/product/huluflow",
+   "tagline": "scrape public pages into workflows",
+   "last_day": "2026-09-05",
+   "verdict": "watch",
+   "why": "自报收入 $10,000/mo(未验证),可作线索"
+  },
+  {
+   "source": "indiehackers",
+   "external_id": "traffix-ads",
+   "days": 1,
+   "first_day": "2026-09-05",
+   "revenue": 150000,
+   "points": 0,
+   "name": "TRAFFIX ADS",
+   "url": "https://www.indiehackers.com/product/traffix-ads",
+   "tagline": "TraffixAds.com - is an Official Telegram Ads reseller",
+   "last_day": "2026-09-05",
+   "verdict": "watch",
+   "why": "自报收入 $150,000/mo(未验证),可作线索"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49562157",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 16,
+   "name": "Show HN: Prices.eu.org",
+   "url": "https://prices.eu.org/",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49561280",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 9,
+   "name": "Show HN: Interactive map of the Japanese address system",
+   "url": "https://japanmap.fyi",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49565399",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 5,
+   "name": "Show HN: Give every agent the right data, access and context to get work done",
+   "url": "https://lanes.sh/showcase/agentic-fleet",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49564393",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 6,
+   "name": "Show HN: SiteTweak – a browser extension to modify any website",
+   "url": "https://chromewebstore.google.com/detail/sitetweak-edit-any-site-w/jnhmhgddbeljneddgcpglgchbdheakbk",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49563492",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 5,
+   "name": "Show HN: Agent Sandboxes with GPUs from $0.20/hr",
+   "url": "https://tama.computer/",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49561903",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 5,
+   "name": "Show HN: Aurict – An open-source Terminal AI",
+   "url": "https://github.com/aurict/aurict",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49560595",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 5,
+   "name": "Show HN: Word42, a wordprocessor inspired by MS Word and Abiword",
+   "url": "https://word42.org/",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49556678",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 5,
+   "name": "Show HN: Sirenfall, a civil defense siren synthesized in Web Audio",
+   "url": "https://sirenfall.live/",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49564984",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 6,
+   "name": "Show HN: Declick – Turn an OpenAPI Spec, MCP Server or SQLite DB into a CLI",
+   "url": "https://github.com/ucsandman/declick",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49563463",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 4,
+   "name": "Show HN: Million Bricks – a 3D tower of one million bricks you can buy for $10",
+   "url": "https://www.millionbrickshomepage.com",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49558529",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 4,
+   "name": "Show HN: Photosynthesis – iPhone app captures from 2 lenses, stitches to 1 photo",
+   "url": "https://apps.apple.com/us/app/photosynthesis-2-lens-camera/id6780102370",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49555956",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 4,
+   "name": "Show HN: We built client-side AST SEO audits for a Next.js CMS to avoid LLM lag",
+   "url": "https://github.com/nextblock-cms/nextblock",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49555267",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 5,
+   "name": "Show HN: Devbar – Point at what to change. Leave a comment. Your agent ships it",
+   "url": "https://devbar.sh",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49566216",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 3,
+   "name": "Show HN: Llama – Self-Hosted OSS Alternatives to Vercel and Supabase",
+   "url": "https://apps.lla.ma/",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49564974",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 4,
+   "name": "Show HN: Sentrint, Ship AI features without losing sleep",
+   "url": "https://sentrint.com/",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  },
+  {
+   "source": "show_hn",
+   "external_id": "49564588",
+   "days": 2,
+   "first_day": "2026-09-04",
+   "revenue": null,
+   "points": 3,
+   "name": "Show HN: Webmcp-react v1.0.0 (React hooks for agents to use WebMCP)",
+   "url": "https://github.com/agentcathq/webmcp-react",
+   "last_day": "2026-09-05",
+   "verdict": "skip",
+   "why": "热度不足"
+  }
+ ],
+ "arbitrage": [],
+ "tips": []
+}

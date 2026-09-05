@@ -1,8 +1,48 @@
 {
- "fetched_at": "2026-09-04T22:14:13.285Z",
+ "fetched_at": "2026-09-05T04:03:09.118Z",
  "compared_against": "2026-09-04T16:08:25.402Z",
  "verification": "self-reported",
  "latest": [
+  {
+   "slug": "dwellshift",
+   "name": "DwellShift",
+   "tagline": "Turn Any Room Into a Space You Love with AI Room Design",
+   "revenue_monthly": 2434,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/dwellshift"
+  },
+  {
+   "slug": "huluflow",
+   "name": "HuluFlow",
+   "tagline": "scrape public pages into workflows",
+   "revenue_monthly": 10000,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/huluflow"
+  },
+  {
+   "slug": "revertix",
+   "name": "Revertix",
+   "tagline": "WordPress backups, staging and site migration in one",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/revertix"
+  },
+  {
+   "slug": "the-savor-method",
+   "name": "The SAVOR Method™",
+   "tagline": "Mind. Body. Spirit. A Better Relationship With You.",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/the-savor-method"
+  },
+  {
+   "slug": "oddinote",
+   "name": "Oddinote",
+   "tagline": "Project Management",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/oddinote"
+  },
   {
    "slug": "my-portal",
    "name": "my-Portal",
@@ -106,50 +146,55 @@
    "revenue_monthly": 8000,
    "verification": "self-reported",
    "url": "https://www.indiehackers.com/product/scanara"
-  },
-  {
-   "slug": "tam",
-   "name": "Tam",
-   "tagline": "Governed delivery platform for mixed human & AI teams",
-   "revenue_monthly": 61,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/tam"
-  },
-  {
-   "slug": "hookpilot",
-   "name": "Hookpilot",
-   "tagline": "Webhook delivery, monitoring & reliability for SaaS teams",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/hookpilot"
-  },
-  {
-   "slug": "leadtrapper",
-   "name": "LeadTrapper",
-   "tagline": "Google Maps Lead Generation & WhatsApp Bulk Sender",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/leadtrapper"
-  },
-  {
-   "slug": "deepreachai",
-   "name": "DeepReachAI",
-   "tagline": "Your AI Employee for Outbound Sales",
-   "revenue_monthly": null,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/deepreachai"
-  },
-  {
-   "slug": "stride-coach",
-   "name": "Stride Coach",
-   "tagline": "Personalized running plans, no account required",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/stride-coach"
   }
  ],
  "signals": {
   "new_faces": [
+   {
+    "slug": "dwellshift",
+    "name": "DwellShift",
+    "tagline": "Turn Any Room Into a Space You Love with AI Room Design",
+    "revenue_monthly": 2434,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/dwellshift",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "huluflow",
+    "name": "HuluFlow",
+    "tagline": "scrape public pages into workflows",
+    "revenue_monthly": 10000,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/huluflow",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "revertix",
+    "name": "Revertix",
+    "tagline": "WordPress backups, staging and site migration in one",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/revertix",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "the-savor-method",
+    "name": "The SAVOR Method™",
+    "tagline": "Mind. Body. Spirit. A Better Relationship With You.",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/the-savor-method",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "oddinote",
+    "name": "Oddinote",
+    "tagline": "Project Management",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/oddinote",
+    "signal": "new_in_listing"
+   },
    {
     "slug": "my-portal",
     "name": "my-Portal",

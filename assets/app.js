@@ -21,6 +21,15 @@ function ageHtml(a) {
 }
 const indieHtml = (a) => (a.is_indie ? `<span class="tag indie">疑似 indie</span>` : "");
 
+// 结论层(insights.json 由管道在库上聚合后落为静态文件):build→★ 建议做,watch→△ 继续观察
+let VERDICTS = null; // { "app:<id>": {v, why}, ... }
+const VERDICT_LABEL = { build: "建议做", watch: "继续观察" };
+function verdictChip(key) {
+  const v = VERDICTS?.[key];
+  if (!v || v.v === "skip") return "";
+  return `<span class="tag ${v.v}" title="${esc(v.why ?? "")}">${v.v === "build" ? "★" : "△"} ${VERDICT_LABEL[v.v]}</span>`;
+}
+
 let dates = [];
 let regions = []; // [{cc, label}]，来自 data/index.json
 let idx = -1;
@@ -174,7 +183,7 @@ function hintOf(a, dir) {
 function rowHtml(a) {
   if (a.type === "showhn") {
     return `<div class="row" data-region="web">
-      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a><span class="tag hn">Show HN</span></div>
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:show_hn:${a.id.slice(3)}`)}<span class="tag hn">Show HN</span></div>
       <div class="c-cat">Web</div>
       <div class="c-dev" title="${esc(a.developer ?? "—")}">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${a.points ?? 0} 分 · ${a.comments ?? 0} 评</div>
@@ -187,7 +196,7 @@ function rowHtml(a) {
       ? `<span class="tag ${a.revenue_delta >= 0 ? "fresh" : "nothing"}">${a.revenue_delta >= 0 ? "+" : ""}${Math.round(a.revenue_delta * 100)}%</span>`
       : "";
     return `<div class="row" data-region="web">
-      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${move}<span class="tag verified">✔ 验证收入</span>${a.on_sale ? `<span class="tag sale">出售中</span>` : ""}</div>
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:trustmrr:${a.id.slice(3)}`)}${move}<span class="tag verified">✔ 验证收入</span>${a.on_sale ? `<span class="tag sale">出售中</span>` : ""}</div>
       <div class="c-cat" title="${esc(a.category ?? "Web 产品")}">${esc(a.category ?? "Web 产品")}</div>
       <div class="c-dev" title="收入经支付渠道验证（数据源 TrustMRR）">TrustMRR</div>
       <div class="c-rank">近30天 ${rev}</div>
@@ -198,7 +207,7 @@ function rowHtml(a) {
     const rev = a.revenue_monthly != null ? `自报 $${Math.round(a.revenue_monthly).toLocaleString("en-US")}/mo` : (a.source === "indiehackers" ? "自报收入未知" : "");
     const pub = a.published ? a.published.slice(0, 10) : "";
     return `<div class="row" data-region="web">
-      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a><span class="tag ${a.source === "producthunt" ? "hn" : "self"}">${esc(a.sourceLabel)}</span></div>
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:${a.source}:${a.id.slice(3)}`)}<span class="tag ${a.source === "producthunt" ? "hn" : "self"}">${esc(a.sourceLabel)}</span></div>
       <div class="c-cat">Web</div>
       <div class="c-dev" title="${pub || "-"}">${pub || "-"}</div>
       <div class="c-rank">${esc(a.tagline ?? "")}${rev ? ` <span class="tag game">${esc(rev)}</span>` : ""}</div>
@@ -219,7 +228,7 @@ function rowHtml(a) {
       : "";
     const dirTag = dir === "in" ? `<span class="tag fresh">搬进${homeLabel()}</span>` : dir === "out" ? `<span class="tag new">搬出${homeLabel()}</span>` : `<span class="tag self">跨区</span>`;
     return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
-      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a> ${gameTag(a)} ${brandTag(a)} ${indieHtml(a)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${score}</span></div>
+      <div class="c-app"><a href="https://apps.apple.com/${esc(a.region || "us")}/app/id${esc(a.id)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a> ${gameTag(a)} ${brandTag(a)} ${indieHtml(a)}${verdictChip(`arb:${a.id}`)}<span class="score-chip" title="可执行度：应用>游戏，indie/年轻/榜位强加分，单一市场空缺加分">可执行 ${score}</span></div>
       <div class="c-cat" title="${esc(a.category ?? "-")}">${esc(a.category ?? "-")}</div>
       <div class="c-dev" title="${esc(a.developer ?? "-")}">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${esc(a.evidence)}</div>
@@ -228,7 +237,7 @@ function rowHtml(a) {
     </div>`;
   }
   return `<div class="row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}">
-    <div class="c-app"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a> ${gameTag(a)} ${brandTag(a)} ${indieHtml(a)}</div>
+    <div class="c-app"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a> ${gameTag(a)} ${brandTag(a)} ${indieHtml(a)}${verdictChip(`app:${a.id}`)}</div>
     <div class="c-cat" title="${esc(a.category ?? "-")}">${esc(a.category ?? "-")}</div>
     <div class="c-dev" title="${esc(a.developer ?? "-")}">${esc(a.developer ?? "-")}</div>
     <div class="c-rank">${esc(rankText(a))}</div>
@@ -433,6 +442,8 @@ function syncChips() {
 }
 
 async function init() {
+  // 结论层快照(失败不阻塞页面,只是没有 chip)
+  VERDICTS = await jf("data/insights.json").then((d) => d.verdicts ?? {}).catch(() => null);
   const cfg = await jf("data/index.json");
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; }
   for (const r of regions) REGION_MAP[r.cc] = r;

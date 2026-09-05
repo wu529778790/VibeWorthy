@@ -369,3 +369,7 @@ body.platform-web .app-only { display: none !important; }
   .seg button { padding: 4px 10px; font-size: 12px; }
   .section-head-right { gap: 10px; }
 }
+
+/* 结论层 chip:★ 建议做 / △ 继续观察(insights.json) */
+.tag.build { background: var(--tag-fresh-bg); color: var(--fresh); border: 1px solid color-mix(in srgb, var(--fresh) 35%, transparent); }
+.tag.watch { background: var(--tag-new-bg); color: var(--new); border: 1px dashed color-mix(in srgb, var(--new) 45%, transparent); }

@@ -10,7 +10,7 @@ const readJson = async (p) => {
   try { return JSON.parse(await readFile(p, "utf8")); } catch { return null; }
 };
 
-const table = (rows, cols) => rows.map((r) => `| ${cols.map((c) => c(r)).join(" | ")} |`).join("\n");
+const table = (rows, cols) => rows.map((r) => `| ${cols.map((c) => String(c(r)).replace(/\|/g, "\\|")).join(" | ")} |`).join("\n");
 
 export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}) {
   const dirs = (await readdir(dataRoot, { withFileTypes: true }))
@@ -19,6 +19,16 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
     .sort();
   const week = dirs.slice(-windowDays);
   if (!week.length) return { days: 0 };
+
+  // 结论层(build/watch + 一句话理由)来自 insights.json(库上聚合的静态快照)
+  const ins = await readJson(join(dataRoot, "insights.json"));
+  const vmap = (ins && ins.as_of >= week[0] ? ins.verdicts : null) ?? {};
+  const vLabel = ins?.verdict_label ?? { build: "建议做", watch: "继续观察" };
+  const verdictCell = (key) => {
+    const v = vmap[key];
+    if (!v || v.v === "skip") return "-";
+    return v.v === "build" ? `★ ${vLabel.build}` : `△ ${vLabel.watch}`;
+  };
 
   // —— App 侧：按 id 跨日聚合，days = 本周在榜天数（连续出现比单日上榜信号强得多）
   const fresh = new Map(); // 新 App 冲榜（当日 ≤30 天）
@@ -73,8 +83,9 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
     (x) => `${x.days} 天`,
     (x) => String(x.app.age_days ?? "?"),
     (x) => (x.app.is_indie == null ? "?" : x.app.is_indie ? "是" : "否"),
+    (x) => verdictCell(`app:${x.app.id}`),
   ];
-  const headApp = "| App | 分类 | 最好榜位 | 本周在榜 | 上架天数 | indie? |\n|---|---|---|---|---|---|";
+  const headApp = "| App | 分类 | 最好榜位 | 本周在榜 | 上架天数 | indie? | 结论 |\n|---|---|---|---|---|---|---|";
 
   const lines = [
     `# VibeWorthy 每周精选 · ${week[0]} ~ ${week.at(-1)}`,
@@ -96,12 +107,13 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
   lines.push("", `## 🌍 搬运机会（${arb.size} 条去重后，按可执行度）`, "");
   if (arbRows.length) {
     lines.push(
-      "| 可执行度 | App | 信号（含国区疑似同类） |",
-      "|---|---|---|",
+      "| 可执行度 | App | 信号（含国区疑似同类） | 结论 |",
+      "|---|---|---|---|",
       table(arbRows, [
         (r) => String(r.score ?? "-"),
         (r) => `[${r.name}](https://apps.apple.com/${r.source_region}/app/id${r.id})`,
         (r) => r.arbitrage_hint,
+        (r) => verdictCell(`arb:${r.id}`),
       ]),
     );
   } else {
@@ -116,6 +128,20 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
     }
     for (const { item: s } of tmMove.values()) {
       lines.push(`- [${s.name}](${s.url}) · 收入 ${s.revenue_delta > 0 ? "+" : ""}${Math.round(s.revenue_delta * 100)}%（$${Math.round(s.prev_revenue_last30d).toLocaleString()} → $${Math.round(s.revenue_last30d).toLocaleString()}）`);
+    }
+  }
+
+  // ☕ 打赏信号:不付费也能用、仍有人自愿掏钱——强需求信号(每日 tips.json 跨日去重)
+  const tips = new Map();
+  for (const day of week) {
+    const tj = await readJson(join(dataRoot, day, "tips.json"));
+    for (const f of tj?.found ?? []) if (!tips.has(f.domain)) tips.set(f.domain, { item: f, day });
+  }
+  if (tips.size) {
+    lines.push("", "## ☕ 打赏信号（公开打赏渠道，自愿付费）", "");
+    for (const { item: f, day } of tips.values()) {
+      const chans = f.found.map((c) => `[${c.platform}](${c.url})`).join(" / ");
+      lines.push(`- [${f.domain}](${f.url}) · ${chans} · 首见 ${day}`);
     }
   }
 

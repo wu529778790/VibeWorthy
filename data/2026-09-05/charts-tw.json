@@ -81,6 +81,16 @@
    "rank": 8
   },
   {
+   "id": "501306812",
+   "bundleId": "com.igs.mjstar31",
+   "name": "麻將明星3缺1",
+   "developer": "International Games System Co., Ltd.",
+   "releaseDate": "2012-04-04T23:55:54-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 9
+  },
+  {
    "id": "6739616715",
    "bundleId": "com.nexon.ma",
    "name": "楓之谷：放置冒險記",
@@ -88,7 +98,17 @@
    "releaseDate": "2025-11-05T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 9
+   "rank": 10
+  },
+  {
+   "id": "1094591345",
+   "bundleId": "com.nianticlabs.pokemongo",
+   "name": "Pokémon GO",
+   "developer": "Scopely Explore, Inc.",
+   "releaseDate": "2016-08-05T17:23:57-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 11
   },
   {
    "id": "6741567125",
@@ -98,17 +118,7 @@
    "releaseDate": "2026-08-28T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 10
-  },
-  {
-   "id": "501306812",
-   "bundleId": "com.igs.mjstar31",
-   "name": "麻將明星3缺1",
-   "developer": "International Games System Co., Ltd.",
-   "releaseDate": "2012-04-04T23:55:54-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "6761587218",
@@ -116,16 +126,6 @@
    "name": "鬥破蒼穹M：少年崛起--動畫正版授權",
    "developer": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED",
    "releaseDate": "2026-08-19T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 12
-  },
-  {
-   "id": "1094591345",
-   "bundleId": "com.nianticlabs.pokemongo",
-   "name": "Pokémon GO",
-   "developer": "Scopely Explore, Inc.",
-   "releaseDate": "2016-08-05T17:23:57-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 13
@@ -141,16 +141,6 @@
    "rank": 14
   },
   {
-   "id": "1229016807",
-   "bundleId": "com.supercell.laser",
-   "name": "《荒野亂鬥》",
-   "developer": "Supercell",
-   "releaseDate": "2018-12-12T00:27:45-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 15
-  },
-  {
    "id": "553834731",
    "bundleId": "com.midasplayer.apps.candycrushsaga",
    "name": "糖果傳奇",
@@ -158,17 +148,7 @@
    "releaseDate": "2012-11-14T06:41:32-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 16
-  },
-  {
-   "id": "1557823712",
-   "bundleId": "com.wejoy.weplay",
-   "name": "WePlay - 線上桌遊吧",
-   "developer": "WEJOY PTE. LTD.",
-   "releaseDate": "2021-03-27T00:00:00-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
-   "rank": 17
+   "rank": 15
   },
   {
    "id": "6504849169",
@@ -176,6 +156,26 @@
    "name": "NetShort - 熱門短劇盡情觀賞",
    "developer": "NETSTORY PTE. LTD.",
    "releaseDate": "2024-07-12T00:00:00-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
+   "rank": 16
+  },
+  {
+   "id": "1229016807",
+   "bundleId": "com.supercell.laser",
+   "name": "《荒野亂鬥》",
+   "developer": "Supercell",
+   "releaseDate": "2018-12-12T00:27:45-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 17
+  },
+  {
+   "id": "1557823712",
+   "bundleId": "com.wejoy.weplay",
+   "name": "WePlay - 線上桌遊吧",
+   "developer": "WEJOY PTE. LTD.",
+   "releaseDate": "2021-03-27T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
    "rank": 18
@@ -191,26 +191,6 @@
    "rank": 19
   },
   {
-   "id": "6739554056",
-   "bundleId": "com.run.tower.defense",
-   "name": "Kingshot",
-   "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2025-02-22T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 20
-  },
-  {
-   "id": "6449517782",
-   "bundleId": "com.boge.lgmahjongios",
-   "name": "嚦咕麻將-戰神賽特、雷神之錘、超八、賽馬、麻將、魚機、老虎機",
-   "developer": "BOGE NETWORK TECHNOLOGY LTD.",
-   "releaseDate": "2023-07-28T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 21
-  },
-  {
    "id": "1441199787",
    "bundleId": "com.finger.hsgame",
    "name": "豪神娛樂城",
@@ -218,7 +198,7 @@
    "releaseDate": "2019-04-14T23:35:56-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 22
+   "rank": 20
   },
   {
    "id": "1339550728",
@@ -226,6 +206,26 @@
    "name": "包你發-王識賢、安心亞推薦休閒娛樂城-老虎機、捕魚機多款遊戲",
    "developer": "YILE TECHNOLOGY CO., LTD.",
    "releaseDate": "2018-06-06T16:23:52-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 21
+  },
+  {
+   "id": "6449517782",
+   "bundleId": "com.boge.lgmahjongios",
+   "name": "嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機",
+   "developer": "BOGE NETWORK TECHNOLOGY LTD.",
+   "releaseDate": "2023-07-28T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 22
+  },
+  {
+   "id": "6739554056",
+   "bundleId": "com.run.tower.defense",
+   "name": "Kingshot",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2025-02-22T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 23
@@ -261,36 +261,6 @@
    "rank": 26
   },
   {
-   "id": "455902495",
-   "bundleId": "com.godgame.mj",
-   "name": "麻將 神來也麻將－台灣16張、麻雀",
-   "developer": "Gamesofa Inc.",
-   "releaseDate": "2011-09-30T12:59:49-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 27
-  },
-  {
-   "id": "6749527002",
-   "bundleId": "com.ggv.roworld.ios",
-   "name": "RO仙境傳説：世界之旅",
-   "developer": "Gravity Game Vision Limited",
-   "releaseDate": "2026-01-14T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 28
-  },
-  {
-   "id": "1453363650",
-   "bundleId": "com.rekoo.pubgm",
-   "name": "PUBG MOBILE：絕地求生M",
-   "developer": "MAINSTREAM UNIVERSAL CO. LTD.",
-   "releaseDate": "2019-05-01T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 29
-  },
-  {
    "id": "6445905219",
    "bundleId": "com.storymatrix.drama",
    "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看",
@@ -298,7 +268,7 @@
    "releaseDate": "2023-04-18T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
-   "rank": 30
+   "rank": 27
   },
   {
    "id": "1267732467",
@@ -308,17 +278,17 @@
    "releaseDate": "2017-09-14T19:38:17-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 31
+   "rank": 28
   },
   {
-   "id": "6448786147",
-   "bundleId": "com.lastwar.ios",
-   "name": "最後的戰爭 - Last War",
-   "developer": "FUNFLY PTE. LTD.",
-   "releaseDate": "2023-08-02T00:00:00-07:00",
+   "id": "6749527002",
+   "bundleId": "com.ggv.roworld.ios",
+   "name": "RO仙境傳説：世界之旅",
+   "developer": "Gravity Game Vision Limited",
+   "releaseDate": "2026-01-14T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 32
+   "rank": 29
   },
   {
    "id": "1501301871",
@@ -328,6 +298,36 @@
    "releaseDate": "2020-12-06T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
+   "rank": 30
+  },
+  {
+   "id": "1453363650",
+   "bundleId": "com.rekoo.pubgm",
+   "name": "PUBG MOBILE：絕地求生M",
+   "developer": "MAINSTREAM UNIVERSAL CO. LTD.",
+   "releaseDate": "2019-05-01T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 31
+  },
+  {
+   "id": "455902495",
+   "bundleId": "com.godgame.mj",
+   "name": "麻將 神來也麻將－台灣16張、麻雀",
+   "developer": "Gamesofa Inc.",
+   "releaseDate": "2011-09-30T12:59:49-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 32
+  },
+  {
+   "id": "416048305",
+   "bundleId": "com.meitu.mtxx",
+   "name": "美圖秀秀：AI 修圖美顏＆影片剪輯",
+   "developer": "Meitu Technology Co., Ltd.",
+   "releaseDate": "2011-02-14T18:52:45-07:00",
+   "category": "照片和影片",
+   "category_id": "6008",
    "rank": 33
   },
   {
@@ -341,24 +341,14 @@
    "rank": 34
   },
   {
-   "id": "416048305",
-   "bundleId": "com.meitu.mtxx",
-   "name": "美圖秀秀：AI 修圖美顏＆影片剪輯",
-   "developer": "Meitu Technology Co., Ltd.",
-   "releaseDate": "2011-02-14T18:52:45-07:00",
-   "category": "照片和影片",
-   "category_id": "6008",
-   "rank": 35
-  },
-  {
-   "id": "1276508585",
-   "bundleId": "com.gamania.lineagem",
-   "name": "天堂M",
-   "developer": "Gamania Digital Entertainment",
-   "releaseDate": "2017-12-08T20:00:13-07:00",
+   "id": "6448786147",
+   "bundleId": "com.lastwar.ios",
+   "name": "最後的戰爭 - Last War",
+   "developer": "FUNFLY PTE. LTD.",
+   "releaseDate": "2023-08-02T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 36
+   "rank": 35
   },
   {
    "id": "6746465127",
@@ -368,7 +358,7 @@
    "releaseDate": "2025-06-12T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 37
+   "rank": 36
   },
   {
    "id": "6764482952",
@@ -376,6 +366,16 @@
    "name": "時尚百貨城",
    "developer": "Luminora Interactive Group Limited",
    "releaseDate": "2026-08-03T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 37
+  },
+  {
+   "id": "1276508585",
+   "bundleId": "com.gamania.lineagem",
+   "name": "天堂M",
+   "developer": "Gamania Digital Entertainment",
+   "releaseDate": "2017-12-08T20:00:13-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 38
@@ -401,74 +401,14 @@
    "rank": 40
   },
   {
-   "id": "1461999674",
-   "bundleId": "com.iqiyi.i18n",
-   "name": "iQIYI -《愛情有煙火》熱播中",
-   "developer": "IQIYI INTERNATIONAL SINGAPORE PTE. LTD.",
-   "releaseDate": "2020-08-03T00:00:00-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
+   "id": "1007924271",
+   "bundleId": "com.igs.TMD",
+   "name": "滿貫大亨娛樂城 - 屍潮來襲，末日狂歡新體驗！",
+   "developer": "獅子科技",
+   "releaseDate": "2016-02-27T01:03:20-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 41
-  },
-  {
-   "id": "6473753684",
-   "bundleId": "com.anthropic.claude",
-   "name": "Claude by Anthropic",
-   "developer": "Anthropic PBC",
-   "releaseDate": "2024-05-01T00:00:00-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 42
-  },
-  {
-   "id": "6744796128",
-   "bundleId": "com.netease.yyhmt",
-   "name": "燕雲十六聲",
-   "developer": "LongE Corporation",
-   "releaseDate": "2025-12-10T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 43
-  },
-  {
-   "id": "1235601864",
-   "bundleId": "com.ss.iphone.ugc.Ame",
-   "name": "TikTok - 有趣的人都在這裡",
-   "developer": "TikTok Ltd.",
-   "releaseDate": "2017-11-26T04:43:41-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
-   "rank": 44
-  },
-  {
-   "id": "6758373798",
-   "bundleId": "tw.com.taomee.seerdf",
-   "name": "賽爾號：巔峰之戰",
-   "developer": "TAOMEE",
-   "releaseDate": "2026-08-11T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 45
-  },
-  {
-   "id": "6471045672",
-   "bundleId": "com.fatmerge.global",
-   "name": "食光旅行",
-   "developer": "Century Games Pte. Ltd.",
-   "releaseDate": "2024-07-29T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 46
-  },
-  {
-   "id": "6793255843",
-   "bundleId": "com.miremogaming.royalacademynations",
-   "name": "RAN - Royal Academy Nations",
-   "developer": "Murphy John Ong",
-   "releaseDate": "2026-07-30T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 47
   },
   {
    "id": "1017492454",
@@ -478,17 +418,17 @@
    "releaseDate": "2019-11-05T00:00:00-07:00",
    "category": "音樂",
    "category_id": "6011",
-   "rank": 48
+   "rank": 42
   },
   {
-   "id": "1007924271",
-   "bundleId": "com.igs.TMD",
-   "name": "滿貫大亨娛樂城 - 屍潮來襲，末日狂歡新體驗！",
-   "developer": "獅子科技",
-   "releaseDate": "2016-02-27T01:03:20-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 49
+   "id": "1461999674",
+   "bundleId": "com.iqiyi.i18n",
+   "name": "iQIYI -《愛情有煙火》熱播中",
+   "developer": "IQIYI INTERNATIONAL SINGAPORE PTE. LTD.",
+   "releaseDate": "2020-08-03T00:00:00-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
+   "rank": 43
   },
   {
    "id": "907432647",
@@ -498,7 +438,37 @@
    "releaseDate": "2015-01-16T17:29:21-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 50
+   "rank": 44
+  },
+  {
+   "id": "6473753684",
+   "bundleId": "com.anthropic.claude",
+   "name": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "releaseDate": "2024-05-01T00:00:00-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 45
+  },
+  {
+   "id": "6744796128",
+   "bundleId": "com.netease.yyhmt",
+   "name": "燕雲十六聲",
+   "developer": "LongE Corporation",
+   "releaseDate": "2025-12-10T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 46
+  },
+  {
+   "id": "6758373798",
+   "bundleId": "tw.com.taomee.seerdf",
+   "name": "賽爾號：巔峰之戰",
+   "developer": "TAOMEE",
+   "releaseDate": "2026-08-11T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 47
   },
   {
    "id": "894546091",
@@ -508,6 +478,36 @@
    "releaseDate": "2014-07-12T21:40:12-07:00",
    "category": "娛樂",
    "category_id": "6016",
+   "rank": 48
+  },
+  {
+   "id": "1235601864",
+   "bundleId": "com.ss.iphone.ugc.Ame",
+   "name": "TikTok - 有趣的人都在這裡",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2017-11-26T04:43:41-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
+   "rank": 49
+  },
+  {
+   "id": "6793255843",
+   "bundleId": "com.miremogaming.royalacademynations",
+   "name": "RAN - Royal Academy Nations",
+   "developer": "Murphy John Ong",
+   "releaseDate": "2026-07-30T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 50
+  },
+  {
+   "id": "6471045672",
+   "bundleId": "com.fatmerge.global",
+   "name": "食光旅行",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2024-07-29T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 51
   },
   {
@@ -531,6 +531,26 @@
    "rank": 53
   },
   {
+   "id": "1059665257",
+   "bundleId": "com.com2us.ninepb3d.normal.freefull.apple.global.ios.universal",
+   "name": "MLB：9局職棒26",
+   "developer": "Com2uS Corp.",
+   "releaseDate": "2016-10-12T19:45:40-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 54
+  },
+  {
+   "id": "1500855883",
+   "bundleId": "com.lemon.lvoverseas",
+   "name": "CapCut：照片與影片編輯器",
+   "developer": "Bytedance Pte. Ltd",
+   "releaseDate": "2020-04-14T00:00:00-07:00",
+   "category": "照片和影片",
+   "category_id": "6008",
+   "rank": 55
+  },
+  {
    "id": "6752642477",
    "bundleId": "com.gryphline.endfield.ios",
    "name": "明日方舟：終末地",
@@ -538,7 +558,17 @@
    "releaseDate": "2026-01-19T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 54
+   "rank": 56
+  },
+  {
+   "id": "583798880",
+   "bundleId": "com.madhead.tos.zh",
+   "name": "神魔之塔",
+   "developer": "Mad Head Limited",
+   "releaseDate": "2013-01-14T15:31:12-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 57
   },
   {
    "id": "6450006659",
@@ -546,36 +576,6 @@
    "name": "巔峰極速",
    "developer": "LongE Corporation",
    "releaseDate": "2023-10-17T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 55
-  },
-  {
-   "id": "1580691683",
-   "bundleId": "com.com2us.futuremlb.ios.apple.global.normal",
-   "name": "MLB 9局職棒 勁旅對決 26",
-   "developer": "Com2uS Corp.",
-   "releaseDate": "2023-07-04T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 56
-  },
-  {
-   "id": "6504542886",
-   "bundleId": "com.zjcs.ios.tw",
-   "name": "杖劍傳說：坎斯汀之約",
-   "developer": "LTGAMES GLOBAL",
-   "releaseDate": "2025-07-14T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 57
-  },
-  {
-   "id": "1059665257",
-   "bundleId": "com.com2us.ninepb3d.normal.freefull.apple.global.ios.universal",
-   "name": "MLB：9局職棒26",
-   "developer": "Com2uS Corp.",
-   "releaseDate": "2016-10-12T19:45:40-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 58
@@ -591,6 +591,26 @@
    "rank": 59
   },
   {
+   "id": "6504542886",
+   "bundleId": "com.zjcs.ios.tw",
+   "name": "杖劍傳說：坎斯汀之約",
+   "developer": "LTGAMES GLOBAL",
+   "releaseDate": "2025-07-14T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 60
+  },
+  {
+   "id": "1580691683",
+   "bundleId": "com.com2us.futuremlb.ios.apple.global.normal",
+   "name": "MLB 9局職棒 勁旅對決 26",
+   "developer": "Com2uS Corp.",
+   "releaseDate": "2023-07-04T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 61
+  },
+  {
    "id": "6754004606",
    "bundleId": "com.game.supernaturalsquad",
    "name": "超自然行動組",
@@ -598,17 +618,7 @@
    "releaseDate": "2025-11-26T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 60
-  },
-  {
-   "id": "1500855883",
-   "bundleId": "com.lemon.lvoverseas",
-   "name": "CapCut：照片與影片編輯器",
-   "developer": "Bytedance Pte. Ltd",
-   "releaseDate": "2020-04-14T00:00:00-07:00",
-   "category": "照片和影片",
-   "category_id": "6008",
-   "rank": 61
+   "rank": 62
   },
   {
    "id": "767265270",
@@ -618,27 +628,7 @@
    "releaseDate": "2014-02-27T17:00:06-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 62
-  },
-  {
-   "id": "6503272652",
-   "bundleId": "com.readygo.barrel.ios",
-   "name": "Last Z:Survival Shooter（倖存者逃亡）",
-   "developer": "Omnilojo Pte Ltd",
-   "releaseDate": "2025-05-05T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
    "rank": 63
-  },
-  {
-   "id": "583798880",
-   "bundleId": "com.madhead.tos.zh",
-   "name": "神魔之塔",
-   "developer": "Mad Head Limited",
-   "releaseDate": "2013-01-14T15:31:12-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 64
   },
   {
    "id": "6503702666",
@@ -648,17 +638,7 @@
    "releaseDate": "2024-10-28T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 65
-  },
-  {
-   "id": "6742777315",
-   "bundleId": "com.userjoy.str",
-   "name": "三國群英傳：策定九州",
-   "developer": "Userjoy Technology Co., Ltd.",
-   "releaseDate": "2026-08-12T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 66
+   "rank": 64
   },
   {
    "id": "1664036357",
@@ -668,14 +648,34 @@
    "releaseDate": "2023-01-16T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
+   "rank": 65
+  },
+  {
+   "id": "1077137248",
+   "bundleId": "sg.bigo.live",
+   "name": "BIGO LIVE 直播 - live現場直播交友平台",
+   "developer": "BIGO TECHNOLOGY PTE. LTD.",
+   "releaseDate": "2016-03-11T16:35:29-07:00",
+   "category": "社交",
+   "category_id": "6005",
+   "rank": 66
+  },
+  {
+   "id": "6742777315",
+   "bundleId": "com.userjoy.str",
+   "name": "三國群英傳：策定九州",
+   "developer": "Userjoy Technology Co., Ltd.",
+   "releaseDate": "2026-08-12T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 67
   },
   {
-   "id": "6749109328",
-   "bundleId": "com.xman.hk",
-   "name": "超能戰爭",
-   "developer": "9z Games(HK)",
-   "releaseDate": "2025-10-13T00:00:00-07:00",
+   "id": "6503272652",
+   "bundleId": "com.readygo.barrel.ios",
+   "name": "Last Z:Survival Shooter（倖存者逃亡）",
+   "developer": "Omnilojo Pte Ltd",
+   "releaseDate": "2025-05-05T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 68
@@ -691,23 +691,23 @@
    "rank": 69
   },
   {
-   "id": "1077137248",
-   "bundleId": "sg.bigo.live",
-   "name": "BIGO LIVE 直播 - live現場直播交友平台",
-   "developer": "BIGO TECHNOLOGY PTE. LTD.",
-   "releaseDate": "2016-03-11T16:35:29-07:00",
-   "category": "社交",
-   "category_id": "6005",
+   "id": "6749109328",
+   "bundleId": "com.xman.hk",
+   "name": "超能戰爭",
+   "developer": "9z Games(HK)",
+   "releaseDate": "2025-10-13T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 70
   },
   {
-   "id": "6670441558",
-   "bundleId": "com.readygo.dark.nbios",
-   "name": "Dark War:Survival",
-   "developer": "Omnilojo Pte Ltd",
-   "releaseDate": "2024-10-23T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
+   "id": "300915900",
+   "bundleId": "tw.com.skysoft.iPhone",
+   "name": "KKBOX｜音樂＆Podcast",
+   "developer": "KKCOMPANY TECHNOLOGIES PTE. LTD.",
+   "releaseDate": "2009-01-06T13:42:24-07:00",
+   "category": "音樂",
+   "category_id": "6011",
    "rank": 71
   },
   {
@@ -721,11 +721,11 @@
    "rank": 72
   },
   {
-   "id": "6756641249",
-   "bundleId": "game.qualiarts.hololive.dreams.com",
-   "name": "hololive Dreams",
-   "developer": "QualiArts, Inc.",
-   "releaseDate": "2026-07-22T00:00:00-07:00",
+   "id": "6670441558",
+   "bundleId": "com.readygo.dark.nbios",
+   "name": "Dark War:Survival",
+   "developer": "Omnilojo Pte Ltd",
+   "releaseDate": "2024-10-23T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 73
@@ -751,6 +751,16 @@
    "rank": 75
   },
   {
+   "id": "6756641249",
+   "bundleId": "game.qualiarts.hololive.dreams.com",
+   "name": "hololive Dreams",
+   "developer": "QualiArts, Inc.",
+   "releaseDate": "2026-07-22T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 76
+  },
+  {
    "id": "6749251466",
    "bundleId": "com.devsisters.cc",
    "name": "薑餅人放置大戰爭 - 餅乾養成RPG",
@@ -758,7 +768,7 @@
    "releaseDate": "2026-07-29T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 76
+   "rank": 77
   },
   {
    "id": "1606549505",
@@ -768,27 +778,7 @@
    "releaseDate": "2024-11-21T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 77
-  },
-  {
-   "id": "300915900",
-   "bundleId": "tw.com.skysoft.iPhone",
-   "name": "KKBOX｜音樂＆Podcast",
-   "developer": "KKCOMPANY TECHNOLOGIES PTE. LTD.",
-   "releaseDate": "2009-01-06T13:42:24-07:00",
-   "category": "音樂",
-   "category_id": "6011",
    "rank": 78
-  },
-  {
-   "id": "1195621598",
-   "bundleId": "com.playrix.gardenscapes-sweethome",
-   "name": "夢幻家園 (Homescapes)",
-   "developer": "Playrix",
-   "releaseDate": "2017-09-19T03:45:36-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 79
   },
   {
    "id": "6670324846",
@@ -798,6 +788,16 @@
    "releaseDate": "2025-02-11T00:00:00-07:00",
    "category": "生產力工具",
    "category_id": "6007",
+   "rank": 79
+  },
+  {
+   "id": "1195621598",
+   "bundleId": "com.playrix.gardenscapes-sweethome",
+   "name": "夢幻家園 (Homescapes)",
+   "developer": "Playrix",
+   "releaseDate": "2017-09-19T03:45:36-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 80
   },
   {
@@ -811,6 +811,16 @@
    "rank": 81
   },
   {
+   "id": "1286609883",
+   "bundleId": "com.selabs.speak-v2",
+   "name": "Speak - AI 英文口說・英文學習，讓你自信開口說英語",
+   "developer": "Speakeasy Labs",
+   "releaseDate": "2017-12-21T18:12:54-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 82
+  },
+  {
    "id": "547702041",
    "bundleId": "com.cardify.tinder",
    "name": "Tinder - 配對、交友、聊天",
@@ -818,16 +828,6 @@
    "releaseDate": "2012-08-02T18:43:39-07:00",
    "category": "生活風格",
    "category_id": "6012",
-   "rank": 82
-  },
-  {
-   "id": "6502820653",
-   "bundleId": "com.xq.archeroii",
-   "name": "弓箭傳說2",
-   "developer": "HABBY",
-   "releaseDate": "2024-11-19T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
    "rank": 83
   },
   {
@@ -841,14 +841,24 @@
    "rank": 84
   },
   {
-   "id": "6749302379",
-   "bundleId": "com.tmhu.mhcl",
-   "name": "夢幻茶樓",
-   "developer": "HONGKONG HEILI LIMITED",
-   "releaseDate": "2026-01-13T00:00:00-07:00",
+   "id": "730209957",
+   "bundleId": "com.userjoy.LetsVegasSlots",
+   "name": "拉斯維加斯娛樂城-捕魚,老虎機,拉霸,麻將,賭場遊戲",
+   "developer": "Userjoy Technology Co., Ltd.",
+   "releaseDate": "2013-11-27T17:59:01-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 85
+  },
+  {
+   "id": "6502820653",
+   "bundleId": "com.xq.archeroii",
+   "name": "弓箭傳說2",
+   "developer": "HABBY",
+   "releaseDate": "2024-11-19T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 86
   },
   {
    "id": "6648756973",
@@ -858,47 +868,7 @@
    "releaseDate": "2026-01-03T00:00:00-07:00",
    "category": "社交",
    "category_id": "6005",
-   "rank": 86
-  },
-  {
-   "id": "1286609883",
-   "bundleId": "com.selabs.speak-v2",
-   "name": "Speak - AI 英文口說・英文學習，讓你自信開口說英語",
-   "developer": "Speakeasy Labs",
-   "releaseDate": "2017-12-21T18:12:54-07:00",
-   "category": "教育",
-   "category_id": "6017",
    "rank": 87
-  },
-  {
-   "id": "730209957",
-   "bundleId": "com.userjoy.LetsVegasSlots",
-   "name": "拉斯維加斯娛樂城-捕魚,老虎機,拉霸,麻將,賭場遊戲",
-   "developer": "Userjoy Technology Co., Ltd.",
-   "releaseDate": "2013-11-27T17:59:01-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 88
-  },
-  {
-   "id": "6780387121",
-   "bundleId": "com.iyagames.flotshelter.global",
-   "name": "瘋狂水世界",
-   "developer": "Hong Kong Just Game Technology Limited",
-   "releaseDate": "2026-09-01T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 89
-  },
-  {
-   "id": "1599719154",
-   "bundleId": "com.HoYoverse.hkrpgoversea",
-   "name": "崩壞：星穹鐵道",
-   "developer": "COGNOSPHERE PTE. LTD.",
-   "releaseDate": "2023-04-22T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 90
   },
   {
    "id": "6748305249",
@@ -908,87 +878,7 @@
    "releaseDate": "2026-08-12T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 91
-  },
-  {
-   "id": "6443755785",
-   "bundleId": "com.mf.cupcake",
-   "name": "漫遊小鎮®：合併&故事",
-   "developer": "Microfun Limited",
-   "releaseDate": "2022-10-19T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 92
-  },
-  {
-   "id": "6474654939",
-   "bundleId": "com.netease.nshmhmt",
-   "name": "逆水寒",
-   "developer": "Envoy Interactive Entertainment Co.Ltd.",
-   "releaseDate": "2024-11-26T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 93
-  },
-  {
-   "id": "6469999573",
-   "bundleId": "com.longe.allstarhmt",
-   "name": "全明星街球派對",
-   "developer": "I CAN ENTERTAINMENT H.K. CO. LTD",
-   "releaseDate": "2024-04-09T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 94
-  },
-  {
-   "id": "6756707358",
-   "bundleId": "com.hortor.femsj.asia",
-   "name": "肥鵝美食街",
-   "developer": "THE HORTOR TECHNOLOGY PTE.LTD.",
-   "releaseDate": "2026-07-07T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 95
-  },
-  {
-   "id": "6803310427",
-   "bundleId": "com.thrmeng.iostw",
-   "name": "猛鬼三國-三國暗黑卡牌RPG",
-   "developer": "sp_games",
-   "releaseDate": "2026-08-22T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 96
-  },
-  {
-   "id": "6468766519",
-   "bundleId": "ai.tain.reelso",
-   "name": "卿卿我我- 我夢寐以求的對話",
-   "developer": "TainAI, Inc.",
-   "releaseDate": "2023-12-04T00:00:00-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
-   "rank": 97
-  },
-  {
-   "id": "1402384531",
-   "bundleId": "com.haegin.playtogether",
-   "name": "天天玩樂園 (Play Together)",
-   "developer": "HAEGIN Co., Ltd.",
-   "releaseDate": "2021-04-12T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 98
-  },
-  {
-   "id": "1416604843",
-   "bundleId": "com.garena.game.fctw",
-   "name": "Garena 極速領域：矩陣突破",
-   "developer": "Garena Online Private Ltd",
-   "releaseDate": "2019-01-17T00:58:18-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 99
+   "rank": 88
   },
   {
    "id": "6759824994",
@@ -998,6 +888,116 @@
    "releaseDate": "2026-05-27T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
+   "rank": 89
+  },
+  {
+   "id": "6749302379",
+   "bundleId": "com.tmhu.mhcl",
+   "name": "夢幻茶樓",
+   "developer": "HONGKONG HEILI LIMITED",
+   "releaseDate": "2026-01-13T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 90
+  },
+  {
+   "id": "1599719154",
+   "bundleId": "com.HoYoverse.hkrpgoversea",
+   "name": "崩壞：星穹鐵道",
+   "developer": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2023-04-22T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 91
+  },
+  {
+   "id": "6780387121",
+   "bundleId": "com.iyagames.flotshelter.global",
+   "name": "瘋狂水世界",
+   "developer": "Hong Kong Just Game Technology Limited",
+   "releaseDate": "2026-09-01T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 92
+  },
+  {
+   "id": "1416604843",
+   "bundleId": "com.garena.game.fctw",
+   "name": "Garena 極速領域：矩陣突破",
+   "developer": "Garena Online Private Ltd",
+   "releaseDate": "2019-01-17T00:58:18-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 93
+  },
+  {
+   "id": "6756707358",
+   "bundleId": "com.hortor.femsj.asia",
+   "name": "肥鵝美食街",
+   "developer": "THE HORTOR TECHNOLOGY PTE.LTD.",
+   "releaseDate": "2026-07-07T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 94
+  },
+  {
+   "id": "6468766519",
+   "bundleId": "ai.tain.reelso",
+   "name": "卿卿我我- 我夢寐以求的對話",
+   "developer": "TainAI, Inc.",
+   "releaseDate": "2023-12-04T00:00:00-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
+   "rank": 95
+  },
+  {
+   "id": "6773633755",
+   "bundleId": "com.sy.wgll.ios",
+   "name": "我欲修仙：塔防肉鸽",
+   "developer": "ACING SURPLUS (HONG KONG) LIMITED",
+   "releaseDate": "2026-08-17T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 96
+  },
+  {
+   "id": "1444980563",
+   "bundleId": "com.ncsoft.lineagew",
+   "name": "天堂W",
+   "developer": "NC Corp.",
+   "releaseDate": "2021-11-01T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 97
+  },
+  {
+   "id": "6443755785",
+   "bundleId": "com.mf.cupcake",
+   "name": "漫遊小鎮®：合併&故事",
+   "developer": "Microfun Limited",
+   "releaseDate": "2022-10-19T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 98
+  },
+  {
+   "id": "6754965520",
+   "bundleId": "com.pockethaven.roguelegend",
+   "name": "Rogue Legend - Roguelike RPG",
+   "developer": "PocketHaven Games",
+   "releaseDate": "2026-02-28T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 99
+  },
+  {
+   "id": "1546973783",
+   "bundleId": "com.draw.guess.ios",
+   "name": "Pazzy-有很多人喜歡你的聲音",
+   "developer": "CAVATER SDN. BHD.",
+   "releaseDate": "2021-03-17T00:00:00-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
    "rank": 100
   }
  ],
@@ -1073,21 +1073,21 @@
    "rank": 7
   },
   {
-   "id": "525818839",
-   "bundleId": "com.ndemiccreations.plagueinc",
-   "name": "Plague Inc. (瘟疫公司)",
-   "developer": "Ndemic Creations",
-   "releaseDate": "2012-05-25T17:54:37-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 8
-  },
-  {
    "id": "6748751735",
    "bundleId": "com.RustyLake.ServantOfTheLake",
    "name": "Servant of the Lake",
    "developer": "Rusty Lake",
    "releaseDate": "2026-08-13T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 8
+  },
+  {
+   "id": "525818839",
+   "bundleId": "com.ndemiccreations.plagueinc",
+   "name": "Plague Inc. (瘟疫公司)",
+   "developer": "Ndemic Creations",
+   "releaseDate": "2012-05-25T17:54:37-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 9
@@ -1133,16 +1133,6 @@
    "rank": 13
   },
   {
-   "id": "1596736236",
-   "bundleId": "com.rovio.abclassic22",
-   "name": "Rovio Classics: Angry Birds",
-   "developer": "Rovio Entertainment Oyj",
-   "releaseDate": "2022-03-31T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 14
-  },
-  {
    "id": "6763737180",
    "bundleId": "com.seesun.ophoto",
    "name": "YoungPhoto - 質感構圖相機",
@@ -1150,14 +1140,24 @@
    "releaseDate": "2026-06-26T00:00:00-07:00",
    "category": "照片和影片",
    "category_id": "6008",
+   "rank": 14
+  },
+  {
+   "id": "1596736236",
+   "bundleId": "com.rovio.abclassic22",
+   "name": "Rovio Classics: Angry Birds",
+   "developer": "Rovio Entertainment Oyj",
+   "releaseDate": "2022-03-31T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 15
   },
   {
-   "id": "1444761746",
-   "bundleId": "it.rortos.realflightsimulator",
-   "name": "RFS - Real Flight Simulator",
-   "developer": "RORTOS SRL",
-   "releaseDate": "2019-07-23T00:00:00-07:00",
+   "id": "1406710800",
+   "bundleId": "com.chucklefish.stardewvalley",
+   "name": "Stardew Valley",
+   "developer": "ConcernedApe",
+   "releaseDate": "2018-10-23T08:26:39-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 16
@@ -1173,16 +1173,6 @@
    "rank": 17
   },
   {
-   "id": "6642649684",
-   "bundleId": "g.cool.leek2",
-   "name": "韭菜投資公司2",
-   "developer": "见林 宋",
-   "releaseDate": "2024-09-06T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 18
-  },
-  {
    "id": "1609910024",
    "bundleId": "com.xd.terraria.global",
    "name": "泰拉瑞亞",
@@ -1190,24 +1180,34 @@
    "releaseDate": "2022-05-20T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
+   "rank": 18
+  },
+  {
+   "id": "6642649684",
+   "bundleId": "g.cool.leek2",
+   "name": "韭菜投資公司2",
+   "developer": "见林 宋",
+   "releaseDate": "2024-09-06T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 19
   },
   {
-   "id": "763692274",
-   "bundleId": "com.rockstargames.gta3sa",
-   "name": "Grand Theft Auto: San Andreas",
-   "developer": "Rockstar Games",
-   "releaseDate": "2013-12-12T00:00:00-07:00",
+   "id": "1444761746",
+   "bundleId": "it.rortos.realflightsimulator",
+   "name": "RFS - Real Flight Simulator",
+   "developer": "RORTOS SRL",
+   "releaseDate": "2019-07-23T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 20
   },
   {
-   "id": "1406710800",
-   "bundleId": "com.chucklefish.stardewvalley",
-   "name": "Stardew Valley",
-   "developer": "ConcernedApe",
-   "releaseDate": "2018-10-23T08:26:39-07:00",
+   "id": "6670749900",
+   "bundleId": "ximi.ios.cl2.w.app",
+   "name": "再戰江湖 - 金庸群俠傳MOD復刻",
+   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
+   "releaseDate": "2024-09-18T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 21
@@ -1223,64 +1223,14 @@
    "rank": 22
   },
   {
-   "id": "916366645",
-   "bundleId": "au.com.savageinteractive.procreate-pocket",
-   "name": "Procreate Pocket",
-   "developer": "Savage Interactive Pty Ltd",
-   "releaseDate": "2014-12-17T14:48:10-07:00",
-   "category": "圖像與設計",
-   "category_id": "6027",
+   "id": "763692274",
+   "bundleId": "com.rockstargames.gta3sa",
+   "name": "Grand Theft Auto: San Andreas",
+   "developer": "Rockstar Games",
+   "releaseDate": "2013-12-12T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 23
-  },
-  {
-   "id": "916976066",
-   "bundleId": "com.dsoffer.WhatsupKeys",
-   "name": "短語鍵盤",
-   "developer": "Daniel Soffer",
-   "releaseDate": "2014-09-23T13:49:05-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 24
-  },
-  {
-   "id": "6670749900",
-   "bundleId": "ximi.ios.cl2.w.app",
-   "name": "再戰江湖 - 金庸群俠傳MOD復刻",
-   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
-   "releaseDate": "2024-09-18T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 25
-  },
-  {
-   "id": "6749132733",
-   "bundleId": "com.n1studio.sstxtw",
-   "name": "女王的遊戲-盛世天下",
-   "developer": "ROCGAME PTE.LTD.",
-   "releaseDate": "2025-09-09T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 26
-  },
-  {
-   "id": "1129429340",
-   "bundleId": "com.racechrono.pro",
-   "name": "RaceChrono Pro",
-   "developer": "RaceChrono Oy",
-   "releaseDate": "2017-03-02T00:14:22-07:00",
-   "category": "運動",
-   "category_id": "6004",
-   "rank": 27
-  },
-  {
-   "id": "598581396",
-   "bundleId": "com.ironhidegames.frontiers",
-   "name": "Kingdom Rush Frontiers 塔防生存戰爭",
-   "developer": "Ironhide S.A.",
-   "releaseDate": "2013-06-05T14:45:55-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 28
   },
   {
    "id": "1491530147",
@@ -1290,57 +1240,47 @@
    "releaseDate": "2020-06-13T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 29
+   "rank": 24
   },
   {
-   "id": "679044544",
-   "bundleId": "Andro.AndroMoney",
-   "name": "理財幫手 AndroMoney",
-   "developer": "lee fado",
-   "releaseDate": "2013-08-05T00:05:32-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 30
-  },
-  {
-   "id": "6446021269",
-   "bundleId": "jp.co.capcom.rxdoff",
-   "name": "ROCKMAN X DiVE Offline",
-   "developer": "CAPCOM",
-   "releaseDate": "2023-08-31T00:00:00-07:00",
+   "id": "6749132733",
+   "bundleId": "com.n1studio.sstxtw",
+   "name": "女王的遊戲-盛世天下",
+   "developer": "ROCGAME PTE.LTD.",
+   "releaseDate": "2025-09-09T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 31
+   "rank": 25
   },
   {
-   "id": "485246824",
-   "bundleId": "com.rayark.Cytus.full",
-   "name": "Cytus",
-   "developer": "Rayark International Limited",
-   "releaseDate": "2012-01-12T01:37:32-07:00",
+   "id": "598581396",
+   "bundleId": "com.ironhidegames.frontiers",
+   "name": "Kingdom Rush Frontiers 塔防生存戰爭",
+   "developer": "Ironhide S.A.",
+   "releaseDate": "2013-06-05T14:45:55-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 32
+   "rank": 26
   },
   {
-   "id": "6547834967",
-   "bundleId": "com.nintendo.zasa",
-   "name": "動物森友會 口袋露營廣場 集合版",
-   "developer": "Nintendo Co., Ltd.",
-   "releaseDate": "2024-12-02T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 33
+   "id": "916366645",
+   "bundleId": "au.com.savageinteractive.procreate-pocket",
+   "name": "Procreate Pocket",
+   "developer": "Savage Interactive Pty Ltd",
+   "releaseDate": "2014-12-17T14:48:10-07:00",
+   "category": "圖像與設計",
+   "category_id": "6027",
+   "rank": 27
   },
   {
-   "id": "505367096",
-   "bundleId": "com.ollix.FogOfWorld",
-   "name": "世界迷霧",
-   "developer": "Ollix",
-   "releaseDate": "2012-09-18T06:31:51-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 34
+   "id": "916976066",
+   "bundleId": "com.dsoffer.WhatsupKeys",
+   "name": "短語鍵盤",
+   "developer": "Daniel Soffer",
+   "releaseDate": "2014-09-23T13:49:05-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 28
   },
   {
    "id": "6711347049",
@@ -1350,17 +1290,27 @@
    "releaseDate": "2025-01-17T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 35
+   "rank": 29
   },
   {
-   "id": "891194610",
-   "bundleId": "com.notdoppler.EarntoDie2",
-   "name": "戰車撞殭屍2 (Earn to Die 2)",
-   "developer": "Not Doppler",
-   "releaseDate": "2014-11-20T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 36
+   "id": "1129429340",
+   "bundleId": "com.racechrono.pro",
+   "name": "RaceChrono Pro",
+   "developer": "RaceChrono Oy",
+   "releaseDate": "2017-03-02T00:14:22-07:00",
+   "category": "運動",
+   "category_id": "6004",
+   "rank": 30
+  },
+  {
+   "id": "505367096",
+   "bundleId": "com.ollix.FogOfWorld",
+   "name": "世界迷霧",
+   "developer": "Ollix",
+   "releaseDate": "2012-09-18T06:31:51-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 31
   },
   {
    "id": "1659271912",
@@ -1370,217 +1320,27 @@
    "releaseDate": "2022-12-14T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 37
+   "rank": 32
   },
   {
-   "id": "1094038347",
-   "bundleId": "com.omolgamestudio.TheElevator",
-   "name": "Only You Are Here",
-   "developer": "Danil Malinov",
-   "releaseDate": "2016-10-05T14:20:42-07:00",
+   "id": "679044544",
+   "bundleId": "Andro.AndroMoney",
+   "name": "理財幫手 AndroMoney",
+   "developer": "lee fado",
+   "releaseDate": "2013-08-05T00:05:32-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 33
+  },
+  {
+   "id": "6446021269",
+   "bundleId": "jp.co.capcom.rxdoff",
+   "name": "ROCKMAN X DiVE Offline",
+   "developer": "CAPCOM",
+   "releaseDate": "2023-08-31T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 38
-  },
-  {
-   "id": "498732510",
-   "bundleId": "com.eifrig.blitzerdepro",
-   "name": "Blitzer.de PRO",
-   "developer": "Eifrig Media",
-   "releaseDate": "2023-03-13T00:00:00-07:00",
-   "category": "導航",
-   "category_id": "6010",
-   "rank": 39
-  },
-  {
-   "id": "1093131935",
-   "bundleId": "com.sofarsogood.incredibox",
-   "name": "Incredibox",
-   "developer": "So Far So Good",
-   "releaseDate": "2016-03-27T11:02:38-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 40
-  },
-  {
-   "id": "497716362",
-   "bundleId": "com.sonosaurus.TETuner",
-   "name": "TonalEnergy 調音器—節拍器",
-   "developer": "TonalEnergy, Inc",
-   "releaseDate": "2012-02-17T16:24:35-07:00",
-   "category": "音樂",
-   "category_id": "6011",
-   "rank": 41
-  },
-  {
-   "id": "6474194438",
-   "bundleId": "com.playdigious.dst",
-   "name": "Don't Starve Together",
-   "developer": "Playdigious",
-   "releaseDate": "2026-07-21T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 42
-  },
-  {
-   "id": "6459409368",
-   "bundleId": "com.zy.XPTV",
-   "name": "XPTV",
-   "developer": "志勇 谭",
-   "releaseDate": "2023-08-24T00:00:00-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 43
-  },
-  {
-   "id": "1059911569",
-   "bundleId": "com.RustyLake.RustyLakeHotel",
-   "name": "Rusty Lake Hotel",
-   "developer": "Rusty Lake",
-   "releaseDate": "2015-12-14T00:31:44-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 44
-  },
-  {
-   "id": "6742472194",
-   "bundleId": "com.guigugame.guigubahuangoverseas",
-   "name": "鬼谷八荒 Tale of Immortal",
-   "developer": "WENXIN Games",
-   "releaseDate": "2025-07-15T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 45
-  },
-  {
-   "id": "6450724928",
-   "bundleId": "com.trampolinetales.luckbealandlord",
-   "name": "租戶賭財運",
-   "developer": "TrampolineTales",
-   "releaseDate": "2023-07-20T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 46
-  },
-  {
-   "id": "6502623166",
-   "bundleId": "ximi.ios.wx4.w.app",
-   "name": "金武江湖 - 單機金庸群俠傳復刻",
-   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
-   "releaseDate": "2024-05-31T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 47
-  },
-  {
-   "id": "837860959",
-   "bundleId": "nz.co.codepoint.minimetro",
-   "name": "迷你地鐵",
-   "developer": "Dinosaur Polo Club",
-   "releaseDate": "2015-12-25T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 48
-  },
-  {
-   "id": "594117733",
-   "bundleId": "com.softstar.ChinesePaladin1",
-   "name": "仙劍奇俠傳1 DOS懷舊版",
-   "developer": "软星科技(北京)有限公司",
-   "releaseDate": "2013-02-02T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 49
-  },
-  {
-   "id": "6754894237",
-   "bundleId": "com.PanikArcade.CloverPit",
-   "name": "CloverPit",
-   "developer": "Future Friends Games",
-   "releaseDate": "2025-12-17T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 50
-  },
-  {
-   "id": "1531654315",
-   "bundleId": "apps.RandomWallpaper",
-   "name": "画師牆紙",
-   "developer": "道杰 林",
-   "releaseDate": "2020-11-04T00:00:00-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 51
-  },
-  {
-   "id": "1612913355",
-   "bundleId": "com.xxjzmnq.yzhd",
-   "name": "修仙家族模拟器",
-   "developer": "勇 胡",
-   "releaseDate": "2023-06-25T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 52
-  },
-  {
-   "id": "1357651989",
-   "bundleId": "com.othertales.ticktockatalefortwo",
-   "name": "Tick Tock: A Tale for Two",
-   "developer": "Other Tales Interactive ApS",
-   "releaseDate": "2019-03-08T11:57:36-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 53
-  },
-  {
-   "id": "1642733080",
-   "bundleId": "com.GameCoaster.Dungeon-Squad",
-   "name": "DungeonSquad",
-   "developer": "GameCoaster",
-   "releaseDate": "2023-03-09T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 54
-  },
-  {
-   "id": "6746189288",
-   "bundleId": "com.nino.tulpa.international",
-   "name": "不/存在的你，和我",
-   "developer": "上海霓诺网络科技有限公司",
-   "releaseDate": "2025-06-10T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 55
-  },
-  {
-   "id": "388624839",
-   "bundleId": "com.intsig.CamScanner",
-   "name": "CamScanner+",
-   "developer": "Linguan Data",
-   "releaseDate": "2010-08-27T12:01:23-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 56
-  },
-  {
-   "id": "1253855339",
-   "bundleId": "com.RustyLake.RustyLakeParadise",
-   "name": "Rusty Lake Paradise",
-   "developer": "Rusty Lake",
-   "releaseDate": "2018-01-10T08:18:53-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 57
-  },
-  {
-   "id": "1587860402",
-   "bundleId": "com.xd.moncage.us",
-   "name": "籠中窺夢",
-   "developer": "X.D. Network Inc.",
-   "releaseDate": "2021-11-16T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 58
+   "rank": 34
   },
   {
    "id": "1164801111",
@@ -1590,7 +1350,147 @@
    "releaseDate": "2016-12-19T20:18:30-07:00",
    "category": "健康與健身",
    "category_id": "6013",
-   "rank": 59
+   "rank": 35
+  },
+  {
+   "id": "1059911569",
+   "bundleId": "com.RustyLake.RustyLakeHotel",
+   "name": "Rusty Lake Hotel",
+   "developer": "Rusty Lake",
+   "releaseDate": "2015-12-14T00:31:44-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 36
+  },
+  {
+   "id": "485246824",
+   "bundleId": "com.rayark.Cytus.full",
+   "name": "Cytus",
+   "developer": "Rayark International Limited",
+   "releaseDate": "2012-01-12T01:37:32-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 37
+  },
+  {
+   "id": "6742472194",
+   "bundleId": "com.guigugame.guigubahuangoverseas",
+   "name": "鬼谷八荒 Tale of Immortal",
+   "developer": "WENXIN Games",
+   "releaseDate": "2025-07-15T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 38
+  },
+  {
+   "id": "6547834967",
+   "bundleId": "com.nintendo.zasa",
+   "name": "動物森友會 口袋露營廣場 集合版",
+   "developer": "Nintendo Co., Ltd.",
+   "releaseDate": "2024-12-02T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 39
+  },
+  {
+   "id": "6502623166",
+   "bundleId": "ximi.ios.wx4.w.app",
+   "name": "金武江湖 - 單機金庸群俠傳復刻",
+   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
+   "releaseDate": "2024-05-31T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 40
+  },
+  {
+   "id": "891194610",
+   "bundleId": "com.notdoppler.EarntoDie2",
+   "name": "戰車撞殭屍2 (Earn to Die 2)",
+   "developer": "Not Doppler",
+   "releaseDate": "2014-11-20T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 41
+  },
+  {
+   "id": "1612913355",
+   "bundleId": "com.xxjzmnq.yzhd",
+   "name": "修仙家族模拟器",
+   "developer": "勇 胡",
+   "releaseDate": "2023-06-25T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 42
+  },
+  {
+   "id": "1094038347",
+   "bundleId": "com.omolgamestudio.TheElevator",
+   "name": "Only You Are Here",
+   "developer": "Danil Malinov",
+   "releaseDate": "2016-10-05T14:20:42-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 43
+  },
+  {
+   "id": "498732510",
+   "bundleId": "com.eifrig.blitzerdepro",
+   "name": "Blitzer.de PRO",
+   "developer": "Eifrig Media",
+   "releaseDate": "2023-03-13T00:00:00-07:00",
+   "category": "導航",
+   "category_id": "6010",
+   "rank": 44
+  },
+  {
+   "id": "388624839",
+   "bundleId": "com.intsig.CamScanner",
+   "name": "CamScanner+",
+   "developer": "Linguan Data",
+   "releaseDate": "2010-08-27T12:01:23-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 45
+  },
+  {
+   "id": "1093131935",
+   "bundleId": "com.sofarsogood.incredibox",
+   "name": "Incredibox",
+   "developer": "So Far So Good",
+   "releaseDate": "2016-03-27T11:02:38-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 46
+  },
+  {
+   "id": "497716362",
+   "bundleId": "com.sonosaurus.TETuner",
+   "name": "TonalEnergy 調音器—節拍器",
+   "developer": "TonalEnergy, Inc",
+   "releaseDate": "2012-02-17T16:24:35-07:00",
+   "category": "音樂",
+   "category_id": "6011",
+   "rank": 47
+  },
+  {
+   "id": "6474194438",
+   "bundleId": "com.playdigious.dst",
+   "name": "Don't Starve Together",
+   "developer": "Playdigious",
+   "releaseDate": "2026-07-21T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 48
+  },
+  {
+   "id": "6459409368",
+   "bundleId": "com.zy.XPTV",
+   "name": "XPTV",
+   "developer": "志勇 谭",
+   "releaseDate": "2023-08-24T00:00:00-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 49
   },
   {
    "id": "1623111026",
@@ -1600,7 +1500,27 @@
    "releaseDate": "2022-08-16T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 60
+   "rank": 50
+  },
+  {
+   "id": "6450724928",
+   "bundleId": "com.trampolinetales.luckbealandlord",
+   "name": "租戶賭財運",
+   "developer": "TrampolineTales",
+   "releaseDate": "2023-07-20T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 51
+  },
+  {
+   "id": "837860959",
+   "bundleId": "nz.co.codepoint.minimetro",
+   "name": "迷你地鐵",
+   "developer": "Dinosaur Polo Club",
+   "releaseDate": "2015-12-25T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 52
   },
   {
    "id": "6793052963",
@@ -1610,7 +1530,27 @@
    "releaseDate": "2026-08-02T00:00:00-07:00",
    "category": "工具程式",
    "category_id": "6002",
-   "rank": 61
+   "rank": 53
+  },
+  {
+   "id": "594117733",
+   "bundleId": "com.softstar.ChinesePaladin1",
+   "name": "仙劍奇俠傳1 DOS懷舊版",
+   "developer": "软星科技(北京)有限公司",
+   "releaseDate": "2013-02-02T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 54
+  },
+  {
+   "id": "6754894237",
+   "bundleId": "com.PanikArcade.CloverPit",
+   "name": "CloverPit",
+   "developer": "Future Friends Games",
+   "releaseDate": "2025-12-17T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 55
   },
   {
    "id": "6786115854",
@@ -1620,97 +1560,67 @@
    "releaseDate": "2026-07-15T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 62
+   "rank": 56
   },
   {
-   "id": "952625011",
-   "bundleId": "com.bdatu.ngPhone",
-   "name": "每日精選-國家地理每日精選",
-   "developer": "Boulder Media. Inc",
-   "releaseDate": "2015-01-05T14:55:47-07:00",
-   "category": "書籍",
-   "category_id": "6018",
-   "rank": 63
-  },
-  {
-   "id": "890791581",
-   "bundleId": "com.kingwaytek.NaviKing3D",
-   "name": "樂客導航王全3D Pro",
-   "developer": "KingwayTek",
-   "releaseDate": "2014-07-10T00:00:00-07:00",
-   "category": "導航",
-   "category_id": "6010",
-   "rank": 64
-  },
-  {
-   "id": "1403183441",
-   "bundleId": "com.Vince.Alamobile",
-   "name": "Ala Mobile",
-   "developer": "Vincenzo Cosentino",
-   "releaseDate": "2018-07-29T04:01:55-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 65
-  },
-  {
-   "id": "6496281889",
-   "bundleId": "ximi.ios.bb2.app",
-   "name": "末世戰神",
-   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
-   "releaseDate": "2024-04-21T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 66
-  },
-  {
-   "id": "1498859517",
-   "bundleId": "com.hydrozoa.bac",
-   "name": "論如何建立一個修仙門派",
-   "developer": "HydrozoaWorks Tech Ltd.",
-   "releaseDate": "2020-03-02T00:00:00-07:00",
+   "id": "1531654315",
+   "bundleId": "apps.RandomWallpaper",
+   "name": "画師牆紙",
+   "developer": "道杰 林",
+   "releaseDate": "2020-11-04T00:00:00-07:00",
    "category": "工具程式",
    "category_id": "6002",
-   "rank": 67
+   "rank": 57
   },
   {
-   "id": "6469114836",
-   "bundleId": "cc.aladdinx.watermelon",
-   "name": "スイカゲーム-Aladdin X",
-   "developer": "XGIMI LIMITED",
-   "releaseDate": "2024-03-06T00:00:00-07:00",
+   "id": "1357651989",
+   "bundleId": "com.othertales.ticktockatalefortwo",
+   "name": "Tick Tock: A Tale for Two",
+   "developer": "Other Tales Interactive ApS",
+   "releaseDate": "2019-03-08T11:57:36-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 68
+   "rank": 58
   },
   {
-   "id": "6785438432",
-   "bundleId": "com.mikunirailwaygames.tokyoshipping",
-   "name": "東京海運",
-   "developer": "masahiro goto",
-   "releaseDate": "2026-07-12T00:00:00-07:00",
+   "id": "1642733080",
+   "bundleId": "com.GameCoaster.Dungeon-Squad",
+   "name": "DungeonSquad",
+   "developer": "GameCoaster",
+   "releaseDate": "2023-03-09T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 69
+   "rank": 59
   },
   {
-   "id": "6482852024",
-   "bundleId": "fun.bantong.sanguos3",
-   "name": "三國時代3",
-   "developer": "文龙 陈",
-   "releaseDate": "2024-04-07T00:00:00-07:00",
+   "id": "6746189288",
+   "bundleId": "com.nino.tulpa.international",
+   "name": "不/存在的你，和我",
+   "developer": "上海霓诺网络科技有限公司",
+   "releaseDate": "2025-06-10T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 70
+   "rank": 60
   },
   {
-   "id": "408697793",
-   "bundleId": "com.tuokio.kingofopera",
-   "name": "King of Opera",
-   "developer": "Tuokio Inc.",
-   "releaseDate": "2010-12-15T13:52:15-07:00",
+   "id": "1253855339",
+   "bundleId": "com.RustyLake.RustyLakeParadise",
+   "name": "Rusty Lake Paradise",
+   "developer": "Rusty Lake",
+   "releaseDate": "2018-01-10T08:18:53-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 71
+   "rank": 61
+  },
+  {
+   "id": "1587860402",
+   "bundleId": "com.xd.moncage.us",
+   "name": "籠中窺夢",
+   "developer": "X.D. Network Inc.",
+   "releaseDate": "2021-11-16T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 62
   },
   {
    "id": "6468845068",
@@ -1720,7 +1630,7 @@
    "releaseDate": "2023-12-14T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 72
+   "rank": 63
   },
   {
    "id": "6754453691",
@@ -1730,47 +1640,7 @@
    "releaseDate": "2026-01-06T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 73
-  },
-  {
-   "id": "6474207287",
-   "bundleId": "com.WagotabiLimited.Wagotabi",
-   "name": "Wagotabi（和語旅）：學習日語",
-   "developer": "WAGOTABI LIMITED",
-   "releaseDate": "2024-10-02T00:00:00-07:00",
-   "category": "教育",
-   "category_id": "6017",
-   "rank": 74
-  },
-  {
-   "id": "6751130070",
-   "bundleId": "cmsp.bedincar.noads",
-   "name": "車床天地(無廣告)",
-   "developer": "Ming-Shu Chen",
-   "releaseDate": "2025-08-20T00:00:00-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 75
-  },
-  {
-   "id": "378503081",
-   "bundleId": "cz.acrobits.softphone.business",
-   "name": "Groundwire: VoIP SIP Softphone",
-   "developer": "Acrobits",
-   "releaseDate": "2010-08-17T18:22:30-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 76
-  },
-  {
-   "id": "6805551476",
-   "bundleId": "com.lys.Mark001260727",
-   "name": "馬克 01",
-   "developer": "YU HSAUAN LIN",
-   "releaseDate": "2026-09-03T00:00:00-07:00",
-   "category": "健康與健身",
-   "category_id": "6013",
-   "rank": 77
+   "rank": 64
   },
   {
    "id": "6744170498",
@@ -1780,17 +1650,7 @@
    "releaseDate": "2026-02-24T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 78
-  },
-  {
-   "id": "6473001577",
-   "bundleId": "com.aerofly.aerofly-fs-g1-ios",
-   "name": "Aerofly FS Global",
-   "developer": "IPACS",
-   "releaseDate": "2023-12-11T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 79
+   "rank": 65
   },
   {
    "id": "1503486239",
@@ -1800,47 +1660,7 @@
    "releaseDate": "2020-03-31T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 80
-  },
-  {
-   "id": "1622869542",
-   "bundleId": "com.ironhidegames.kingdomrush.alliance",
-   "name": "Kingdom Rush 5: Alliance TD",
-   "developer": "Ironhide S.A.",
-   "releaseDate": "2024-07-25T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 81
-  },
-  {
-   "id": "1114127463",
-   "bundleId": "com.devolver.reigns",
-   "name": "王權 (Reigns)",
-   "developer": "Devolver",
-   "releaseDate": "2016-08-12T09:27:49-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 82
-  },
-  {
-   "id": "904237743",
-   "bundleId": "com.culturedcode.ThingsiPhone",
-   "name": "Things 3",
-   "developer": "Cultured Code GmbH & Co. KG",
-   "releaseDate": "2017-05-18T08:10:30-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 83
-  },
-  {
-   "id": "6670190133",
-   "bundleId": "net.kairosoft.iOS.dorayaki",
-   "name": "哆啦A夢的銅鑼燒店物語",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2024-09-22T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 84
+   "rank": 66
   },
   {
    "id": "1290687550",
@@ -1850,27 +1670,17 @@
    "releaseDate": "2018-01-17T07:44:41-07:00",
    "category": "遊戲",
    "category_id": "6014",
-   "rank": 85
+   "rank": 67
   },
   {
-   "id": "6746705608",
-   "bundleId": "com.tantsissa.AutoSnore",
-   "name": "AutoSnore: 鼾聲記錄工具",
-   "developer": "Tantsissa",
-   "releaseDate": "2025-11-02T00:00:00-07:00",
-   "category": "醫藥",
-   "category_id": "6020",
-   "rank": 86
-  },
-  {
-   "id": "6446826650",
-   "bundleId": "net.kairosoft.iOS.towns",
-   "name": "創造都市島物語",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2023-06-02T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
-   "rank": 87
+   "id": "983145797",
+   "bundleId": "tw.superime.Chaozhuyin",
+   "name": "超注音",
+   "developer": "Chih Chao Yu",
+   "releaseDate": "2015-05-30T04:20:29-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 68
   },
   {
    "id": "1492041539",
@@ -1880,97 +1690,297 @@
    "releaseDate": "2022-02-23T00:00:00-07:00",
    "category": "遊戲",
    "category_id": "6014",
+   "rank": 69
+  },
+  {
+   "id": "6452276410",
+   "bundleId": "com.dea.indiegamedevhw",
+   "name": "遊戲開發者：全能製作人",
+   "developer": "Gansu Jidao Information Technology Co., Ltd.",
+   "releaseDate": "2023-07-26T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 70
+  },
+  {
+   "id": "952625011",
+   "bundleId": "com.bdatu.ngPhone",
+   "name": "每日精選-國家地理每日精選",
+   "developer": "Boulder Media. Inc",
+   "releaseDate": "2015-01-05T14:55:47-07:00",
+   "category": "書籍",
+   "category_id": "6018",
+   "rank": 71
+  },
+  {
+   "id": "890791581",
+   "bundleId": "com.kingwaytek.NaviKing3D",
+   "name": "樂客導航王全3D Pro",
+   "developer": "KingwayTek",
+   "releaseDate": "2014-07-10T00:00:00-07:00",
+   "category": "導航",
+   "category_id": "6010",
+   "rank": 72
+  },
+  {
+   "id": "1403183441",
+   "bundleId": "com.Vince.Alamobile",
+   "name": "Ala Mobile",
+   "developer": "Vincenzo Cosentino",
+   "releaseDate": "2018-07-29T04:01:55-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 73
+  },
+  {
+   "id": "6496281889",
+   "bundleId": "ximi.ios.bb2.app",
+   "name": "末世戰神",
+   "developer": "Suzhou Sweet potato network technology Co.,Ltd",
+   "releaseDate": "2024-04-21T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 74
+  },
+  {
+   "id": "1498859517",
+   "bundleId": "com.hydrozoa.bac",
+   "name": "論如何建立一個修仙門派",
+   "developer": "HydrozoaWorks Tech Ltd.",
+   "releaseDate": "2020-03-02T00:00:00-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 75
+  },
+  {
+   "id": "6469114836",
+   "bundleId": "cc.aladdinx.watermelon",
+   "name": "スイカゲーム-Aladdin X",
+   "developer": "XGIMI LIMITED",
+   "releaseDate": "2024-03-06T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 76
+  },
+  {
+   "id": "6785438432",
+   "bundleId": "com.mikunirailwaygames.tokyoshipping",
+   "name": "東京海運",
+   "developer": "masahiro goto",
+   "releaseDate": "2026-07-12T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 77
+  },
+  {
+   "id": "6482852024",
+   "bundleId": "fun.bantong.sanguos3",
+   "name": "三國時代3",
+   "developer": "文龙 陈",
+   "releaseDate": "2024-04-07T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 78
+  },
+  {
+   "id": "408697793",
+   "bundleId": "com.tuokio.kingofopera",
+   "name": "King of Opera",
+   "developer": "Tuokio Inc.",
+   "releaseDate": "2010-12-15T13:52:15-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 79
+  },
+  {
+   "id": "6474207287",
+   "bundleId": "com.WagotabiLimited.Wagotabi",
+   "name": "Wagotabi（和語旅）：學習日語",
+   "developer": "WAGOTABI LIMITED",
+   "releaseDate": "2024-10-02T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 80
+  },
+  {
+   "id": "1439187947",
+   "bundleId": "com.ndemiccreations.peaceinc",
+   "name": "Rebel Inc. (反叛公司)",
+   "developer": "Ndemic Creations",
+   "releaseDate": "2018-12-04T16:56:29-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 81
+  },
+  {
+   "id": "6751130070",
+   "bundleId": "cmsp.bedincar.noads",
+   "name": "車床天地(無廣告)",
+   "developer": "Ming-Shu Chen",
+   "releaseDate": "2025-08-20T00:00:00-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 82
+  },
+  {
+   "id": "378503081",
+   "bundleId": "cz.acrobits.softphone.business",
+   "name": "Groundwire: VoIP SIP Softphone",
+   "developer": "Acrobits",
+   "releaseDate": "2010-08-17T18:22:30-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 83
+  },
+  {
+   "id": "6805551476",
+   "bundleId": "com.lys.Mark001260727",
+   "name": "馬克 01",
+   "developer": "YU HSAUAN LIN",
+   "releaseDate": "2026-09-03T00:00:00-07:00",
+   "category": "健康與健身",
+   "category_id": "6013",
+   "rank": 84
+  },
+  {
+   "id": "1117998129",
+   "bundleId": "com.argosy.vb.superatlas",
+   "name": "Human Anatomy Atlas 2026",
+   "developer": "Visible Body Apps",
+   "releaseDate": "2016-07-27T22:17:20-07:00",
+   "category": "醫藥",
+   "category_id": "6020",
+   "rank": 85
+  },
+  {
+   "id": "1621065119",
+   "bundleId": "jp.co.capcom.gyakusai123",
+   "name": "逆轉裁判123成步堂精選集",
+   "developer": "CAPCOM",
+   "releaseDate": "2022-06-09T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 86
+  },
+  {
+   "id": "6473001577",
+   "bundleId": "com.aerofly.aerofly-fs-g1-ios",
+   "name": "Aerofly FS Global",
+   "developer": "IPACS",
+   "releaseDate": "2023-12-11T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 87
+  },
+  {
+   "id": "975683986",
+   "bundleId": "com.inthekillhouse.doorkickers",
+   "name": "Door Kickers",
+   "developer": "KILLHOUSE GAMES SRL",
+   "releaseDate": "2015-06-24T05:12:31-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 88
   },
   {
-   "id": "304731501",
-   "bundleId": "com.frozenape.tempo",
-   "name": "Tempo - Metronome 節拍器",
-   "developer": "Frozen Ape Pte. Ltd.",
-   "releaseDate": "2009-02-12T20:54:12-07:00",
-   "category": "音樂",
-   "category_id": "6011",
+   "id": "1622869542",
+   "bundleId": "com.ironhidegames.kingdomrush.alliance",
+   "name": "Kingdom Rush 5: Alliance TD",
+   "developer": "Ironhide S.A.",
+   "releaseDate": "2024-07-25T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 89
   },
   {
-   "id": "6756371706",
-   "bundleId": "com.perry.minesweeper",
-   "name": "踩地雷：無猜無廣告",
-   "developer": "哲庆 史",
-   "releaseDate": "2026-06-12T00:00:00-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
+   "id": "1114127463",
+   "bundleId": "com.devolver.reigns",
+   "name": "王權 (Reigns)",
+   "developer": "Devolver",
+   "releaseDate": "2016-08-12T09:27:49-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 90
   },
   {
-   "id": "1435461053",
-   "bundleId": "com.hg.titp",
-   "name": "This Is the Police",
-   "developer": "THQ Nordic Mobile GmbH",
-   "releaseDate": "2018-12-12T05:56:15-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
+   "id": "904237743",
+   "bundleId": "com.culturedcode.ThingsiPhone",
+   "name": "Things 3",
+   "developer": "Cultured Code GmbH & Co. KG",
+   "releaseDate": "2017-05-18T08:10:30-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
    "rank": 91
   },
   {
-   "id": "1597748322",
-   "bundleId": "dev.damonbauer.EvenSpacing",
-   "name": "均勻間距計算器",
-   "developer": "Damon Bauer",
-   "releaseDate": "2021-11-30T00:00:00-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
+   "id": "6670190133",
+   "bundleId": "net.kairosoft.iOS.dorayaki",
+   "name": "哆啦A夢的銅鑼燒店物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2024-09-22T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 92
   },
   {
-   "id": "1530345628",
-   "bundleId": "net.kairosoft.iOS.onsen2",
-   "name": "溫泉物語2",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2020-11-19T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
+   "id": "6746705608",
+   "bundleId": "com.tantsissa.AutoSnore",
+   "name": "AutoSnore: 鼾聲記錄工具",
+   "developer": "Tantsissa",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "category": "醫藥",
+   "category_id": "6020",
    "rank": 93
   },
   {
-   "id": "6782926999",
-   "bundleId": "com.duhao.apps.seriesCharacterMapAlt",
-   "name": "小说角色关系卡专业版2026",
-   "developer": "Nanjing Yunxiaochuang Technology Co., Ltd",
-   "releaseDate": "2026-06-24T00:00:00-07:00",
-   "category": "書籍",
-   "category_id": "6018",
+   "id": "578448682",
+   "bundleId": "com.rockstargames.gta3vc",
+   "name": "Grand Theft Auto: Vice City",
+   "developer": "Rockstar Games",
+   "releaseDate": "2012-12-05T10:32:40-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 94
   },
   {
-   "id": "6749560544",
-   "bundleId": "net.kairosoft.iOS.demoncastle",
-   "name": "魔王城物語",
-   "developer": "Kairosoft Co.,Ltd",
-   "releaseDate": "2025-11-25T00:00:00-07:00",
-   "category": "遊戲",
-   "category_id": "6014",
+   "id": "6472380172",
+   "bundleId": "camera.lux.kino",
+   "name": "Kino - Pro Video Camera",
+   "developer": "Lux Optics Incorporated",
+   "releaseDate": "2024-05-29T00:00:00-07:00",
+   "category": "照片和影片",
+   "category_id": "6008",
    "rank": 95
   },
   {
-   "id": "1642601792",
-   "bundleId": "com.RustyLake.ThePastWithin",
-   "name": "The Past Within",
-   "developer": "Rusty Lake",
-   "releaseDate": "2022-11-02T00:00:00-07:00",
+   "id": "808296431",
+   "bundleId": "com.bscotch.crashland",
+   "name": "Crashlands",
+   "developer": "Butterscotch Shenanigans, Inc.",
+   "releaseDate": "2016-01-20T22:10:21-07:00",
    "category": "遊戲",
    "category_id": "6014",
    "rank": 96
   },
   {
-   "id": "525176875",
-   "bundleId": "com.sunsurveyor.SunSurveyor",
-   "name": "Sun Surveyor (太陽測量師)",
-   "developer": "Adam Ratana",
-   "releaseDate": "2012-05-11T16:24:46-07:00",
-   "category": "照片和影片",
-   "category_id": "6008",
+   "id": "6446826650",
+   "bundleId": "net.kairosoft.iOS.towns",
+   "name": "創造都市島物語",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2023-06-02T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
    "rank": 97
+  },
+  {
+   "id": "6444311205",
+   "bundleId": "com.feralinteractive.gridlegends-ios",
+   "name": "GRID™ Legends: Deluxe Edition",
+   "developer": "Feral Interactive Ltd",
+   "releaseDate": "2024-12-17T00:00:00-07:00",
+   "category": "遊戲",
+   "category_id": "6014",
+   "rank": 98
   }
  ],
  "free": [
@@ -1985,6 +1995,16 @@
    "rank": 1
   },
   {
+   "id": "6759298336",
+   "bundleId": "com.cardpick.app",
+   "name": "卡省 Kashing - 信用卡回饋比較",
+   "developer": "SHU WEI CHANG",
+   "releaseDate": "2026-03-15T00:00:00-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 2
+  },
+  {
    "id": "6761046326",
    "bundleId": "com.uniprosperity.mobile.one",
    "name": "萬家福 PROSPERiTY PLAZA",
@@ -1992,7 +2012,7 @@
    "releaseDate": "2026-06-29T00:00:00-07:00",
    "category": "購物",
    "category_id": "6024",
-   "rank": 2
+   "rank": 3
   },
   {
    "id": "6477489729",
@@ -2002,16 +2022,6 @@
    "releaseDate": "2024-11-13T00:00:00-07:00",
    "category": "生產力工具",
    "category_id": "6007",
-   "rank": 3
-  },
-  {
-   "id": "961850126",
-   "bundleId": "com.klook.klook",
-   "name": "Klook - 全球旅遊＆玩樂體驗預訂平台",
-   "developer": "Klook Travel Technology Limited",
-   "releaseDate": "2015-04-23T03:23:39-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
    "rank": 4
   },
   {
@@ -2025,13 +2035,13 @@
    "rank": 5
   },
   {
-   "id": "6759298336",
-   "bundleId": "com.cardpick.app",
-   "name": "卡省 Kashing - 信用卡回饋比較",
-   "developer": "SHU WEI CHANG",
-   "releaseDate": "2026-03-15T00:00:00-07:00",
-   "category": "財經",
-   "category_id": "6015",
+   "id": "961850126",
+   "bundleId": "com.klook.klook",
+   "name": "Klook - 全球旅遊＆玩樂體驗預訂平台",
+   "developer": "Klook Travel Technology Limited",
+   "releaseDate": "2015-04-23T03:23:39-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
    "rank": 6
   },
   {
@@ -2095,13 +2105,13 @@
    "rank": 12
   },
   {
-   "id": "1191681741",
-   "bundleId": "tw.com.tdcc.epassbook",
-   "name": "集保e手掌握(集保e存摺/手機存摺)",
-   "developer": "臺灣集中保管結算所",
-   "releaseDate": "2017-03-22T16:13:26-07:00",
-   "category": "財經",
-   "category_id": "6015",
+   "id": "6504849169",
+   "bundleId": "com.netshort.abroad",
+   "name": "NetShort - 熱門短劇盡情觀賞",
+   "developer": "NETSTORY PTE. LTD.",
+   "releaseDate": "2024-07-12T00:00:00-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
    "rank": 13
   },
   {
@@ -2115,6 +2125,16 @@
    "rank": 14
   },
   {
+   "id": "1191681741",
+   "bundleId": "tw.com.tdcc.epassbook",
+   "name": "集保e手掌握(集保e存摺/手機存摺)",
+   "developer": "臺灣集中保管結算所",
+   "releaseDate": "2017-03-22T16:13:26-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 15
+  },
+  {
    "id": "6761522320",
    "bundleId": "com.vieshow.vscinemas",
    "name": "威秀影城訂票App",
@@ -2122,27 +2142,7 @@
    "releaseDate": "2026-05-31T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
-   "rank": 15
-  },
-  {
-   "id": "6504849169",
-   "bundleId": "com.netshort.abroad",
-   "name": "NetShort - 熱門短劇盡情觀賞",
-   "developer": "NETSTORY PTE. LTD.",
-   "releaseDate": "2024-07-12T00:00:00-07:00",
-   "category": "娛樂",
-   "category_id": "6016",
    "rank": 16
-  },
-  {
-   "id": "6499507336",
-   "bundleId": "com.yuantabank.bankinginyour.superapp.personal",
-   "name": "元大行動銀行 Yuanta Commercial Bank",
-   "developer": "元大商業銀行",
-   "releaseDate": "2025-10-20T00:00:00-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 17
   },
   {
    "id": "6752922875",
@@ -2152,7 +2152,7 @@
    "releaseDate": "2025-11-09T00:00:00-07:00",
    "category": "美食佳飲",
    "category_id": "6023",
-   "rank": 18
+   "rank": 17
   },
   {
    "id": "681752345",
@@ -2162,47 +2162,17 @@
    "releaseDate": "2013-08-05T09:28:36-07:00",
    "category": "旅遊",
    "category_id": "6003",
+   "rank": 18
+  },
+  {
+   "id": "6499507336",
+   "bundleId": "com.yuantabank.bankinginyour.superapp.personal",
+   "name": "元大行動銀行 Yuanta Commercial Bank",
+   "developer": "元大商業銀行",
+   "releaseDate": "2025-10-20T00:00:00-07:00",
+   "category": "財經",
+   "category_id": "6015",
    "rank": 19
-  },
-  {
-   "id": "368677368",
-   "bundleId": "com.ubercab.UberClient",
-   "name": "優步 - 隨時預約搭乘計程車",
-   "developer": "Uber Technologies, Inc.",
-   "releaseDate": "2010-05-20T20:11:23-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 20
-  },
-  {
-   "id": "6471519217",
-   "bundleId": "co.amo.ios.location",
-   "name": "Bump - 好友地圖",
-   "developer": "amo",
-   "releaseDate": "2023-12-19T00:00:00-07:00",
-   "category": "社交",
-   "category_id": "6005",
-   "rank": 21
-  },
-  {
-   "id": "1462866416",
-   "bundleId": "tw.gov.moi.tfido",
-   "name": "行動自然人憑證",
-   "developer": "The Ministry of the Interior",
-   "releaseDate": "2019-08-14T20:28:27-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 22
-  },
-  {
-   "id": "1441617748",
-   "bundleId": "tw.gov.tra.twtraffic",
-   "name": "台鐵e訂通",
-   "developer": "Taiwan Railways Administration",
-   "releaseDate": "2019-04-06T22:26:09-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 23
   },
   {
    "id": "6445905219",
@@ -2212,17 +2182,27 @@
    "releaseDate": "2023-04-18T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
-   "rank": 24
+   "rank": 20
   },
   {
-   "id": "1598092335",
-   "bundleId": "tw.gov.post.mpost",
-   "name": "行動郵局",
-   "developer": "Chunghwa Post Co., Ltd.",
-   "releaseDate": "2022-03-20T00:00:00-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 25
+   "id": "368677368",
+   "bundleId": "com.ubercab.UberClient",
+   "name": "優步 - 隨時預約搭乘計程車",
+   "developer": "Uber Technologies, Inc.",
+   "releaseDate": "2010-05-20T20:11:23-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 21
+  },
+  {
+   "id": "6471519217",
+   "bundleId": "co.amo.ios.location",
+   "name": "Bump - 好友地圖",
+   "developer": "amo",
+   "releaseDate": "2023-12-19T00:00:00-07:00",
+   "category": "社交",
+   "category_id": "6005",
+   "rank": 22
   },
   {
    "id": "1517062289",
@@ -2232,16 +2212,46 @@
    "releaseDate": "2020-06-24T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
+   "rank": 23
+  },
+  {
+   "id": "1462866416",
+   "bundleId": "tw.gov.moi.tfido",
+   "name": "行動自然人憑證",
+   "developer": "The Ministry of the Interior",
+   "releaseDate": "2019-08-14T20:28:27-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
+   "rank": 24
+  },
+  {
+   "id": "1441617748",
+   "bundleId": "tw.gov.tra.twtraffic",
+   "name": "台鐵e訂通",
+   "developer": "Taiwan Railways Administration",
+   "releaseDate": "2019-04-06T22:26:09-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 25
+  },
+  {
+   "id": "1598092335",
+   "bundleId": "tw.gov.post.mpost",
+   "name": "行動郵局",
+   "developer": "Chunghwa Post Co., Ltd.",
+   "releaseDate": "2022-03-20T00:00:00-07:00",
+   "category": "財經",
+   "category_id": "6015",
    "rank": 26
   },
   {
-   "id": "6479990131",
-   "bundleId": "com.fubon.aibank",
-   "name": "Fubon+ 台北富邦行動銀行",
-   "developer": "Taipei Fubon Bank",
-   "releaseDate": "2024-10-22T00:00:00-07:00",
-   "category": "財經",
-   "category_id": "6015",
+   "id": "1584951634",
+   "bundleId": "com.mixerbox.ios.priva-browser",
+   "name": "MixerBox AI：中文版 AI 聲音社群",
+   "developer": "MixerBox Inc.",
+   "releaseDate": "2021-09-14T00:00:00-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
    "rank": 27
   },
   {
@@ -2255,24 +2265,14 @@
    "rank": 28
   },
   {
-   "id": "579255069",
-   "bundleId": "tw.com.taiwantaxi.CallStation",
-   "name": "55688 台灣大車隊",
-   "developer": "Taiwan Intelligent Life Co., Ltd.",
-   "releaseDate": "2012-12-17T18:27:50-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 29
-  },
-  {
-   "id": "1584951634",
-   "bundleId": "com.mixerbox.ios.priva-browser",
-   "name": "MixerBox AI：中文版 AI 聲音社群",
-   "developer": "MixerBox Inc.",
-   "releaseDate": "2021-09-14T00:00:00-07:00",
+   "id": "6755169502",
+   "bundleId": "com.spn.pdfscanxpro",
+   "name": "ScanDoc Pro: 文件掃描",
+   "developer": "Long Ta",
+   "releaseDate": "2026-01-20T00:00:00-07:00",
    "category": "工具程式",
    "category_id": "6002",
-   "rank": 30
+   "rank": 29
   },
   {
    "id": "6776477513",
@@ -2282,7 +2282,27 @@
    "releaseDate": "2026-06-16T00:00:00-07:00",
    "category": "生活風格",
    "category_id": "6012",
+   "rank": 30
+  },
+  {
+   "id": "6479990131",
+   "bundleId": "com.fubon.aibank",
+   "name": "Fubon+ 台北富邦行動銀行",
+   "developer": "Taipei Fubon Bank",
+   "releaseDate": "2024-10-22T00:00:00-07:00",
+   "category": "財經",
+   "category_id": "6015",
    "rank": 31
+  },
+  {
+   "id": "579255069",
+   "bundleId": "tw.com.taiwantaxi.CallStation",
+   "name": "55688 台灣大車隊",
+   "developer": "Taiwan Intelligent Life Co., Ltd.",
+   "releaseDate": "2012-12-17T18:27:50-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 32
   },
   {
    "id": "6449580241",
@@ -2292,27 +2312,7 @@
    "releaseDate": "2023-09-14T00:00:00-07:00",
    "category": "照片和影片",
    "category_id": "6008",
-   "rank": 32
-  },
-  {
-   "id": "6473753684",
-   "bundleId": "com.anthropic.claude",
-   "name": "Claude by Anthropic",
-   "developer": "Anthropic PBC",
-   "releaseDate": "2024-05-01T00:00:00-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
    "rank": 33
-  },
-  {
-   "id": "6755169502",
-   "bundleId": "com.spn.pdfscanxpro",
-   "name": "ScanDoc Pro: 文件掃描",
-   "developer": "Long Ta",
-   "releaseDate": "2026-01-20T00:00:00-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 34
   },
   {
    "id": "6670430706",
@@ -2322,6 +2322,16 @@
    "releaseDate": "2024-12-26T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
+   "rank": 34
+  },
+  {
+   "id": "6473753684",
+   "bundleId": "com.anthropic.claude",
+   "name": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "releaseDate": "2024-05-01T00:00:00-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
    "rank": 35
   },
   {
@@ -2335,6 +2345,16 @@
    "rank": 36
   },
   {
+   "id": "1619362440",
+   "bundleId": "com.munice.MiracleNight",
+   "name": "Renight: 起床・睡眠・鬧鐘・冥想・白噪音",
+   "developer": "Munice",
+   "releaseDate": "2022-07-27T00:00:00-07:00",
+   "category": "健康與健身",
+   "category_id": "6013",
+   "rank": 37
+  },
+  {
    "id": "6757976384",
    "bundleId": "com.unigents.unigents",
    "name": "Unigent - 大學生校園社群",
@@ -2342,16 +2362,6 @@
    "releaseDate": "2026-03-03T00:00:00-07:00",
    "category": "社交",
    "category_id": "6005",
-   "rank": 37
-  },
-  {
-   "id": "924620788",
-   "bundleId": "com.google.Classroom",
-   "name": "Google Classroom",
-   "developer": "Google",
-   "releaseDate": "2015-01-13T00:00:00-07:00",
-   "category": "教育",
-   "category_id": "6017",
    "rank": 38
   },
   {
@@ -2365,23 +2375,23 @@
    "rank": 39
   },
   {
-   "id": "6793892368",
-   "bundleId": "com.tubo.appname",
-   "name": "途播-APTV播放器",
-   "developer": "帅 李",
-   "releaseDate": "2026-07-29T00:00:00-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
+   "id": "310633997",
+   "bundleId": "net.whatsapp.WhatsApp",
+   "name": "WhatsApp Messenger",
+   "developer": "WhatsApp Inc.",
+   "releaseDate": "2009-05-03T19:43:49-07:00",
+   "category": "社交",
+   "category_id": "6005",
    "rank": 40
   },
   {
-   "id": "6753272951",
-   "bundleId": "com.tastetaiwan.client",
-   "name": "去哪吃",
-   "developer": "Amplified Stream Platform Technologies Inc.",
-   "releaseDate": "2026-03-29T00:00:00-07:00",
-   "category": "美食佳飲",
-   "category_id": "6023",
+   "id": "924620788",
+   "bundleId": "com.google.Classroom",
+   "name": "Google Classroom",
+   "developer": "Google",
+   "releaseDate": "2015-01-13T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
    "rank": 41
   },
   {
@@ -2395,104 +2405,14 @@
    "rank": 42
   },
   {
-   "id": "6445990073",
-   "bundleId": "net.1campus.app",
-   "name": "1Campus Next",
-   "developer": "ischool",
-   "releaseDate": "2023-04-23T00:00:00-07:00",
-   "category": "教育",
-   "category_id": "6017",
+   "id": "6793892368",
+   "bundleId": "com.tubo.appname",
+   "name": "途播-APTV播放器",
+   "developer": "帅 李",
+   "releaseDate": "2026-07-29T00:00:00-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
    "rank": 43
-  },
-  {
-   "id": "1619362440",
-   "bundleId": "com.munice.MiracleNight",
-   "name": "Renight: 起床・睡眠・鬧鐘・冥想・白噪音",
-   "developer": "Munice",
-   "releaseDate": "2022-07-27T00:00:00-07:00",
-   "category": "健康與健身",
-   "category_id": "6013",
-   "rank": 44
-  },
-  {
-   "id": "310633997",
-   "bundleId": "net.whatsapp.WhatsApp",
-   "name": "WhatsApp Messenger",
-   "developer": "WhatsApp Inc.",
-   "releaseDate": "2009-05-03T19:43:49-07:00",
-   "category": "社交",
-   "category_id": "6005",
-   "rank": 45
-  },
-  {
-   "id": "468963664",
-   "bundleId": "tw.com.thsrc.TExpress",
-   "name": "台灣高鐵 T Express行動購票服務",
-   "developer": "Taiwan High Speed Rail Corporation",
-   "releaseDate": "2011-10-28T00:00:00-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 46
-  },
-  {
-   "id": "786065396",
-   "bundleId": "tw.com.easycard.easycardwallet",
-   "name": "Easy Wallet 悠遊付",
-   "developer": "EasyCard Corporation",
-   "releaseDate": "2014-05-20T05:41:42-07:00",
-   "category": "生活風格",
-   "category_id": "6012",
-   "rank": 47
-  },
-  {
-   "id": "985746746",
-   "bundleId": "com.hammerandchisel.discord",
-   "name": "Discord - 聊天、玩遊戲、消磨時間",
-   "developer": "Discord Inc.",
-   "releaseDate": "2015-05-21T00:08:40-07:00",
-   "category": "社交",
-   "category_id": "6005",
-   "rank": 48
-  },
-  {
-   "id": "417698185",
-   "bundleId": "com.chinatrust.mobilebank",
-   "name": "中國信託行動銀行",
-   "developer": "CTBC Bank Co., Ltd.",
-   "releaseDate": "2011-02-13T00:00:00-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 49
-  },
-  {
-   "id": "1563230455",
-   "bundleId": "com.linepaytw.upay",
-   "name": "LINE Pay - 支付體驗 煥然一新",
-   "developer": "LINE Pay Taiwan Limited",
-   "releaseDate": "2022-02-14T00:00:00-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 50
-  },
-  {
-   "id": "1113153706",
-   "bundleId": "com.microsoft.skype.teams",
-   "name": "Microsoft Teams",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2016-11-02T14:19:53-07:00",
-   "category": "商業",
-   "category_id": "6000",
-   "rank": 51
-  },
-  {
-   "id": "311867728",
-   "bundleId": "com.nhncorp.NaverMap",
-   "name": "NAVER Maps, Navigation",
-   "developer": "NAVER Corp.",
-   "releaseDate": "2009-05-01T00:00:00-07:00",
-   "category": "導航",
-   "category_id": "6010",
-   "rank": 52
   },
   {
    "id": "284815942",
@@ -2502,127 +2422,57 @@
    "releaseDate": "2019-02-12T00:00:00-07:00",
    "category": "工具程式",
    "category_id": "6002",
-   "rank": 53
+   "rank": 44
   },
   {
-   "id": "1460766549",
-   "bundleId": "kr.epopsoft.word",
-   "name": "Epop：單字、文法、聽力、口說一次掌握，輕鬆學英文",
-   "developer": "EpopSoft Inc.",
-   "releaseDate": "2020-11-25T00:00:00-07:00",
-   "category": "教育",
-   "category_id": "6017",
-   "rank": 54
-  },
-  {
-   "id": "842849113",
-   "bundleId": "com.google.Sheets",
-   "name": "Google 試算表",
-   "developer": "Google",
-   "releaseDate": "2014-04-30T09:04:38-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 55
-  },
-  {
-   "id": "983156458",
-   "bundleId": "com.microsoft.azureauthenticator",
-   "name": "Microsoft Authenticator",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2015-05-30T02:25:44-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 56
-  },
-  {
-   "id": "1500855883",
-   "bundleId": "com.lemon.lvoverseas",
-   "name": "CapCut：照片與影片編輯器",
-   "developer": "Bytedance Pte. Ltd",
-   "releaseDate": "2020-04-14T00:00:00-07:00",
-   "category": "照片和影片",
-   "category_id": "6008",
-   "rank": 57
-  },
-  {
-   "id": "425309574",
-   "bundleId": "com.cathayholdings.mymobione",
-   "name": "國泰優惠CUBE Rewards",
-   "developer": "國泰金融集團",
-   "releaseDate": "2011-08-21T22:11:19-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 58
-  },
-  {
-   "id": "1174836717",
-   "bundleId": "tw.com.esunbank.app.esunwallet",
-   "name": "玉山Wallet",
-   "developer": "玉山銀行",
-   "releaseDate": "2017-04-05T18:53:29-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 59
-  },
-  {
-   "id": "959841107",
-   "bundleId": "com.beeasy.shopee.tw",
-   "name": "蝦皮購物 | 花得更少買得更好",
-   "developer": "SHOPEE TAIWAN PRIVATE LIMITED",
-   "releaseDate": "2015-04-05T19:37:39-07:00",
-   "category": "購物",
-   "category_id": "6024",
-   "rank": 60
-  },
-  {
-   "id": "461703208",
-   "bundleId": "com.autonavi.amap",
-   "name": "高德地圖-導航巴士地鐵出行，高德打車",
-   "developer": "AutoNavi Information Technology Co. Ltd.",
-   "releaseDate": "2011-09-08T15:19:39-07:00",
-   "category": "導航",
-   "category_id": "6010",
-   "rank": 61
-  },
-  {
-   "id": "1450459916",
-   "bundleId": "com.starlux.cale",
-   "name": "STARLUX",
-   "developer": "starlux-airlines",
-   "releaseDate": "2019-12-24T00:00:00-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 62
-  },
-  {
-   "id": "686449807",
-   "bundleId": "ph.telegra.Telegraph",
-   "name": "Telegram Messenger",
-   "developer": "Telegram FZ-LLC",
-   "releaseDate": "2013-08-13T17:12:31-07:00",
+   "id": "985746746",
+   "bundleId": "com.hammerandchisel.discord",
+   "name": "Discord - 聊天、玩遊戲、消磨時間",
+   "developer": "Discord Inc.",
+   "releaseDate": "2015-05-21T00:08:40-07:00",
    "category": "社交",
    "category_id": "6005",
-   "rank": 63
+   "rank": 45
   },
   {
-   "id": "1504478215",
-   "bundleId": "com.edenred.tw.myedenredtaiwan",
-   "name": "Edenred Taiwan",
-   "developer": "Edenred",
-   "releaseDate": "2020-05-29T00:00:00-07:00",
+   "id": "6753272951",
+   "bundleId": "com.tastetaiwan.client",
+   "name": "去哪吃",
+   "developer": "Amplified Stream Platform Technologies Inc.",
+   "releaseDate": "2026-03-29T00:00:00-07:00",
+   "category": "美食佳飲",
+   "category_id": "6023",
+   "rank": 46
+  },
+  {
+   "id": "468963664",
+   "bundleId": "tw.com.thsrc.TExpress",
+   "name": "台灣高鐵 T Express行動購票服務",
+   "developer": "Taiwan High Speed Rail Corporation",
+   "releaseDate": "2011-10-28T00:00:00-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 47
+  },
+  {
+   "id": "786065396",
+   "bundleId": "tw.com.easycard.easycardwallet",
+   "name": "Easy Wallet 悠遊付",
+   "developer": "EasyCard Corporation",
+   "releaseDate": "2014-05-20T05:41:42-07:00",
    "category": "生活風格",
    "category_id": "6012",
-   "rank": 64
+   "rank": 48
   },
   {
-   "id": "373500505",
-   "bundleId": "com.cathaybk.cathaybk",
-   "name": "國泰世華網路銀行CUBE",
-   "developer": "Cathay United Bank",
-   "releaseDate": "2010-06-17T15:38:10-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 65
+   "id": "6445990073",
+   "bundleId": "net.1campus.app",
+   "name": "1Campus Next",
+   "developer": "ischool",
+   "releaseDate": "2023-04-23T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 49
   },
   {
    "id": "6475808386",
@@ -2632,77 +2482,127 @@
    "releaseDate": "2024-01-25T00:00:00-07:00",
    "category": "工具程式",
    "category_id": "6002",
-   "rank": 66
+   "rank": 50
   },
   {
-   "id": "951937596",
-   "bundleId": "com.microsoft.Office.Outlook",
-   "name": "Microsoft Outlook",
-   "developer": "Microsoft Corporation",
-   "releaseDate": "2015-01-28T21:22:59-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 67
-  },
-  {
-   "id": "333206289",
-   "bundleId": "com.alipay.iphoneclient",
-   "name": "支付宝 - 生活好，支付宝",
-   "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
-   "releaseDate": "2009-10-15T16:00:27-07:00",
-   "category": "生活風格",
-   "category_id": "6012",
-   "rank": 68
-  },
-  {
-   "id": "1525674363",
-   "bundleId": "money.com.smoney",
-   "name": "簡單記帳 - 天天掌握生活收支",
-   "developer": "KINGWAY MEDIA CO., LTD.",
-   "releaseDate": "2020-08-27T00:00:00-07:00",
+   "id": "417698185",
+   "bundleId": "com.chinatrust.mobilebank",
+   "name": "中國信託行動銀行",
+   "developer": "CTBC Bank Co., Ltd.",
+   "releaseDate": "2011-02-13T00:00:00-07:00",
    "category": "財經",
    "category_id": "6015",
-   "rank": 69
+   "rank": 51
   },
   {
-   "id": "1375232040",
-   "bundleId": "tw.com.twmp.twhcewallet",
-   "name": "台灣行動支付",
-   "developer": "臺灣行動支付股份有限公司",
-   "releaseDate": "2018-05-02T22:12:46-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 70
-  },
-  {
-   "id": "1086505626",
-   "bundleId": "com.shopback.ShopBack",
-   "name": "ShopBack: 現金回饋平台，網購再賺現金回饋無上限",
-   "developer": "eCommerce Enablers Pte Ltd",
-   "releaseDate": "2017-02-20T03:04:30-07:00",
+   "id": "959841107",
+   "bundleId": "com.beeasy.shopee.tw",
+   "name": "蝦皮購物 | 花得更少買得更好",
+   "developer": "SHOPEE TAIWAN PRIVATE LIMITED",
+   "releaseDate": "2015-04-05T19:37:39-07:00",
    "category": "購物",
    "category_id": "6024",
-   "rank": 71
+   "rank": 52
   },
   {
-   "id": "1664639200",
-   "bundleId": "com.ipass.ipassmoney",
-   "name": "一卡通 iPASS MONEY",
-   "developer": "一卡通票證公司",
-   "releaseDate": "2023-07-16T00:00:00-07:00",
+   "id": "311867728",
+   "bundleId": "com.nhncorp.NaverMap",
+   "name": "NAVER Maps, Navigation",
+   "developer": "NAVER Corp.",
+   "releaseDate": "2009-05-01T00:00:00-07:00",
+   "category": "導航",
+   "category_id": "6010",
+   "rank": 53
+  },
+  {
+   "id": "1563230455",
+   "bundleId": "com.linepaytw.upay",
+   "name": "LINE Pay - 支付體驗 煥然一新",
+   "developer": "LINE Pay Taiwan Limited",
+   "releaseDate": "2022-02-14T00:00:00-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 54
+  },
+  {
+   "id": "1500855883",
+   "bundleId": "com.lemon.lvoverseas",
+   "name": "CapCut：照片與影片編輯器",
+   "developer": "Bytedance Pte. Ltd",
+   "releaseDate": "2020-04-14T00:00:00-07:00",
+   "category": "照片和影片",
+   "category_id": "6008",
+   "rank": 55
+  },
+  {
+   "id": "1460766549",
+   "bundleId": "kr.epopsoft.word",
+   "name": "Epop：單字、文法、聽力、口說一次掌握，輕鬆學英文",
+   "developer": "EpopSoft Inc.",
+   "releaseDate": "2020-11-25T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 56
+  },
+  {
+   "id": "1113153706",
+   "bundleId": "com.microsoft.skype.teams",
+   "name": "Microsoft Teams",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2016-11-02T14:19:53-07:00",
    "category": "商業",
    "category_id": "6000",
-   "rank": 72
+   "rank": 57
   },
   {
-   "id": "432477263",
-   "bundleId": "com.etmgup.pxmart",
-   "name": "全聯福利中心 - 集點、支付、小時達、印花",
-   "developer": "全聯福利中心",
-   "releaseDate": "2011-04-25T22:03:01-07:00",
-   "category": "生活風格",
-   "category_id": "6012",
-   "rank": 73
+   "id": "842849113",
+   "bundleId": "com.google.Sheets",
+   "name": "Google 試算表",
+   "developer": "Google",
+   "releaseDate": "2014-04-30T09:04:38-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 58
+  },
+  {
+   "id": "686449807",
+   "bundleId": "ph.telegra.Telegraph",
+   "name": "Telegram Messenger",
+   "developer": "Telegram FZ-LLC",
+   "releaseDate": "2013-08-13T17:12:31-07:00",
+   "category": "社交",
+   "category_id": "6005",
+   "rank": 59
+  },
+  {
+   "id": "1174836717",
+   "bundleId": "tw.com.esunbank.app.esunwallet",
+   "name": "玉山Wallet",
+   "developer": "玉山銀行",
+   "releaseDate": "2017-04-05T18:53:29-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 60
+  },
+  {
+   "id": "983156458",
+   "bundleId": "com.microsoft.azureauthenticator",
+   "name": "Microsoft Authenticator",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2015-05-30T02:25:44-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 61
+  },
+  {
+   "id": "425309574",
+   "bundleId": "com.cathayholdings.mymobione",
+   "name": "國泰優惠CUBE Rewards",
+   "developer": "國泰金融集團",
+   "releaseDate": "2011-08-21T22:11:19-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 62
   },
   {
    "id": "422689480",
@@ -2712,7 +2612,27 @@
    "releaseDate": "2011-11-02T10:13:30-07:00",
    "category": "生產力工具",
    "category_id": "6007",
-   "rank": 74
+   "rank": 63
+  },
+  {
+   "id": "1450459916",
+   "bundleId": "com.starlux.cale",
+   "name": "STARLUX",
+   "developer": "starlux-airlines",
+   "releaseDate": "2019-12-24T00:00:00-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 64
+  },
+  {
+   "id": "461703208",
+   "bundleId": "com.autonavi.amap",
+   "name": "高德地圖-導航巴士地鐵出行，高德打車",
+   "developer": "AutoNavi Information Technology Co. Ltd.",
+   "releaseDate": "2011-09-08T15:19:39-07:00",
+   "category": "導航",
+   "category_id": "6010",
+   "rank": 65
   },
   {
    "id": "333903271",
@@ -2722,137 +2642,67 @@
    "releaseDate": "2009-10-09T12:50:00-07:00",
    "category": "新聞",
    "category_id": "6009",
-   "rank": 75
+   "rank": 66
   },
   {
-   "id": "1438421140",
-   "bundleId": "io.piesystems.customer",
-   "name": "Pie VAT",
-   "developer": "PieSystems",
-   "releaseDate": "2018-10-16T21:17:14-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 76
-  },
-  {
-   "id": "1277406216",
-   "bundleId": "tw.com.pkcard",
-   "name": "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
-   "developer": "Jardine Food Services(Taiwan) Co., Ltd.",
-   "releaseDate": "2017-11-01T08:45:52-07:00",
-   "category": "美食佳飲",
-   "category_id": "6023",
-   "rank": 77
-  },
-  {
-   "id": "1483423095",
-   "bundleId": "tw.com.youbike.plus",
-   "name": "YouBike微笑單車 官方版",
-   "developer": "YouBike Co., Ltd",
-   "releaseDate": "2019-12-19T00:00:00-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
-   "rank": 78
-  },
-  {
-   "id": "861796017",
-   "bundleId": "com.momoshop.momoshopapp",
-   "name": "momo購物 l 值得信賴的購物首選",
-   "developer": "Fubon Multimedia Technology Co., Ltd.",
-   "releaseDate": "2014-04-24T16:33:33-07:00",
+   "id": "1086505626",
+   "bundleId": "com.shopback.ShopBack",
+   "name": "ShopBack: 現金回饋平台，網購再賺現金回饋無上限",
+   "developer": "eCommerce Enablers Pte Ltd",
+   "releaseDate": "2017-02-20T03:04:30-07:00",
    "category": "購物",
    "category_id": "6024",
-   "rank": 79
+   "rank": 67
   },
   {
-   "id": "1185371908",
-   "bundleId": "tw.com.taishinbank.cardaily",
-   "name": "Richart Life",
-   "developer": "Taishin International Bank",
-   "releaseDate": "2017-01-09T21:33:27-07:00",
+   "id": "373500505",
+   "bundleId": "com.cathaybk.cathaybk",
+   "name": "國泰世華網路銀行CUBE",
+   "developer": "Cathay United Bank",
+   "releaseDate": "2010-06-17T15:38:10-07:00",
    "category": "財經",
    "category_id": "6015",
-   "rank": 80
+   "rank": 68
   },
   {
-   "id": "578186283",
-   "bundleId": "tw.gov.nhi.NHIAppPhone",
-   "name": "全民健保行動快易通 | 健康存摺",
-   "developer": "National Health Insurance Administration, Ministry of Health and Welfare",
-   "releaseDate": "2012-11-29T17:59:14-07:00",
-   "category": "醫藥",
-   "category_id": "6020",
-   "rank": 81
-  },
-  {
-   "id": "1147874819",
-   "bundleId": "com.naver.papago",
-   "name": "Naver Papago - AI Translator",
-   "developer": "NAVER Corp.",
-   "releaseDate": "2016-09-10T22:54:33-07:00",
-   "category": "參考",
-   "category_id": "6006",
-   "rank": 82
-  },
-  {
-   "id": "6670324846",
-   "bundleId": "ai.x.GrokApp",
-   "name": "Grok - AI 助理",
-   "developer": "X Corp.",
-   "releaseDate": "2025-02-11T00:00:00-07:00",
-   "category": "生產力工具",
-   "category_id": "6007",
-   "rank": 83
-  },
-  {
-   "id": "1014238801",
-   "bundleId": "tw.com.openpoint.member",
-   "name": "有OPENPOINT真好",
-   "developer": "President Chain Store Corporation",
-   "releaseDate": "2015-07-11T22:03:38-07:00",
+   "id": "1504478215",
+   "bundleId": "com.edenred.tw.myedenredtaiwan",
+   "name": "Edenred Taiwan",
+   "developer": "Edenred",
+   "releaseDate": "2020-05-29T00:00:00-07:00",
    "category": "生活風格",
    "category_id": "6012",
-   "rank": 84
+   "rank": 69
   },
   {
-   "id": "1639046576",
-   "bundleId": "co.catchtable.m2",
-   "name": "CATCHTABLE：熱門餐廳預訂",
-   "developer": "WADcorp",
-   "releaseDate": "2022-10-16T00:00:00-07:00",
-   "category": "美食佳飲",
-   "category_id": "6023",
-   "rank": 85
+   "id": "333206289",
+   "bundleId": "com.alipay.iphoneclient",
+   "name": "支付宝 - 生活好，支付宝",
+   "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
+   "releaseDate": "2009-10-15T16:00:27-07:00",
+   "category": "生活風格",
+   "category_id": "6012",
+   "rank": 70
   },
   {
-   "id": "1492438163",
-   "bundleId": "com.wowprime.app",
-   "name": "王品瘋美食",
-   "developer": "WOWPRIME CORP",
-   "releaseDate": "2020-01-30T00:00:00-07:00",
-   "category": "美食佳飲",
-   "category_id": "6023",
-   "rank": 86
+   "id": "951937596",
+   "bundleId": "com.microsoft.Office.Outlook",
+   "name": "Microsoft Outlook",
+   "developer": "Microsoft Corporation",
+   "releaseDate": "2015-01-28T21:22:59-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 71
   },
   {
-   "id": "1382114621",
-   "bundleId": "com.yuanta.nexus.ios",
-   "name": "投資先生",
-   "developer": "Yuanta Securities",
-   "releaseDate": "2018-09-19T06:26:30-07:00",
+   "id": "1525674363",
+   "bundleId": "money.com.smoney",
+   "name": "簡單記帳 - 天天掌握生活收支",
+   "developer": "KINGWAY MEDIA CO., LTD.",
+   "releaseDate": "2020-08-27T00:00:00-07:00",
    "category": "財經",
    "category_id": "6015",
-   "rank": 87
-  },
-  {
-   "id": "432046643",
-   "bundleId": "tw.com.cathaylife.CathayLifeB2C",
-   "name": "國泰人壽",
-   "developer": "CATHAY LIFE INSURANCE CO.,LTD.",
-   "releaseDate": "2011-04-24T19:16:48-07:00",
-   "category": "財經",
-   "category_id": "6015",
-   "rank": 88
+   "rank": 72
   },
   {
    "id": "389801252",
@@ -2862,16 +2712,176 @@
    "releaseDate": "2010-10-06T01:12:41-07:00",
    "category": "照片和影片",
    "category_id": "6008",
+   "rank": 73
+  },
+  {
+   "id": "1483423095",
+   "bundleId": "tw.com.youbike.plus",
+   "name": "YouBike微笑單車 官方版",
+   "developer": "YouBike Co., Ltd",
+   "releaseDate": "2019-12-19T00:00:00-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 74
+  },
+  {
+   "id": "861796017",
+   "bundleId": "com.momoshop.momoshopapp",
+   "name": "momo購物 l 值得信賴的購物首選",
+   "developer": "Fubon Multimedia Technology Co., Ltd.",
+   "releaseDate": "2014-04-24T16:33:33-07:00",
+   "category": "購物",
+   "category_id": "6024",
+   "rank": 75
+  },
+  {
+   "id": "6455938273",
+   "bundleId": "so.lingji",
+   "name": "先知命局-陪你找到人生方向",
+   "developer": "Faith Onnet Limited",
+   "releaseDate": "2023-08-01T00:00:00-07:00",
+   "category": "生活風格",
+   "category_id": "6012",
+   "rank": 76
+  },
+  {
+   "id": "1375232040",
+   "bundleId": "tw.com.twmp.twhcewallet",
+   "name": "台灣行動支付",
+   "developer": "臺灣行動支付股份有限公司",
+   "releaseDate": "2018-05-02T22:12:46-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 77
+  },
+  {
+   "id": "1664639200",
+   "bundleId": "com.ipass.ipassmoney",
+   "name": "一卡通 iPASS MONEY",
+   "developer": "一卡通票證公司",
+   "releaseDate": "2023-07-16T00:00:00-07:00",
+   "category": "商業",
+   "category_id": "6000",
+   "rank": 78
+  },
+  {
+   "id": "1147874819",
+   "bundleId": "com.naver.papago",
+   "name": "Naver Papago - AI Translator",
+   "developer": "NAVER Corp.",
+   "releaseDate": "2016-09-10T22:54:33-07:00",
+   "category": "參考",
+   "category_id": "6006",
+   "rank": 79
+  },
+  {
+   "id": "6670324846",
+   "bundleId": "ai.x.GrokApp",
+   "name": "Grok - AI 助理",
+   "developer": "X Corp.",
+   "releaseDate": "2025-02-11T00:00:00-07:00",
+   "category": "生產力工具",
+   "category_id": "6007",
+   "rank": 80
+  },
+  {
+   "id": "432477263",
+   "bundleId": "com.etmgup.pxmart",
+   "name": "全聯福利中心 - 集點、支付、小時達、印花",
+   "developer": "全聯福利中心",
+   "releaseDate": "2011-04-25T22:03:01-07:00",
+   "category": "生活風格",
+   "category_id": "6012",
+   "rank": 81
+  },
+  {
+   "id": "1014238801",
+   "bundleId": "tw.com.openpoint.member",
+   "name": "有OPENPOINT真好",
+   "developer": "President Chain Store Corporation",
+   "releaseDate": "2015-07-11T22:03:38-07:00",
+   "category": "生活風格",
+   "category_id": "6012",
+   "rank": 82
+  },
+  {
+   "id": "1185371908",
+   "bundleId": "tw.com.taishinbank.cardaily",
+   "name": "Richart Life",
+   "developer": "Taishin International Bank",
+   "releaseDate": "2017-01-09T21:33:27-07:00",
+   "category": "財經",
+   "category_id": "6015",
+   "rank": 83
+  },
+  {
+   "id": "578186283",
+   "bundleId": "tw.gov.nhi.NHIAppPhone",
+   "name": "全民健保行動快易通 | 健康存摺",
+   "developer": "National Health Insurance Administration, Ministry of Health and Welfare",
+   "releaseDate": "2012-11-29T17:59:14-07:00",
+   "category": "醫藥",
+   "category_id": "6020",
+   "rank": 84
+  },
+  {
+   "id": "1235601864",
+   "bundleId": "com.ss.iphone.ugc.Ame",
+   "name": "TikTok - 有趣的人都在這裡",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2017-11-26T04:43:41-07:00",
+   "category": "娛樂",
+   "category_id": "6016",
+   "rank": 85
+  },
+  {
+   "id": "1277406216",
+   "bundleId": "tw.com.pkcard",
+   "name": "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
+   "developer": "Jardine Food Services(Taiwan) Co., Ltd.",
+   "releaseDate": "2017-11-01T08:45:52-07:00",
+   "category": "美食佳飲",
+   "category_id": "6023",
+   "rank": 86
+  },
+  {
+   "id": "1438421140",
+   "bundleId": "io.piesystems.customer",
+   "name": "Pie VAT",
+   "developer": "PieSystems",
+   "releaseDate": "2018-10-16T21:17:14-07:00",
+   "category": "旅遊",
+   "category_id": "6003",
+   "rank": 87
+  },
+  {
+   "id": "1638253339",
+   "bundleId": "com.tracerofficial.tracer",
+   "name": "AHEALTH(原MoneyWalk）賺錢的健康習慣",
+   "developer": "Gravity Labs Co., Ltd.",
+   "releaseDate": "2022-08-22T00:00:00-07:00",
+   "category": "健康與健身",
+   "category_id": "6013",
+   "rank": 88
+  },
+  {
+   "id": "535886823",
+   "bundleId": "com.google.chrome.ios",
+   "name": "Google Chrome",
+   "developer": "Google",
+   "releaseDate": "2012-06-28T12:57:38-07:00",
+   "category": "工具程式",
+   "category_id": "6002",
    "rank": 89
   },
   {
-   "id": "387682726",
-   "bundleId": "com.taobao.taobao4iphone",
-   "name": "淘宝-万能的淘宝",
-   "developer": "浙江淘宝网络有限公司",
-   "releaseDate": "2010-09-03T20:48:51-07:00",
-   "category": "購物",
-   "category_id": "6024",
+   "id": "1639046576",
+   "bundleId": "co.catchtable.m2",
+   "name": "CATCHTABLE：熱門餐廳預訂",
+   "developer": "WADcorp",
+   "releaseDate": "2022-10-16T00:00:00-07:00",
+   "category": "美食佳飲",
+   "category_id": "6023",
    "rank": 90
   },
   {
@@ -2895,36 +2905,6 @@
    "rank": 92
   },
   {
-   "id": "1182878980",
-   "bundleId": "com.taipower.taipowerapp",
-   "name": "台灣電力",
-   "developer": "台灣電力公司",
-   "releaseDate": "2016-12-28T03:02:05-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 93
-  },
-  {
-   "id": "1638253339",
-   "bundleId": "com.tracerofficial.tracer",
-   "name": "AHEALTH(原MoneyWalk）賺錢的健康習慣",
-   "developer": "Gravity Labs Co., Ltd.",
-   "releaseDate": "2022-08-22T00:00:00-07:00",
-   "category": "健康與健身",
-   "category_id": "6013",
-   "rank": 94
-  },
-  {
-   "id": "6455938273",
-   "bundleId": "so.lingji",
-   "name": "先知命局-陪你找到人生方向",
-   "developer": "Faith Onnet Limited",
-   "releaseDate": "2023-08-01T00:00:00-07:00",
-   "category": "生活風格",
-   "category_id": "6012",
-   "rank": 95
-  },
-  {
    "id": "1632018849",
    "bundleId": "video.player.music.stream.ios",
    "name": "Bubble Player: 多媒體日記小助手,無限制播放器",
@@ -2932,27 +2912,37 @@
    "releaseDate": "2023-07-21T00:00:00-07:00",
    "category": "娛樂",
    "category_id": "6016",
-   "rank": 96
+   "rank": 93
   },
   {
-   "id": "1228503534",
-   "bundleId": "tw.cathaysec.STP",
-   "name": "國泰證券",
-   "developer": "Cathaysec Securities Corporation",
-   "releaseDate": "2017-05-09T10:53:53-07:00",
+   "id": "387682726",
+   "bundleId": "com.taobao.taobao4iphone",
+   "name": "淘宝-万能的淘宝",
+   "developer": "浙江淘宝网络有限公司",
+   "releaseDate": "2010-09-03T20:48:51-07:00",
+   "category": "購物",
+   "category_id": "6024",
+   "rank": 94
+  },
+  {
+   "id": "414478124",
+   "bundleId": "com.tencent.xin",
+   "name": "WeChat",
+   "developer": "WeChat",
+   "releaseDate": "2011-01-20T17:32:15-07:00",
+   "category": "社交",
+   "category_id": "6005",
+   "rank": 95
+  },
+  {
+   "id": "1382114621",
+   "bundleId": "com.yuanta.nexus.ios",
+   "name": "投資先生",
+   "developer": "Yuanta Securities",
+   "releaseDate": "2018-09-19T06:26:30-07:00",
    "category": "財經",
    "category_id": "6015",
-   "rank": 97
-  },
-  {
-   "id": "535886823",
-   "bundleId": "com.google.chrome.ios",
-   "name": "Google Chrome",
-   "developer": "Google",
-   "releaseDate": "2012-06-28T12:57:38-07:00",
-   "category": "工具程式",
-   "category_id": "6002",
-   "rank": 98
+   "rank": 96
   },
   {
    "id": "1546947240",
@@ -2962,16 +2952,36 @@
    "releaseDate": "2021-03-15T00:00:00-07:00",
    "category": "生產力工具",
    "category_id": "6007",
+   "rank": 97
+  },
+  {
+   "id": "6472417561",
+   "bundleId": "com.betterme.leapahead.bookcast",
+   "name": "LeapAhead - 每日聽書精華",
+   "developer": "Cyberspace Imagination Pte. Ltd.",
+   "releaseDate": "2023-12-11T00:00:00-07:00",
+   "category": "教育",
+   "category_id": "6017",
+   "rank": 98
+  },
+  {
+   "id": "6458146511",
+   "bundleId": "io.iftech.BistroBridge",
+   "name": "Kuli Kuli - AI菜單藥妝翻譯專家",
+   "developer": "If Tech",
+   "releaseDate": "2023-09-19T00:00:00-07:00",
+   "category": "參考",
+   "category_id": "6006",
    "rank": 99
   },
   {
-   "id": "967861325",
-   "bundleId": "tw.bus-plus.busplus",
-   "name": "Bus+ (公車動態、Ubike、臺鐵查詢)",
-   "developer": "Shuttle Network Limited.",
-   "releaseDate": "2015-03-30T17:16:12-07:00",
-   "category": "旅遊",
-   "category_id": "6003",
+   "id": "1492438163",
+   "bundleId": "com.wowprime.app",
+   "name": "王品瘋美食",
+   "developer": "WOWPRIME CORP",
+   "releaseDate": "2020-01-30T00:00:00-07:00",
+   "category": "美食佳飲",
+   "category_id": "6023",
    "rank": 100
   }
  ]

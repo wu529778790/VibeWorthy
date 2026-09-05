@@ -1,7 +1,7 @@
 {
  "window_hours": 24,
  "min_points": 3,
- "scanned": 104,
+ "scanned": 105,
  "items": [
   {
    "id": "49567437",
@@ -9,8 +9,8 @@
    "url": "https://opentrailpaper.com",
    "hn_url": "https://news.ycombinator.com/item?id=49567437",
    "author": "stingrae",
-   "points": 192,
-   "comments": 64,
+   "points": 252,
+   "comments": 87,
    "created_at": "2026-09-04T17:18:08Z",
    "source": "show_hn"
   },
@@ -20,9 +20,31 @@
    "url": "https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md",
    "hn_url": "https://news.ycombinator.com/item?id=49562219",
    "author": "gioscarab",
-   "points": 78,
-   "comments": 25,
+   "points": 100,
+   "comments": 29,
    "created_at": "2026-09-04T09:03:00Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49565243",
+   "name": "Show HN: MeScript, music programming language inspired by Lisp",
+   "url": "https://quadracollision.com/mescript/",
+   "hn_url": "https://news.ycombinator.com/item?id=49565243",
+   "author": "vegnus",
+   "points": 25,
+   "comments": 1,
+   "created_at": "2026-09-04T14:32:24Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49571537",
+   "name": "Show HN: Moadim.io – A scheduler for agents",
+   "url": "https://moadim.io/",
+   "hn_url": "https://news.ycombinator.com/item?id=49571537",
+   "author": "tupe12334",
+   "points": 20,
+   "comments": 11,
+   "created_at": "2026-09-04T23:50:29Z",
    "source": "show_hn"
   },
   {
@@ -48,6 +70,39 @@
    "source": "show_hn"
   },
   {
+   "id": "49571563",
+   "name": "Show HN: Agent-to-agent payment. Your agents can pay each other",
+   "url": "https://openspender.com/agent-to-agent",
+   "hn_url": "https://news.ycombinator.com/item?id=49571563",
+   "author": "firatcan",
+   "points": 6,
+   "comments": 1,
+   "created_at": "2026-09-04T23:54:31Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49564984",
+   "name": "Show HN: Declick – Turn an OpenAPI Spec, MCP Server or SQLite DB into a CLI",
+   "url": "https://github.com/ucsandman/declick",
+   "hn_url": "https://news.ycombinator.com/item?id=49564984",
+   "author": "practicalsystem",
+   "points": 6,
+   "comments": 2,
+   "created_at": "2026-09-04T14:15:40Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49564393",
+   "name": "Show HN: SiteTweak – a browser extension to modify any website",
+   "url": "https://chromewebstore.google.com/detail/sitetweak-edit-any-site-w/jnhmhgddbeljneddgcpglgchbdheakbk",
+   "hn_url": "https://news.ycombinator.com/item?id=49564393",
+   "author": "tikhpavel",
+   "points": 6,
+   "comments": 0,
+   "created_at": "2026-09-04T13:32:39Z",
+   "source": "show_hn"
+  },
+  {
    "id": "49568379",
    "name": "Show HN: Run open-weight OCR, VLM and vision models behind one API",
    "url": "https://www.vlmrun.com/gateway",
@@ -67,28 +122,6 @@
    "points": 5,
    "comments": 0,
    "created_at": "2026-09-04T14:43:47Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49564984",
-   "name": "Show HN: Declick – Turn an OpenAPI Spec, MCP Server or SQLite DB into a CLI",
-   "url": "https://github.com/ucsandman/declick",
-   "hn_url": "https://news.ycombinator.com/item?id=49564984",
-   "author": "practicalsystem",
-   "points": 5,
-   "comments": 2,
-   "created_at": "2026-09-04T14:15:40Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49564393",
-   "name": "Show HN: SiteTweak – a browser extension to modify any website",
-   "url": "https://chromewebstore.google.com/detail/sitetweak-edit-any-site-w/jnhmhgddbeljneddgcpglgchbdheakbk",
-   "hn_url": "https://news.ycombinator.com/item?id=49564393",
-   "author": "tikhpavel",
-   "points": 5,
-   "comments": 0,
-   "created_at": "2026-09-04T13:32:39Z",
    "source": "show_hn"
   },
   {
@@ -125,6 +158,28 @@
    "source": "show_hn"
   },
   {
+   "id": "49571566",
+   "name": "Show HN: Personal Context MCP",
+   "url": "https://lanes.sh/showcase/personal-context-mcp",
+   "hn_url": "https://news.ycombinator.com/item?id=49571566",
+   "author": "s-xyz",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-04T23:55:02Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49568876",
+   "name": "Show HN: Coder Eval – A Framework for Evals",
+   "url": "https://github.com/uipath/coder_eval",
+   "hn_url": "https://news.ycombinator.com/item?id=49568876",
+   "author": "mihaich",
+   "points": 4,
+   "comments": 1,
+   "created_at": "2026-09-04T19:09:52Z",
+   "source": "show_hn"
+  },
+  {
    "id": "49567346",
    "name": "Show HN: NationalDex • minimal open-source Pokédex",
    "url": "https://www.nationaldex.app",
@@ -133,6 +188,28 @@
    "points": 4,
    "comments": 2,
    "created_at": "2026-09-04T17:11:50Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49567206",
+   "name": "Show HN: Ephemerals – Disposable Cloud Dev Environments",
+   "url": "https://ephemerals.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=49567206",
+   "author": "ishener",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-04T16:59:54Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49564974",
+   "name": "Show HN: Sentrint, Ship AI features without losing sleep",
+   "url": "https://sentrint.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=49564974",
+   "author": "xEcho",
+   "points": 4,
+   "comments": 1,
+   "created_at": "2026-09-04T14:15:19Z",
    "source": "show_hn"
   },
   {
@@ -147,36 +224,69 @@
    "source": "show_hn"
   },
   {
-   "id": "49558529",
-   "name": "Show HN: Photosynthesis – iPhone app captures from 2 lenses, stitches to 1 photo",
-   "url": "https://apps.apple.com/us/app/photosynthesis-2-lens-camera/id6780102370",
-   "hn_url": "https://news.ycombinator.com/item?id=49558529",
-   "author": "sajomes",
+   "id": "49561949",
+   "name": "Show HN: NGPDFs – 50 PDF tools that never upload your files",
+   "url": "https://ngpdfs.com",
+   "hn_url": "https://news.ycombinator.com/item?id=49561949",
+   "author": "amulyakashyap09",
    "points": 4,
    "comments": 0,
-   "created_at": "2026-09-03T23:26:46Z",
+   "created_at": "2026-09-04T08:14:44Z",
    "source": "show_hn"
   },
   {
-   "id": "49568876",
-   "name": "Show HN: Coder Eval – A Framework for Evals",
-   "url": "https://github.com/uipath/coder_eval",
-   "hn_url": "https://news.ycombinator.com/item?id=49568876",
-   "author": "mihaich",
-   "points": 3,
-   "comments": 1,
-   "created_at": "2026-09-04T19:09:52Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49567206",
-   "name": "Show HN: Ephemerals – Disposable Cloud Dev Environments",
-   "url": "https://ephemerals.dev/",
-   "hn_url": "https://news.ycombinator.com/item?id=49567206",
-   "author": "ishener",
+   "id": "49572780",
+   "name": "Show HN: Rubato – Retro-Mac desk device mirrors AI coding state-ESP8266",
+   "url": "https://github.com/lovaxi/Rubato_Device",
+   "hn_url": "https://news.ycombinator.com/item?id=49572780",
+   "author": "Beartificial",
    "points": 3,
    "comments": 0,
-   "created_at": "2026-09-04T16:59:54Z",
+   "created_at": "2026-09-05T03:16:57Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49571102",
+   "name": "Show HN: TimerVana a Local-first scheduler for real world routines",
+   "url": "https://timervana.net/browse",
+   "hn_url": "https://news.ycombinator.com/item?id=49571102",
+   "author": "granto",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-09-04T22:47:59Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49569940",
+   "name": "Show HN: Marketplace for finding craft fairs and vendor events",
+   "url": "https://www.boothscout.com",
+   "hn_url": "https://news.ycombinator.com/item?id=49569940",
+   "author": "wowinter15",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-09-04T20:38:20Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49569723",
+   "name": "Show HN: Ultracapitalism, a Company-Building Autobattler",
+   "url": "https://chromagolem.itch.io/ultracapitalism",
+   "hn_url": "https://news.ycombinator.com/item?id=49569723",
+   "author": "ChromaGolem",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-09-04T20:18:22Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49568932",
+   "name": "Show HN: Fast-Paced Action Tile-Swapping Challenge",
+   "url": "https://nopy.io",
+   "hn_url": "https://news.ycombinator.com/item?id=49568932",
+   "author": "cplepage",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-09-04T19:13:47Z",
    "source": "show_hn"
   },
   {
@@ -191,6 +301,17 @@
    "source": "show_hn"
   },
   {
+   "id": "49565530",
+   "name": "Show HN: Clustta – Open-source version control for creative work",
+   "url": "https://clustta.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=49565530",
+   "author": "taiwofolu",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-09-04T14:51:39Z",
+   "source": "show_hn"
+  },
+  {
    "id": "49564980",
    "name": "Show HN: Audioreality.ai – email to private daily podcast summary show",
    "url": "https://www.audioreality.ai",
@@ -202,102 +323,14 @@
    "source": "show_hn"
   },
   {
-   "id": "49564974",
-   "name": "Show HN: Sentrint, Ship AI features without losing sleep",
-   "url": "https://sentrint.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=49564974",
-   "author": "xEcho",
-   "points": 3,
-   "comments": 1,
-   "created_at": "2026-09-04T14:15:19Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49564588",
-   "name": "Show HN: Webmcp-react v1.0.0 (React hooks for agents to use WebMCP)",
-   "url": "https://github.com/agentcathq/webmcp-react",
-   "hn_url": "https://news.ycombinator.com/item?id=49564588",
-   "author": "naseemalnaji",
-   "points": 3,
-   "comments": 2,
-   "created_at": "2026-09-04T13:45:53Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49563992",
-   "name": "Show HN: Reble – branching for Iceberg data warehouses (DuckDB or Spark)",
-   "url": "https://github.com/satya1395/reble",
-   "hn_url": "https://news.ycombinator.com/item?id=49563992",
-   "author": "satya1395",
+   "id": "49564921",
+   "name": "Show HN: OpenStint – lap timing using RTL-SDR and near-field transponders",
+   "url": "https://openstint.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=49564921",
+   "author": "zsellera",
    "points": 3,
    "comments": 0,
-   "created_at": "2026-09-04T13:00:33Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49563913",
-   "name": "Show HN: OpenHelper AI – The Free and Open Source AI Chatbot",
-   "url": "https://techambient.github.io/HybridAI/",
-   "hn_url": "https://news.ycombinator.com/item?id=49563913",
-   "author": "techambient",
-   "points": 3,
-   "comments": 1,
-   "created_at": "2026-09-04T12:54:35Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49563390",
-   "name": "Show HN: What if AI did the prompting – and humans did the thinking?",
-   "url": "https://www.antiagent.site",
-   "hn_url": "https://news.ycombinator.com/item?id=49563390",
-   "author": "EnthusiastShiv",
-   "points": 3,
-   "comments": 1,
-   "created_at": "2026-09-04T11:59:32Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49562246",
-   "name": "Show HN: Professional Security Testing Platform",
-   "url": "https://bugbounty-arsenal.net/",
-   "hn_url": "https://news.ycombinator.com/item?id=49562246",
-   "author": "foxvr",
-   "points": 3,
-   "comments": 0,
-   "created_at": "2026-09-04T09:08:56Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49561949",
-   "name": "Show HN: NGPDFs – 50 PDF tools that never upload your files",
-   "url": "https://ngpdfs.com",
-   "hn_url": "https://news.ycombinator.com/item?id=49561949",
-   "author": "amulyakashyap09",
-   "points": 3,
-   "comments": 0,
-   "created_at": "2026-09-04T08:14:44Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49561299",
-   "name": "Show HN: VM-1, a Raspberry Pi 5 based videomixer and videoplayer",
-   "url": "https://vm-1.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=49561299",
-   "author": "clockdiv",
-   "points": 3,
-   "comments": 0,
-   "created_at": "2026-09-04T06:45:23Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49560962",
-   "name": "Show HN: Terminal-native prompt composer for power users running many agents",
-   "url": "https://github.com/oborchers/proqi",
-   "hn_url": "https://news.ycombinator.com/item?id=49560962",
-   "author": "theroot_",
-   "points": 3,
-   "comments": 1,
-   "created_at": "2026-09-04T05:46:10Z",
+   "created_at": "2026-09-04T14:10:49Z",
    "source": "show_hn"
   }
  ]

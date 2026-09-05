@@ -49,7 +49,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #86（美国）"
+     "evidence": "grossing 榜 #81（美国）"
     },
     "cn": {
      "available": true,
@@ -78,57 +78,6 @@
     "de": {
      "available": true,
      "name": "MLB"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "1438779037",
-   "name": "Skylight App",
-   "developer": "Skylight Frame",
-   "category": "Photo & Video",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2018-10-15T09:35:15Z",
-   "age_days": 2881,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "grossing 榜 #99（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Skylight App"
-    },
-    "jp": {
-     "available": true,
-     "name": "Skylight App"
-    },
-    "kr": {
-     "available": true,
-     "name": "Skylight App"
-    },
-    "tw": {
-     "available": true,
-     "name": "Skylight App"
-    },
-    "hk": {
-     "available": true,
-     "name": "Skylight App"
-    },
-    "gb": {
-     "available": true,
-     "name": "Skylight App"
-    },
-    "de": {
-     "available": true,
-     "name": "Skylight App"
     }
    },
    "cn_similar": null,
@@ -151,7 +100,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #100（美国）"
+     "evidence": "grossing 榜 #89（美国）"
     },
     "cn": {
      "available": false
@@ -212,6 +161,57 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "1438779037",
+   "name": "Skylight App",
+   "developer": "Skylight Frame",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-10-15T09:35:15Z",
+   "age_days": 2881,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "jp": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "kr": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "tw": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "hk": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "gb": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "de": {
+     "available": true,
+     "name": "Skylight App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "335709058",
    "name": "Stylebook",
    "developer": "left brain / right brain, LLC",
@@ -226,7 +226,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #82（美国）"
+     "evidence": "paid 榜 #76（美国）"
     },
     "cn": {
      "available": true,
@@ -273,11 +273,11 @@
    "direction": "in",
    "source_region": "us",
    "releaseDate": "2014-08-14T01:27:37Z",
-   "age_days": 4404,
+   "age_days": 4405,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #88（美国）"
+     "evidence": "paid 榜 #86（美国）"
     },
     "cn": {
      "available": false
@@ -349,6 +349,57 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2282,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "1175031995",
    "name": "My Lightning Tracker Pro",
    "developer": "JRustonApps B.V.",
@@ -363,7 +414,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #96（美国）"
+     "evidence": "paid 榜 #92（美国）"
     },
     "cn": {
      "available": false
@@ -435,6 +486,57 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "596026805",
+   "name": "PhotoPills",
+   "developer": "PhotoPills S.L.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-03-21T07:00:00Z",
+   "age_days": 4915,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "jp": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "kr": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "tw": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "hk": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "gb": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "de": {
+     "available": true,
+     "name": "PhotoPills"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "501527692",
    "name": "Foundations Memory Work C3",
    "developer": "Classical Conversations",
@@ -449,7 +551,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #97（美国）"
+     "evidence": "paid 榜 #96（美国）"
     },
     "cn": {
      "available": true,
@@ -486,157 +588,55 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1596063349",
-   "name": "Stash - Rule Based Proxy",
-   "developer": "STASH NETWORKS LIMITED",
-   "category": "Utilities",
+   "id": "1049091284",
+   "name": "GoFan: Buy Tickets to Events",
+   "developer": "Huddle Tickets, LLC",
+   "category": "Sports",
    "is_game": false,
    "is_indie": null,
-   "score": 5,
+   "score": 4,
    "direction": "in",
    "source_region": "us",
-   "releaseDate": "2021-12-10T08:00:00Z",
-   "age_days": 1729,
+   "releaseDate": "2015-10-21T18:15:45Z",
+   "age_days": 3971,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #98（美国）"
+     "evidence": "free 榜 #69（美国）"
     },
     "cn": {
      "available": false
     },
     "jp": {
-     "available": true,
-     "name": "Stash - Rule Based Proxy"
+     "available": false
     },
     "kr": {
-     "available": true,
-     "name": "Stash - Rule Based Proxy"
+     "available": false
     },
     "tw": {
-     "available": true,
-     "name": "Stash"
+     "available": false
     },
     "hk": {
-     "available": true,
-     "name": "Stash"
+     "available": false
     },
     "gb": {
-     "available": true,
-     "name": "Stash - Rule Based Proxy"
+     "available": false
     },
     "de": {
-     "available": true,
-     "name": "Stash - Rule Based Proxy"
+     "available": false
     }
    },
    "cn_similar": [],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
    "missing_regions": [
-    "cn"
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
    ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "444553167",
-   "name": "ADP Mobile Solutions",
-   "developer": "ADP, Inc",
-   "category": "Business",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2011-07-13T14:01:08Z",
-   "age_days": 5532,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #86（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "ADP Mobile Solutions"
-    },
-    "jp": {
-     "available": true,
-     "name": "ADP Mobile Solutions"
-    },
-    "kr": {
-     "available": true,
-     "name": "ADP Mobile Solutions"
-    },
-    "tw": {
-     "available": true,
-     "name": "ADP Mobile Solutions"
-    },
-    "hk": {
-     "available": true,
-     "name": "ADP Mobile Solutions"
-    },
-    "gb": {
-     "available": true,
-     "name": "ADP Mobile Solutions"
-    },
-    "de": {
-     "available": true,
-     "name": "ADP Mobile Solutions"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "298867247",
-   "name": "Chase Mobile®: Bank & Invest",
-   "developer": "JPMorgan Chase & Co.",
-   "category": "Finance",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2008-12-15T08:00:00Z",
-   "age_days": 6472,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #91（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "jp": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "kr": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "tw": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "hk": {
-     "available": true,
-     "name": "Chase Mobile®: Bank & Invest"
-    },
-    "gb": {
-     "available": true,
-     "name": "Chase Mobile® U.S."
-    },
-    "de": {
-     "available": true,
-     "name": "Chase Mobile® U.S."
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -654,7 +654,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #92（美国）"
+     "evidence": "free 榜 #77（美国）"
     },
     "cn": {
      "available": false
@@ -726,6 +726,57 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6472,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
    "id": "488818252",
    "name": "Chick-fil-A",
    "developer": "Chick-fil-A, Inc.",
@@ -740,7 +791,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #95（美国）"
+     "evidence": "free 榜 #82（美国）"
     },
     "cn": {
      "available": false
@@ -826,7 +877,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #96（美国）"
+     "evidence": "free 榜 #84（美国）"
     },
     "cn": {
      "available": false
@@ -898,106 +949,54 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1264484428",
-   "name": "趣智校园",
-   "developer": "深圳市凯路创新科技有限公司",
-   "category": "Utilities",
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
    "is_game": false,
    "is_indie": null,
    "score": 2,
    "direction": "cross",
-   "source_region": "cn",
-   "releaseDate": "2017-08-01T19:26:21Z",
-   "age_days": 3321,
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5532,
    "regions": {
     "us": {
      "available": true,
-     "name": "趣智校园"
+     "evidence": "free 榜 #92（美国）"
     },
     "cn": {
      "available": true,
-     "evidence": "free 榜 #98（中国）"
+     "name": "ADP Mobile Solutions"
     },
     "jp": {
      "available": true,
-     "name": "趣智校园"
+     "name": "ADP Mobile Solutions"
     },
     "kr": {
      "available": true,
-     "name": "趣智校园"
+     "name": "ADP Mobile Solutions"
     },
     "tw": {
      "available": true,
-     "name": "趣智校园"
+     "name": "ADP Mobile Solutions"
     },
     "hk": {
      "available": true,
-     "name": "趣智校园"
+     "name": "ADP Mobile Solutions"
     },
     "gb": {
      "available": true,
-     "name": "趣智校园"
+     "name": "ADP Mobile Solutions"
     },
     "de": {
      "available": true,
-     "name": "趣智校园"
+     "name": "ADP Mobile Solutions"
     }
    },
    "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "6502927070",
-   "name": "繁花剧场-全网追短剧必备神器app",
-   "developer": "Beijing Fast Reading Technology Co., Ltd.",
-   "category": "Entertainment",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "out",
-   "source_region": "cn",
-   "releaseDate": "2024-07-11T07:00:00Z",
-   "age_days": 785,
-   "regions": {
-    "us": {
-     "available": false
-    },
-    "cn": {
-     "available": true,
-     "evidence": "free 榜 #100（中国）"
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
-   "missing_regions": [
-    "us",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   }
  ]

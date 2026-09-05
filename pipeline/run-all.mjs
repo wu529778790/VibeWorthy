@@ -1,4 +1,5 @@
-// 每日编排：榜单快照（B）→ 新上榜/新 App（A）→ 跨区搬运机会（C）→ Web 源（Show HN / TrustMRR）→ 报告 + RSS
+// 每日编排：榜单快照（B）→ 新上榜/新 App（A）→ 跨区搬运机会（C）→ Web 源（Show HN / TrustMRR / IH / PH）
+// → 打赏渠道扫描（D）→ 入库 Turso → 结论层（历史聚合 + Build/Watch/Skip）→ 报告 + RSS + 每周精选
 import { mkdir, readdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -10,6 +11,9 @@ import { runIndieHackers } from "./lib/indiehackers.mjs";
 import { runProductHunt } from "./lib/producthunt.mjs";
 import { buildFeeds } from "./lib/rss.mjs";
 import { buildWeeklyDigest } from "./lib/newsletter.mjs";
+import { runTips } from "./lib/tips.mjs";
+import { syncDay } from "./lib/db-sync.mjs";
+import { buildInsights } from "./lib/insights.mjs";
 import { REGIONS } from "./regions.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -21,8 +25,9 @@ function localDate() {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai" }).format(new Date());
 }
 
-const table = (apps, cols) =>
-  apps.map((a) => `| ${cols.map((c) => c(a)).join(" | ")} |`).join("\n");
+  // 表格单元转义竖线:TrustMRR 项目名常带 "|",会撑破 markdown 表
+  const table = (apps, cols) =>
+    apps.map((a) => `| ${cols.map((c) => String(c(a)).replace(/\|/g, "\\|")).join(" | ")} |`).join("\n");
 
 // 管道 A/B 的 App 侧名单（报告与 RSS 共用）。
 // 用跨区去重后的名单 + 隐藏 brand 档（沃尔玛问题：知名公司上榜没有参考价值）。
@@ -41,8 +46,17 @@ function pickBrandNewAndFresh(b) {
   };
 }
 
-async function writeReport(today, b, c, w = {}) {
+async function writeReport(today, b, c, w = {}, insights = null) {
   const { brandNew, fresh, hiddenBrands } = pickBrandNewAndFresh(b);
+  const vmap = insights?.verdicts ?? {};
+  const vLabel = insights?.verdict_label ?? { build: "建议做", watch: "继续观察", skip: "仅记录" };
+  // 结论 chip:build→★,watch→△,skip/无→留空(不占注意力)
+  const verdictCell = (key) => {
+    const v = vmap[key];
+    if (!v || v.v === "skip") return "-";
+    return v.v === "build" ? `★ ${vLabel.build}` : `△ ${vLabel.watch}`;
+  };
+  const vTitle = (key) => vmap[key]?.why ?? "";
 
   const appCols = [
     (a) => `[${a.name}](${a.url ?? `https://apps.apple.com/${a.region}/app/id${a.id}`})`,
@@ -51,8 +65,9 @@ async function writeReport(today, b, c, w = {}) {
     (a) => `${a.region.toUpperCase()} ${a.chart} #${a.rank}` + (a.region_count > 1 ? ` ·另${a.region_count - 1}区` : ""),
     (a) => String(a.age_days ?? "?"),
     (a) => a.is_indie == null ? "?" : a.is_indie ? "是" : "否",
+    (a) => verdictCell(`app:${a.id}`),
   ];
-  const headApp = "| App | 分类 | 开发者 | 榜位 | 上架天数 | indie? |\n|---|---|---|---|---|---|";
+  const headApp = "| App | 分类 | 开发者 | 榜位 | 上架天数 | indie? | 结论 |\n|---|---|---|---|---|---|---|";
 
   const lines = [
     `# VibeWorthy 每日情报 · ${today}`,
@@ -81,13 +96,14 @@ async function writeReport(today, b, c, w = {}) {
   );
   const opps = c.results.filter((r) => r.arbitrage_hint).sort((a, b) => (b.score ?? 0) - (a.score ?? 0));
   if (opps.length) {
-    lines.push("| 可执行度 | App | 分类 | 信号 | 证据 |", "|---|---|---|---|---|");
+    lines.push("| 可执行度 | App | 分类 | 信号 | 证据 | 结论 |", "|---|---|---|---|---|---|");
     lines.push(table(opps, [
       (a) => String(a.score ?? "-"),
       (a) => `[${a.name}](https://apps.apple.com/${a.source_region}/app/id${a.id})`,
       (a) => a.category ?? "-",
       (a) => a.arbitrage_hint,
       (a) => a.regions[a.source_region]?.evidence ?? "-",
+      (a) => verdictCell(`arb:${a.id}`),
     ]));
   } else {
     lines.push("_今日无跨区空缺命中。_");
@@ -118,12 +134,13 @@ async function writeReport(today, b, c, w = {}) {
     lines.push(`## 💰 TrustMRR · 验证收入的 Web 产品（新面孔 ${t.new_faces.length} / 收入变动 ${t.revenue_movers.length}）`, "");
     lines.push(`> 收入经 Stripe/RevenueCat 等支付渠道验证（revenue_verified=true）。摘要式引用，条目链回 TrustMRR。与 ${t.compared_against ?? "（首日无更早快照）"} 比对。`, "");
     if (t.new_faces.length) {
-      lines.push("**新进入摘要**：", "", "| 项目 | 近30天收入 | 出售中 | 分类 |", "|---|---|---|---|");
+      lines.push("**新进入摘要**：", "", "| 项目 | 近30天收入 | 出售中 | 分类 | 结论 |", "|---|---|---|---|---|---|");
       lines.push(table(t.new_faces.slice(0, 10), [
         (s) => `[${s.name}](${s.url})`,
         (s) => (s.revenue_last30d != null ? `$${Math.round(s.revenue_last30d).toLocaleString()}` : "-"),
         (s) => (s.on_sale ? "是" : "否"),
         (s) => s.category ?? "-",
+        (s) => verdictCell(`web:trustmrr:${s.slug}`),
       ]));
     }
     if (t.revenue_movers.length) {
@@ -176,6 +193,23 @@ async function writeReport(today, b, c, w = {}) {
       }
     }
   }
+  // ☕ 管道 D · 打赏信号
+  const tipsFound = w.tips?.found ?? [];
+  lines.push(
+    "",
+    `## ☕ 打赏渠道扫描（候选 ${w.tips?.candidates ?? 0} 站，实抓 ${w.tips?.checked ?? 0}，命中 ${tipsFound.length}）`,
+    "",
+    "> 只扫公开渠道：Buy Me a Coffee / Ko-fi / GitHub Sponsors。不付费也能用仍有人掏钱 = 强需求信号。域名 14 天内不重抓。",
+    "",
+  );
+  if (tipsFound.length) {
+    for (const f of tipsFound) {
+      lines.push(`- [${f.domain}](${f.url})（来自 ${f.source}）· ${f.found.map((ch) => `[${ch.platform}](${ch.url})`).join(" / ")}`);
+    }
+  } else {
+    lines.push("_今日无命中（或缓存期内未重抓）。_");
+  }
+
   lines.push(
     "",
     "---",
@@ -229,7 +263,34 @@ export async function main() {
     console.error(`  Product Hunt 失败（跳过）：${err.message}`);
   }
 
-  await writeReport(today, b, c, w);
+  // 管道 D · 打赏信号:扫当日 Web 条目的产品站,检测公开打赏渠道(域名级缓存,14 天内不重抓)
+  console.log(`[${today}] Web 源：打赏渠道扫描…`);
+  try {
+    w.tips = await runTips(DATA_ROOT, today);
+    console.log(`  候选 ${w.tips.candidates} 站，实抓 ${w.tips.checked}，命中打赏渠道 ${w.tips.found}（缓存外，每日上限 20）`);
+  } catch (err) {
+    console.error(`  打赏扫描失败（跳过）：${err.message}`);
+  }
+
+  // 入库 + 结论层:写多读少(全 upsert),聚合只在库上读一次;失败不影响报告输出
+  let insights = null;
+  console.log(`[${today}] 历史入库 → Turso…`);
+  try {
+    const sync = await syncDay(DATA_ROOT, today);
+    if (sync.skipped) console.log(`  跳过：${sync.reason}`);
+    else console.log(`  chart ${sync.chart_entries} / app_signals ${sync.app_signals} / web ${sync.web_signals} / arbitrage ${sync.arbitrage}`);
+  } catch (err) {
+    console.error(`  入库失败（不影响后续步骤）：${err.message}`);
+  }
+  console.log(`[${today}] 结论层：历史聚合 + Build/Watch/Skip…`);
+  try {
+    insights = await buildInsights(DATA_ROOT, today);
+    console.log(`  ${insights.source === "turso" ? "库上聚合" : "本地文件聚合（DB 不可用）"}：建议做 ${insights.build} / 观察 ${insights.watch}（apps ${insights.apps} / web ${insights.web} / 机会 ${insights.arbitrage}）→ data/insights.json`);
+  } catch (err) {
+    console.error(`  结论层失败（报告继续，无结论列）：${err.message}`);
+  }
+
+  await writeReport(today, b, c, w, insights);
 
   // RSS 输出到 data/（随数据卷持久化，站点从 /data/*.xml 提供）
   const { brandNew, fresh } = pickBrandNewAndFresh(b);

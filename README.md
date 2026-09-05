@@ -22,6 +22,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 | TrustMRR | B | 官方 API，收入经支付渠道验证；**摘要式引用**（3 个精选切片 ~4 req/日 + 与昨日快照 diff），条目一律链回原站，遵守其 AUP（`pipeline/lib/trustmrr.mjs`） |
 | Indie Hackers | A / B | 公开 SSR 目录页 `?sorting=recently-added`（18 条/页，1 req/日），与昨日 diff 得新面孔；收入为**自报**（`pipeline/lib/indiehackers.mjs`） |
 | Product Hunt | A | 官方 Atom feed（`/feed`，零 key），最近 24h 新 launch（`pipeline/lib/producthunt.mjs`） |
+| 打赏渠道扫描 | D | 扫当日 Web 条目指向的产品站，检测公开打赏渠道（Buy Me a Coffee / Ko-fi / GitHub Sponsors / FUNDING.yml）；域名级缓存 14 天不重抓，每日上限 20 站（`pipeline/lib/tips.mjs`） |
 
 明确不接的源：**Baremetrics Open Startups**（MRR 由 JS 异步填充，无依赖抓不到）与 **ROSS Index**（表格 JS 渲染且季度更新，对日更 feed 价值低）。**大厂过滤**：知名公司产品（`pipeline/lib/brands.mjs` 名单 + 名下 App 数 ≥6）tier=brand，报告与前端默认隐藏——上榜的沃尔玛对选品没有参考价值；同一 App 多区在榜跨区去重（`pipeline/lib/dedupe.mjs`）。
 
@@ -34,7 +35,9 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/<日期>/trustmrr.json` — TrustMRR 每日摘要 + 增量信号（新面孔 / 收入显著变动，diff 基线）
 - `data/<日期>/indiehackers.json` — Indie Hackers 最新列表（自报收入）+ 新面孔 diff
 - `data/<日期>/producthunt.json` — Product Hunt 最近 24h 新 launch
-- `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道）
+- `data/<日期>/tips.json` — 打赏渠道扫描结果（候选/实抓/命中）
+- `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道 + 结论列）
+- `data/insights.json` — **结论层**：近 28 天历史聚合 + Build/Watch/Skip 判定 + 一句话理由（见下）
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 - `data/weekly-digest.md` — 每周精选草稿（跨 7 天快照聚合去重：在榜天数、最高分搬运机会含疑似同类）。**发送前需人工精选**，粘贴到邮件工具手动发出；这是未来付费单元（每周 3–5 条可执行机会 + 证据链）的原型
 
@@ -42,6 +45,22 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 > ⚠️ brief 里的 `newapplications`（新上架 App）RSS 已失效：2026-09-03 实测美区/中国区等全部内容卡死在 7 月初。
 > 管道 A 改为「榜单新面孔中上架 ≤30 天的新 App」——比全量新上架噪音流的信号强得多。
+
+## Turso 历史库 + 结论层 + MCP
+
+数据按日期存目录不可查询的问题由 **Turso(libSQL)** 解决（免费档，按行读计费——读操作要省）：
+
+- **写入**：每日管道跑完 `pipeline/lib/db-sync.mjs` 把当日快照 upsert 入库（榜单全量 / 年轻 App / Web 信号 / 搬运机会），幂等可重跑，**只写不读**。
+- **读取**：每天只在 `insights.mjs` 聚合时发**一次批量查询**（拉 28 天窗口回 Node 聚合）。结果落成 `data/insights.json` 静态文件——**前端与 MCP 一律只读静态文件，永远不直连数据库**；这是读量的根本控制。
+- **结论层**：`insights.mjs` 给每个信号算 Build/Watch/Skip + 一句话理由（规则：规模+持续性+趋势占两项以上→build；有势头证据不足→watch；单日尖峰→skip 不展示）。report.md、weekly-digest.md 加结论列，前端列表加结论 chip（悬停看理由）。
+- **MCP**（`mcp/server.mjs`，零依赖）：把情报接进 Claude / ChatGPT 用自然语言查。
+  - stdio（Claude Desktop / Claude Code）：`node mcp/server.mjs`，env 带 `TURSO_*`；
+  - HTTP（ChatGPT connectors，无状态）：`node mcp/server.mjs --http 8787`，可选 `MCP_TOKEN` 校验 Bearer；
+  - 4 个工具：`today_signals` / `opportunity_leaders` / `app_history`（唯一查库工具，结果缓存 6h）/ `tip_channels`；
+  - 读控制：DB 结果缓存 + 每日读预算（`MCP_DB_BUDGET`，默认 100 次，用尽自动降级为静态文件答案）。
+- DB 不可用全程降级：insights 回退本地 JSON 文件聚合，管道不中断。
+
+环境变量（`.env` / GitHub Secrets）：`TURSO_DATABASE_URL`、`TURSO_AUTH_TOKEN`（留空则跳过入库，其余照常）、`MCP_TOKEN`、`MCP_DB_BUDGET`。
 
 ## 验证标准（跑 5–7 天后评估）
 
@@ -70,7 +89,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - **代码更新**：push 到 main → `.github/workflows/docker.yml` 构建纯 nginx 镜像推 GHCR → SSH 到服务器 `docker pull` + `docker run`（照 `shenzjd.com` 的模式）。
 - 容器只做静态服务：nginx 读镜像内的页面 + 只读挂载的 `data/` 数据卷，宿主机端口 **6712**，容器内没有定时任务和引导逻辑（数据未就位时页面正常打开、暂无当日数据）。
 - 服务器侧约定：站点目录 `/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/`，其下 `data/` 为数据卷；1Panel 建 `vibeworthy.shenzjd.com` 站点反代到 `127.0.0.1:6712`，DNS 加 A 记录。若 GHCR 镜像设为私有，服务器需 `docker login ghcr.io` 一次（PAT 带 read:packages）。
-- 仓库 Secrets（与 shenzjd.com 仓库同值）：`DEPLOY_HOST` / `DEPLOY_USER` / `DEPLOY_PASSWORD` / `TRUSTMRR_API_KEY`。
+- 仓库 Secrets（与 shenzjd.com 仓库同值）：`DEPLOY_HOST` / `DEPLOY_USER` / `DEPLOY_PASSWORD` / `TRUSTMRR_API_KEY`，另有 `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`（Turso 控制台建库获取）。
 - 访问统计（可选）：Cloudflare Dashboard → Web Analytics 建站点拿 token → 仓库 Secret `CF_BEACON_TOKEN`；下次 push 构建镜像时自动注入页面。不配置则页面无任何统计脚本。
 - 手动补跑某天：Actions 手动触发 `daily-intel`（跑完自动同步服务器）；或本地 `node pipeline/run-all.mjs 2026-09-04`。
 - 备份：数据同时存在于 GitHub 仓库与服务器 `data/` 目录，天然两份。
@@ -80,4 +99,5 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 - **验证**（revenue_verified）：App Store 榜单上榜、TrustMRR（支付渠道验证）
 - **自报**：Indie Hackers（已接入，`pipeline/lib/indiehackers.mjs`）
+- **自愿付费**（打赏）：公开打赏渠道（BMC / Ko-fi / GitHub Sponsors）——不付费也能用仍有人掏钱，强需求信号；公开打赏 ≠ 全部收入（`pipeline/lib/tips.mjs`）
 - **估算**：评分人数增速推算（尚未启用）

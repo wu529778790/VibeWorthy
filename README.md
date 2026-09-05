@@ -56,8 +56,9 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - **MCP**（`mcp/server.mjs`，零依赖）：把情报接进 Claude / ChatGPT 用自然语言查。
   - stdio（Claude Desktop / Claude Code）：`node mcp/server.mjs`，env 带 `TURSO_*`；
   - HTTP（ChatGPT connectors，无状态）：`node mcp/server.mjs --http 8787`，可选 `MCP_TOKEN` 校验 Bearer；
-  - 4 个工具：`today_signals` / `opportunity_leaders` / `app_history`（唯一查库工具，结果缓存 6h）/ `tip_channels`；
-  - 读控制：DB 结果缓存 + 每日读预算（`MCP_DB_BUDGET`，默认 100 次，用尽自动降级为静态文件答案）。
+  - 4 个工具：`today_signals` / `opportunity_leaders` / `app_history` / `tip_channels`；
+  - 读控制：**名字解析走本地 `data/app-index.json`（管道每日生成，零 DB 读）**，历史轨迹用单条按索引（`idx_appsig_app`）的 IN 查询，结果缓存 6h；每日读预算（`MCP_DB_BUDGET`，默认 100 次）用尽自动降级为静态文件答案。
+  - 读量盘点：前端 0；insights 每日一次批量 ~1 万行；MCP 每次历史查询 ~几十行。免费额度（10 亿行读/月）余量极大。
 - DB 不可用全程降级：insights 回退本地 JSON 文件聚合，管道不中断。
 
 环境变量（`.env` / GitHub Secrets）：`TURSO_DATABASE_URL`、`TURSO_AUTH_TOKEN`（留空则跳过入库，其余照常）、`MCP_TOKEN`、`MCP_DB_BUDGET`。

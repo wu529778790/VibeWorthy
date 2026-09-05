@@ -138,39 +138,51 @@ async function toolOpportunityLeaders(args) {
   return { content: [{ type: "text", text: lines.join("\n") }] };
 }
 
+// 名字解析:优先走本地 app-index.json(管道每日生成,零 DB 读);索引缺失才回退库上 LIKE(预算内)。
+async function resolveAppIds(q, limit) {
+  const idx = await cached("app-index", TTL.file, () => readJson(join(DATA, "app-index.json")));
+  if (idx?.apps?.length) {
+    const ql = q.toLowerCase();
+    const hits = ql.match(/^\d+$/)
+      ? idx.apps.filter((a) => a.id === ql)
+      : idx.apps.filter((a) => (a.name ?? "").toLowerCase().includes(ql));
+    return hits.slice(0, limit).map((a) => ({ id: a.id, name: a.name, days: a.days, first_day: a.first_day, last_day: a.last_day }));
+  }
+  if (!tursoEnabled) return [];
+  const rows = await cached(`resolve:${q.toLowerCase()}`, TTL.db, () =>
+    query(
+      `SELECT app_id, MAX(name) name, COUNT(DISTINCT day) days, MIN(day) first_day, MAX(day) last_day
+       FROM app_signals WHERE name LIKE ? GROUP BY app_id ORDER BY days DESC LIMIT ?`,
+      [`%${q}%`, limit],
+    ), { useDb: true });
+  return rows?._budget_exhausted ? null : (rows ?? []);
+}
+
 async function toolAppHistory(args) {
   const q = String(args?.query ?? "").trim();
   if (!q) return { content: [{ type: "text", text: "需要 query 参数(App 名称或 id)" }], isError: true };
   if (!tursoEnabled) return { content: [{ type: "text", text: "未配置数据库(TURSO_DATABASE_URL),历史查询不可用;请用 today_signals / opportunity_leaders。" }], isError: true };
-  const rows = await cached(`hist:${q.toLowerCase()}`, TTL.db, async () => {
-    const idLike = /^\d+$/.test(q) ? q : null;
-    const hits = await query(
-      `SELECT app_id, MAX(name) name, MAX(developer) developer, COUNT(DISTINCT day) days, MIN(day) first_day, MAX(day) last_day
-       FROM app_signals WHERE (? IS NOT NULL AND app_id = ?) OR name LIKE ? GROUP BY app_id ORDER BY days DESC LIMIT ?`,
-      [idLike, idLike, `%${q}%`, Math.min(args?.limit ?? 5, 10)],
-    );
-    if (!hits.length) return [];
-    const out = [];
-    for (const h of hits) {
-      const daily = await query(
-        "SELECT day, region, chart, rank, age_days FROM app_signals WHERE app_id = ? ORDER BY day, rank LIMIT 60",
-        [h.app_id],
-      );
-      out.push({ ...h, daily });
-    }
-    return out;
-  }, { useDb: true });
-  if (rows?._budget_exhausted) return { content: [{ type: "text", text: "今日数据库读预算已用完(MCP_DB_BUDGET),请明天再试或改用静态工具。" }] };
-  if (!rows?.length) return { content: [{ type: "text", text: `没有找到「${q}」的在榜记录。` }] };
+  const hits = await resolveAppIds(q, Math.min(args?.limit ?? 5, 10));
+  if (hits === null) return { content: [{ type: "text", text: "今日数据库读预算已用完(MCP_DB_BUDGET),请明天再试或改用静态工具。" }] };
+  if (!hits.length) return { content: [{ type: "text", text: `没有找到「${q}」的在榜记录。` }] };
+  // 一条 IN 查询拿全部轨迹(有 idx_appsig_app 索引,只读命中 App 的行,单次调用恒为 1 个读查询)
+  const daily = await cached(`hist:${hits.map((h) => h.id).join(",")}`, TTL.db, () =>
+    query(
+      `SELECT app_id, day, region, chart, rank, age_days FROM app_signals
+       WHERE app_id IN (${hits.map(() => "?").join(",")}) ORDER BY app_id, day, rank LIMIT 600`,
+      hits.map((h) => h.id),
+    ), { useDb: true });
+  if (daily?._budget_exhausted) return { content: [{ type: "text", text: "今日数据库读预算已用完(MCP_DB_BUDGET),请明天再试或改用静态工具。" }] };
+  const byApp = new Map(hits.map((h) => [h.id, h]));
   const lines = [`# 「${q}」的历史在榜轨迹`, ""];
-  for (const r of rows) {
-    lines.push(`## ${r.name}(id ${r.app_id})· 在榜 ${r.days} 天(${r.first_day} ~ ${r.last_day})`);
-    const byDay = {};
-    for (const d of r.daily ?? []) {
-      byDay[d.day] = byDay[d.day] ?? [];
-      byDay[d.day].push(`${d.region} ${d.chart} #${d.rank}`);
+  for (const h of hits) {
+    lines.push(`## ${h.name}(id ${h.id})· 在榜 ${h.days} 天(${h.first_day} ~ ${h.last_day})`);
+    const dayRanks = new Map();
+    for (const d of daily ?? []) {
+      if (String(d.app_id) !== String(h.id)) continue;
+      dayRanks.set(d.day, [...(dayRanks.get(d.day) ?? []), `${d.region} ${d.chart} #${d.rank}`]);
     }
-    for (const [day, ranks] of Object.entries(byDay)) lines.push(`- ${day}: ${ranks.join(", ")}`);
+    for (const [day, ranks] of dayRanks) lines.push(`- ${day}: ${ranks.join(", ")}`);
   }
   return { content: [{ type: "text", text: lines.join("\n") }] };
 }

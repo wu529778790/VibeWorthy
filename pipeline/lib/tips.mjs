@@ -84,16 +84,18 @@ export async function detectGithubRepo(repoUrl) {
 }
 
 async function loadCheckedDomains() {
+  // 本地缓存文件优先(每次运行都会写,随仓库归档):零 DB 读;缺失时才回退查库
+  const local = await readJson(join("data", "tip-platforms.json"));
+  if (local) return local;
   if (tursoEnabled) {
     try {
       const rows = await query("SELECT domain, last_checked FROM tip_platforms");
       return Object.fromEntries(rows.map((r) => [r.domain, r.last_checked]));
     } catch (err) {
-      console.error(`  tips: 读缓存失败(${err.message}),用本地文件`);
+      console.error(`  tips: 读缓存失败(${err.message}),视为空缓存`);
     }
   }
-  const cache = await readJson(join("data", "tip-platforms.json"));
-  return cache ?? {};
+  return {};
 }
 
 async function persistChecked(results) {

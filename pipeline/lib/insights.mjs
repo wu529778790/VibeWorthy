@@ -220,6 +220,31 @@ async function readdirDates(dataRoot) {
     .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(d.name)).map((d) => d.name).sort();
 }
 
+// —— 本地 App 索引(供 MCP 做名字解析,零 DB 读):
+// 每天从已归档的 new-entrants.json 聚出 id → 名称/在榜天数 字典,写 data/app-index.json。
+// MCP 的 app_history 先在这里查名字,只在库里按 app_id(有索引)拉具体轨迹,避免 LIKE 全表扫描。
+export async function buildAppIndex(dataRoot) {
+  const dates = (await readJson(join(dataRoot, "index.json")))?.dates ?? (await readdirDates(dataRoot));
+  const index = new Map();
+  for (const day of dates) {
+    const ne = await readJson(join(dataRoot, day, "new-entrants.json"));
+    for (const a of [...(ne?.young_deduped ?? []), ...(ne?.new_entrants ?? [])]) {
+      const cur = index.get(String(a.id)) ?? { id: String(a.id), days: 0, first_day: day, name: a.name, category: a.category, region: a.region, age_days: a.age_days };
+      cur.days += 1;
+      cur.last_day = day;
+      if (day >= (cur.last_day ?? "")) {
+        cur.name = a.name ?? cur.name;
+        cur.category = a.category ?? cur.category;
+        cur.age_days = a.age_days ?? cur.age_days;
+      }
+      index.set(String(a.id), cur);
+    }
+  }
+  const out = { generated_at: new Date().toISOString(), apps: [...index.values()] };
+  await writeFile(join(dataRoot, "app-index.json"), JSON.stringify(out, null, 1));
+  return out.apps.length;
+}
+
 export async function buildInsights(dataRoot, today, { windowDays = 28 } = {}) {
   let source = "turso";
   let data;

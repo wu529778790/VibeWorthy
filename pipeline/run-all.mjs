@@ -13,7 +13,7 @@ import { buildFeeds } from "./lib/rss.mjs";
 import { buildWeeklyDigest } from "./lib/newsletter.mjs";
 import { runTips } from "./lib/tips.mjs";
 import { syncDay } from "./lib/db-sync.mjs";
-import { buildInsights } from "./lib/insights.mjs";
+import { buildInsights, buildAppIndex } from "./lib/insights.mjs";
 import { REGIONS } from "./regions.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -285,6 +285,8 @@ export async function main() {
   console.log(`[${today}] 结论层：历史聚合 + Build/Watch/Skip…`);
   try {
     insights = await buildInsights(DATA_ROOT, today);
+    // 本地 App 名字索引(供 MCP 零 DB 读做名字解析)
+    await buildAppIndex(DATA_ROOT);
     console.log(`  ${insights.source === "turso" ? "库上聚合" : "本地文件聚合（DB 不可用）"}：建议做 ${insights.build} / 观察 ${insights.watch}（apps ${insights.apps} / web ${insights.web} / 机会 ${insights.arbitrage}）→ data/insights.json`);
   } catch (err) {
     console.error(`  结论层失败（报告继续，无结论列）：${err.message}`);

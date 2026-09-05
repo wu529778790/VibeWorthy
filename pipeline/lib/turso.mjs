@@ -105,6 +105,8 @@ export const SCHEMA_SQL = [
     PRIMARY KEY (day, app_id)
   )`,
   `CREATE INDEX IF NOT EXISTS idx_appsig_age ON app_signals(day, age_days)`,
+  // MCP 按 app_id 查历史轨迹用(否则只能全表扫描,PK 的 app_id 在第二列用不上)
+  `CREATE INDEX IF NOT EXISTS idx_appsig_app ON app_signals(app_id, day)`,
   // Web 信号(HN / TrustMRR / Indie Hackers / Product Hunt / 打赏),每天每条目一行 → 收入/热度天然成时间序列
   `CREATE TABLE IF NOT EXISTS web_signals (
     source TEXT NOT NULL, external_id TEXT NOT NULL, day TEXT NOT NULL,

@@ -62,8 +62,8 @@
 - [Programmers Venture](https://www.indiehackers.com/product/programmers-venture)（IH 自报） $5,000/mo · AI-Native & Custom Software Engineering Agency for Startups
 - [clippanda](https://www.indiehackers.com/product/clippanda)（IH 自报） $500/mo · Download any public video in true source quality
 - [DwellShift](https://www.indiehackers.com/product/dwellshift)（IH 自报） $2,434/mo · Turn Any Room Into a Space You Love with AI Room Design
-- [Show HN: Open-Source eInk Bike Computer](https://opentrailpaper.com)（Show HN 252 分）
-- [Show HN: TERMy – A fast terminal assistant that does not use LLMs](https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md)（Show HN 100 分）
+- [Show HN: Open-Source eInk Bike Computer](https://opentrailpaper.com)（Show HN 254 分）
+- [Show HN: TERMy – A fast terminal assistant that does not use LLMs](https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md)（Show HN 103 分）
 - [Show HN: The cheapest GPU cloud – H100s at $2.04/HR, H200s at $3/HR](https://compute.cheap/)（Show HN 42 分）
 - [Show HN: MeScript, music programming language inspired by Lisp](https://quadracollision.com/mescript/)（Show HN 25 分）
 - [Show HN: I built a version of Omarchy that runs on Apple Silicon](https://github.com/themartiano/try-omarchy)（Show HN 22 分）

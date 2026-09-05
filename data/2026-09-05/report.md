@@ -154,8 +154,8 @@
 
 | 项目 | 一句话 | 分/评 | 链接 |
 |---|---|---|---|
-| Show HN: Open-Source eInk Bike Computer | [HN](https://news.ycombinator.com/item?id=49567437) | 252 / 87 | [产品](https://opentrailpaper.com) |
-| Show HN: TERMy – A fast terminal assistant that does not use LLMs | [HN](https://news.ycombinator.com/item?id=49562219) | 100 / 29 | [产品](https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md) |
+| Show HN: Open-Source eInk Bike Computer | [HN](https://news.ycombinator.com/item?id=49567437) | 254 / 89 | [产品](https://opentrailpaper.com) |
+| Show HN: TERMy – A fast terminal assistant that does not use LLMs | [HN](https://news.ycombinator.com/item?id=49562219) | 103 / 29 | [产品](https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md) |
 | Show HN: MeScript, music programming language inspired by Lisp | [HN](https://news.ycombinator.com/item?id=49565243) | 25 / 1 | [产品](https://quadracollision.com/mescript/) |
 | Show HN: Moadim.io – A scheduler for agents | [HN](https://news.ycombinator.com/item?id=49571537) | 20 / 11 | [产品](https://moadim.io/) |
 | Show HN: Prices.eu.org | [HN](https://news.ycombinator.com/item?id=49562157) | 16 / 8 | [产品](https://prices.eu.org/) |

@@ -131,6 +131,45 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
     }
   }
 
+  // —— 小游戏（管道 E）：微信畅销榜按 pkg 跨日聚合（在榜天数 = 榜单复利信号），抖音月榜快照
+  const wxGames = new Map(); // pkg → { game, days, best_rank, latest_delta, first_new }
+  for (const day of week) {
+    const wj = await readJson(join(dataRoot, day, "wxyx.json"));
+    for (const g of wj?.bestsell ?? []) {
+      const cur = wxGames.get(g.pkg_name) ?? { game: g, days: 0, best_rank: g.rank ?? 999, latest_delta: null, first_new: false };
+      cur.days += 1;
+      cur.best_rank = Math.min(cur.best_rank, g.rank ?? 999);
+      if (g.is_new) cur.first_new = true;
+      cur.latest_delta = g.is_new ? null : (g.rank_delta ?? cur.latest_delta);
+      if (day >= (cur.last_day ?? "")) { cur.last_day = day; cur.game = g; }
+      wxGames.set(g.pkg_name, cur);
+    }
+  }
+  const wxRows = [...wxGames.values()]
+    .sort((x, y) => y.days - x.days || (x.best_rank ?? 999) - (y.best_rank ?? 999))
+    .slice(0, 8);
+  if (wxRows.length) {
+    lines.push("", `## 🎮 小游戏排行（微信畅销榜，${week.length} 天去重后）`, "");
+    lines.push("| 游戏 | 开发商 | 当前榜位 | 本周在榜 | 本周变动 |", "|---|---|---|---|---|");
+    lines.push(table(wxRows, [
+      (r) => `[${r.game.name}](${r.game.url ?? "https://sj.qq.com/wechat-game/best-sell-game-rank"})`,
+      (r) => r.game.developer ?? "-",
+      (r) => `#${r.game.rank}`,
+      (r) => `${r.days} 天`,
+      (r) => r.first_new ? "🆕 本周新进榜" : r.latest_delta == null ? "—" : r.latest_delta > 0 ? `↑${r.latest_delta}` : r.latest_delta < 0 ? `↓${-r.latest_delta}` : "持平",
+    ]));
+    const dyw = await (async () => {
+      for (const day of [...week].reverse()) {
+        const j = await readJson(join(dataRoot, day, "wxyx-douyin.json"));
+        if (j) return j;
+      }
+      return null;
+    })();
+    if (dyw) {
+      lines.push("", `> 📱 抖音小游戏月榜（${dyw.month}，ADX 口径）：${(dyw.top10 ?? []).slice(0, 5).join("、")}… · [来源](${dyw.article_url})`);
+    }
+  }
+
   // ☕ 打赏信号:不付费也能用、仍有人自愿掏钱——强需求信号(每日 tips.json 跨日去重)
   const tips = new Map();
   for (const day of week) {

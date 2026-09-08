@@ -47,10 +47,10 @@ const REGION_MAP = {};
 // URL 参数可预置平台（便于分享/预览），如 ?platform=web&sig=money
 {
   const p = new URLSearchParams(location.search);
-  if (p.get("platform") === "app" || p.get("platform") === "web") platform = p.get("platform");
+  if (p.get("platform") === "app" || p.get("platform") === "web" || p.get("platform") === "mini") platform = p.get("platform");
   else {
     const saved = localStorage.getItem("vw_platform"); // URL 未指定时恢复上次选择
-    if (saved === "app" || saved === "web") platform = saved;
+    if (saved === "app" || saved === "web" || saved === "mini") platform = saved;
   }
   sig = p.get("sig") || "all";
 }
@@ -58,13 +58,16 @@ const REGION_MAP = {};
 function ageOf(a) { return a.age_days ?? 9999; }
 
 async function loadDay(date) {
-  const [ne, arb, hn, tm, ih, ph] = await Promise.all([
+  const [ne, arb, hn, tm, ih, ph, wx, dy, hw] = await Promise.all([
     jf(`data/${date}/new-entrants.json`),
     jf(`data/${date}/arbitrage.json`).catch(() => ({ candidates: [] })),
     jf(`data/${date}/show-hn.json`).catch(() => null), // 09-03 起才有该文件
     jf(`data/${date}/trustmrr.json`).catch(() => null),
     jf(`data/${date}/indiehackers.json`).catch(() => null), // 09-04 起才有该文件
     jf(`data/${date}/producthunt.json`).catch(() => null),
+    jf(`data/${date}/wxyx.json`).catch(() => null), // 微信小游戏双榜（09-08 起）
+    jf(`data/${date}/wxyx-douyin.json`).catch(() => null), // 抖音小游戏月榜（月更）
+    jf(`data/${date}/hotwords.json`).catch(() => null), // 抖音热词 Top50（日更）
   ]);
   const entrants = ne.new_entrants ?? [];
   // 优先用跨区去重名单（同一 App 多区在榜只算一款）；旧日期无此字段则回退原始名单
@@ -138,7 +141,41 @@ async function loadDay(date) {
       money: false,
     });
   }
-  return { items, hasYoungScan, entrantCount: entrants.length, hasWeb: !!(hn || tm || ih || ph) };
+  // 小游戏（管道 E）：微信畅销榜/新游榜（应用宝官方）+ 抖音月榜 + 抖音游戏热词
+  // list 决定来源（bestsell/newgame/douyin/hotword），wx_kind 决定信号视图：
+  // 「全部」的榜单组显示 bestsell/douyin/hotword 全量，「新动态」「赚钱信号」按 kind 过滤子集
+  const wxItem = (g, list, kind, srcLabel, rankLabel) => ({
+    type: "wxgame", id: `wx-${g.pkg_name ?? g.name}`, name: g.name,
+    developer: g.developer ?? null, url: g.url ?? null,
+    rank: g.rank ?? null, rank_delta: g.rank_delta ?? null, is_new: !!g.is_new,
+    list, srcLabel, rankLabel, wx_kind: kind,
+  });
+  const bsPkgs = new Set();
+  for (const g of wx?.bestsell ?? []) {
+    bsPkgs.add(g.pkg_name);
+    const kind = g.is_new ? "new" : (g.rank_delta ?? 0) >= 5 ? "money" : "board";
+    items.push(wxItem(g, "bestsell", kind, "微信畅销榜", `畅销榜 #${g.rank}`));
+  }
+  // 新游榜与畅销榜重叠的游戏只展示一次（畅销榜优先），避免「新动态」里同一款出现两行
+  for (const g of (wx?.new_games ?? []).filter((x) => x.is_new && !bsPkgs.has(x.pkg_name))) {
+    items.push(wxItem(g, "newgame", "new", "微信新游榜", `新游榜 #${g.rank}`));
+  }
+  if (dy) {
+    (dy.top10 ?? []).forEach((name, i) => {
+      items.push(wxItem({ pkg_name: `dy-${dy.month}-${i}`, name, url: dy.article_url, rank: i + 1 }, "douyin", "board", "抖音月榜", `抖音月榜 #${i + 1}`));
+    });
+  }
+  // 抖音游戏相关热词：全站热榜中浮出的游戏/小游戏词 = 选题风向信号
+  for (const w of (hw?.words ?? []).filter((x) => x.is_game_related)) {
+    items.push({
+      type: "wxgame", id: `wx-hw-${w.rank}`, name: w.word, developer: null, list: "hotword",
+      url: `https://www.douyin.com/search/${encodeURIComponent(w.word ?? "")}`,
+      rank: w.rank, rank_delta: null, is_new: false,
+      srcLabel: "抖音热词", rankLabel: `热榜 #${w.rank}`, wx_kind: "board",
+      hotValue: w.hot_value,
+    });
+  }
+  return { items, hasYoungScan: (ne.young_on_charts ?? []).length > 0, entrantCount: entrants.length, hasWeb: !!(hn || tm || ih || ph), hasWxyx: !!wx, hasWxBaseline: !!(wx?.compared_against) };
 }
 
 const homeLabel = () => REGION_MAP[home]?.label ?? home.toUpperCase();
@@ -181,6 +218,23 @@ function hintOf(a, dir) {
 }
 
 function rowHtml(a) {
+  if (a.type === "wxgame") {
+    const delta = a.is_new
+      ? `<span class="tag new">🆕 新进</span>`
+      : a.rank_delta != null && a.rank_delta > 0
+        ? `<span class="tag fresh">↑${a.rank_delta}</span>`
+        : a.rank_delta != null && a.rank_delta < 0
+          ? `<span class="tag nothing">↓${-a.rank_delta}</span>`
+          : "";
+    const hot = a.hotValue != null ? ` · 热度 ${a.hotValue.toLocaleString("en-US")}` : "";
+    return `<div class="row" data-region="web">
+      <div class="c-app"><a href="${esc(a.url ?? "#")}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:wxyx:${a.id.slice(3)}`)}${delta}<span class="tag self">${esc(a.srcLabel)}</span></div>
+      <div class="c-cat">小游戏</div>
+      <div class="c-dev" title="${esc(a.developer ?? "-")}">${esc(a.developer ?? "-")}</div>
+      <div class="c-rank">${esc(a.rankLabel ?? "")}${hot}</div>
+      <div class="c-age"></div>
+    </div>`;
+  }
   if (a.type === "showhn") {
     return `<div class="row" data-region="web">
       <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:show_hn:${a.id.slice(3)}`)}<span class="tag hn">Show HN</span></div>
@@ -252,9 +306,15 @@ const brandTag = (a) => (a.tier === "brand" ? `<span class="tag game">知名公�
 const SIG_TABS = {
   app: [["all", "全部"], ["new", "新动态"], ["money", "赚钱信号"], ["arb", "搬运机会"]],
   web: [["all", "全部"], ["new", "新动态"], ["money", "赚钱信号"]],
+  mini: [["all", "全部"], ["new", "新动态"], ["money", "赚钱信号"]],
 };
 function groupsOf() {
-  if (platform === "web") return sig === "money" ? ["webrev", "webself"] : sig === "new" ? ["webnews"] : ["webnews", "webrev", "webself"];
+  if (platform === "web") {
+    if (sig === "money") return ["webrev", "wxmoney"];
+    if (sig === "new") return ["wxnew", "webnews"];
+    return ["webnews", "webrev", "webself"]; // 小游戏完整榜单在「小游戏」平台看，这里只留信号子集
+  }
+  if (platform === "mini") return sig === "money" ? ["wxmoney"] : sig === "new" ? ["wxnew"] : ["wxboard"];
   return sig === "all" ? ["new", "fresh", "arb"] : sig === "new" ? ["new"] : sig === "money" ? ["fresh"] : ["arb"];
 }
 
@@ -265,6 +325,10 @@ const MATCH = {
   webnews: (a) => a.type === "showhn" || (a.type === "webopen" && !a.money),
   webrev: (a) => a.type === "webrev",
   webself: (a) => a.type === "webopen" && a.money === true,
+  // 小游戏（管道 E）：board=榜单全量（微信畅销榜 + 抖音月榜 + 抖音游戏热词），new=新进榜，money=跃升 ≥5
+  wxboard: (a) => a.type === "wxgame" && a.list !== "newgame",
+  wxnew: (a) => a.type === "wxgame" && a.wx_kind === "new",
+  wxmoney: (a) => a.type === "wxgame" && a.wx_kind === "money",
 };
 const SORTS = {
   new: (x, y) => ageOf(x) - ageOf(y),
@@ -277,6 +341,17 @@ const SORTS = {
   },
   webrev: (x, y) => (y.revenue_last30d ?? -1) - (x.revenue_last30d ?? -1),
   webself: (x, y) => (y.revenue_monthly ?? -1) - (x.revenue_monthly ?? -1),
+  wxboard: (x, y) => {
+    const p = (o) => (o.list === "bestsell" ? 0 : o.list === "douyin" ? 1 : 2); // 微信榜 → 抖音月榜 → 抖音热词
+    if (p(x) !== p(y)) return p(x) - p(y);
+    return (x.rank ?? 999) - (y.rank ?? 999);
+  },
+  wxnew: (x, y) => {
+    const p = (o) => (o.list === "bestsell" ? 0 : 1); // 畅销榜新进在前，新游榜面孔在后
+    if (p(x) !== p(y)) return p(x) - p(y);
+    return (x.rank ?? 999) - (y.rank ?? 999);
+  },
+  wxmoney: (x, y) => (x.rank ?? 999) - (y.rank ?? 999),
 };
 const GROUP_META = {
   new: { title: "新 App 冲榜", cls: "n-new", desc: "今日在榜且上架 ≤30 天", empty: "今日无" },
@@ -285,6 +360,9 @@ const GROUP_META = {
   webnews: { title: "新发布 · 社区自荐", cls: "n-new", desc: "Product Hunt / Show HN / Indie Hackers 新面孔（热度 ≠ 收入）", empty: "当日未抓取或无新发布" },
   webrev: { title: "验证收入 · TrustMRR", cls: "n-fresh", desc: "收入经支付渠道验证（摘要引用原站），按近30天收入排", empty: "当日未抓取或无" },
   webself: { title: "自报收入 · 新面孔", cls: "n-new", desc: "Indie Hackers 自报（未验证）≥ $100/mo，按自报收入排", empty: "当日无 ≥$100/mo 的自报新面孔" },
+  wxboard: { title: "小游戏排行 · 微信畅销榜", cls: "n-fresh", desc: "应用宝官方榜（收入排名代理）+ 抖音月榜 + 抖音游戏热词，按排名排", empty: "当日未抓取或无" },
+  wxnew: { title: "小游戏 · 新进榜", cls: "n-new", desc: "新进微信畅销榜 / 新游榜新面孔（应用宝官方）", empty: "当日无新进榜" },
+  wxmoney: { title: "小游戏 · 收入跃升", cls: "n-fresh", desc: "微信畅销榜单日跃升 ≥5 名（收入上升信号，估算口径）", empty: "今日无跃升 ≥5 名的游戏" },
 };
 
 function filtered(g) {
@@ -317,6 +395,10 @@ function renderList() {
     html += `<div class="day-note">该日为旧版管道数据，年轻 App 扫描未运行（09-03 起上线），仅展示搬运机会。</div>`;
   } else if (platform === "web" && !dayData.hasWeb) {
     html += `<div class="day-note">该日未抓取 Web 源（Show HN / TrustMRR / Indie Hackers / Product Hunt 自 09-03 起），切换到「iOS App」查看 App Store 数据。</div>`;
+  } else if (platform === "mini" && !dayData.hasWxyx) {
+    html += `<div class="day-note">该日未抓取小游戏源（微信双榜 / 抖音热词自 09-08 起），切换其他平台查看更多数据。</div>`;
+  } else if (platform === "mini" && !dayData.hasWxBaseline) {
+    html += `<div class="day-note">首日基线：今日在榜游戏全部记为「新进榜」；从明天起有对比基准，「新动态」只显示真正的新面孔（每天通常 0–3 款），与「排行榜」自然区分。</div>`;
   }
   for (const g of groupsOf()) {
     const rows = filtered(g);
@@ -339,7 +421,13 @@ function renderList() {
 function renderStats() {
   if (!dayData) return;
   const hl = homeLabel();
-  if (platform === "web") {
+  if (platform === "mini") {
+    const board = filtered("wxboard");
+    setText("#statNew", filtered("wxnew").length); setText("#statNewLabel", "新进榜");
+    setText("#statFresh", filtered("wxmoney").length); setText("#statFreshLabel", "收入跃升");
+    setText("#statIn", board.filter((a) => a.list === "bestsell").length); setText("#statInLabel", "微信在榜");
+    setText("#statOut", board.filter((a) => a.list === "hotword").length); setText("#statOutLabel", "游戏热词");
+  } else if (platform === "web") {
     const rev = filtered("webrev");
     setText("#statNew", filtered("webnews").length); setText("#statNewLabel", "新发布");
     setText("#statFresh", rev.length); setText("#statFreshLabel", "验证收入");
@@ -357,17 +445,27 @@ function renderStats() {
 
 function renderHero() {
   const tit = $("#heroTitle"), sub = $("#heroSub");
-  if (tit) tit.innerHTML = platform === "app"
-    ? `谁的新 App，<br>正在被<span class="accent">真金白银</span>验证`
-    : `谁的 Web 产品，<br>正在被<span class="accent">真金白银</span>验证`;
-  if (sub) sub.textContent = platform === "app"
-    ? "每天自动追踪 8 个热门区域的 App Store 榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。"
-    : "每天追踪 Product Hunt / Show HN 新发布与 TrustMRR 验证收入，找出海可对标的 Web 生意。";
+  const heroTitles = {
+    app: `谁的新 App，<br>正在被<span class="accent">真金白银</span>验证`,
+    web: `谁的 Web 产品，<br>正在被<span class="accent">真金白银</span>验证`,
+    mini: `谁的小游戏，<br>正在被<span class="accent">真金白银</span>验证`,
+  };
+  if (tit) tit.innerHTML = heroTitles[platform] ?? heroTitles.app;
+  if (sub) sub.textContent = {
+    app: "每天自动追踪 8 个热门区域的 App Store 榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。",
+    web: "每天追踪 Product Hunt / Show HN 新发布与 TrustMRR 验证收入，找出海可对标的 Web 生意。",
+    mini: "每天追踪微信小游戏畅销榜（应用宝官方）与抖音游戏热词，看谁在赚钱、玩家在搜什么。",
+  }[platform] ?? "";
 
   const panel = $("#heroPanel");
   if (!panel) return;
   let rows;
-  if (platform === "web") {
+  if (platform === "mini") {
+    const risers = filtered("wxmoney").slice(0, 3);
+    const top = risers.length ? risers : filtered("wxboard").filter((a) => a.list === "bestsell").slice(0, 3);
+    rows = top.map((a) =>
+      `<div class="panel-row"><a href="${esc(a.url ?? "#")}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="rk">${esc(a.rankLabel ?? "")}</span><span class="age ${a.wx_kind === "money" ? "fresh" : ""}">${a.is_new ? "🆕 新进" : a.rank_delta != null && a.rank_delta > 0 ? `↑${a.rank_delta}` : "—"}</span></div>`);
+  } else if (platform === "web") {
     const ys = [...filtered("webrev"), ...filtered("webself")].sort(SORTS.webrev).slice(0, 3);
     rows = ys.map((a) => {
       const rev = a.type === "webrev"
@@ -382,8 +480,36 @@ function renderHero() {
     if (!rows.length) rows = filtered("new").slice(0, 3).map((a) =>
       `<div class="panel-row"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="rk">${esc(rankText(a))}</span><span class="age">${a.age_days}天</span></div>`);
   }
-  panel.querySelector(".panel-body").innerHTML = rows.length ? rows.join("") : `<div class="panel-empty">今日暂无${platform === "web" ? " Web 收入信号" : "赚钱信号"}</div>`;
-  panel.querySelector(".panel-title").textContent = `今日焦点 · ${platform === "web" ? "收入信号" : "赚钱信号"} · ${dates[idx]}`;
+  panel.querySelector(".panel-body").innerHTML = rows.length ? rows.join("") : `<div class="panel-empty">今日暂无${platform === "web" ? " Web 收入信号" : platform === "mini" ? "小游戏信号" : "赚钱信号"}</div>`;
+  panel.querySelector(".panel-title").textContent = `今日焦点 · ${platform === "web" ? "收入信号" : platform === "mini" ? "小游戏榜" : "赚钱信号"} · ${dates[idx]}`;
+}
+
+// 方法速览：4 张说明卡跟随平台联动（切平台时整组替换，避免「讲 App 的卡配着小游戏榜单」的错位）
+const METHOD_META = {
+  app: [
+    { title: "🆕 新 App 冲榜", cls: "c-new", desc: "上架 30 天内挤进榜单——刚上线，又有人买单" },
+    { title: "🔥 赚钱信号", cls: "c-fresh", desc: "三个月内站稳畅销/付费榜——上榜即用钱投票" },
+    { title: "🌍 跨区搬运", cls: "c-arb", desc: "八区上架矩阵找空缺，进国候选附国区疑似同类" },
+    { title: "🌐 Web 信号", cls: "", desc: "PH / Show HN · TrustMRR 验证收入 · IH 自报 · ☕ 打赏渠道扫描，切「Web 产品」查看" },
+  ],
+  web: [
+    { title: "🌐 新发布 · 社区自荐", cls: "c-new", desc: "Product Hunt / Show HN / IH 新面孔——热度 ≠ 收入" },
+    { title: "💰 验证收入", cls: "c-fresh", desc: "TrustMRR 支付渠道验证——最硬的赚钱证据" },
+    { title: "🧑‍💻 自报收入", cls: "c-arb", desc: "Indie Hackers 自报 ≥ $100/mo——未验证，仅作线索" },
+    { title: "🎮 小游戏榜", cls: "", desc: "微信畅销榜 + 抖音热词 + 抖音月榜，切「小游戏」查看" },
+  ],
+  mini: [
+    { title: "🎮 微信畅销榜", cls: "c-fresh", desc: "应用宝官方榜，收入排名代理——出名次不出流水" },
+    { title: "🆕 新进榜 · 新游榜", cls: "c-new", desc: "新进畅销榜与新游榜新面孔——增长动作进行中" },
+    { title: "📈 收入跃升", cls: "c-arb", desc: "畅销榜单日跃升 ≥5 名——收入上升的代理信号" },
+    { title: "🔍 抖音游戏热词", cls: "", desc: "官方热榜浮出的游戏词——玩家在搜什么，选题风向参考" },
+  ],
+};
+function renderMethod() {
+  const el = $("#method");
+  if (!el) return;
+  el.innerHTML = METHOD_META[platform].map((m) =>
+    `<div class="ms-item"><b class="${m.cls}">${m.title}</b><span>${m.desc}</span></div>`).join("");
 }
 
 function renderHeroAndStats() {
@@ -393,6 +519,7 @@ function renderHeroAndStats() {
   const prev = $("#prevDay"), next = $("#nextDay");
   if (prev) prev.disabled = idx <= 0;
   if (next) next.disabled = idx >= dates.length - 1;
+  renderMethod();
   renderStats();
   renderHero();
 }
@@ -423,10 +550,11 @@ function setPlatform(p, { silent = false } = {}) {
   if (platform === p) return;
   platform = p;
   if (!silent) localStorage.setItem("vw_platform", platform);
-  // crufts：Web 平台没有地区/分类概念，切过来时清掉残留，避免看不见的筛选生效
-  if (platform === "web") { region = "all"; cat = "all"; }
+  // crufts：Web/小游戏平台没有地区/分类概念，切过来时清掉残留，避免看不见的筛选生效
+  if (platform === "web" || platform === "mini") { region = "all"; cat = "all"; }
   document.body.classList.toggle("platform-web", platform === "web");
   document.body.classList.toggle("platform-app", platform === "app");
+  document.body.classList.toggle("platform-mini", platform === "mini");
   // 校验 sig 在当前平台存在，否则退回「全部」
   if (!SIG_TABS[platform].some(([k]) => k === sig)) sig = "all";
   document.querySelectorAll(".seg-platform button").forEach((b) => b.classList.toggle("on", b.dataset.platform === platform));
@@ -444,6 +572,17 @@ function syncChips() {
 async function init() {
   // 结论层快照(失败不阻塞页面,只是没有 chip)
   VERDICTS = await jf("data/insights.json").then((d) => d.verdicts ?? {}).catch(() => null);
+  // 平台切换的滚动跟随:首屏 Hero 大按钮可见时导航栏切换器隐藏;滚过首屏后滑入右上角,回滚到顶自动隐藏
+  const heroSeg = document.querySelector(".seg-hero");
+  if (heroSeg && "IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      document.body.classList.toggle("plat-floating", !entry.isIntersecting);
+    }, { rootMargin: "-30px 0px 0px 0px" }).observe(heroSeg);
+  } else if (heroSeg) {
+    const onScroll = () => document.body.classList.toggle("plat-floating", heroSeg.getBoundingClientRect().bottom < 0);
+    addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
   const cfg = await jf("data/index.json");
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; }
   for (const r of regions) REGION_MAP[r.cc] = r;
@@ -573,7 +712,7 @@ async function init() {
   });
 
   // 初始平台态（body class、seg 高亮、tabs）与选择器同步
-  document.body.classList.add(platform === "web" ? "platform-web" : "platform-app");
+  document.body.classList.add(platform === "web" ? "platform-web" : platform === "mini" ? "platform-mini" : "platform-app");
   document.querySelectorAll(".seg-platform button").forEach((b) => b.classList.toggle("on", b.dataset.platform === platform));
   if (!SIG_TABS[platform].some(([k]) => k === sig)) sig = "all"; // URL 预设了当前平台不存在的信号时退回「全部」
   renderTabs();

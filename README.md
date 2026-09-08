@@ -23,6 +23,9 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 | Indie Hackers | A / B | 公开 SSR 目录页 `?sorting=recently-added`（18 条/页，1 req/日），与昨日 diff 得新面孔；收入为**自报**（`pipeline/lib/indiehackers.mjs`） |
 | Product Hunt | A | 官方 Atom feed（`/feed`，零 key），最近 24h 新 launch（`pipeline/lib/producthunt.mjs`） |
 | 打赏渠道扫描 | D | 扫当日 Web 条目指向的产品站，检测公开打赏渠道（Buy Me a Coffee / Ko-fi / GitHub Sponsors / FUNDING.yml）；域名级缓存 14 天不重抓，每日上限 20 站（`pipeline/lib/tips.mjs`） |
+| 微信小游戏双榜 | E | 腾讯应用宝官方网页版榜（SSR 解析，robots 未禁）：畅销榜（收入排名代理，官方只出名次无流水）+ 新游榜（新面孔），与昨日 diff 得新进榜/跃升 ≥5 名（`pipeline/lib/wxyx.mjs`） |
+| 抖音热词 | E | 抖音官方热榜公开 JSON 接口（零 key），Top50 热词 + 热值，自动标记游戏相关词——选题风向信号（`pipeline/lib/hotwords.mjs`） |
+| 抖音小游戏月榜 | E | 抖音无官方公开收入榜；ADX（DataEye）月度 Top100 经 GameLook 发布，正文摘要 Top10 + 链回原文，当月已抓过自动跳过（`pipeline/lib/wxyx-douyin.mjs`） |
 
 明确不接的源：**Baremetrics Open Startups**（MRR 由 JS 异步填充，无依赖抓不到）与 **ROSS Index**（表格 JS 渲染且季度更新，对日更 feed 价值低）。**大厂过滤**：知名公司产品（`pipeline/lib/brands.mjs` 名单 + 名下 App 数 ≥6）tier=brand，报告与前端默认隐藏——上榜的沃尔玛对选品没有参考价值；同一 App 多区在榜跨区去重（`pipeline/lib/dedupe.mjs`）。
 
@@ -36,6 +39,9 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/<日期>/indiehackers.json` — Indie Hackers 最新列表（自报收入）+ 新面孔 diff
 - `data/<日期>/producthunt.json` — Product Hunt 最近 24h 新 launch
 - `data/<日期>/tips.json` — 打赏渠道扫描结果（候选/实抓/命中）
+- `data/<日期>/wxyx.json` — 微信小游戏双榜快照（畅销 Top20 + 新游 Top20，含排名变动与新进榜信号）
+- `data/<日期>/hotwords.json` — 抖音热词 Top50（含游戏相关词标记）
+- `data/<日期>/wxyx-douyin.json` — 抖音小游戏月榜（ADX/GameLook 摘要，月更，当月仅一份）
 - `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道 + 结论列）
 - `data/insights.json` — **结论层**：近 28 天历史聚合 + Build/Watch/Skip 判定 + 一句话理由（见下）
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
@@ -101,4 +107,4 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - **验证**（revenue_verified）：App Store 榜单上榜、TrustMRR（支付渠道验证）
 - **自报**：Indie Hackers（已接入，`pipeline/lib/indiehackers.mjs`）
 - **自愿付费**（打赏）：公开打赏渠道（BMC / Ko-fi / GitHub Sponsors）——不付费也能用仍有人掏钱，强需求信号；公开打赏 ≠ 全部收入（`pipeline/lib/tips.mjs`）
-- **估算**：评分人数增速推算（尚未启用）
+- **估算**：评分人数增速推算（尚未启用）；微信小游戏畅销榜排名（官方榜只出名次无流水，排名上升 = 收入上升的代理信号，`pipeline/lib/wxyx.mjs`）

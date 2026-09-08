@@ -41,6 +41,21 @@ function arbVerdict(a) {
 }
 
 function webVerdict(a) {
+  if (a.source === "wxyx") {
+    const meta = a.meta ?? {};
+    if (a.kind === "douyin_month") return ["skip", "抖音月度快照,仅记录"];
+    if (a.kind === "newgame") {
+      if (a.days >= 3) return ["watch", `微信小游戏新游榜连续 ${a.days} 天在榜(当前 #${meta.rank ?? "?"})——增长动作持续`];
+      if (a.days >= 2) return ["watch", `新游榜在榜 ${a.days} 天,再观察一天`];
+      return ["skip", "新游榜单日露脸"];
+    }
+    // bestsell：收入排名代理
+    if (a.days >= 5 && (meta.best_rank ?? 99) <= 10) return ["build", `微信小游戏畅销榜连续 ${a.days} 天在榜,最高 #${meta.best_rank}——收入稳定在线`];
+    if ((meta.rank_delta ?? 0) >= 5) return ["watch", `畅销榜 #${meta.prev_rank}→#${meta.rank}(+${meta.rank_delta}),收入明显上升`];
+    if (a.days >= 3) return ["watch", `微信小游戏畅销榜连续 ${a.days} 天在榜(当前 #${meta.rank ?? "?"})`];
+    if (a.days >= 2) return ["watch", `畅销榜在榜 ${a.days} 天,趋势未确认`];
+    return ["skip", "畅销榜单日在榜"];
+  }
   if (a.source === "trustmrr") {
     if ((a.revenue ?? 0) >= 500) return ["build", `近 30 天验证收入 $${Math.round(a.revenue).toLocaleString()}(支付渠道验证),规模已起`];
     if ((a.revenue ?? 0) >= 100) return ["watch", `验证收入 $${Math.round(a.revenue).toLocaleString()}/30天——关注能否连续增长`];
@@ -109,7 +124,7 @@ function aggregateWeb(rows) {
   const byId = new Map();
   for (const r of rows) {
     const key = `${r.source}:${r.external_id}`;
-    const cur = byId.get(key) ?? { source: r.source, external_id: String(r.external_id), days: 0, first_day: r.day, revenue: null, points: 0 };
+    const cur = byId.get(key) ?? { source: r.source, external_id: String(r.external_id), days: 0, first_day: r.day, revenue: null, points: 0, kind: r.kind, meta: null };
     cur.days += 1;
     cur.name = r.name ?? cur.name;
     cur.url = r.url ?? cur.url;
@@ -119,6 +134,21 @@ function aggregateWeb(rows) {
     if (r.revenue != null) cur.revenue = r.revenue;
     if (r.revenue_delta != null) cur.revenue_delta = r.revenue_delta;
     if (r.points != null) cur.points = Math.max(cur.points, r.points);
+    // 小游戏榜单(管道 E):meta 带 rank/rank_delta。跨日取最新一天的 rank/变动,并累计历史最好名次
+    if (r.meta) {
+      let m = null;
+      try { m = typeof r.meta === "string" ? JSON.parse(r.meta) : r.meta; } catch { m = null; }
+      if (m) {
+        cur.kind = r.kind ?? cur.kind;
+        const bestRank = Math.min(cur.meta?.best_rank ?? 999, m.rank ?? 999);
+        if (!cur.meta_day || r.day >= cur.meta_day) {
+          cur.meta_day = r.day;
+          cur.meta = { ...m, best_rank: bestRank === 999 ? null : bestRank };
+        } else if (cur.meta) {
+          cur.meta.best_rank = bestRank === 999 ? cur.meta.best_rank : bestRank;
+        }
+      }
+    }
     byId.set(key, cur);
   }
   return [...byId.values()].map((a) => {
@@ -161,7 +191,7 @@ async function fromDb(today, win) {
   const since = daysAgo(today, win);
   const [appRows, webRows, arbRows, tipRows] = await batch([
     { sql: "SELECT app_id, name, day, rank, region, chart, age_days, brand_new, freshly_verified, is_game, is_indie, tier, category FROM app_signals WHERE day >= ?", args: [since] },
-    { sql: "SELECT source, external_id, day, kind, name, url, tagline, category, points, revenue, revenue_delta FROM web_signals WHERE day >= ? AND kind != 'digest'", args: [since] },
+    { sql: "SELECT source, external_id, day, kind, name, url, tagline, category, points, revenue, revenue_delta, meta FROM web_signals WHERE day >= ? AND kind != 'digest'", args: [since] },
     { sql: "SELECT app_id, name, day, direction, source_region, score, age_days, hint, evidence FROM arbitrage WHERE day >= ?", args: [since] },
     { sql: "SELECT domain, platform, handle, first_seen, last_found FROM tip_platforms WHERE last_found IS NOT NULL" },
   ]);
@@ -200,6 +230,14 @@ async function fromFiles(dataRoot, today, win) {
     for (const p of pj?.items ?? []) webRows.push({ source: "producthunt", external_id: p.id, day, name: p.name, url: p.url });
     const tj = await readJson(join(dataRoot, day, "tips.json"));
     for (const t of tj?.found ?? []) webRows.push({ source: "tips", external_id: `${t.platform}:${t.handle}`, day, name: t.domain, url: t.url });
+    // 小游戏榜单（管道 E）：本地回退时同样构造 meta 行，与 Turso 路径同口径
+    const wxj = await readJson(join(dataRoot, day, "wxyx.json"));
+    for (const g of wxj?.bestsell ?? []) {
+      webRows.push({ source: "wxyx", external_id: g.pkg_name, day, kind: "bestsell", name: g.name, url: g.url, meta: { rank: g.rank, prev_rank: g.prev_rank ?? null, rank_delta: g.rank_delta ?? null, developer: g.developer } });
+    }
+    for (const g of wxj?.new_games ?? []) {
+      webRows.push({ source: "wxyx", external_id: g.pkg_name, day, kind: "newgame", name: g.name, url: g.url, meta: { rank: g.rank, developer: g.developer } });
+    }
     const aj = await readJson(join(dataRoot, day, "arbitrage.json"));
     for (const r of aj?.candidates ?? []) {
       if (!r.arbitrage_hint) continue;

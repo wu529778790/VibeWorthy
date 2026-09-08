@@ -34,7 +34,7 @@ ${body}
 }
 
 // 四条 feed 的条目构造：把当日各管道结果映射成 RSS item
-export function buildFeeds({ today, charts, trustmrr, showhn, indiehackers, producthunt, arbitrage }) {
+export function buildFeeds({ today, charts, trustmrr, showhn, indiehackers, producthunt, arbitrage, wxyx, hotwords, douyin }) {
   const appUrl = (a) => a.url ?? `https://apps.apple.com/${a.source_region ?? a.region}/app/id${a.id}`;
   // 预售/时区原因 releaseDate 可能晚于当前时刻：未来日期的 pubDate 是非法 feed 语义（阅读器会隐藏），此时不输出
   const pastIso = (iso) => (iso && new Date(iso).getTime() <= Date.now() ? iso : undefined);
@@ -109,18 +109,57 @@ export function buildFeeds({ today, charts, trustmrr, showhn, indiehackers, prod
     })),
   ];
 
+  // 小游戏信号（管道 E）：新进畅销榜/跃升进赚钱信号，新游榜新面孔进新动态，抖音月榜进 Web 动态
+  const wxRise = [
+    ...(wxyx?.signals?.new_in_bestsell ?? []).map((g) => ({
+      title: `🎮 ${g.name}（新进微信小游戏畅销榜 #${g.rank}）`,
+      link: g.url,
+      guid: `wxyx:${g.pkg_name}:new:${today}`,
+      description: `冲进微信小游戏畅销榜第 ${g.rank} 名（应用宝官方榜，收入排名代理，估算口径）${g.developer ? ` · 开发商 ${g.developer}` : ""}`,
+    })),
+    ...(wxyx?.signals?.risers ?? []).map((g) => ({
+      title: `🎮 ${g.name}（微信小游戏畅销榜 ↑${g.rank_delta}，#${g.prev_rank}→#${g.rank}）`,
+      link: g.url,
+      guid: `wxyx:${g.pkg_name}:up:${today}`,
+      description: `畅销榜 #${g.prev_rank} → #${g.rank}（+${g.rank_delta}），收入上升信号（应用宝官方榜，估算口径）`,
+    })),
+  ];
+  const wxNew = (wxyx?.signals?.new_games_faces ?? []).map((g) => ({
+    title: `🎮🆕 ${g.name}（微信小游戏新游榜 #${g.rank}）`,
+    link: g.url,
+    guid: `wxyx:${g.pkg_name}:${today}`,
+    description: `进入微信小游戏新游榜（应用宝官方榜）${g.developer ? ` · 开发商 ${g.developer}` : ""}`,
+  }));
+  const dyItems = [];
+  if (douyin && !douyin.skipped) {
+    dyItems.push({
+      title: `📱 抖音小游戏月榜（${douyin.month}）：${douyin.top10[0] ?? ""} 居首`,
+      link: douyin.article_url,
+      guid: `wxyx-douyin:${douyin.month}`,
+      description: `ADX 月度畅销榜 Top10：${douyin.top10.join("、")} · 经 GameLook 摘要引用`,
+    });
+  }
+  if (hotwords && (hotwords.game_related ?? hotwords.game_related_count)) {
+    dyItems.push({
+      title: `🔍 抖音热词上榜 ${hotwords.game_related} 条游戏相关`,
+      link: "https://www.iesdouyin.com/",
+      guid: `hotwords:${today}`,
+      description: `游戏/小游戏相关：${(hotwords.game_words ?? []).join("、")}（选题风向参考）`,
+    });
+  }
+
   return {
     "new.xml": rssFeed({
       title: `VibeWorthy · 新动态（${today}）`,
       link: SITE,
-      description: "今日新上架：App Store 冲榜新面孔与 Show HN 新发布",
-      items: newItems,
+      description: "今日新上架：App Store 冲榜新面孔、Show HN 新发布与微信小游戏新游榜",
+      items: [...newItems, ...wxNew],
     }),
     "signals.xml": rssFeed({
       title: `VibeWorthy · 赚钱信号（${today}）`,
       link: SITE,
-      description: "被验证的赚钱信号：年轻 App 上榜 + TrustMRR 验证收入",
-      items: signalItems,
+      description: "被验证的赚钱信号：年轻 App 上榜 + TrustMRR 验证收入 + 微信小游戏畅销榜变动",
+      items: [...signalItems, ...wxRise],
     }),
     "arbitrage.xml": rssFeed({
       title: `VibeWorthy · 搬运机会（${today}）`,
@@ -131,8 +170,8 @@ export function buildFeeds({ today, charts, trustmrr, showhn, indiehackers, prod
     "web.xml": rssFeed({
       title: `VibeWorthy · Web 动态（${today}）`,
       link: SITE,
-      description: "Indie Hackers 自报收入新面孔与 Product Hunt 新发布（非验证信号）",
-      items: webItems,
+      description: "Indie Hackers 自报收入新面孔、Product Hunt 新发布（非验证信号）与抖音小游戏月榜",
+      items: [...webItems, ...dyItems],
     }),
   };
 }

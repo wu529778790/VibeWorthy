@@ -1,0 +1,15 @@
+{
+  "name": "vibeworthy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VibeWorthy · 验证期管道（零依赖：Node 22+ 内置 fetch，无 node_modules）",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8088",
+    "pipeline": "node pipeline/run-all.mjs",
+    "pipeline:date": "node pipeline/run-all.mjs",
+    "docker:up": "docker compose up -d --build",
+    "mcp": "node mcp/server.mjs",
+    "mcp:http": "node mcp/server.mjs --http 8787"
+  }
+}

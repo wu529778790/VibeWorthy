@@ -348,6 +348,12 @@ body.modal-open { overflow: hidden; }
 .seg button { border: none; background: none; color: var(--muted); font-size: 13px; padding: 5px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap; transition: background .2s, color .2s; }
 .seg button:hover { color: var(--text); }
 .seg button.on { background: var(--accent); color: var(--btn-text); font-weight: 600; }
+/* Hero 首屏大号平台切换：三个入口第一眼可见（与导航/工具栏的小切换器同步高亮） */
+.seg-hero { margin-top: 26px; padding: 5px; gap: 4px; }
+.seg-hero button { font-size: 15px; padding: 10px 24px; }
+/* 平台切换的滚动跟随：首屏大按钮可见时导航栏切换器隐藏，滚过首屏后滑入右上角（app.js IntersectionObserver） */
+.nav-platform-wrap { overflow: hidden; max-width: 0; opacity: 0; transform: translateX(10px); transition: max-width .3s ease, opacity .25s ease, transform .3s ease; }
+body.plat-floating .nav-platform-wrap { max-width: 320px; opacity: 1; transform: none; }
 
 .nav-plain { background: none; border: none; padding: 0; color: var(--muted); font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: color .2s; font-family: inherit; }
 .nav-plain:hover { color: var(--text); }
@@ -362,6 +368,7 @@ body.modal-open { overflow: hidden; }
 
 /* 平台显隐：Web 平台下隐藏「我的市场 / 分类 / 地区 / 隐藏大厂」筛选 */
 body.platform-web .app-only { display: none !important; }
+body.platform-mini .app-only { display: none !important; }
 
 @media (max-width: 640px) {
   .nav-inner { height: auto; min-height: 64px; padding: 10px 16px; gap: 10px; flex-wrap: wrap; }

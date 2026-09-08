@@ -1,5 +1,5 @@
 // 每日编排：榜单快照（B）→ 新上榜/新 App（A）→ 跨区搬运机会（C）→ Web 源（Show HN / TrustMRR / IH / PH）
-// → 打赏渠道扫描（D）→ 入库 Turso → 结论层（历史聚合 + Build/Watch/Skip）→ 报告 + RSS + 每周精选
+// → 打赏渠道扫描（D）→ 小游戏信号（E：微信双榜 / 抖音热词 / 抖音月榜）→ 入库 Turso → 结论层 → 报告 + RSS + 每周精选
 import { mkdir, readdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -12,6 +12,9 @@ import { runProductHunt } from "./lib/producthunt.mjs";
 import { buildFeeds } from "./lib/rss.mjs";
 import { buildWeeklyDigest } from "./lib/newsletter.mjs";
 import { runTips } from "./lib/tips.mjs";
+import { runWxyx } from "./lib/wxyx.mjs";
+import { runHotwords } from "./lib/hotwords.mjs";
+import { runWxyxDouyin } from "./lib/wxyx-douyin.mjs";
 import { syncDay } from "./lib/db-sync.mjs";
 import { buildInsights, buildAppIndex } from "./lib/insights.mjs";
 import { REGIONS } from "./regions.mjs";
@@ -72,7 +75,7 @@ async function writeReport(today, b, c, w = {}, insights = null) {
   const lines = [
     `# VibeWorthy 每日情报 · ${today}`,
     "",
-    `> 数据来源：Apple 官方榜单 RSS / Search API、Hacker News（Show HN）、TrustMRR API、Indie Hackers、Product Hunt。赚钱证据与可信度分档见 brief。`,
+    `> 数据来源：Apple 官方榜单 RSS / Search API、Hacker News（Show HN）、TrustMRR API、Indie Hackers、Product Hunt、微信小游戏官方榜（应用宝）、抖音热榜。赚钱证据与可信度分档见 brief。`,
     `> 与 ${b.prev_dir ?? "（暂无更早快照）"} 比对。同一 App 多区在榜只算一款；知名公司产品（tier=brand）默认不列。`,
     "",
     `## 🆕 管道 A · 新 App 冲榜（在榜且上架 ≤30 天，${brandNew.length} 款${hiddenBrands ? `，已隐藏知名公司产品 ${hiddenBrands} 款` : ""}）`,
@@ -154,6 +157,53 @@ async function writeReport(today, b, c, w = {}, insights = null) {
     if (!t.new_faces.length && !t.revenue_movers.length) lines.push("_今日无新增信号。_");
   } else {
     lines.push("## 💰 TrustMRR", "", "_本日未运行（缺 TRUSTMRR_API_KEY 或源失败）。_");
+  }
+
+  // 管道 E · 小游戏：微信双榜（应用宝官方）+ 抖音热词 + 抖音月榜
+  const wx = w.wxyx;
+  if (wx) {
+    lines.push(
+      "",
+      `## 🎮 微信小游戏排行（应用宝官方快照，新进榜 ${wx.new_in_bestsell} / 跃升≥5名 ${wx.risers} / 新游新面孔 ${wx.new_games_faces}）`,
+      "",
+      "> 畅销榜=收入排名代理（官方只出名次不出流水，估算档）。与上一快照比对排名变动。",
+      "",
+    );
+    const deltaCell = (g) =>
+      g.is_new ? "🆕 新进榜" : (g.rank_delta ?? 0) > 0 ? `↑${g.rank_delta}` : (g.rank_delta ?? 0) < 0 ? `↓${-g.rank_delta}` : "—";
+    lines.push("| 排名 | 游戏 | 开发商 | 变动 |", "|---|---|---|---|");
+    lines.push(table(wx.bestsell.slice(0, 20), [
+      (g) => `#${g.rank}`,
+      (g) => `[${g.name}](${g.url})`,
+      (g) => g.developer ?? "-",
+      deltaCell,
+    ]));
+    if (wx.new_games_faces?.length) {
+      lines.push("", `**新游榜新面孔（${wx.new_games_faces.length} 款，对比 ${wx.compared_against ?? "首日"}）**：`,
+        wx.new_games_faces.slice(0, 10).map((g) => `- [${g.name}](${g.url})${g.developer ? ` · ${g.developer}` : ""}`).join("\n"));
+    }
+  } else {
+    lines.push("", "## 🎮 微信小游戏排行", "", "_本日未运行或源失败。_");
+  }
+  const hw = w.hotwords;
+  if (hw) {
+    lines.push("", `## 🔍 抖音热词（官方热榜 Top${hw.count}，游戏相关 ${hw.game_related} 条）`, "");
+    if (hw.game_words?.length) {
+      lines.push(`游戏/小游戏相关词：${hw.game_words.join("、")}（完整热词见 data/${today}/hotwords.json）`);
+    } else {
+      lines.push("_今日无游戏相关词上榜（完整热词见 data 文件，选题风向参考）。_");
+    }
+  }
+  const dy = w.douyin;
+  if (dy && !dy.skipped) {
+    lines.push(
+      "",
+      `## 📱 抖音小游戏月榜（${dy.month}，ADX 口径摘要）`,
+      "",
+      `> 抖音无官方公开收入榜；ADX（DataEye）月度 Top100 经 GameLook 发布，此处摘要引用 Top10。[原文](${dy.article_url})`,
+      "",
+      `Top10：${dy.top10.map((n, i) => `${i + 1}.${n}`).join(" ")}`,
+    );
   }
 
   // Web 动态：Indie Hackers（自报）+ Product Hunt（社区 launch）。与验证档严格区分。
@@ -272,6 +322,30 @@ export async function main() {
     console.error(`  打赏扫描失败（跳过）：${err.message}`);
   }
 
+  // 管道 E · 小游戏信号:微信双榜(应用宝官方) + 抖音热词(官方公开接口) + 抖音小游戏月榜(ADX/GameLook)
+  console.log(`[${today}] Web 源：微信小游戏双榜（应用宝官方）…`);
+  try {
+    w.wxyx = await runWxyx(DATA_ROOT, today);
+    console.log(`  畅销榜 ${w.wxyx.bestsell_count} / 新游榜 ${w.wxyx.new_games_count}；新进榜 ${w.wxyx.new_in_bestsell} / 跃升≥5 ${w.wxyx.risers}（最高+${w.wxyx.max_rise}）/ 新游新面孔 ${w.wxyx.new_games_faces}`);
+  } catch (err) {
+    console.error(`  微信小游戏榜失败（跳过）：${err.message}`);
+  }
+  console.log(`[${today}] Web 源：抖音热词…`);
+  try {
+    w.hotwords = await runHotwords(DATA_ROOT, today);
+    console.log(`  热词 ${w.hotwords.count} 条，游戏相关 ${w.hotwords.game_related} 条${w.hotwords.game_words.length ? `（如：${w.hotwords.game_words.join("、")}）` : ""}`);
+  } catch (err) {
+    console.error(`  抖音热词失败（跳过）：${err.message}`);
+  }
+  console.log(`[${today}] Web 源：抖音小游戏月榜（ADX/GameLook，月更）…`);
+  try {
+    w.douyin = await runWxyxDouyin(DATA_ROOT, today);
+    if (w.douyin.skipped) console.log(`  跳过：${w.douyin.reason}`);
+    else console.log(`  ${w.douyin.month} Top10：${w.douyin.top10.slice(0, 3).join("、")}…`);
+  } catch (err) {
+    console.error(`  抖音月榜失败（跳过）：${err.message}`);
+  }
+
   // 入库 + 结论层:写多读少(全 upsert),聚合只在库上读一次;失败不影响报告输出
   let insights = null;
   console.log(`[${today}] 历史入库 → Turso…`);
@@ -305,6 +379,9 @@ export async function main() {
     indiehackers: w.indiehackers,
     producthunt: w.producthunt,
     arbitrage: { opportunities: opps },
+    wxyx: w.wxyx,
+    hotwords: w.hotwords,
+    douyin: w.douyin,
   });
   for (const [file, xml] of Object.entries(feeds)) {
     await writeFile(join(DATA_ROOT, file), xml);

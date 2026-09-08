@@ -59,7 +59,7 @@ async function loadInsights() {
 async function toolTodaySignals(args) {
   const date = args?.date && /^\d{4}-\d{2}-\d{2}$/.test(args.date) ? args.date : await latestDate();
   const dir = join(DATA, date);
-  const [ne, arb, hn, tm, ih, ph, tips] = await Promise.all([
+  const [ne, arb, hn, tm, ih, ph, tips, wx, dy, hw] = await Promise.all([
     cached(`ne:${date}`, TTL.file, () => readJson(join(dir, "new-entrants.json"))),
     cached(`arb:${date}`, TTL.file, () => readJson(join(dir, "arbitrage.json"))),
     cached(`hn:${date}`, TTL.file, () => readJson(join(dir, "show-hn.json"))),
@@ -67,6 +67,9 @@ async function toolTodaySignals(args) {
     cached(`ih:${date}`, TTL.file, () => readJson(join(dir, "indiehackers.json"))),
     cached(`ph:${date}`, TTL.file, () => readJson(join(dir, "producthunt.json"))),
     cached(`tips:${date}`, TTL.file, () => readJson(join(dir, "tips.json"))),
+    cached(`wx:${date}`, TTL.file, () => readJson(join(dir, "wxyx.json"))),
+    cached(`dy:${date}`, TTL.file, () => readJson(join(dir, "wxyx-douyin.json"))),
+    cached(`hw:${date}`, TTL.file, () => readJson(join(dir, "hotwords.json"))),
   ]);
   const ins = await loadInsights();
   const v = (k) => {
@@ -109,6 +112,27 @@ async function toolTodaySignals(args) {
   if (ph?.items?.length) {
     lines.push("", "## 🚀 Product Hunt(24h)");
     for (const p of ph.items.slice(0, 8)) lines.push(`- [${esc(p.name)}](${p.url})${p.tagline ? ` · ${esc(p.tagline)}` : ""}`);
+  }
+  const wxTop = wx?.bestsell ?? [];
+  if (wxTop.length) {
+    const deltaTxt = (g) => g.is_new ? "🆕新进榜" : (g.rank_delta ?? 0) > 0 ? `↑${g.rank_delta}` : (g.rank_delta ?? 0) < 0 ? `↓${-g.rank_delta}` : "—";
+    lines.push("", `## 🎮 微信小游戏畅销榜(应用宝官方,收入排名代理)`);
+    for (const g of wxTop.slice(0, args?.limit ?? 10)) {
+      lines.push(`- #${g.rank} [${esc(g.name)}](${g.url}) · ${deltaTxt(g)}${g.developer ? ` · ${esc(g.developer)}` : ""} ${v(`web:wxyx:${g.pkg_name}`)}`);
+    }
+    const wxNew = (wx?.signals?.new_games_faces ?? []).slice(0, 5);
+    if (wxNew.length) {
+      lines.push("", "**新游榜新面孔**：" + wxNew.map((g) => `[${esc(g.name)}](${g.url})`).join("、"));
+    }
+  }
+  if (hw?.game_related_count) {
+    const gw = (hw.words ?? []).filter((w) => w.is_game_related).slice(0, 8);
+    lines.push("", `## 🔍 抖音游戏热词(${hw.game_related_count} 条上榜,选题风向参考)`);
+    for (const w of gw) lines.push(`- 热榜 #${w.rank} ${esc(w.word)} · 热度 ${w.hot_value}`);
+  }
+  if (dy && !dy.skipped) {
+    lines.push("", `## 📱 抖音小游戏月榜(${dy.month},ADX 口径,经 GameLook 摘要)`);
+    lines.push(`- Top10：${(dy.top10 ?? []).map((n, i) => `${i + 1}.${esc(n)}`).join(" ")} · [原文](${dy.article_url})`);
   }
   if (tips?.found?.length) {
     lines.push("", "## ☕ 打赏渠道(自愿付费 = 强需求信号)");
@@ -223,7 +247,7 @@ async function toolTipChannels(args) {
 const TOOLS = [
   {
     name: "today_signals",
-    description: "VibeWorthy 每日情报:新 App 冲榜、赚钱信号、跨区搬运机会、Show HN / TrustMRR / Indie Hackers / Product Hunt / 打赏渠道。date 可选(YYYY-MM-DD)。",
+    description: "VibeWorthy 每日情报:新 App 冲榜、赚钱信号、跨区搬运机会、Show HN / TrustMRR / Indie Hackers / Product Hunt / 打赏渠道、微信小游戏畅销榜、抖音游戏热词。date 可选(YYYY-MM-DD)。",
     inputSchema: {
       type: "object",
       properties: {

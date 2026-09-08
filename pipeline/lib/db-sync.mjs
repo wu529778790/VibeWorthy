@@ -122,6 +122,34 @@ export async function syncDay(dataRoot, today) {
   }
   stats.web_signals = webRows.length;
 
+  // —— 3b. 小游戏榜单（管道 E）：微信双榜按游戏 × 日入行（rank 等放 meta JSON，web_signals 无 rank 列）；
+  //        抖音热词只落文件不入库（全站热词与小游戏聚合无关）；抖音月榜一篇文章一行 ——
+  const wxRows = [];
+  const wx = await readJson(join(dir, "wxyx.json"));
+  for (const g of wx?.bestsell ?? []) {
+    wxRows.push(["wxyx", g.pkg_name, today, "bestsell", g.name, g.url, `微信小游戏畅销榜 #${g.rank}`, null, null,
+      null, null, null, null, null, null, null,
+      JSON.stringify({ rank: g.rank, prev_rank: g.prev_rank ?? null, rank_delta: g.rank_delta ?? null, is_new: !!g.is_new, developer: g.developer })]);
+  }
+  for (const g of wx?.new_games ?? []) {
+    wxRows.push(["wxyx", g.pkg_name, today, "newgame", g.name, g.url, `微信小游戏新游榜 #${g.rank}`, null, null,
+      null, null, null, null, null, null, null,
+      JSON.stringify({ rank: g.rank, is_new: !!g.is_new, developer: g.developer })]);
+  }
+  const dy = await readJson(join(dir, "wxyx-douyin.json"));
+  if (dy) {
+    wxRows.push(["wxyx", `douyin:${dy.month}`, today, "douyin_month", `抖音小游戏月榜 ${dy.month}`, dy.article_url ?? null,
+      (dy.top10 ?? []).slice(0, 5).join("、"), null, null,
+      null, null, null, null, null, null, null,
+      JSON.stringify({ top10: dy.top10 ?? [] })]);
+  }
+  if (wxRows.length) {
+    await batch(chunkInsert("web_signals",
+      ["source", "external_id", "day", "kind", "name", "url", "tagline", "category", "author", "points", "comments", "revenue", "revenue_prev", "revenue_delta", "on_sale", "growth30d", "meta"],
+      wxRows, { rowsPerStmt: 30 }));
+  }
+  stats.wxyx_signals = wxRows.length;
+
   // —— 4. 搬运机会(仅命中 arbitrage_hint 的候选)——
   const arb = await readJson(join(dir, "arbitrage.json"));
   const arbRows = (arb?.candidates ?? []).filter((r) => r.arbitrage_hint).map((r) => [

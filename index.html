@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VibeWorthy · 每日情报</title>
-<meta name="description" content="每天自动追踪 App Store 榜与 Product Hunt / Show HN / Indie Hackers / TrustMRR：新 App 冲榜、早期赚钱信号、跨区搬运机会、Web 产品动态。">
+<meta name="description" content="每天自动追踪 App Store 榜与 Product Hunt / Show HN / Indie Hackers / TrustMRR / 微信小游戏畅销榜 / 抖音热词：新 App 冲榜、早期赚钱信号、跨区搬运机会、小游戏排行、Web 产品动态。">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0c10">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="VibeWorthy">
 <meta property="og:title" content="VibeWorthy · 每日情报">
-<meta property="og:description" content="每天自动追踪 App Store 榜与 Product Hunt / Show HN / Indie Hackers / TrustMRR：新 App 冲榜、独立赚钱信号、跨区搬运机会、Web 产品动态。">
+<meta property="og:description" content="每天自动追踪 App Store 榜与 Product Hunt / Show HN / Indie Hackers / TrustMRR / 微信小游戏畅销榜：新 App 冲榜、独立赚钱信号、跨区搬运机会、小游戏排行、Web 产品动态。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vibeworthy.shenzjd.com/">
 <meta property="og:image" content="https://vibeworthy.shenzjd.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <!--CF_BEACON-->
-<link rel="stylesheet" href="assets/style.css?v=18">
+<link rel="stylesheet" href="assets/style.css?v=22">
 </head>
 <body>
 
@@ -24,10 +24,11 @@
   <div class="nav-inner">
     <a class="wordmark" href="#top">Vibe<span>Worthy</span></a>
     <div class="nav-links">
-      <div class="seg seg-platform" role="group" aria-label="平台">
+      <div class="nav-platform-wrap"><div class="seg seg-platform nav-platform" role="group" aria-label="平台">
         <button data-platform="app">iOS App</button>
         <button data-platform="web">Web 产品</button>
-      </div>
+        <button data-platform="mini">小游戏</button>
+      </div></div>
       <div class="sub-wrap">
         <button id="subBtn" class="nav-plain" aria-haspopup="true" aria-expanded="false">订阅 <span class="caret">▾</span></button>
         <div class="sub-panel" id="subPanel" hidden>
@@ -50,6 +51,11 @@
     <div class="hero-copy">
       <h1 id="heroTitle">谁的新 App，<br>正在被<span class="accent">真金白银</span>验证</h1>
       <p class="hero-sub" id="heroSub">每天自动追踪 8 个热门区域的 App Store 榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。</p>
+      <div class="seg seg-hero seg-platform" role="group" aria-label="选择平台">
+        <button data-platform="app">📱 iOS App</button>
+        <button data-platform="web">🌐 Web 产品</button>
+        <button data-platform="mini">🎮 小游戏</button>
+      </div>
       <div class="hero-cta">
         <a class="btn-primary" href="#intel">看今日情报</a>
         <a class="btn-ghost" href="data/new.xml">订阅 RSS</a>
@@ -71,7 +77,7 @@
     <div class="ms-item"><b class="c-new">🆕 新 App 冲榜</b><span>上架 30 天内挤进榜单——刚上线，又有人买单</span></div>
     <div class="ms-item"><b class="c-fresh">🔥 赚钱信号</b><span>三个月内站稳畅销/付费榜——上榜即用钱投票</span></div>
     <div class="ms-item"><b class="c-arb">🌍 跨区搬运</b><span>八区上架矩阵找空缺，进国候选附国区疑似同类</span></div>
-    <div class="ms-item"><b>🌐 Web 信号</b><span>PH / Show HN · TrustMRR 验证收入 · IH 自报 · ☕ 打赏渠道扫描，切「Web 产品」查看</span></div>
+    <div class="ms-item"><b>🌐 Web 信号</b><span>PH / Show HN · TrustMRR 验证收入 · IH 自报 · ☕ 打赏渠道扫描 · 🎮 微信小游戏榜，切「Web 产品」查看</span></div>
   </div>
 </header>
 
@@ -80,10 +86,6 @@
     <div class="section-head">
       <h2>今日情报</h2>
       <div class="section-head-right">
-        <div class="seg seg-platform" role="group" aria-label="平台">
-          <button data-platform="app">iOS App</button>
-          <button data-platform="web">Web 产品</button>
-        </div>
         <label class="home-sel app-only">我的市场
           <select id="homeSel" aria-label="选择我的市场"></select>
         </label>
@@ -127,9 +129,10 @@
         <li><b>Web 收入分三档</b>：TrustMRR 条目收入经支付渠道验证（摘要引用并链回原站）；Indie Hackers 收入为开发者自报（未验证），自报 ≥ $100/mo 才进「赚钱信号」；Show HN / Product Hunt 是社区自荐，热度高不等于赚钱。</li>
         <li><b>结论标签</b>（★ 建议做 / △ 继续观察）：由管道对近 28 天历史做聚合后给出——<b>规模 + 持续性 + 趋势</b>三个信号占两项以上判「建议做」，有势头但证据不足判「继续观察」，单日尖峰只记录不展示。规则是启发式，强信号 ≠ 保证，动手前请自行验证。</li>
         <li><b>打赏信号</b>：每天扫描当日新增站点是否挂公开打赏渠道（Buy Me a Coffee / Ko-fi / GitHub Sponsors）。不付费也能用、仍有人自愿掏钱，是很强的需求信号；公开打赏 ≠ 全部收入。每个域名 14 天内只查一次。</li>
+        <li><b>小游戏排行</b>：微信小游戏畅销榜/新游榜来自腾讯应用宝官方榜（收入<b>排名代理</b>：只出名次无流水金额，估算口径）；抖音小游戏月榜为 ADX 口径经 GameLook 摘要引用；抖音热词取自抖音官方热榜，游戏相关词浮上全站热榜是选题风向参考（热度 ≠ 收入）。</li>
         <li><b>关于大厂</b>：知名公司产品（「隐藏大厂」开关默认隐藏）上榜对选品没有参考价值，仿它没有意义。</li>
         <li><b>链接与区域</b>：每条链接指向该产品上架区域的页面。App 若与你的 Apple ID 区域不同，手机上可能提示不可用，用浏览器打开网页版即可查看完整详情。</li>
-        <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt，每天凌晨 4 点（北京时间）自动抓取并归档。</li>
+        <li><b>数据来源</b>：Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt、微信小游戏官方榜（应用宝）、抖音热榜，每天凌晨 4 点（北京时间）自动抓取并归档。</li>
       </ul>
     </div>
   </template>
@@ -138,7 +141,7 @@
 <footer class="footer">
   <div class="footer-inner">
     <span class="wordmark small">Vibe<span>Worthy</span></span>
-    <span>数据来自 Apple / Hacker News / TrustMRR / Indie Hackers / Product Hunt 公开渠道，每天定时更新</span>
+    <span>数据来自 Apple / Hacker News / TrustMRR / Indie Hackers / Product Hunt / 微信小游戏官方榜 / 抖音热榜 公开渠道，每天定时更新</span>
     <span class="footer-right">
       <a href="data/new.xml">RSS·新动态</a>
       <a href="data/signals.xml">RSS·赚钱信号</a>
@@ -156,6 +159,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=16"></script>
+<script src="assets/app.js?v=18"></script>
 </body>
 </html>

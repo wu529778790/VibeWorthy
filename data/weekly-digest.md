@@ -55,6 +55,21 @@
 - [Chatbase](https://trustmrr.com/startup/chatbase) · 近 30 天 $865,869
 - [Stack Influence](https://trustmrr.com/startup/stack-influence) · 收入 +20%（$803,017 → $965,373）
 
+## 🎮 小游戏排行（微信畅销榜，7 天去重后）
+
+| 游戏 | 开发商 | 当前榜位 | 本周在榜 | 本周变动 |
+|---|---|---|---|---|
+| [向僵尸开炮](https://sj.qq.com/appdetail/wx31a9c726536cdacc) | 海南盛昌网络科技有限公司 | #1 | 1 天 | 🆕 本周新进榜 |
+| [三国：冰河时代](https://sj.qq.com/appdetail/wx209b8a6bc1c08b85) | 欢游互动(北京)科技有限公司 | #2 | 1 天 | 🆕 本周新进榜 |
+| [无尽冬日](https://sj.qq.com/appdetail/wxada4175c8b2a9864) | 上海青笛科技有限公司 | #3 | 1 天 | 🆕 本周新进榜 |
+| [浪漫餐厅](https://sj.qq.com/appdetail/wx087d98a0884bbe3b) | 北京柠檬曲奇科技有限公司 | #4 | 1 天 | 🆕 本周新进榜 |
+| [疯狂水世界](https://sj.qq.com/appdetail/wx2ea52a972ea18e5e) | 广州益玩网络科技有限公司 | #5 | 1 天 | 🆕 本周新进榜 |
+| [向末日开炮](https://sj.qq.com/appdetail/wx6d939b5e0a7dd630) | 海南易多量科技有限公司 | #6 | 1 天 | 🆕 本周新进榜 |
+| [向往的生活](https://sj.qq.com/appdetail/wx961a01b2c8096028) | 深圳市必凡娱乐科技有限公司 | #7 | 1 天 | 🆕 本周新进榜 |
+| [我的花园世界](https://sj.qq.com/appdetail/wx47e577dc5b3fde6f) | 厦门麟贝互娱科技有限公司 | #8 | 1 天 | 🆕 本周新进榜 |
+
+> 📱 抖音小游戏月榜（2026-08，ADX 口径）：灵画师、疯狂水世界、造化仙府、时尚百货城、向僵尸开炮… · [来源](http://www.gamelook.com.cn/2026/09/601451/)
+
 ## ☕ 打赏信号（公开打赏渠道，自愿付费）
 
 - [octoweb.xyz](https://octoweb.xyz/) · [github_sponsors](https://github.com/sponsors/muvon) · 首见 2026-09-07

@@ -1,0 +1,921 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "389801252",
+   "name": "Instagram",
+   "developer": "Instagram, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-10-06T08:12:41Z",
+   "age_days": 5816,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #37（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Instagram"
+    },
+    "jp": {
+     "available": true,
+     "name": "Instagram"
+    },
+    "kr": {
+     "available": true,
+     "name": "Instagram"
+    },
+    "tw": {
+     "available": true,
+     "name": "Instagram"
+    },
+    "hk": {
+     "available": true,
+     "name": "Instagram"
+    },
+    "gb": {
+     "available": true,
+     "name": "Instagram"
+    },
+    "de": {
+     "available": true,
+     "name": "Instagram"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "587366035",
+   "name": "Picsart AI Photo Editor, Video",
+   "developer": "PicsArt, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-02T22:14:40Z",
+   "age_days": 4997,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Picsart 픽스아트 AI 사진 & 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "Picsart AI Photo Editor, Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Picsart: KI Bilder bearbeiten"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "878783582",
+     "name": "Lightroom AI 照片视频编辑器・修图神器・修图软件",
+     "developer": "Adobe Inc.",
+     "releaseDate": "2014-06-22T04:35:34Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/lightroom-ai-%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8-%E4%BF%AE%E5%9B%BE%E8%BD%AF%E4%BB%B6/id878783582?uo=4",
+     "age_days": 4461,
+     "name_overlap": 1
+    },
+    {
+     "id": "515094775",
+     "name": "Bazaart百色特：AI 设计和照片与视频编辑器",
+     "developer": "Bazaart Ltd.",
+     "releaseDate": "2012-04-06T02:05:10Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/bazaart%E7%99%BE%E8%89%B2%E7%89%B9-ai-%E8%AE%BE%E8%AE%A1%E5%92%8C%E7%85%A7%E7%89%87%E4%B8%8E%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8/id515094775?uo=4",
+     "age_days": 5268,
+     "name_overlap": 1
+    },
+    {
+     "id": "6475798979",
+     "name": "炫图AI - AI修图&AI相机&P视频",
+     "developer": "上海楚进创越信息科技有限公司",
+     "releaseDate": "2024-05-24T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/%E7%82%AB%E5%9B%BEai-ai%E4%BF%AE%E5%9B%BE-ai%E7%9B%B8%E6%9C%BA-p%E8%A7%86%E9%A2%91/id6475798979?uo=4",
+     "age_days": 837,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Lightroom AI 照片视频编辑器・修图神器・修图软件、Bazaart百色特：AI 设计和照片与视频编辑器、炫图AI - AI修图&AI相机&P视频",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6449003064",
+   "name": "Goblin Tools",
+   "developer": "Skyhook",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-05-31T07:00:00Z",
+   "age_days": 1196,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #46（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Goblin Tools"
+    },
+    "jp": {
+     "available": true,
+     "name": "Goblin Tools"
+    },
+    "kr": {
+     "available": true,
+     "name": "Goblin Tools"
+    },
+    "tw": {
+     "available": true,
+     "name": "Goblin Tools"
+    },
+    "hk": {
+     "available": true,
+     "name": "Goblin Tools"
+    },
+    "gb": {
+     "available": true,
+     "name": "Goblin Tools"
+    },
+    "de": {
+     "available": true,
+     "name": "Goblin Tools"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1010311475",
+   "name": "QuickBend: Conduit Bending",
+   "developer": "Bret Hardman",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-07-28T16:04:32Z",
+   "age_days": 4060,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #49（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "jp": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "kr": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "tw": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "hk": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "gb": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "de": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6463562198",
+   "name": "Ye said",
+   "developer": "Aron Martin Visser",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-08-28T07:00:00Z",
+   "age_days": 1107,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #50（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ye said"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ye said"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ye said"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ye said"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ye said"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ye said"
+    },
+    "de": {
+     "available": true,
+     "name": "Ye said"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "405835358",
+   "name": "MilGPS",
+   "developer": "Cascode Labs Pty Ltd",
+   "category": "Navigation",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-12-01T23:24:59Z",
+   "age_days": 5760,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #62（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "MilGPS"
+    },
+    "jp": {
+     "available": true,
+     "name": "MilGPS"
+    },
+    "kr": {
+     "available": true,
+     "name": "MilGPS"
+    },
+    "tw": {
+     "available": true,
+     "name": "MilGPS"
+    },
+    "hk": {
+     "available": true,
+     "name": "MilGPS"
+    },
+    "gb": {
+     "available": true,
+     "name": "MilGPS"
+    },
+    "de": {
+     "available": true,
+     "name": "MilGPS"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "582584117",
+   "name": "Solocator - GPS Field Camera",
+   "developer": "Civi Corp",
+   "category": "Navigation",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-12-09T15:12:33Z",
+   "age_days": 5021,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Solocator - GPS Field Camera"
+    },
+    "jp": {
+     "available": true,
+     "name": "Solocator - GPS Field Camera"
+    },
+    "kr": {
+     "available": true,
+     "name": "Solocator - GPS Field Camera"
+    },
+    "tw": {
+     "available": true,
+     "name": "Solocator - GPS Field Camera"
+    },
+    "hk": {
+     "available": true,
+     "name": "Solocator - GPS Field Camera"
+    },
+    "gb": {
+     "available": true,
+     "name": "Solocator - GPS Field Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "Solocator - GPS Field Camera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "501527692",
+   "name": "Foundations Memory Work C3",
+   "developer": "Classical Conversations",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-02-15T21:08:26Z",
+   "age_days": 5319,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #70（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "jp": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "kr": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "tw": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "hk": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "gb": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "de": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6132,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #72（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6488,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #77（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760485985",
+   "name": "Govvy: US Politicians",
+   "developer": "Jordan Gillispie",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-03-19T07:00:00Z",
+   "age_days": 173,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "jp": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "kr": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "tw": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "hk": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "gb": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    },
+    "de": {
+     "available": true,
+     "name": "Govvy: US Politicians"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6741474933",
+   "name": "BerryFilm - Korean Style Cam",
+   "developer": "Seungyun Kim",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-02-27T08:00:00Z",
+   "age_days": 558,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Berry胶片相机 - 韩系自拍神器"
+    },
+    "jp": {
+     "available": true,
+     "name": "Berryフィルム - 韓国風セルフィー"
+    },
+    "kr": {
+     "available": true,
+     "name": "베리필름 Berryfilm - 60만 팬이 사랑한 필터"
+    },
+    "tw": {
+     "available": true,
+     "name": "Berry底片相機 - 韓系奶霜感攝影"
+    },
+    "hk": {
+     "available": true,
+     "name": "Berry底片相機 - 韓系奶霜感攝影"
+    },
+    "gb": {
+     "available": true,
+     "name": "BerryFilm - Korean Style Cam"
+    },
+    "de": {
+     "available": true,
+     "name": "BerryFilm - Korean Style Cam"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T00:41:45-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #41（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6529529500",
+     "name": "Paramount Screeners",
+     "developer": "Vision Media Management & Fulfillment",
+     "releaseDate": "2024-11-06T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/paramount-screeners/id6529529500?uo=4",
+     "age_days": 671,
+     "name_overlap": 1
+    },
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1085,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2015,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Paramount Screeners、Discover Streaming Originals、CBS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1470030691",
+   "name": "Tropical Smoothie Cafe",
+   "developer": "Tropical Smoothie Cafe, LLC",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-09-28T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #43（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6470926041",
+     "name": "Smoothie recipes 4 your health",
+     "developer": "Dmytro Husiev",
+     "releaseDate": "2024-02-27T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/smoothie-recipes-4-your-health/id6470926041?uo=4",
+     "age_days": 924,
+     "name_overlap": 1
+    },
+    {
+     "id": "1615781022",
+     "name": "Smoothie & juice recipes",
+     "developer": "Digisense Apps Limited",
+     "releaseDate": "2022-03-29T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/smoothie-juice-recipes/id1615781022?uo=4",
+     "age_days": 1624,
+     "name_overlap": 1
+    },
+    {
+     "id": "6752506169",
+     "name": "Açai Stickers",
+     "developer": "Pleme PTY LTD.",
+     "releaseDate": "2025-09-16T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/a%C3%A7ai-stickers/id6752506169?uo=4",
+     "age_days": 357,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Smoothie recipes 4 your health、Smoothie & juice recipes、Açai Stickers",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "468738585",
+   "name": "Fifth Third: 53 Mobile Banking",
+   "developer": "FifthThird Bank",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-11-16T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #64（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "298867247",
+     "name": "Chase Mobile®: Bank & Invest",
+     "developer": "JPMorgan Chase & Co.",
+     "releaseDate": "2008-12-15T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/chase-mobile-bank-invest/id298867247?uo=4",
+     "age_days": 6476,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chase Mobile®: Bank & Invest",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

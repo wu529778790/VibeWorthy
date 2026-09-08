@@ -111,13 +111,17 @@ export async function runWxyx(dataRoot, today) {
     signals,
   };
   await writeFile(join(dataRoot, today, "wxyx.json"), JSON.stringify(payload, null, 1));
+  // 返回值同时带统计数字与完整数组：报告（writeReport）与 RSS 都直接消费返回值
   return {
+    bestsell,
+    new_games,
+    signals,
     bestsell_count: bestsell.length,
     new_games_count: new_games.length,
     new_in_bestsell: signals.new_in_bestsell.length,
-    risers: risers.length,
+    risers: signals.risers.length,
     max_rise: maxRise,
-    new_games_faces: signals.new_games_faces.length,
+    new_games_faces: signals.new_games_faces,
     compared_against: payload.compared_against,
   };
 }

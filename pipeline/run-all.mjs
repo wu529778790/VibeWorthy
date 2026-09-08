@@ -164,7 +164,7 @@ async function writeReport(today, b, c, w = {}, insights = null) {
   if (wx) {
     lines.push(
       "",
-      `## 🎮 微信小游戏排行（应用宝官方快照，新进榜 ${wx.new_in_bestsell} / 跃升≥5名 ${wx.risers} / 新游新面孔 ${wx.new_games_faces}）`,
+      `## 🎮 微信小游戏排行（应用宝官方快照，新进榜 ${wx.new_in_bestsell} / 跃升≥5名 ${wx.risers} / 新游新面孔 ${wx.new_games_faces.length}）`,
       "",
       "> 畅销榜=收入排名代理（官方只出名次不出流水，估算档）。与上一快照比对排名变动。",
       "",
@@ -326,7 +326,7 @@ export async function main() {
   console.log(`[${today}] Web 源：微信小游戏双榜（应用宝官方）…`);
   try {
     w.wxyx = await runWxyx(DATA_ROOT, today);
-    console.log(`  畅销榜 ${w.wxyx.bestsell_count} / 新游榜 ${w.wxyx.new_games_count}；新进榜 ${w.wxyx.new_in_bestsell} / 跃升≥5 ${w.wxyx.risers}（最高+${w.wxyx.max_rise}）/ 新游新面孔 ${w.wxyx.new_games_faces}`);
+    console.log(`  畅销榜 ${w.wxyx.bestsell_count} / 新游榜 ${w.wxyx.new_games_count}；新进榜 ${w.wxyx.new_in_bestsell} / 跃升≥5 ${w.wxyx.risers}（最高+${w.wxyx.max_rise}）/ 新游新面孔 ${w.wxyx.new_games_faces.length}`);
   } catch (err) {
     console.error(`  微信小游戏榜失败（跳过）：${err.message}`);
   }

@@ -19,6 +19,7 @@ import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { REGIONS } from "../regions.mjs";
+import { collectWeekly, rankDays } from "./newsletter.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SITE = (process.env.SITE_URL ?? "https://vibeworthy.shenzjd.com").replace(/\/+$/, "");
@@ -95,6 +96,7 @@ ${GEN_MARK}
   <a class="seo-mark" href="/">Vibe<span>Worthy</span></a>
   <nav>
     <a href="/">今日情报</a>
+    <a href="/weekly/">每周精选</a>
     <a href="/daily/">历史日报</a>
     <a href="/chart/">榜单存档</a>
   </nav>
@@ -106,7 +108,7 @@ ${body}
 <footer class="seo-foot">
   <p>数据来自 Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt、微信小游戏官方榜（应用宝）、抖音热榜，每天北京时间 04:00 自动抓取归档。赚钱证据分三档：<b>验证</b>（榜单上榜 / 支付渠道验证）· <b>自报</b>（Indie Hackers，未验证）· <b>估算</b>（榜单排名代理）。</p>
   <p class="seo-foot-links">
-    <a href="/">今日情报</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">榜单存档</a> ·
+    <a href="/">今日情报</a> · <a href="/weekly/">每周精选</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">榜单存档</a> ·
     <a href="/data/new.xml">RSS·新动态</a> · <a href="/data/signals.xml">RSS·赚钱信号</a> ·
     <a href="/data/arbitrage.xml">RSS·搬运机会</a> · <a href="/data/web.xml">RSS·Web 动态</a>
   </p>
@@ -221,6 +223,7 @@ async function renderDailyPage({ dataRoot, day, sources, verdicts, prevDay, next
   const nav = `<div class="seo-daynav">
   ${prevDay ? `<a href="/daily/${prevDay}/">← ${prevDay}</a>` : `<span class="off">← 前一天</span>`}
   <a href="/daily/">全部日报</a>
+  <a href="/weekly/${isoWeek(day)}/">本周精选</a>
   ${nextDay ? `<a href="/daily/${nextDay}/">${nextDay} →</a>` : `<span class="off">后一天 →</span>`}
 </div>`;
 
@@ -427,14 +430,177 @@ function renderChartIndexPage() {
   });
 }
 
+// ===== 周报页（跨日聚合：在榜天数是日流给不出的复利信号）=====
+function isoWeek(dateStr) {
+  const d = new Date(`${dateStr}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7) + 3); // 移到本周四，ISO 周归属看周四
+  const year = d.getUTCFullYear();
+  const firstThu = new Date(Date.UTC(year, 0, 4));
+  firstThu.setUTCDate(firstThu.getUTCDate() - ((firstThu.getUTCDay() + 6) % 7) + 3);
+  const week = 1 + Math.round((d - firstThu) / 604800000);
+  return `${year}-W${String(week).padStart(2, "0")}`;
+}
+
+// 按 ISO 周把日期分组（同一周内的日期 → 一个页面）
+function groupByWeek(dates) {
+  const weeks = new Map();
+  for (const d of dates) {
+    const k = isoWeek(d);
+    if (!weeks.has(k)) weeks.set(k, []);
+    weeks.get(k).push(d);
+  }
+  return weeks;
+}
+
+const appWeekLi = (x, verdicts) => `<li><a href="${esc(appUrl(x.app))}" target="_blank" rel="noopener">${esc(x.app.name)}</a>
+<span class="seo-meta">本周在榜 <b>${x.days}</b> 天 · 最好 ${regionLabel(x.app.region)} ${CHART_LABEL[x.app.chart] ?? x.app.chart ?? ""} #${x.best_rank} · 上架 ${esc(x.app.age_days ?? "?")} 天 · ${esc(x.app.category ?? "-")}${x.app.developer ? ` · ${esc(x.app.developer)}` : ""}${x.app.is_indie === true ? " · 疑似独立开发者" : ""}</span>${verdictNote(`app:${x.app.id}`, verdicts)}</li>`;
+
+async function renderWeeklyPage({ dataRoot, key, days, verdicts, current }) {
+  const g = await collectWeekly(dataRoot, days);
+  const freshRows = rankDays(g.fresh);
+  const moneyRows = rankDays(g.money);
+  const arbRows = [...g.arb.values()].sort((x, y) => (y.score ?? 0) - (x.score ?? 0));
+  const wxRows = [...g.wxGames.values()].sort((a, b) => b.days - a.days || (a.best_rank ?? 999) - (b.best_rank ?? 999));
+  const range = days.length > 1 ? `${days[0]} ~ ${days.at(-1)}` : days[0];
+  const title = `${range} 每周精选：${freshRows.length} 款新 App 冲榜 / ${moneyRows.length} 款赚钱信号 / ${arbRows.length} 条搬运机会`;
+  const description =
+    `VibeWorthy 每周精选（${range}）：从 ${days.length} 天快照跨日去重聚合——${freshRows.length} 款上架 30 天内的新 App 冲进榜单、` +
+    `${moneyRows.length} 款 90 天内站稳畅销/付费榜、${arbRows.length} 条跨区搬运机会` +
+    (wxRows.length ? `、微信小游戏在榜 ${wxRows.length} 款` : "") +
+    `。按「本周在榜天数」排序——连续在榜比单日上榜强得多。`;
+  const path = `/weekly/${key}/`;
+
+  const notes = current
+    ? `<p class="seo-note">本周尚未结束：本页会随每日管道继续更新，到下周一冻结为最终版。</p>`
+    : "";
+
+  const body = `<h1>VibeWorthy 每周精选 · ${esc(key)}（${esc(range)}）</h1>
+<p class="seo-lead">这一页把 ${days.length} 天的快照跨日聚合、去重后排序。核心指标是<b>本周在榜天数</b>——
+连续 ${days.length} 天都在榜（而不是单日冒头）说明增长不是偶然；榜单名次取本周最好的一次。
+${freshRows.length} 款新 App、${moneyRows.length} 款赚钱信号、${arbRows.length} 条搬运机会${wxRows.length ? `、${wxRows.length} 款微信小游戏在榜` : ""}。</p>
+<p class="seo-more">本窗口日报：${days.map((d) => `<a href="/daily/${d}/">${d}</a>`).join(" · ")} · <a href="/weekly/">全部周报</a></p>
+${section({
+    title: `🆕 新 App 冲榜（去重后 ${freshRows.length} 款，按本周在榜天数）`,
+    id: "new",
+    desc: "上架 ≤30 天就冲进榜单。在榜天数越多，越说明不是一次偶然的推荐位。",
+    items: freshRows.slice(0, 20).map((x) => appWeekLi(x, verdicts)),
+    empty: "本周没有新 App 冲榜。",
+  })}
+${section({
+    title: `🔥 赚钱信号（去重后 ${moneyRows.length} 款，按本周在榜天数）`,
+    id: "money",
+    desc: "上架 31–90 天、稳定待在付费榜或畅销榜——真金白银的持续验证，不是单日尖峰。",
+    items: moneyRows.slice(0, 20).map((x) => appWeekLi(x, verdicts)),
+    empty: "本周没有赚钱信号。",
+  })}
+${section({
+    title: `🌍 跨区搬运机会（去重后 ${arbRows.length} 条，按可执行度）`,
+    id: "arbitrage",
+    desc: "整周取每个 App 可执行度最高的一次快照。未上架 ≠ 没人做过，动手前请人工复核。",
+    items: arbRows.slice(0, 15).map((r) => `<li><a href="https://apps.apple.com/${esc(r.source_region ?? "us")}/app/id${esc(r.id)}" target="_blank" rel="noopener">${esc(r.name)}</a>
+<span class="seo-meta">可执行度 ${esc(r.score ?? "-")}/10 · ${esc(r.category ?? "-")} · ${esc(r.developer ?? "-")}</span>
+<em class="seo-v">${esc(r.arbitrage_hint)}</em>${verdictNote(`arb:${r.id}`, verdicts)}</li>`),
+    empty: "本周没有命中跨区空缺。",
+  })}
+${section({
+    title: `🎮 微信小游戏（本周在榜 ${wxRows.length} 款）`,
+    id: "mini",
+    desc: "应用宝官方畅销榜快照，按本周在榜天数排序。畅销榜只出名次、不出流水，属估算档的收入代理信号。",
+    items: [
+      ...wxRows.slice(0, 12).map((r) => `<li><a href="${esc(r.game.url ?? "#")}" target="_blank" rel="noopener">${esc(r.game.name)}</a>
+<span class="seo-meta">本周在榜 <b>${r.days}</b> 天 · 当前 #${esc(r.game.rank)} · 最好 #${esc(r.best_rank)}${r.game.developer ? ` · ${esc(r.game.developer)}` : ""}</span>
+<span class="seo-meta">${r.new_confirmed ? "本周新进榜" : r.latest_delta == null ? "" : r.latest_delta > 0 ? `较上次 ↑${r.latest_delta}` : r.latest_delta < 0 ? `较上次 ↓${-r.latest_delta}` : "较上次持平"}</span></li>`),
+      ...(g.dyw?.top10 ?? []).slice(0, 10).map((n, i) => `<li><span>${esc(n)}</span><span class="seo-meta">抖音小游戏月榜 #${i + 1}（${esc(g.dyw.month)}，ADX 口径）</span></li>`),
+    ],
+    empty: "本周未抓取到小游戏榜单。",
+  })}
+${(() => {
+    const tm = [...g.tmNew.values()].map((x) => x.item).slice(0, 10);
+    const ih = [...g.ih.values()].map((x) => x.item).filter((s) => (s.revenue_monthly ?? 0) >= 100).slice(0, 10);
+    const hn = [...g.hn.values()].map((x) => x.item).sort((a, b) => (b.points ?? 0) - (a.points ?? 0)).slice(0, 10);
+    const ph = [...g.ph.values()].map((x) => x.item).slice(0, 10);
+    return section({
+      title: `🌐 Web 产品动态（${tm.length + ih.length + hn.length + ph.length} 条）`,
+      id: "web",
+      desc: "TrustMRR 收入经支付渠道验证（按 AUP 只做摘要引用、不转载数值，链回原站）；Indie Hackers 为开发者自报（未验证）；Show HN / Product Hunt 是社区热度（热度 ≠ 收入）。",
+      items: [
+        ...tm.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><span class="seo-meta">TrustMRR 本周新面孔 · ${esc(s.category ?? "Web 产品")} · 收入经支付渠道验证（数值见原站）</span></li>`),
+        ...ih.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><span class="seo-meta">Indie Hackers 自报 $${esc(s.revenue_monthly)}/mo（未验证）${s.tagline ? ` · ${esc(s.tagline)}` : ""}</span></li>`),
+        ...hn.map((h) => `<li><a href="${esc(h.url ?? h.hn_url)}" target="_blank" rel="noopener">${esc(h.name)}</a><span class="seo-meta">Show HN · ${esc(h.points ?? 0)} 分 · ${esc(h.comments ?? 0)} 评</span></li>`),
+        ...ph.map((p) => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a><span class="seo-meta">Product Hunt${p.tagline ? ` · ${esc(p.tagline)}` : ""}</span></li>`),
+      ],
+      empty: "本周未抓取到 Web 源。",
+    });
+  })()}
+${g.tips.size ? section({
+    title: `☕ 打赏信号（${g.tips.size} 个站点挂公开打赏渠道）`,
+    id: "tips",
+    desc: "不付费也能用、却仍有人自愿掏钱——比订单更干净的需求信号。公开打赏 ≠ 全部收入。",
+    items: [...g.tips.values()].map(({ item: f }) => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.domain)}</a><span class="seo-meta">${esc(f.found.map((c) => c.platform).join(" / "))}</span></li>`),
+  }) : ""}
+<p class="seo-note">口径：同一 App 多区在榜只算一款；知名公司产品（大厂）不计入；「疑似独立开发者」按开发者名下 App 数 ≤2 自动推断（重名会误判）；抖音小游戏月榜为 ADX 口径经 GameLook 摘要引用。结论标签由管道对近 28 天历史聚合后给出，是启发式规则，强信号 ≠ 保证。</p>
+${notes}`;
+
+  return {
+    html: shell({
+      title, description, path, body,
+      jsonLd: [{
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: `VibeWorthy 每周精选 · ${range}`,
+        url: `${SITE}${path}`,
+        numberOfItems: freshRows.length + moneyRows.length + arbRows.length,
+        itemListElement: [...freshRows, ...moneyRows].slice(0, 30).map((x, i) => ({
+          "@type": "ListItem", position: i + 1, name: x.app.name, url: appUrl(x.app),
+        })),
+      }],
+      crumbs: [{ name: "VibeWorthy", path: "/" }, { name: "每周精选", path: "/weekly/" }, { name: key, path }],
+    }),
+    counts: { fresh: freshRows.length, money: moneyRows.length, arb: arbRows.length, wx: wxRows.length },
+  };
+}
+
+function renderWeeklyIndexPage({ weeks, counts }) {
+  const rows = [...weeks.entries()].reverse().map(([key, days]) => {
+    const c = counts[key];
+    const range = days.length > 1 ? `${days[0]} ~ ${days.at(-1)}` : days[0];
+    const meta = c
+      ? `新 App ${c.fresh} · 赚钱信号 ${c.money} · 搬运机会 ${c.arb}${c.wx ? ` · 小游戏 ${c.wx}` : ""}`
+      : `${days.length} 天快照`;
+    return `<li><a href="/weekly/${key}/">${key}（${range}）</a><span class="seo-meta">${esc(meta)}</span></li>`;
+  });
+  const title = `每周精选：${weeks.size} 周 App 榜单情报汇总`;
+  const description = `VibeWorthy 每周精选归档（共 ${weeks.size} 周）：把每天的榜单快照跨日去重聚合，按「本周在榜天数」排序——哪些新 App 是持续在榜而非单日冒头、哪些跨区搬运机会整周反复出现、哪些微信小游戏稳定占据畅销榜。`;
+  const body = `<h1>VibeWorthy 每周精选 · 全部周报</h1>
+<p class="seo-lead">日报看「今天发生了什么」，周报看「什么在持续发生」。这一层把一周的每日快照跨日去重，
+按<b>本周在榜天数</b>排序：连续多天在榜的信号，远比单日冲榜可信；跨区搬运机会也按整周最高可执行度取一次。
+周报同时是邮件版「每周精选」的原型——未来付费单元就是在这里面人工精选 3–5 条。</p>
+<ul class="seo-arch">${rows.join("")}</ul>
+<p class="seo-more"><a href="/daily/">按日期看日报 →</a> · <a href="/chart/">8 区榜单存档 →</a> · <a href="/">今日交互版 →</a></p>`;
+  return shell({
+    title, description, path: "/weekly/", body,
+    jsonLd: [{
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: title,
+      url: `${SITE}/weekly/`,
+      numberOfItems: weeks.size,
+      hasPart: [...weeks.keys()].reverse().slice(0, 50).map((k) => ({ "@type": "WebPage", name: `${k} 每周精选`, url: `${SITE}/weekly/${k}/` })),
+    }],
+    crumbs: [{ name: "VibeWorthy", path: "/" }, { name: "每周精选", path: "/weekly/" }],
+  });
+}
+
 // ===== sitemap =====
-function buildSitemap({ dates, chartLatest }) {
+function buildSitemap({ dates, chartLatest, weeks }) {
   const url = (loc, { changefreq, priority, lastmod } = {}) =>
     `  <url>\n    <loc>${esc(loc)}</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ""}${changefreq ? `    <changefreq>${changefreq}</changefreq>\n` : ""}${priority ? `    <priority>${priority}</priority>\n` : ""}  </url>`;
   const items = [
     url(`${SITE}/`, { changefreq: "daily", priority: "1.0", lastmod: dates.at(-1) }),
+    url(`${SITE}/weekly/`, { changefreq: "weekly", priority: "0.8", lastmod: dates.at(-1) }),
     url(`${SITE}/daily/`, { changefreq: "daily", priority: "0.8", lastmod: dates.at(-1) }),
     ...dates.map((d) => url(`${SITE}/daily/${d}/`, { changefreq: "monthly", priority: "0.6", lastmod: d })),
+    ...[...weeks.entries()].map(([k, days]) => url(`${SITE}/weekly/${k}/`, { changefreq: "weekly", priority: "0.7", lastmod: days.at(-1) })),
     url(`${SITE}/chart/`, { changefreq: "weekly", priority: "0.7", lastmod: dates.at(-1) }),
     ...REGIONS.flatMap((r) => CHART_ORDER.map((c) =>
       url(`${SITE}/chart/${r.cc}/${c}/`, { changefreq: "daily", priority: "0.6", lastmod: chartLatest[r.cc] ?? dates.at(-1) }))),
@@ -465,7 +631,7 @@ ${col("🔥 赚钱信号", g.fresh, simpleApp)}
 ${col("🌍 搬运机会", g.opps, (r) => `<li><a href="https://apps.apple.com/${esc(r.source_region ?? "us")}/app/id${esc(r.id)}" target="_blank" rel="noopener">${esc(r.name)}</a><span class="seo-meta">可执行度 ${esc(r.score ?? "-")}/10 · ${esc(r.arbitrage_hint)}</span></li>`, 6)}
 ${col("🎮 小游戏", g.wxBoard, (x) => `<li><a href="${esc(x.url ?? "#")}" target="_blank" rel="noopener">${esc(x.name)}</a><span class="seo-meta">畅销榜 #${esc(x.rank)}${x.developer ? ` · ${esc(x.developer)}` : ""}</span></li>`, 6)}
 </div>
-<p class="seo-more"><a href="/daily/${latest}/">查看 ${latest} 完整日报 →</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">8 区榜单存档</a></p>
+<p class="seo-more"><a href="/daily/${latest}/">查看 ${latest} 完整日报 →</a> · <a href="/weekly/${isoWeek(latest)}/">本周精选</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">8 区榜单存档</a></p>
 </section>
 ${HOME_END}`;
 }
@@ -544,11 +710,48 @@ export async function buildSeo({ dataRoot, today, dates, insights }) {
   await mkdir(join(pagesRoot, "chart"), { recursive: true });
   await writeFile(join(pagesRoot, "chart", "index.html"), renderChartIndexPage());
 
-  // 3) sitemap（放数据卷根：与 RSS 同级，nginx 直接 alias 到 /sitemap.xml）
-  await writeFile(join(dataRoot, "sitemap.xml"), buildSitemap({ dates: allDates, chartLatest }));
+  // 3) 周报页（按 ISO 周把日期分组）。本周仍在积累数据，所以「含今天的周」每次重生成；
+  //    已过去的周内容冻结——只在页面缺失、生成器版本升级或窗口末日变化时重写，避免无谓 churn。
+  const weeks = groupByWeek(allDates);
+  const weekCountsFile = join(pagesRoot, "weekly-index.json");
+  const weekCounts = (await readJson(weekCountsFile)) ?? {};
+  let weekly = 0;
+  for (const [key, days] of weeks) {
+    const file = join(pagesRoot, "weekly", key, "index.html");
+    const cur = weekCounts[key];
+    const need = days.includes(today) || cur?.gen !== GEN || cur?.to !== days.at(-1) || !(await exists(file));
+    if (!need) continue;
+    const page = await renderWeeklyPage({ dataRoot, key, days, verdicts, current: days.includes(today) });
+    await mkdir(join(pagesRoot, "weekly", key), { recursive: true });
+    await writeFile(file, page.html);
+    weekCounts[key] = { ...(weekCounts[key] ?? {}), gen: GEN, days: days.length, from: days[0], to: days.at(-1), ...page.counts };
+    weekly += 1;
+  }
+  await mkdir(join(pagesRoot, "weekly"), { recursive: true });
+  await writeFile(weekCountsFile, JSON.stringify(weekCounts, null, 1));
+  await writeFile(join(pagesRoot, "weekly", "index.html"), renderWeeklyIndexPage({ weeks, counts: weekCounts }));
 
-  // 4) 首页「今日文字版」快照（写回 index.html 的标记区间）
+  // 4) sitemap（放数据卷根：与 RSS 同级，nginx 直接 alias 到 /sitemap.xml）
+  await writeFile(join(dataRoot, "sitemap.xml"), buildSitemap({ dates: allDates, chartLatest, weeks }));
+
+  // 5) 首页「今日文字版」快照（写回 index.html 的标记区间）
   const home = await injectHome(await renderHomeSnapshot({ dataRoot, latest: allDates.at(-1), sources, verdicts }));
 
-  return { daily, chart, dates: allDates.length, home: home.skipped ? `跳过（${home.skipped}）` : home.changed ? "已更新" : "无变化" };
+  // 本次运行「内容有变化」的 URL：交给收录提交（IndexNow / 百度主动推送）
+  const urls = [
+    `${SITE}/`,
+    `${SITE}/weekly/`,
+    `${SITE}/daily/`,
+    `${SITE}/chart/`,
+    `${SITE}/daily/${today}/`,
+    ...[...weeks.keys()].map((k) => `${SITE}/weekly/${k}/`),
+    ...Object.keys(chartLatest).flatMap((cc) => CHART_ORDER.map((c) => `${SITE}/chart/${cc}/${c}/`)),
+  ];
+
+  return {
+    daily, chart, weekly,
+    dates: allDates.length,
+    home: home.skipped ? `跳过（${home.skipped}）` : home.changed ? "已更新" : "无变化",
+    urls,
+  };
 }

@@ -18,6 +18,7 @@ import { runWxyxDouyin, syncDouyinMonthFile } from "./lib/wxyx-douyin.mjs";
 import { syncDay } from "./lib/db-sync.mjs";
 import { buildInsights, buildAppIndex } from "./lib/insights.mjs";
 import { buildSeo } from "./lib/seo.mjs";
+import { submitSearchEngines } from "./lib/submit.mjs";
 import { REGIONS } from "./regions.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -423,7 +424,15 @@ export async function main() {
   console.log(`[${today}] SEO 静态页…`);
   try {
     const seo = await buildSeo({ dataRoot: DATA_ROOT, today, dates, insights });
-    console.log(`  日报 ${seo.daily} 页 / 榜单 ${seo.chart} 页（归档共 ${seo.dates} 天）/ sitemap 已重生成 / 首页文字版：${seo.home}`);
+    console.log(`  日报 ${seo.daily} 页 / 榜单 ${seo.chart} 页 / 周报 ${seo.weekly} 页（归档共 ${seo.dates} 天）/ sitemap 已重生成 / 首页文字版：${seo.home}`);
+    // 收录提交：把本次变化的 URL 推给搜索引擎（IndexNow 即时收录 + 百度主动推送）。
+    // 只在 CI 或显式 SEO_SUBMIT=1 时真正发起——本地跑管道不该去骚扰搜索引擎。
+    try {
+      const sub = await submitSearchEngines(DATA_ROOT, seo.urls ?? []);
+      console.log(`  收录提交：${sub.skipped ?? `${sub.count} 个 URL（IndexNow ${sub.indexnow} / 百度 ${sub.baidu}）`}`);
+    } catch (err) {
+      console.error(`  收录提交失败（不影响其他产出）：${err.message}`);
+    }
   } catch (err) {
     console.error(`  SEO 静态页失败（不影响数据产出）：${err.message}`);
   }

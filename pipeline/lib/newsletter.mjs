@@ -3,6 +3,9 @@
 // （在榜天数是日流给不出的复利信号），发送前必须人工精选：哪几条值得占用读者
 // 的注意力，是产品判断本身，不该交给规则。
 // 产出 data/weekly-digest.md，人工精选后粘贴到任意邮件工具发送（发送渠道另接）。
+//
+// 跨日聚合 collectWeekly() 同时被 SEO 周报页（pipeline/lib/seo.mjs → /weekly/）复用，
+// 保证“邮件草稿”与“公开周报页”口径一致——两处各写一套聚合迟早会打架。
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -12,25 +15,13 @@ const readJson = async (p) => {
 
 const table = (rows, cols) => rows.map((r) => `| ${cols.map((c) => String(c(r)).replace(/\|/g, "\\|")).join(" | ")} |`).join("\n");
 
-export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}) {
-  const dirs = (await readdir(dataRoot, { withFileTypes: true }))
-    .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(d.name) && d.name <= today)
-    .map((d) => d.name)
-    .sort();
-  const week = dirs.slice(-windowDays);
-  if (!week.length) return { days: 0 };
+// 在榜天数降序 → 上架越新越靠前（持续性优先，同龄的看谁更新）
+export const rankDays = (m) =>
+  [...m.values()].sort((x, y) => y.days - x.days || (x.app.age_days ?? 999) - (y.app.age_days ?? 999));
 
-  // 结论层(build/watch + 一句话理由)来自 insights.json(库上聚合的静态快照)
-  const ins = await readJson(join(dataRoot, "insights.json"));
-  const vmap = (ins && ins.as_of >= week[0] ? ins.verdicts : null) ?? {};
-  const vLabel = ins?.verdict_label ?? { build: "建议做", watch: "继续观察" };
-  const verdictCell = (key) => {
-    const v = vmap[key];
-    if (!v || v.v === "skip") return "-";
-    return v.v === "build" ? `★ ${vLabel.build}` : `△ ${vLabel.watch}`;
-  };
-
-  // —— App 侧：按 id 跨日聚合，days = 本周在榜天数（连续出现比单日上榜信号强得多）
+// —— 跨日聚合：把一周的每日快照压成「在榜天数 + 最好榜位 + 去重后的信号」——
+// 返回的 Map 里，`days` = 本周在榜天数（连续出现比单日上榜信号强得多）。
+export async function collectWeekly(dataRoot, week) {
   const fresh = new Map(); // 新 App 冲榜（当日 ≤30 天）
   const money = new Map(); // 赚钱信号（31–90 天）
   for (const day of week) {
@@ -47,7 +38,6 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
       bucket.set(a.id, cur);
     }
   }
-  const rankDays = (m) => [...m.values()].sort((x, y) => y.days - x.days || (x.app.age_days ?? 999) - (y.app.age_days ?? 999));
 
   // —— 搬运机会：整周保留每个 App 的最高分版本（含国区疑似同类）
   const arb = new Map();
@@ -76,6 +66,58 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
       if (!cur || (h.points ?? 0) > (cur.item.points ?? 0)) hn.set(h.id, { item: h });
     }
   }
+
+  // —— 小游戏（管道 E）：微信畅销榜按 pkg 跨日聚合（在榜天数 = 榜单复利信号）
+  const wxGames = new Map(); // pkg → { game, days, best_rank, latest_delta, new_confirmed }
+  for (const day of week) {
+    const wj = await readJson(join(dataRoot, day, "wxyx.json"));
+    for (const g of wj?.bestsell ?? []) {
+      const cur = wxGames.get(g.pkg_name) ?? { game: g, days: 0, best_rank: g.rank ?? 999, latest_delta: null, new_confirmed: false };
+      cur.days += 1;
+      cur.best_rank = Math.min(cur.best_rank, g.rank ?? 999);
+      // 只信"有比对基线那天"的 is_new：管道首日无历史快照时全体 is_new=true，是假新进榜
+      if (g.is_new && wj.compared_against) cur.new_confirmed = true;
+      cur.latest_delta = g.is_new ? null : (g.rank_delta ?? cur.latest_delta);
+      if (day >= (cur.last_day ?? "")) { cur.last_day = day; cur.game = g; }
+      wxGames.set(g.pkg_name, cur);
+    }
+  }
+  // 抖音月榜（月更）：窗口内取最新一份
+  let dyw = null;
+  for (const day of [...week].reverse()) {
+    dyw = await readJson(join(dataRoot, day, "wxyx-douyin.json"));
+    if (dyw) break;
+  }
+
+  // ☕ 打赏信号：不付费也能用、仍有人自愿掏钱——强需求信号（跨日去重）
+  const tips = new Map();
+  for (const day of week) {
+    const tj = await readJson(join(dataRoot, day, "tips.json"));
+    for (const f of tj?.found ?? []) if (!tips.has(f.domain)) tips.set(f.domain, { item: f, day });
+  }
+
+  return { fresh, money, arb, tmNew, tmMove, ih, ph, hn, wxGames, dyw, tips };
+}
+
+export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}) {
+  const dirs = (await readdir(dataRoot, { withFileTypes: true }))
+    .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(d.name) && d.name <= today)
+    .map((d) => d.name)
+    .sort();
+  const week = dirs.slice(-windowDays);
+  if (!week.length) return { days: 0 };
+
+  const { fresh, money, arb, tmNew, tmMove, ih, ph, hn, wxGames, dyw, tips } = await collectWeekly(dataRoot, week);
+
+  // 结论层(build/watch + 一句话理由)来自 insights.json(库上聚合的静态快照)
+  const ins = await readJson(join(dataRoot, "insights.json"));
+  const vmap = (ins && ins.as_of >= week[0] ? ins.verdicts : null) ?? {};
+  const vLabel = ins?.verdict_label ?? { build: "建议做", watch: "继续观察" };
+  const verdictCell = (key) => {
+    const v = vmap[key];
+    if (!v || v.v === "skip") return "-";
+    return v.v === "build" ? `★ ${vLabel.build}` : `△ ${vLabel.watch}`;
+  };
 
   // —— 渲染
   const appCols = [
@@ -133,21 +175,6 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
     }
   }
 
-  // —— 小游戏（管道 E）：微信畅销榜按 pkg 跨日聚合（在榜天数 = 榜单复利信号），抖音月榜快照
-  const wxGames = new Map(); // pkg → { game, days, best_rank, latest_delta, new_confirmed }
-  for (const day of week) {
-    const wj = await readJson(join(dataRoot, day, "wxyx.json"));
-    for (const g of wj?.bestsell ?? []) {
-      const cur = wxGames.get(g.pkg_name) ?? { game: g, days: 0, best_rank: g.rank ?? 999, latest_delta: null, new_confirmed: false };
-      cur.days += 1;
-      cur.best_rank = Math.min(cur.best_rank, g.rank ?? 999);
-      // 只信"有比对基线那天"的 is_new：管道首日无历史快照时全体 is_new=true，是假新进榜
-      if (g.is_new && wj.compared_against) cur.new_confirmed = true;
-      cur.latest_delta = g.is_new ? null : (g.rank_delta ?? cur.latest_delta);
-      if (day >= (cur.last_day ?? "")) { cur.last_day = day; cur.game = g; }
-      wxGames.set(g.pkg_name, cur);
-    }
-  }
   const wxRows = [...wxGames.values()]
     .sort((x, y) => y.days - x.days || (x.best_rank ?? 999) - (y.best_rank ?? 999))
     .slice(0, 8);
@@ -161,24 +188,11 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
       (r) => `${r.days} 天`,
       (r) => r.new_confirmed ? "🆕 本周新进榜" : r.latest_delta == null ? "—" : r.latest_delta > 0 ? `↑${r.latest_delta}` : r.latest_delta < 0 ? `↓${-r.latest_delta}` : "持平",
     ]));
-    const dyw = await (async () => {
-      for (const day of [...week].reverse()) {
-        const j = await readJson(join(dataRoot, day, "wxyx-douyin.json"));
-        if (j) return j;
-      }
-      return null;
-    })();
     if (dyw) {
       lines.push("", `> 📱 抖音小游戏月榜（${dyw.month}，ADX 口径）：${(dyw.top10 ?? []).slice(0, 5).join("、")}… · [来源](${dyw.article_url})`);
     }
   }
 
-  // ☕ 打赏信号:不付费也能用、仍有人自愿掏钱——强需求信号(每日 tips.json 跨日去重)
-  const tips = new Map();
-  for (const day of week) {
-    const tj = await readJson(join(dataRoot, day, "tips.json"));
-    for (const f of tj?.found ?? []) if (!tips.has(f.domain)) tips.set(f.domain, { item: f, day });
-  }
   if (tips.size) {
     lines.push("", "## ☕ 打赏信号（公开打赏渠道，自愿付费）", "");
     for (const { item: f, day } of tips.values()) {

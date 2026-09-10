@@ -49,8 +49,9 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/index.json` — 日期清单 + 区域列表 + `sources`（各可选源的首现日期，如 `wxyx: 2026-09-08`）；前端据此跳过"该日期尚无此文件"的请求（避免 404 噪音）
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 - `data/weekly-digest.md` — 每周精选草稿（跨 7 天快照聚合去重：在榜天数、最高分搬运机会含疑似同类）。**发送前需人工精选**，粘贴到邮件工具手动发出；这是未来付费单元（每周 3–5 条可执行机会 + 证据链）的原型
-- `data/pages/` — 管道生成的 SEO 静态页（每日归档页 / 榜单页 / 首页文字版片段，见「SEO」一节）
-- `data/sitemap.xml` — sitemap，每日重生成（首页 + 全部每日归档页 + 24 个榜单页）
+- `data/pages/` — 管道生成的 SEO 静态页（每日归档页 / 周报页 / 榜单页 / 首页文字版片段，见「SEO」一节）
+- `data/sitemap.xml` — sitemap，每日重生成（首页 + 周报 + 全部每日归档页 + 24 个榜单页）
+- `data/<32位十六进制>.txt` — IndexNow 站点归属密钥文件（首次运行自动生成，见「SEO」一节的收录提交）
 
 页面为两级导航：顶部先切 **iOS App / Web 产品** 平台（Web 平台下不再出现 App Store 分类/地区筛选），平台内再分「全部 / 新动态 / 赚钱信号 /（App 专属）搬运机会」。Web 侧信号分三档：新发布（PH / Show HN / IH 新面孔，社区自荐）→ 验证收入（TrustMRR）→ 自报收入（IH ≥ $100/mo），与「口径与边界」的可信度分档一一对应。
 
@@ -66,18 +67,28 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 |---|---|---|
 | `/daily/<日期>/` | `data/pages/daily/<日期>/index.html` | 每日归档页：新 App 冲榜 / 赚钱信号 / 搬运机会 / 小游戏 / Web 动态 / 抖音热词，含结论理由与 App Store 链接，URL 永久保留 |
 | `/daily/` | `data/pages/daily/index.html` | 日报总目录（全部日期 + 各日条目数）。条目数缓存于 `data/pages/daily-counts.json`，总目录不必每天重读大 JSON |
+| `/weekly/<ISO周>/` | `data/pages/weekly/<ISO周>/index.html` | 周报页：按 ISO 周（如 `2026-W37`）把 7 天快照跨日去重，按**本周在榜天数**排序——日流给不出的持续性信号，也是邮件版「每周精选」的公开原型 |
+| `/weekly/` | `data/pages/weekly/index.html` | 周报总目录 |
 | `/chart/<地区>/<榜单>/` | `data/pages/chart/<地区>/<榜单>/index.html` | 榜单页：8 区 × 畅销/付费/免费 = 24 个固定 URL，吃「美区 App Store 畅销榜」这类长尾词 |
 | `/chart/` | `data/pages/chart/index.html` | 榜单总目录 |
 | `/sitemap.xml` | `data/sitemap.xml` | 每日重生成（含 `lastmod`） |
-| 首页底部「今日情报 · 文字版」 | `index.html` 的 `<!--SEO:DAILY:START-->…<!--SEO:DAILY:END-->` 区间 | 管道每天重写该区间：让主页有可爬正文，并提供通往归档页 / 榜单页的内链 |
+| 首页底部「今日情报 · 文字版」 | `index.html` 的 `<!--SEO:DAILY:START-->…<!--SEO:DAILY:END-->` 区间 | 管道每天重写该区间：让主页有可爬正文，并提供通往周报 / 归档页 / 榜单页的内链 |
+| `/<32位十六进制>.txt` | `data/<key>.txt` | IndexNow 归属密钥文件（内容即密钥），由 nginx 的 regex location 从数据卷暴露，带 `X-Robots-Tag: noindex` |
+
+**收录提交**（`pipeline/lib/submit.mjs`，管道末尾执行，失败不影响数据产出）：
+
+- **IndexNow**：免费即时收录协议，Bing / Yandex / DuckDuckGo 共用。密钥由管道首次运行随机生成并写进数据卷（随 `data/` 提交与同步），**不需要配任何 Secret**；要固定密钥可设 `INDEXNOW_KEY`。数据卷里没有密钥文件时站点根路径会 404，IndexNow 校验失败属正常降级，下次运行即恢复。
+- **百度主动推送**：需要 `BAIDU_PUSH_TOKEN`（站长平台「普通收录 → 主动推送」的 token）；未配置则自动跳过。百度对新站有每日配额，这里只推最值得收录的前 20 个 URL。
+- **Google** 没有推送接口，靠 sitemap + Search Console（手动提交一次即可）。
+- **安全阀**：只有 CI（或显式 `SEO_SUBMIT=1`）才真正发起提交，本地跑管道不会去骚扰搜索引擎。
 
 - **nginx 映射**（`docker/nginx.conf`）：`/daily/`、`/chart/` 用 `root /usr/share/nginx/html/data/pages` 指向数据卷——页面随每日管道立即生效，**不需要重建镜像**（页面样式例外，见下条）；`/sitemap.xml` 先取数据卷、再回退镜像内的静态副本。
 - **改样式要重新部署**：生成页的 CSS 是 `assets/seo.css`（打进镜像），改了必须 push 触发重建；页面内容则走数据卷。
-- **写入规则（避免 git 噪音）**：今天必重生成（同日可能重跑）；历史日期只在「页面文件缺失」或「生成器 `GEN` 版本号变化」时补生成，旧页面不会被无意义改写。
+- **写入规则（避免 git 噪音）**：今天必重生成（同日可能重跑）；历史日期只在「页面文件缺失」或「生成器 `GEN` 版本号变化」时补生成。周报页同理：含今天的周每次重生成，已过去的周内容冻结（窗口末日变化才重写），旧页面不会被无意义改写。
 - **首页不会被整文件重写**：只替换两个标记之间的内容；标记缺失或重复时跳过并打日志，绝不动 `index.html` 其他部分。
 - **合规**：TrustMRR 的 AUP 禁止批量转载与「为 SEO 而生的公开数据页」，因此生成页里 TrustMRR 条目只保留项目名 / 分类 / 链回原站，**不落具体收入数值**（数值仍留在站内交互页）。
-- **robots**：`/data/` 整体 Disallow（原始 JSON 没有页面价值），用更长的 `Allow: /data/*.xml` 保住 RSS 可抓。
-- **第二期待办**：单品详情页 `/app/<地区>/<id>/`（吃「搜具体 App 名」的长尾）、每周精选文章 `/articles/`（内容层拉权重、拿外链）、站长平台提交（Google Search Console / Bing IndexNow 推送 / 百度站长）。
+- **robots**：`/data/` 整体 Disallow（原始 JSON 没有页面价值），用更长的 `Allow: /data/*.xml` 保住 RSS 可抓；IndexNow 密钥文件走站点根路径，不受影响。
+- **第二期待办**：内容层文章 `/articles/`（手写或半自动的数据解读，是拿外链的唯一抓手）、单品详情页 `/app/<地区>/<id>/`（长尾，但要控制页面数量避免仓库膨胀）、Google Search Console / 百度站长平台各提交一次并观察收录。
 
 ## Turso 历史库 + 结论层 + MCP
 
@@ -123,7 +134,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - **代码更新**：push 到 main → `.github/workflows/docker.yml` 构建纯 nginx 镜像推 GHCR → SSH 到服务器 `docker pull` + `docker run`（照 `shenzjd.com` 的模式）。
 - 容器只做静态服务：nginx 读镜像内的页面 + 只读挂载的 `data/` 数据卷，宿主机端口 **6712**，容器内没有定时任务和引导逻辑（数据未就位时页面正常打开、暂无当日数据）。
 - 服务器侧约定：站点目录 `/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/`，其下 `data/` 为数据卷；1Panel 建 `vibeworthy.shenzjd.com` 站点反代到 `127.0.0.1:6712`，DNS 加 A 记录。若 GHCR 镜像设为私有，服务器需 `docker login ghcr.io` 一次（PAT 带 read:packages）。
-- 仓库 Secrets（与 shenzjd.com 仓库同值）：`DEPLOY_HOST` / `DEPLOY_USER` / `DEPLOY_PASSWORD` / `TRUSTMRR_API_KEY`，另有 `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`（Turso 控制台建库获取）。
+- 仓库 Secrets（与 shenzjd.com 仓库同值）：`DEPLOY_HOST` / `DEPLOY_USER` / `DEPLOY_PASSWORD` / `TRUSTMRR_API_KEY`，另有 `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`（Turso 控制台建库获取）；`BAIDU_PUSH_TOKEN` 可选（不配则只走 IndexNow）。
 - 访问统计（可选）：Cloudflare Dashboard → Web Analytics 建站点拿 token → 仓库 Secret `CF_BEACON_TOKEN`；下次 push 构建镜像时自动注入页面。不配置则页面无任何统计脚本。
 - 手动补跑某天：Actions 手动触发 `daily-intel`（跑完自动同步服务器）；或本地 `node pipeline/run-all.mjs 2026-09-04`。
 - 备份：数据同时存在于 GitHub 仓库与服务器 `data/` 目录，天然两份。

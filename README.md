@@ -49,11 +49,35 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/index.json` — 日期清单 + 区域列表 + `sources`（各可选源的首现日期，如 `wxyx: 2026-09-08`）；前端据此跳过"该日期尚无此文件"的请求（避免 404 噪音）
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 - `data/weekly-digest.md` — 每周精选草稿（跨 7 天快照聚合去重：在榜天数、最高分搬运机会含疑似同类）。**发送前需人工精选**，粘贴到邮件工具手动发出；这是未来付费单元（每周 3–5 条可执行机会 + 证据链）的原型
+- `data/pages/` — 管道生成的 SEO 静态页（每日归档页 / 榜单页 / 首页文字版片段，见「SEO」一节）
+- `data/sitemap.xml` — sitemap，每日重生成（首页 + 全部每日归档页 + 24 个榜单页）
 
 页面为两级导航：顶部先切 **iOS App / Web 产品** 平台（Web 平台下不再出现 App Store 分类/地区筛选），平台内再分「全部 / 新动态 / 赚钱信号 /（App 专属）搬运机会」。Web 侧信号分三档：新发布（PH / Show HN / IH 新面孔，社区自荐）→ 验证收入（TrustMRR）→ 自报收入（IH ≥ $100/mo），与「口径与边界」的可信度分档一一对应。
 
 > ⚠️ brief 里的 `newapplications`（新上架 App）RSS 已失效：2026-09-03 实测美区/中国区等全部内容卡死在 7 月初。
 > 管道 A 改为「榜单新面孔中上架 ≤30 天的新 App」——比全量新上架噪音流的信号强得多。
+
+## SEO：把每日数据变成可抓取的静态页
+
+站点主体是「JS 拉 JSON 再渲染」（`assets/app.js`），爬虫（尤其百度）看到的是空骨架，全站原本只有首页一个可索引 URL。
+`pipeline/lib/seo.mjs` 在管道末尾把同一份数据落成静态 HTML——程序化 SEO（pSEO）：URL 稳定、每日新增、互相内链、带结构化数据。
+
+| URL | 文件 | 说明 |
+|---|---|---|
+| `/daily/<日期>/` | `data/pages/daily/<日期>/index.html` | 每日归档页：新 App 冲榜 / 赚钱信号 / 搬运机会 / 小游戏 / Web 动态 / 抖音热词，含结论理由与 App Store 链接，URL 永久保留 |
+| `/daily/` | `data/pages/daily/index.html` | 日报总目录（全部日期 + 各日条目数）。条目数缓存于 `data/pages/daily-counts.json`，总目录不必每天重读大 JSON |
+| `/chart/<地区>/<榜单>/` | `data/pages/chart/<地区>/<榜单>/index.html` | 榜单页：8 区 × 畅销/付费/免费 = 24 个固定 URL，吃「美区 App Store 畅销榜」这类长尾词 |
+| `/chart/` | `data/pages/chart/index.html` | 榜单总目录 |
+| `/sitemap.xml` | `data/sitemap.xml` | 每日重生成（含 `lastmod`） |
+| 首页底部「今日情报 · 文字版」 | `index.html` 的 `<!--SEO:DAILY:START-->…<!--SEO:DAILY:END-->` 区间 | 管道每天重写该区间：让主页有可爬正文，并提供通往归档页 / 榜单页的内链 |
+
+- **nginx 映射**（`docker/nginx.conf`）：`/daily/`、`/chart/` 用 `root /usr/share/nginx/html/data/pages` 指向数据卷——页面随每日管道立即生效，**不需要重建镜像**（页面样式例外，见下条）；`/sitemap.xml` 先取数据卷、再回退镜像内的静态副本。
+- **改样式要重新部署**：生成页的 CSS 是 `assets/seo.css`（打进镜像），改了必须 push 触发重建；页面内容则走数据卷。
+- **写入规则（避免 git 噪音）**：今天必重生成（同日可能重跑）；历史日期只在「页面文件缺失」或「生成器 `GEN` 版本号变化」时补生成，旧页面不会被无意义改写。
+- **首页不会被整文件重写**：只替换两个标记之间的内容；标记缺失或重复时跳过并打日志，绝不动 `index.html` 其他部分。
+- **合规**：TrustMRR 的 AUP 禁止批量转载与「为 SEO 而生的公开数据页」，因此生成页里 TrustMRR 条目只保留项目名 / 分类 / 链回原站，**不落具体收入数值**（数值仍留在站内交互页）。
+- **robots**：`/data/` 整体 Disallow（原始 JSON 没有页面价值），用更长的 `Allow: /data/*.xml` 保住 RSS 可抓。
+- **第二期待办**：单品详情页 `/app/<地区>/<id>/`（吃「搜具体 App 名」的长尾）、每周精选文章 `/articles/`（内容层拉权重、拿外链）、站长平台提交（Google Search Console / Bing IndexNow 推送 / 百度站长）。
 
 ## Turso 历史库 + 结论层 + MCP
 

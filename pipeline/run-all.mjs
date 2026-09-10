@@ -17,6 +17,7 @@ import { runHotwords } from "./lib/hotwords.mjs";
 import { runWxyxDouyin, syncDouyinMonthFile } from "./lib/wxyx-douyin.mjs";
 import { syncDay } from "./lib/db-sync.mjs";
 import { buildInsights, buildAppIndex } from "./lib/insights.mjs";
+import { buildSeo } from "./lib/seo.mjs";
 import { REGIONS } from "./regions.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -416,6 +417,17 @@ export async function main() {
     }
   }
   await writeFile(join(DATA_ROOT, "index.json"), JSON.stringify({ dates, regions: REGIONS, sources }, null, 1));
+
+  // SEO 静态页：把当日数据翻译成搜索引擎可抓取的 HTML（每日归档页 / 榜单页 / sitemap / 首页文字版）。
+  // 页面写在数据卷 data/pages/ 下，由 nginx 以 /daily/、/chart/ 的干净 URL 暴露（见 docker/nginx.conf）
+  console.log(`[${today}] SEO 静态页…`);
+  try {
+    const seo = await buildSeo({ dataRoot: DATA_ROOT, today, dates, insights });
+    console.log(`  日报 ${seo.daily} 页 / 榜单 ${seo.chart} 页（归档共 ${seo.dates} 天）/ sitemap 已重生成 / 首页文字版：${seo.home}`);
+  } catch (err) {
+    console.error(`  SEO 静态页失败（不影响数据产出）：${err.message}`);
+  }
+
   console.log(`[${today}] 完成 → data/${today}/report.md（已归档 ${dates.length} 天）`);
 }
 

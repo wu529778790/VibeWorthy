@@ -31,11 +31,12 @@ jobs:
           TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
       # 不用 git-auto-commit：它只 fetch 不 rebase，管道运行期间若有人推代码会 non-fast-forward 失败。
       # 这里先 rebase 到最新 main 再推，跑 12 分钟也能安全落库。
+      # index.html 也要提交：管道每天会把首页「今日文字版」快照写回该文件的标记区间（见 pipeline/lib/seo.mjs）。
       - name: Commit and push data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ index.html
           if git diff --cached --quiet; then
             echo "No data changes, skipping commit"
           else

@@ -1,0 +1,121 @@
+/* 静态 SEO 页样式（/daily/、/chart/ 生成的页面 + 首页「今日文字版」快照）。
+   只使用 .seo-* 类，复用 assets/style.css 里的主题令牌（默认深色，跟随系统切浅色）。 */
+
+.seo-body .seo-nav {
+  position: sticky; top: 0; z-index: 40;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  padding: 14px 24px;
+  background: var(--nav-bg); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.seo-mark { font-size: 17px; font-weight: 700; letter-spacing: .2px; }
+.seo-mark span { color: var(--accent); }
+.seo-body .seo-nav nav { display: flex; gap: 18px; font-size: 14px; color: var(--muted); }
+.seo-body .seo-nav nav a:hover { color: var(--accent); }
+
+.seo-body .seo-main { max-width: 980px; margin: 0 auto; padding: 28px 24px 64px; }
+
+.seo-crumbs { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+.seo-crumbs a:hover { color: var(--accent); }
+.seo-crumbs i { font-style: normal; opacity: .6; }
+
+.seo-main h1 { font-size: clamp(22px, 3.4vw, 30px); line-height: 1.35; letter-spacing: -.2px; }
+.seo-main h2 { font-size: 19px; margin-bottom: 8px; }
+.seo-main h3 { font-size: 15px; }
+
+.seo-lead { margin-top: 14px; color: var(--muted); font-size: 14.5px; }
+.seo-lead b, .seo-snapshot-lead b { color: var(--text); }
+
+/* style.css 有一条裸 `section` 规则（84px 上边距 + 1160px 居中 + 24px 内边距），
+   生成页里的 section 要显式覆盖掉，否则分组之间会出现巨大空白 */
+.seo-main section.seo-sec { margin: 34px 0 0; padding: 22px 0 0; border-top: 1px solid var(--line); }
+.seo-desc { color: var(--muted); font-size: 13.5px; margin-bottom: 12px; }
+.seo-empty { color: var(--muted); font-size: 14px; padding: 6px 0; }
+
+.seo-list, .seo-rank, .seo-arch, .seo-links { list-style: none; }
+.seo-list > li {
+  padding: 10px 0; border-bottom: 1px dashed var(--line);
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+}
+.seo-list > li:last-child { border-bottom: 0; }
+.seo-list > li > a { font-weight: 600; font-size: 14.5px; }
+.seo-list > li > a:hover { color: var(--accent); }
+.seo-list > li > span:first-child { font-weight: 600; font-size: 14.5px; }
+
+.seo-meta { color: var(--muted); font-size: 13px; }
+.seo-v { font-style: normal; font-size: 12.5px; color: var(--fresh); }
+.seo-v.watch { color: var(--new); }
+.seo-src { font-size: 12.5px; color: var(--muted); border-bottom: 1px solid var(--line); }
+
+.seo-more { margin-top: 18px; font-size: 13.5px; color: var(--muted); }
+.seo-more a { color: var(--accent); }
+.seo-daynav {
+  display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between;
+  margin: 16px 0 4px; padding: 10px 0; border-bottom: 1px solid var(--line);
+  font-size: 13.5px;
+}
+.seo-daynav a { color: var(--accent); }
+.seo-daynav .off { color: var(--muted); opacity: .6; }
+.seo-note { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
+
+/* 榜单页：名次 + 名称 + 元信息 */
+.seo-rank > li {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+  padding: 7px 0; border-bottom: 1px dashed var(--line);
+}
+.seo-rank > li:last-child { border-bottom: 0; }
+.seo-rank .seo-rk {
+  min-width: 34px; color: var(--muted); font-size: 12.5px;
+  font-variant-numeric: tabular-nums; text-align: right;
+}
+.seo-rank > li > a { font-weight: 600; font-size: 14.5px; }
+.seo-rank > li > a:hover { color: var(--accent); }
+
+/* 日报总目录 */
+.seo-arch > li {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
+  padding: 11px 0; border-bottom: 1px dashed var(--line);
+}
+.seo-arch > li > a { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--accent); }
+
+/* 榜单总目录 */
+.seo-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; margin-top: 22px; }
+.seo-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 14px 16px; }
+.seo-card h3 { margin-bottom: 8px; }
+.seo-links li { padding: 3px 0; font-size: 13.5px; }
+.seo-links a { color: var(--accent); }
+
+.seo-body .seo-foot {
+  border-top: 1px solid var(--line); padding: 22px 24px 34px;
+  max-width: 980px; margin: 0 auto; color: var(--muted); font-size: 12.5px;
+}
+.seo-foot b { color: var(--text); }
+.seo-foot-links { margin-top: 10px; }
+.seo-foot-links a { color: var(--accent); }
+
+/* 首页「今日文字版」快照：静态可爬文本，视觉上作为列表下方的补充读物 */
+.seo-snapshot {
+  max-width: 1160px; margin: 40px auto 0; padding: 22px 24px 20px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-card);
+}
+.seo-snapshot h2 { font-size: 17px; }
+.seo-snapshot h2 a { color: var(--accent); font-variant-numeric: tabular-nums; }
+.seo-snapshot-lead { margin-top: 10px; color: var(--muted); font-size: 13.5px; }
+.seo-snapshot-lead a { color: var(--accent); }
+.seo-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 18px; }
+.seo-col h3 {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 13.5px; padding-bottom: 6px; border-bottom: 1px solid var(--line); margin-bottom: 6px;
+}
+.seo-col h3 span { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.seo-col ul { list-style: none; }
+.seo-col li { padding: 4px 0; font-size: 13px; }
+.seo-col li > a { font-weight: 600; }
+.seo-col li > a:hover { color: var(--accent); }
+.seo-col .seo-meta { display: block; font-size: 12px; }
+.seo-snapshot .seo-more { margin-top: 16px; }
+
+@media (max-width: 640px) {
+  .seo-body .seo-main { padding: 20px 16px 48px; }
+  .seo-snapshot { padding: 18px 16px; }
+}

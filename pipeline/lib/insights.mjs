@@ -21,16 +21,28 @@ const daysAgo = (today, n) => {
 // watch  = 有势头但证据不足:再观察一个窗口
 // skip   = 单日尖峰或信号太弱:仅记录,不占注意力
 const VERDICT_LABEL = { build: "建议做", watch: "继续观察", skip: "仅记录" };
+const CHART_LABEL = { paid: "付费榜", grossing: "畅销榜", free: "免费榜" };
+// build 是稀缺判定——判定通胀会摧毁"建议做"的可信度（2026-09-10 复盘：
+// 几十条全 build + 模板句理由 = 用户无法从中做决策）。每个板块每窗口最多 BUILD_CAP 条。
+const BUILD_CAP = 2;
+
+const appEvidence = (a) => {
+  const region = String(a.best_region ?? "").toUpperCase();
+  return `${region} ${CHART_LABEL[a.chart] ?? a.chart ?? ""}最好 #${a.best_rank},最新 #${a.latest_rank ?? "?"}`;
+};
 
 function appVerdict(a, win) {
+  const chartLabel = CHART_LABEL[a.chart] ?? a.chart ?? "";
+  const evidence = appEvidence(a);
   if (a.latest_age != null && a.latest_age <= 30) {
-    if (a.days >= 3) return ["watch", `≤30 天新 App 连续 ${a.days} 天在榜(${a.best_region} ${a.chart} #${a.best_rank})`];
+    if (a.days >= 3) return ["watch", `≤30 天新 App 连续 ${a.days} 天在榜(${evidence})`];
     return ["skip", "首日冲榜,持续性未确认"];
   }
-  if (a.days >= 5 && a.latest_rank != null && a.latest_rank <= a.best_rank + 20) {
-    return ["build", `${win} 天内在榜 ${a.days} 天且榜位稳中有升(#${a.best_rank} → #${a.latest_rank})——已在被用户用钱验证`];
+  // build 只给"真金白银"的榜：付费/畅销。免费榜在榜 ≠ 赚钱（下载量信号,非收入信号）
+  if ((a.chart === "paid" || a.chart === "grossing") && a.days >= 5 && a.latest_rank != null && a.latest_rank <= a.best_rank + 20) {
+    return ["build", `${chartLabel}连续 ${a.days} 天在榜(${evidence})——付费行为持续验证中`];
   }
-  if (a.days >= 3) return ["watch", `在榜 ${a.days} 天,趋势未确认,再观察一个窗口`];
+  if (a.days >= 3) return ["watch", `${chartLabel}在榜 ${a.days} 天,趋势未确认,再观察一个窗口(${evidence})`];
   return ["skip", `持续性不足(在榜 ${a.days} 天)`];
 }
 
@@ -38,6 +50,17 @@ function arbVerdict(a) {
   if (a.days >= 3 && a.best_score >= 8) return ["build", `连续 ${a.days} 天命中搬运机会,可执行度最高 ${a.best_score}/10`];
   if (a.days >= 2 || a.best_score >= 6) return ["watch", `可执行度 ${a.best_score}/10,命中 ${a.days} 天——先做关键词验证`];
   return ["skip", "可执行度偏低或仅出现一次"];
+}
+
+// build 限量:列表已按 verdict→强度排序,只保留前 BUILD_CAP 条 build,其余降级 watch。
+// 降级理由必须诚实——不是证据消失,而是"名额"逻辑(稀缺性本身就是产品决策)。
+function capBuilds(list, demoteWhy) {
+  let kept = 0;
+  for (const a of list) {
+    if (a.verdict !== "build") continue;
+    kept += 1;
+    if (kept > BUILD_CAP) { a.verdict = "watch"; a.why = demoteWhy(a); }
+  }
 }
 
 function webVerdict(a) {
@@ -298,6 +321,11 @@ export async function buildInsights(dataRoot, today, { windowDays = 28 } = {}) {
     data = await fromFiles(dataRoot, today, windowDays);
   }
 
+  // 结论收紧:三个板块各限量 BUILD_CAP 条 build(列表已按强度排序,留最强的)
+  capBuilds(data.apps, (a) => `付费/畅销榜在榜 ${a.days} 天,证据强度排在本窗口"建议做"名额之外——继续观察`);
+  capBuilds(data.arbitrage, (a) => `可执行度 ${a.best_score}/10 且命中 ${a.days} 天,排在本窗口"建议做"名额之外——先做关键词验证`);
+  capBuilds(data.web, (a) => `证据强度排在本窗口"建议做"名额之外——继续观察`);
+
   const verdicts = {};
   for (const a of data.apps) verdicts[`app:${a.id}`] = { v: a.verdict, why: a.why };
   for (const a of data.arbitrage) verdicts[`arb:${a.id}`] = { v: a.verdict, why: a.why };
@@ -319,6 +347,10 @@ export async function buildInsights(dataRoot, today, { windowDays = 28 } = {}) {
   const count = (v) => Object.values(verdicts).filter((x) => x.v === v).length;
   return {
     source,
+    // verdicts/verdict_label 必须随返回值带出去:writeReport/周报的结论列读的是内存对象,
+    // 不是磁盘上的 insights.json(2026-09-10 复盘:漏带导致日更报告结论列恒为空)
+    verdicts,
+    verdict_label: VERDICT_LABEL,
     apps: out.apps.length,
     web: out.web.length,
     arbitrage: out.arbitrage.length,

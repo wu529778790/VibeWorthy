@@ -44,6 +44,8 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/<日期>/wxyx-douyin.json` — 抖音小游戏月榜（ADX/GameLook 摘要，月更，当月仅一份）
 - `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道 + 结论列）
 - `data/insights.json` — **结论层**：近 28 天历史聚合 + Build/Watch/Skip 判定 + 一句话理由（见下）
+- `data/douyin-month.json` — 抖音小游戏月榜最新快照（月更源只落在某一天，管道每日镜像到根目录供前端稳定读取，避免按日目录 404）
+- `data/index.json` — 日期清单 + 区域列表 + `sources`（各可选源的首现日期，如 `wxyx: 2026-09-08`）；前端据此跳过"该日期尚无此文件"的请求（避免 404 噪音）
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 - `data/weekly-digest.md` — 每周精选草稿（跨 7 天快照聚合去重：在榜天数、最高分搬运机会含疑似同类）。**发送前需人工精选**，粘贴到邮件工具手动发出；这是未来付费单元（每周 3–5 条可执行机会 + 证据链）的原型
 

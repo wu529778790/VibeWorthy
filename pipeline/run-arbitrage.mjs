@@ -7,6 +7,25 @@ import { lookup, searchApps, daysSince, isGameGenre } from "./lib/itunes.mjs";
 import { brandTier } from "./lib/brands.mjs";
 import { REGIONS, REGION_CCS, REGION_LABELS } from "./regions.mjs";
 
+// 监管性排除：下面这些类目/关键词的 App"未上架国区"是牌照与监管问题（赌博/直播/地图资质），
+// 不是"没人想到"——列为进国机会是误导（DraftKings/Twitch/Waze 教训，2026-09-10 复盘）。
+// 对搬运候选直接排除；不影响榜单展示（管道 A/B）。
+const REGULATORY_GENRES = new Set(["6014"]); // 6014 = Casino（博彩游戏子类）
+const REGULATORY_NAME_RE = new RegExp(
+  [
+    "casino", "gambling", "poker", "bingo", "blackjack", "roulette", "slot machine",
+    "slots\\b", "\\bbets?\\b", "betting", "sportsbook", "lottery", "jackpot", "vegas",
+    "twitch", "bigo", "live stream", "livestream",
+    "waze", "navigation", "\\bgps\\b", "google maps", "apple maps",
+  ].join("|"),
+  "i",
+);
+export function isRegulatoryBlocked(app) {
+  if (app.category_id != null && REGULATORY_GENRES.has(String(app.category_id))) return true;
+  const hay = `${app.name ?? ""} ${app.category ?? ""}`;
+  return REGULATORY_NAME_RE.test(hay);
+}
+
 // 名称里没有检索价值的词（拿去搜国区只会带偏结果）
 const NAME_STOPWORDS = new Set([
   "pro", "hd", "lite", "plus", "premium", "app", "free", "game", "games",
@@ -49,6 +68,8 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {})
 
   // 候选优先级：榜单新面孔 > 美区付费榜 11 名之后补位（indie 密集区）；应用优先于游戏。
   // brand 档直接排除：知名公司上榜没有搬运参考价值（你不会去仿一个沃尔玛）。
+  // 监管类（赌博/直播/导航）同样排除：未上架是牌照问题，不是机会。
+  let excludedRegulatory = 0;
   const candidates = [];
   try {
     const ne = JSON.parse(await readFile(join(dataDir, "new-entrants.json"), "utf8"));
@@ -56,9 +77,10 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {})
     const notBrand = (a) => (a.tier ?? brandTier(a.developer, null)) !== "brand";
     // 榜单新面孔内部也去重（freshly_verified 优先排前），否则重复项会占掉 maxCandidates 名额
     const pool = ne.new_entrants.filter(notBrand);
+    excludedRegulatory += pool.filter(isRegulatoryBlocked).length;
     candidates.push(
-      ...pool.filter((a) => a.freshly_verified),
-      ...pool.filter((a) => !a.freshly_verified),
+      ...pool.filter((a) => !isRegulatoryBlocked(a) && a.freshly_verified),
+      ...pool.filter((a) => !isRegulatoryBlocked(a) && !a.freshly_verified),
     );
   } catch { /* 无文件 */ }
   try {
@@ -67,6 +89,7 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {})
     for (const app of pool) {
       if (candidates.length >= maxCandidates * 2) break;
       if (brandTier(app.developer) === "brand") continue;
+      if (isRegulatoryBlocked(app)) { excludedRegulatory++; continue; }
       if (!candidates.some((c) => c.id === app.id)) {
         candidates.push({
           ...app, region: "us", chart: "paid",
@@ -154,6 +177,7 @@ export async function runArbitrage(dataRoot, today, { maxCandidates = 15 } = {})
   return {
     checked: results.length,
     opportunities: opps.length,
+    excluded_regulatory: excludedRegulatory,
     results,
   };
 }

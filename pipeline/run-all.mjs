@@ -1,6 +1,6 @@
 // 每日编排：榜单快照（B）→ 新上榜/新 App（A）→ 跨区搬运机会（C）→ Web 源（Show HN / TrustMRR / IH / PH）
 // → 打赏渠道扫描（D）→ 小游戏信号（E：微信双榜 / 抖音热词 / 抖音月榜）→ 入库 Turso → 结论层 → 报告 + RSS + 每周精选
-import { mkdir, readdir, writeFile } from "node:fs/promises";
+import { access, mkdir, readdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { runCharts } from "./run-charts.mjs";
@@ -14,7 +14,7 @@ import { buildWeeklyDigest } from "./lib/newsletter.mjs";
 import { runTips } from "./lib/tips.mjs";
 import { runWxyx } from "./lib/wxyx.mjs";
 import { runHotwords } from "./lib/hotwords.mjs";
-import { runWxyxDouyin } from "./lib/wxyx-douyin.mjs";
+import { runWxyxDouyin, syncDouyinMonthFile } from "./lib/wxyx-douyin.mjs";
 import { syncDay } from "./lib/db-sync.mjs";
 import { buildInsights, buildAppIndex } from "./lib/insights.mjs";
 import { REGIONS } from "./regions.mjs";
@@ -94,7 +94,7 @@ async function writeReport(today, b, c, w = {}, insights = null) {
     : "_今日无。_");
   lines.push(
     "",
-    `## 🌍 管道 C · 机会清单（检查 ${c.checked} 款，进国 ${c.results.filter((r) => r.direction === "in").length} / 出海 ${c.results.filter((r) => r.direction === "out").length} / 跨区 ${c.results.filter((r) => r.direction === "cross" && r.arbitrage_hint).length}，按可执行度降序）`,
+    `## 🌍 管道 C · 机会清单（检查 ${c.checked} 款，进国 ${c.results.filter((r) => r.direction === "in").length} / 出海 ${c.results.filter((r) => r.direction === "out").length} / 跨区 ${c.results.filter((r) => r.direction === "cross" && r.arbitrage_hint).length}${c.excluded_regulatory ? `，已排除监管类候选 ${c.excluded_regulatory} 条` : ""}，按可执行度降序）`,
     "",
   );
   const opps = c.results.filter((r) => r.arbitrage_hint).sort((a, b) => (b.score ?? 0) - (a.score ?? 0));
@@ -263,7 +263,7 @@ async function writeReport(today, b, c, w = {}, insights = null) {
   lines.push(
     "",
     "---",
-    "_未上架 ≠ 没人搬运过（可能下架/改名），候选需人工复核。管道 C 的“进国候选”多数来自大厂在榜 App，重点看其中 indie / 新面孔。进国候选附国区“疑似同类”（App Store 国区关键词检索的启发式结果，需人工确认是否真克隆）。_",
+    "_未上架 ≠ 没人搬运过（可能下架/改名），候选需人工复核。监管类（赌博/直播/导航等需牌照类目）已自动排除——它们的“未上架国区”是牌照问题不是机会。进国候选附国区“疑似同类”（App Store 国区关键词检索的启发式结果，需人工确认是否真克隆）。_",
     "",
   );
   await writeFile(join(DATA_ROOT, today, "report.md"), lines.join("\n"));
@@ -345,6 +345,13 @@ export async function main() {
   } catch (err) {
     console.error(`  抖音月榜失败（跳过）：${err.message}`);
   }
+  // 月更快照镜像到 data 根目录（前端读根目录，避免按日目录取文件 404）
+  try {
+    const month = await syncDouyinMonthFile(DATA_ROOT);
+    if (month) console.log(`  月榜镜像 → data/douyin-month.json（${month}）`);
+  } catch (err) {
+    console.error(`  月榜镜像失败（跳过）：${err.message}`);
+  }
 
   // 入库 + 结论层:写多读少(全 upsert),聚合只在库上读一次;失败不影响报告输出
   let insights = null;
@@ -396,7 +403,19 @@ export async function main() {
     .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(d.name))
     .map((d) => d.name)
     .sort();
-  await writeFile(join(DATA_ROOT, "index.json"), JSON.stringify({ dates, regions: REGIONS }, null, 1));
+  // 可选源的首现日期：前端据此判断"该日期是否有这个文件"，
+  // 避免对不存在的文件发请求（浏览器控制台 404 噪音）
+  const OPTIONAL_FILES = [
+    "arbitrage.json", "show-hn.json", "trustmrr.json", "indiehackers.json",
+    "producthunt.json", "wxyx.json", "hotwords.json", "wxyx-douyin.json",
+  ];
+  const sources = {};
+  for (const f of OPTIONAL_FILES) {
+    for (const d of dates) {
+      try { await access(join(DATA_ROOT, d, f)); sources[f.replace(/\.json$/, "")] = d; break; } catch { /* 该日无此文件 */ }
+    }
+  }
+  await writeFile(join(DATA_ROOT, "index.json"), JSON.stringify({ dates, regions: REGIONS, sources }, null, 1));
   console.log(`[${today}] 完成 → data/${today}/report.md（已归档 ${dates.length} 天）`);
 }
 

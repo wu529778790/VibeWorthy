@@ -4,7 +4,10 @@ const $ = (s) => document.querySelector(s);
 const setText = (s, v) => { const el = document.querySelector(s); if (el) el.textContent = v; };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const storeUrl = (a) => a.url || `https://apps.apple.com/${a.region || "us"}/app/id${a.id}`;
-const jf = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status} ${u}`); return r.json(); });
+const jf = (u, opts) => fetch(u, opts).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status} ${u}`); return r.json(); });
+// 每日更新但 URL 不变的文件（日期清单/结论层/月榜镜像）：强制不走浏览器缓存，
+// 否则用户可能读到昨天的数据、或对已不存在/尚不存在的文件发请求
+const NO_STORE = { cache: "no-store" };
 
 const CHART_NAMES = { grossing: "畅销榜", paid: "付费榜", free: "免费榜" };
 const rankText = (a) => {
@@ -31,6 +34,7 @@ function verdictChip(key) {
 }
 
 let dates = [];
+let SOURCES = {}; // 各可选源的首现日期（index.json），用于跳过该日期尚不存在的文件请求
 let regions = []; // [{cc, label}]，来自 data/index.json
 let idx = -1;
 let dayData = null; // { items, hasYoungScan, entrantCount, hasWeb }
@@ -58,17 +62,26 @@ const REGION_MAP = {};
 function ageOf(a) { return a.age_days ?? 9999; }
 
 async function loadDay(date) {
-  const [ne, arb, hn, tm, ih, ph, wx, dy, hw] = await Promise.all([
+  // 可选源清单（index.json 的 sources = 各文件首现日期）：该日期尚无此文件就不发请求，
+  // 避免 404 噪音（各源是分批上线的）——比"请求了再 catch"更干净
+  const has = (key) => !SOURCES[key] || date >= SOURCES[key];
+  const opt = (key, file, fallback = null) => (has(key) ? jf(`data/${date}/${file}`).catch(() => fallback) : Promise.resolve(fallback));
+  const [ne, arb, hn, tm, ih, ph, wx, dyRaw, hw] = await Promise.all([
     jf(`data/${date}/new-entrants.json`),
-    jf(`data/${date}/arbitrage.json`).catch(() => ({ candidates: [] })),
-    jf(`data/${date}/show-hn.json`).catch(() => null), // 09-03 起才有该文件
-    jf(`data/${date}/trustmrr.json`).catch(() => null),
-    jf(`data/${date}/indiehackers.json`).catch(() => null), // 09-04 起才有该文件
-    jf(`data/${date}/producthunt.json`).catch(() => null),
-    jf(`data/${date}/wxyx.json`).catch(() => null), // 微信小游戏双榜（09-08 起）
-    jf(`data/${date}/wxyx-douyin.json`).catch(() => null), // 抖音小游戏月榜（月更）
-    jf(`data/${date}/hotwords.json`).catch(() => null), // 抖音热词 Top50（日更）
+    opt("arbitrage", "arbitrage.json", { candidates: [] }),
+    opt("show-hn", "show-hn.json"),
+    opt("trustmrr", "trustmrr.json"),
+    opt("indiehackers", "indiehackers.json"),
+    opt("producthunt", "producthunt.json"),
+    opt("wxyx", "wxyx.json"),
+    // 抖音小游戏月榜（月更）：快照只落在当月某一天，优先读根目录镜像（由管道每日同步），
+    // 旧数据日期无镜像时回退按日目录
+    jf("data/douyin-month.json", NO_STORE).catch(() => opt("wxyx-douyin", "wxyx-douyin.json")),
+    opt("hotwords", "hotwords.json"),
   ]);
+  // 月榜快照没落在该日期 → 视为无数据（翻看更早日期时不显示"当时还没抓到"的月榜）。
+  // 按日目录回退的旧文件无 snapshot_date，天然只属于该日期，直接放行。
+  const dy = dyRaw && (!dyRaw.snapshot_date || dyRaw.snapshot_date <= date) ? dyRaw : null;
   const entrants = ne.new_entrants ?? [];
   // 优先用跨区去重名单（同一 App 多区在榜只算一款）；旧日期无此字段则回退原始名单
   const young = ne.young_deduped ?? ne.young_on_charts ?? [];
@@ -147,6 +160,7 @@ async function loadDay(date) {
   const wxItem = (g, list, kind, srcLabel, rankLabel) => ({
     type: "wxgame", id: `wx-${g.pkg_name ?? g.name}`, name: g.name,
     developer: g.developer ?? null, url: g.url ?? null,
+    icon: g.icon ?? null, pkg: g.pkg_name ?? null,
     rank: g.rank ?? null, rank_delta: g.rank_delta ?? null, is_new: !!g.is_new,
     list, srcLabel, rankLabel, wx_kind: kind,
   });
@@ -175,7 +189,7 @@ async function loadDay(date) {
       hotValue: w.hot_value,
     });
   }
-  return { items, hasYoungScan: (ne.young_on_charts ?? []).length > 0, entrantCount: entrants.length, hasWeb: !!(hn || tm || ih || ph), hasWxyx: !!wx, hasWxBaseline: !!(wx?.compared_against) };
+  return { items, hasYoungScan: (ne.young_on_charts ?? []).length > 0, entrantCount: entrants.length, hasWeb: !!(hn || tm || ih || ph), hasWxyx: !!wx, hasWxBaseline: !!(wx?.compared_against), douyin: dy };
 }
 
 const homeLabel = () => REGION_MAP[home]?.label ?? home.toUpperCase();
@@ -227,8 +241,8 @@ function rowHtml(a) {
           ? `<span class="tag nothing">↓${-a.rank_delta}</span>`
           : "";
     const hot = a.hotValue != null ? ` · 热度 ${a.hotValue.toLocaleString("en-US")}` : "";
-    return `<div class="row" data-region="web">
-      <div class="c-app"><a href="${esc(a.url ?? "#")}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:wxyx:${a.id.slice(3)}`)}${delta}<span class="tag self">${esc(a.srcLabel)}</span></div>
+    return `<div class="row" data-region="web" data-item="${esc(a.id)}">
+      <div class="c-app"><a href="${esc(a.url ?? "#")}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a>${verdictChip(`web:wxyx:${a.id.slice(3)}`)}${delta}<span class="tag self">${esc(a.srcLabel)}</span></div>
       <div class="c-cat">小游戏</div>
       <div class="c-dev" title="${esc(a.developer ?? "-")}">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${esc(a.rankLabel ?? "")}${hot}</div>
@@ -236,8 +250,8 @@ function rowHtml(a) {
     </div>`;
   }
   if (a.type === "showhn") {
-    return `<div class="row" data-region="web">
-      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:show_hn:${a.id.slice(3)}`)}<span class="tag hn">Show HN</span></div>
+    return `<div class="row" data-region="web" data-item="${esc(a.id)}">
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a>${verdictChip(`web:show_hn:${a.id.slice(3)}`)}<span class="tag hn">Show HN</span></div>
       <div class="c-cat">Web</div>
       <div class="c-dev" title="${esc(a.developer ?? "—")}">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${a.points ?? 0} 分 · ${a.comments ?? 0} 评</div>
@@ -249,8 +263,8 @@ function rowHtml(a) {
     const move = a.revenue_delta != null
       ? `<span class="tag ${a.revenue_delta >= 0 ? "fresh" : "nothing"}">${a.revenue_delta >= 0 ? "+" : ""}${Math.round(a.revenue_delta * 100)}%</span>`
       : "";
-    return `<div class="row" data-region="web">
-      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:trustmrr:${a.id.slice(3)}`)}${move}<span class="tag verified">✔ 验证收入</span>${a.on_sale ? `<span class="tag sale">出售中</span>` : ""}</div>
+    return `<div class="row" data-region="web" data-item="${esc(a.id)}">
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a>${verdictChip(`web:trustmrr:${a.id.slice(3)}`)}${move}<span class="tag verified">✔ 验证收入</span>${a.on_sale ? `<span class="tag sale">出售中</span>` : ""}</div>
       <div class="c-cat" title="${esc(a.category ?? "Web 产品")}">${esc(a.category ?? "Web 产品")}</div>
       <div class="c-dev" title="收入经支付渠道验证（数据源 TrustMRR）">TrustMRR</div>
       <div class="c-rank">近30天 ${rev}</div>
@@ -260,8 +274,8 @@ function rowHtml(a) {
   if (a.type === "webopen") {
     const rev = a.revenue_monthly != null ? `自报 $${Math.round(a.revenue_monthly).toLocaleString("en-US")}/mo` : (a.source === "indiehackers" ? "自报收入未知" : "");
     const pub = a.published ? a.published.slice(0, 10) : "";
-    return `<div class="row" data-region="web">
-      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}">${esc(a.name)}</a>${verdictChip(`web:${a.source}:${a.id.slice(3)}`)}<span class="tag ${a.source === "producthunt" ? "hn" : "self"}">${esc(a.sourceLabel)}</span></div>
+    return `<div class="row" data-region="web" data-item="${esc(a.id)}">
+      <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a>${verdictChip(`web:${a.source}:${a.id.slice(3)}`)}<span class="tag ${a.source === "producthunt" ? "hn" : "self"}">${esc(a.sourceLabel)}</span></div>
       <div class="c-cat">Web</div>
       <div class="c-dev" title="${pub || "-"}">${pub || "-"}</div>
       <div class="c-rank">${esc(a.tagline ?? "")}${rev ? ` <span class="tag game">${esc(rev)}</span>` : ""}</div>
@@ -464,7 +478,7 @@ function renderHero() {
     const risers = filtered("wxmoney").slice(0, 3);
     const top = risers.length ? risers : filtered("wxboard").filter((a) => a.list === "bestsell").slice(0, 3);
     rows = top.map((a) =>
-      `<div class="panel-row"><a href="${esc(a.url ?? "#")}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="rk">${esc(a.rankLabel ?? "")}</span><span class="age ${a.wx_kind === "money" ? "fresh" : ""}">${a.is_new ? "🆕 新进" : a.rank_delta != null && a.rank_delta > 0 ? `↑${a.rank_delta}` : "—"}</span></div>`);
+      `<div class="panel-row" data-item="${esc(a.id)}"><a href="${esc(a.url ?? "#")}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a><span class="rk">${esc(a.rankLabel ?? "")}</span><span class="age ${a.wx_kind === "money" ? "fresh" : ""}">${a.is_new ? "🆕 新进" : a.rank_delta != null && a.rank_delta > 0 ? `↑${a.rank_delta}` : "—"}</span></div>`);
   } else if (platform === "web") {
     const ys = [...filtered("webrev"), ...filtered("webself")].sort(SORTS.webrev).slice(0, 3);
     rows = ys.map((a) => {
@@ -472,13 +486,14 @@ function renderHero() {
         ? `$${Math.round(a.revenue_last30d || 0).toLocaleString("en-US")}/30天`
         : `自报 $${Math.round(a.revenue_monthly || 0).toLocaleString("en-US")}/mo`;
       const kind = a.type === "webrev" ? "✔ 验证" : "自报";
-      return `<div class="panel-row"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="rk">${rev}</span><span class="age">${kind}</span></div>`;
+      return `<div class="panel-row" data-item="${esc(a.id)}"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a><span class="rk">${rev}</span><span class="age">${kind}</span></div>`;
     });
   } else {
-    rows = filtered("fresh").slice(0, 3).map((a) =>
-      `<div class="panel-row"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="rk">${esc(rankText(a))}</span><span class="age fresh">🔥 ${a.age_days}天</span></div>`);
-    if (!rows.length) rows = filtered("new").slice(0, 3).map((a) =>
-      `<div class="panel-row"><a href="${esc(storeUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="rk">${esc(rankText(a))}</span><span class="age">${a.age_days}天</span></div>`);
+    // App 侧不直跳他区 App Store（中国区打开会被区域劫持/打不开），与下方列表一致走站内详情弹窗
+    const row = (a, ageCls) =>
+      `<div class="panel-row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}"><a href="${esc(storeUrl(a))}" title="${esc(a.name)} — 站内查看详情（不跳转 App Store）">${esc(a.name)}</a><span class="rk">${esc(rankText(a))}</span><span class="age ${ageCls}">${ageCls ? "🔥 " : ""}${a.age_days}天</span></div>`;
+    rows = filtered("fresh").slice(0, 3).map((a) => row(a, "fresh"));
+    if (!rows.length) rows = filtered("new").slice(0, 3).map((a) => row(a, ""));
   }
   panel.querySelector(".panel-body").innerHTML = rows.length ? rows.join("") : `<div class="panel-empty">今日暂无${platform === "web" ? " Web 收入信号" : platform === "mini" ? "小游戏信号" : "赚钱信号"}</div>`;
   panel.querySelector(".panel-title").textContent = `今日焦点 · ${platform === "web" ? "收入信号" : platform === "mini" ? "小游戏榜" : "赚钱信号"} · ${dates[idx]}`;
@@ -571,7 +586,7 @@ function syncChips() {
 
 async function init() {
   // 结论层快照(失败不阻塞页面,只是没有 chip)
-  VERDICTS = await jf("data/insights.json").then((d) => d.verdicts ?? {}).catch(() => null);
+  VERDICTS = await jf("data/insights.json", NO_STORE).then((d) => d.verdicts ?? {}).catch(() => null);
   // 平台切换的滚动跟随:首屏 Hero 大按钮可见时导航栏切换器隐藏;滚过首屏后滑入右上角,回滚到顶自动隐藏
   const heroSeg = document.querySelector(".seg-hero");
   if (heroSeg && "IntersectionObserver" in window) {
@@ -583,8 +598,8 @@ async function init() {
     addEventListener("scroll", onScroll, { passive: true });
     onScroll();
   }
-  const cfg = await jf("data/index.json");
-  if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; }
+  const cfg = await jf("data/index.json", NO_STORE);
+  if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; SOURCES = cfg.sources ?? {}; }
   for (const r of regions) REGION_MAP[r.cc] = r;
   // 我的市场选择器
   const homeSel = $("#homeSel");
@@ -667,16 +682,24 @@ async function init() {
   });
   $("#search")?.addEventListener("input", (e) => { query = e.target.value; renderList(); renderStats(); renderHero(); });
 
-  // 行内点击 App 名 → 站内详情弹窗（绕开 App Store 的区域劫持）
-  $("#list")?.addEventListener("click", (e) => {
-    const a = e.target.closest(".c-app a");
-    if (!a || !a.href.includes("apps.apple.com")) return;
-    const row = a.closest(".row");
-    const id = row?.dataset.id, r = row?.dataset.region;
-    if (!id) return;
-    e.preventDefault();
-    openDetail(id, r || "us");
-  });
+  // 点行名 → 站内详情弹窗：App 走 iTunes 实时详情，Web / 小游戏走站内快照详情。
+  // 只拦「行名」链接（.c-app / .panel-row 的直接子 <a>）：行内其它外链（国区疑似同类、已上架区域等）保持默认行为。
+  const activateRow = (e) => {
+    const a = e.target.closest("a");
+    if (!a) return;
+    const host = a.parentElement;
+    if (!host || !(host.classList.contains("c-app") || host.classList.contains("panel-row"))) return;
+    const row = a.closest("[data-item], [data-id]");
+    if (!row) return;
+    const itemId = row.dataset.item;
+    if (itemId) {
+      const it = dayData?.items?.find((x) => x.id === itemId);
+      if (it) { e.preventDefault(); if (it.type === "wxgame") openMiniDetail(it); else openWebDetail(it); return; }
+    }
+    if (row.dataset.id) { e.preventDefault(); openDetail(row.dataset.id, row.dataset.region || "us"); }
+  };
+  $("#list")?.addEventListener("click", activateRow);
+  $("#heroPanel")?.addEventListener("click", activateRow);
 
   const modal = $("#modal");
   // 「口径与边界」：导航按钮 → 弹窗（复用详情弹窗的焦点圈定 / Esc / 遮罩关闭）
@@ -754,13 +777,146 @@ function detailShell(m, region) {
   <div class="d-note">详情实时读取自 Apple iTunes 官方接口。区域按钮指向对应商店网页；若与你 Apple ID 区域不同，手机上可能提示不可用，建议在浏览器中查看网页版。</div>`;
 }
 
-async function openDetail(id, region) {
-  const body = $("#modalBody");
+// ===== 站内详情弹窗：Web / 小游戏（只用站内每日快照渲染，不跳第三方） =====
+function openModalShell() {
   $("#modal").hidden = false;
   document.body.classList.add("modal-open");
   lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-  const closer = $("#modalClose");
-  if (closer) closer.focus({ preventScroll: true });
+  $("#modalClose")?.focus({ preventScroll: true });
+}
+
+function detailHead({ icon, name, sub, tags = [] }) {
+  const thumb = icon
+    ? `<img src="${esc(icon)}" alt="${esc(name)} 图标" referrerpolicy="no-referrer"
+         onerror="this.outerHTML='<div class=\\'d-icon-ph\\'>${esc((name ?? "?").slice(0, 1))}</div>'">`
+    : `<div class="d-icon-ph">${esc((name ?? "?").slice(0, 1))}</div>`;
+  return `<div class="d-head">
+    ${thumb}
+    <div class="d-title">
+      <h3>${esc(name ?? "-")}</h3>
+      <div class="d-dev">${esc(sub ?? "-")}</div>
+      ${tags.length ? `<div class="d-meta">${tags.join("")}</div>` : ""}
+    </div>
+  </div>`;
+}
+
+const kvRow = (label, value) => `<div class="d-kv-row"><span>${esc(label)}</span><b>${value}</b></div>`;
+
+// 结论层理由（insights.json）：把"为什么值得看"带进详情，而不是只给一行数据
+function verdictSection(key) {
+  const v = VERDICTS?.[key];
+  if (!v || v.v === "skip") return "";
+  return `<div class="d-section"><h4>结论 · ${v.v === "build" ? "★ " + VERDICT_LABEL.build : "△ " + VERDICT_LABEL.watch}</h4>
+    <div class="d-desc">${esc(v.why ?? "")}</div></div>`;
+}
+
+const WX_LIST_META = {
+  bestsell: { label: "微信小游戏畅销榜", caliber: "应用宝官方榜单快照。畅销榜只出名次、无流水金额，属「排名 = 收入代理」的估算档信号。" },
+  newgame: { label: "微信小游戏新游榜", caliber: "应用宝官方新游榜快照，反映近期上架并在榜的新面孔。" },
+  douyin: { label: "抖音小游戏月榜", caliber: "抖音无官方公开收入榜；ADX（DataEye）月度 Top100 经 GameLook 发布，此处摘要引用 Top10。" },
+  hotword: { label: "抖音热词", caliber: "抖音官方热榜中浮出的游戏/小游戏相关词，热值为官方口径——选题风向参考。" },
+};
+
+// 近 N 天在榜轨迹：日流给不出的「持续性」证据（跨日快照在站内）
+async function loadWxTrack(item, holder) {
+  const days = dates.filter((d) => d <= dates[idx] && (!SOURCES.wxyx || d >= SOURCES.wxyx)).slice(-7);
+  const rows = await Promise.all(days.map(async (d) => {
+    const j = await jf(`data/${d}/wxyx.json`).catch(() => null);
+    const arr = item.list === "newgame" ? j?.new_games : j?.bestsell;
+    const g = (arr ?? []).find((x) => x.pkg_name === item.pkg);
+    return g ? { d, rank: g.rank, delta: g.rank_delta ?? null, isNew: !!g.is_new } : null;
+  }));
+  if (!holder.isConnected) return; // 用户已关闭弹窗
+  const list = rows.filter(Boolean);
+  if (!list.length) {
+    holder.innerHTML = `<div class="d-note">暂无历史快照（该榜从 09-07 起开始采集）。</div>`;
+    return;
+  }
+  const best = Math.min(...list.map((r) => r.rank));
+  holder.innerHTML = `<div class="d-note">近 ${days.length} 天窗口内在榜 ${list.length} 天，最好名次 #${best}。</div>
+    <div class="d-track">${list.map((r) => `<span class="d-track-item"><b>${esc(r.d.slice(5))}</b> #${r.rank}${
+      r.isNew ? " 🆕" : r.delta != null && r.delta > 0 ? ` ↑${r.delta}` : r.delta != null && r.delta < 0 ? ` ↓${-r.delta}` : ""
+    }</span>`).join("")}</div>`;
+}
+
+function openMiniDetail(a) {
+  openModalShell();
+  const meta = WX_LIST_META[a.list] ?? { label: a.srcLabel ?? "小游戏榜", caliber: "" };
+  const tags = [];
+  if (a.rank != null) tags.push(`<span>${esc(meta.label)} <b>#${a.rank}</b></span>`);
+  if (a.hotValue != null) tags.push(`<span>热值 <b>${fmtNum(a.hotValue)}</b></span>`);
+  if (a.rank_delta != null) tags.push(`<span>较上次 <b>${a.rank_delta > 0 ? `↑${a.rank_delta}` : a.rank_delta < 0 ? `↓${-a.rank_delta}` : "持平"}</b></span>`);
+  else if (a.is_new) tags.push(`<span><b>🆕 新进榜</b></span>`);
+
+  let html = detailHead({ icon: a.icon, name: a.name, sub: a.developer ?? "未知开发商", tags });
+  html += verdictSection(`web:wxyx:${a.id.slice(3)}`);
+
+  // 抖音月榜：把整份 Top10 摊在站内（原文只作溯源链接）
+  if (a.list === "douyin") {
+    const dy = dayData?.douyin;
+    if (dy?.top10?.length) {
+      html += `<div class="d-section"><h4>${esc(dy.month)} 月榜 Top10（ADX 口径）</h4>
+        <ol class="d-list">${dy.top10.map((n) => `<li>${esc(n)}</li>`).join("")}</ol></div>`;
+    }
+  }
+  if (a.list === "bestsell" || a.list === "newgame") {
+    html += `<div class="d-section"><h4>近 7 天在榜轨迹</h4><div id="dTrack"><div class="d-loading">查询历史快照…</div></div></div>`;
+  }
+  html += `<div class="d-section"><h4>口径说明</h4><div class="d-note">${esc(meta.caliber)}</div>
+    <div class="d-src">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">榜单原始页面 ↗</a>` : ""}</div></div>`;
+  $("#modalBody").innerHTML = html;
+
+  if (a.list === "bestsell" || a.list === "newgame") {
+    const holder = $("#dTrack");
+    if (holder) loadWxTrack(a, holder).catch(() => { holder.innerHTML = `<div class="d-note">历史快照读取失败。</div>`; });
+  }
+}
+
+const WEB_SRC_META = {
+  trustmrr: { label: "TrustMRR", caliber: "收入经 Stripe / RevenueCat 等支付渠道验证（revenue_verified=true），数据源每小时更新；按来源 AUP 仅作摘要引用并链回原站。" },
+  indiehackers: { label: "Indie Hackers", caliber: "收入为开发者自报（revenue_verified=false），水分大、仅作线索，勿与验证档混淆。" },
+  producthunt: { label: "Product Hunt", caliber: "社区自荐 launch，说明有产品动态，不代表有收入。" },
+  show_hn: { label: "Hacker News · Show HN", caliber: "社区发布与讨论热度（分数/评论），热度 ≠ 收入。" },
+};
+
+function openWebDetail(a) {
+  openModalShell();
+  const tags = [];
+  let rows = "";
+  let extra = "";
+
+  if (a.type === "webrev") {
+    tags.push(`<span>近 30 天收入 <b>$${fmtNum(Math.round(a.revenue_last30d ?? 0))}</b></span>`);
+    if (a.revenue_delta != null) tags.push(`<span>变动 <b>${a.revenue_delta >= 0 ? "+" : ""}${Math.round(a.revenue_delta * 100)}%</b></span>`);
+    if (a.on_sale) tags.push(`<span><b>出售中</b></span>`);
+    rows = kvRow("分类", esc(a.category ?? "-"))
+      + (a.prev_revenue_last30d != null ? kvRow("变动前", `$${fmtNum(Math.round(a.prev_revenue_last30d))}`) : "")
+      + kvRow("可信度", "✔ 支付渠道验证");
+  } else if (a.type === "showhn") {
+    tags.push(`<span>热度 <b>${fmtNum(a.points)} 分 · ${fmtNum(a.comments)} 评</b></span>`);
+    rows = kvRow("发布", `${a.age_days ?? "-"} 天前`) + kvRow("可信度", "社区热度（非收入）");
+    if (a.hn_url) extra = `<div class="d-src"><a href="${esc(a.hn_url)}" target="_blank" rel="noopener">HN 讨论帖 ↗</a>${a.url && a.url !== a.hn_url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">产品页 ↗</a>` : ""}</div>`;
+  } else {
+    const isIH = a.source === "indiehackers";
+    if (isIH) tags.push(`<span>自报月收入 <b>${a.revenue_monthly != null ? "$" + fmtNum(Math.round(a.revenue_monthly)) + "/mo" : "未知"}</b></span>`);
+    if (a.published) tags.push(`<span>发布 <b>${esc(a.published.slice(0, 10))}</b></span>`);
+    rows = kvRow("来源", esc(a.sourceLabel ?? "-")) + kvRow("可信度", isIH ? "开发者自报（未验证）" : "社区自荐（非收入）");
+  }
+
+  const srcMeta = WEB_SRC_META[a.source] ?? { label: a.sourceLabel ?? "Web 产品", caliber: "" };
+  let html = detailHead({ icon: null, name: a.name, sub: srcMeta.label, tags });
+  html += verdictSection(a.type === "webrev" ? `web:trustmrr:${a.id.slice(3)}` : a.type === "showhn" ? `web:show_hn:${a.id.slice(3)}` : `web:${a.source}:${a.id.slice(3)}`);
+  if (a.tagline) html += `<div class="d-section"><h4>一句话简介</h4><div class="d-desc">${esc(a.tagline)}</div></div>`;
+  html += `<div class="d-section"><h4>关键信息</h4><div class="d-kv">${rows}</div>${extra}</div>`;
+  html += `<div class="d-section"><h4>口径说明</h4><div class="d-note">${esc(srcMeta.caliber)}</div>
+    <div class="d-src">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">原始页面 ↗</a>` : ""}</div></div>`;
+  html += `<div class="d-note">详情由站内每日快照渲染；外链仅供溯源，不影响站内阅读。</div>`;
+  $("#modalBody").innerHTML = html;
+}
+
+async function openDetail(id, region) {
+  const body = $("#modalBody");
+  openModalShell();
   body.innerHTML = `<div class="d-loading">正在从 App Store 读取详情…</div>`;
   let m;
   try {

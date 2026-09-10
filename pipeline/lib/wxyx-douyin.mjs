@@ -74,6 +74,25 @@ async function findSnapshotByMonth(dataRoot, month) {
   return null;
 }
 
+// 月更快照只落在当月某一天：前端按「当天目录」取 wxyx-douyin.json 会 404。
+// 在 data 根目录镜像一份最新快照，前端只读根目录这一份（与 index.json / insights.json 同模式）。
+export async function syncDouyinMonthFile(dataRoot) {
+  const dirs = (await readdir(dataRoot, { withFileTypes: true }))
+    .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(d.name))
+    .map((d) => d.name)
+    .sort();
+  for (const dir of dirs.reverse()) {
+    try {
+      const j = JSON.parse(await readFile(join(dataRoot, dir, "wxyx-douyin.json"), "utf8"));
+      // snapshot_date：快照首次落盘所在的日期目录。前端据此判断"该日期是否已有这份月榜"，
+      // 翻看更早日期时不会显示出当时尚未抓取的数据。
+      await writeFile(join(dataRoot, "douyin-month.json"), JSON.stringify({ ...j, snapshot_date: dir }, null, 1));
+      return j.month;
+    } catch { /* 该日无文件继续回溯 */ }
+  }
+  return null;
+}
+
 export async function runWxyxDouyin(dataRoot, today) {
   const searchHtml = await fetchHtml(SEARCH_URL);
   const article = findArticle(searchHtml);

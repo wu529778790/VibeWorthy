@@ -26,6 +26,10 @@ const BRAND_FRAGMENTS = [
   "iqiyi", "微博", "weibo", "搜狐", "sohu", "拼多多", "pinduoduo", "京东", "携程", "trip.com",
   "滴滴", "didi", "美团", "meituan", "心动网络", "tap4fun", "智明星通", "乐元素",
   "happy elements", "camel games", "elex",
+  // 2026-09-10 复盘补漏（日更报告实测漏网的知名公司）
+  "chipotle", "pokemon", "ポケモン", "阪急阪神", "hana securities", "x corp", "brew culture",
+  "sunsoft", "devsisters", "snow corporation", "qualiarts", "farlight", "hortor", "taomee",
+  "playdigious", "curve digital",
 ];
 
 // developer_app_count：名下 App 数（仅对当日扫描过的少数条目已知）。

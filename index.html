@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://vibeworthy.shenzjd.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <!--CF_BEACON-->
-<link rel="stylesheet" href="assets/style.css?v=22">
+<link rel="stylesheet" href="assets/style.css?v=26">
 </head>
 <body>
 
@@ -153,12 +153,15 @@
 
 <div class="modal" id="modal" hidden>
   <div class="modal-backdrop" id="modalBackdrop"></div>
-  <div class="modal-card" role="dialog" aria-modal="true" aria-label="详情">
+  <!-- shell 只做定位、不滚动；卡片滚动时关闭按钮固定不动 -->
+  <div class="modal-shell" role="dialog" aria-modal="true" aria-label="详情">
+    <div class="modal-card">
+      <div id="modalBody"><div class="loading-note">加载详情…</div></div>
+    </div>
     <button class="icon-btn modal-close" id="modalClose" aria-label="关闭">✕</button>
-    <div id="modalBody"><div class="loading-note">加载详情…</div></div>
   </div>
 </div>
 
-<script src="assets/app.js?v=18"></script>
+<script src="assets/app.js?v=22"></script>
 </body>
 </html>

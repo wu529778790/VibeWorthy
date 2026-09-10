@@ -38,10 +38,12 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
     for (const a of ne?.young_deduped ?? []) {
       if (a.tier === "brand") continue;
       const bucket = a.brand_new ? fresh : money;
+      // 以最新一天的快照为准：与日更报告口径一致，且最新年龄最准
+      // （预售 App 会提前上榜，早期快照的 age_days 被钳为 0，取首日会显示假 0 天）
       const cur = bucket.get(a.id) ?? { app: a, days: 0, best_rank: a.rank ?? 999 };
       cur.days += 1;
       cur.best_rank = Math.min(cur.best_rank, a.rank ?? 999);
-      if ((a.age_days ?? 999) < (cur.app.age_days ?? 999)) cur.app = a; // 展示最早那天（上架天数最准）
+      cur.app = a;
       bucket.set(a.id, cur);
     }
   }
@@ -132,14 +134,15 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
   }
 
   // —— 小游戏（管道 E）：微信畅销榜按 pkg 跨日聚合（在榜天数 = 榜单复利信号），抖音月榜快照
-  const wxGames = new Map(); // pkg → { game, days, best_rank, latest_delta, first_new }
+  const wxGames = new Map(); // pkg → { game, days, best_rank, latest_delta, new_confirmed }
   for (const day of week) {
     const wj = await readJson(join(dataRoot, day, "wxyx.json"));
     for (const g of wj?.bestsell ?? []) {
-      const cur = wxGames.get(g.pkg_name) ?? { game: g, days: 0, best_rank: g.rank ?? 999, latest_delta: null, first_new: false };
+      const cur = wxGames.get(g.pkg_name) ?? { game: g, days: 0, best_rank: g.rank ?? 999, latest_delta: null, new_confirmed: false };
       cur.days += 1;
       cur.best_rank = Math.min(cur.best_rank, g.rank ?? 999);
-      if (g.is_new) cur.first_new = true;
+      // 只信"有比对基线那天"的 is_new：管道首日无历史快照时全体 is_new=true，是假新进榜
+      if (g.is_new && wj.compared_against) cur.new_confirmed = true;
       cur.latest_delta = g.is_new ? null : (g.rank_delta ?? cur.latest_delta);
       if (day >= (cur.last_day ?? "")) { cur.last_day = day; cur.game = g; }
       wxGames.set(g.pkg_name, cur);
@@ -156,7 +159,7 @@ export async function buildWeeklyDigest(dataRoot, today, { windowDays = 7 } = {}
       (r) => r.game.developer ?? "-",
       (r) => `#${r.game.rank}`,
       (r) => `${r.days} 天`,
-      (r) => r.first_new ? "🆕 本周新进榜" : r.latest_delta == null ? "—" : r.latest_delta > 0 ? `↑${r.latest_delta}` : r.latest_delta < 0 ? `↓${-r.latest_delta}` : "持平",
+      (r) => r.new_confirmed ? "🆕 本周新进榜" : r.latest_delta == null ? "—" : r.latest_delta > 0 ? `↑${r.latest_delta}` : r.latest_delta < 0 ? `↓${-r.latest_delta}` : "持平",
     ]));
     const dyw = await (async () => {
       for (const day of [...week].reverse()) {

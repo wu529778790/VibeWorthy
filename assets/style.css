@@ -285,17 +285,23 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .d-about li b { color: var(--text); font-weight: 600; }
 
 /* 详情弹窗 */
-.modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; }
+/* grid-template-columns 显式给 1fr：否则 auto 列会被弹窗内容的 max-content 撑宽，
+   窄屏（手机）下卡片不收缩、溢出视口 */
+.modal { position: fixed; inset: 0; z-index: 100; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 20px; }
 .modal[hidden] { display: none; }
 .modal-backdrop { position: absolute; inset: 0; background: var(--backdrop); backdrop-filter: blur(6px); }
+/* shell 与卡片同尺寸但不滚动：滚动只发生在 .modal-card 内，
+   关闭按钮定位在 shell 上，长内容滚到底也始终可见。
+   注意 width 用 100% + max-width：min(860px,100%) 在 grid 里会按 max-content 把宽度撑爆 */
+.modal-shell { position: relative; width: 100%; max-width: 860px; }
 .modal-card {
-  position: relative; width: min(860px, 100%); max-height: 88vh; overflow-y: auto;
+  width: 100%; max-height: 88vh; overflow-y: auto;
   overscroll-behavior: contain;
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-card);
   padding: 30px 32px;
 }
 body.modal-open { overflow: hidden; }
-.modal-close { position: absolute; top: 14px; right: 14px; }
+.modal-close { position: absolute; top: 14px; right: 14px; z-index: 3; }
 .d-head { display: flex; gap: 18px; align-items: flex-start; padding-right: 30px; }
 .d-head img { width: 92px; height: 92px; border-radius: 18px; background: var(--panel-2); }
 .d-title h3 { font-size: 21px; letter-spacing: -0.01em; }
@@ -319,6 +325,24 @@ body.modal-open { overflow: hidden; }
 .d-region.ok a { color: inherit; }
 .d-note { margin-top: 20px; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); padding-top: 14px; }
 .d-loading { color: var(--muted); padding: 8px 0; }
+/* Web / 小游戏站内详情（无图标时用首字母占位；kv/轨迹/列表为站内快照专有区块） */
+.d-icon-ph {
+  flex: none; width: 92px; height: 92px; border-radius: 18px; background: var(--panel-2);
+  display: grid; place-items: center; font-size: 34px; font-weight: 700; color: var(--muted);
+  border: 1px solid var(--line);
+}
+.d-kv { display: flex; flex-direction: column; gap: 9px; }
+.d-kv-row { display: flex; gap: 14px; font-size: 13.5px; align-items: baseline; }
+.d-kv-row > span { color: var(--muted); min-width: 74px; flex: none; }
+.d-kv-row > b { font-weight: 600; }
+.d-track { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.d-track-item {
+  display: inline-flex; gap: 6px; align-items: baseline; padding: 5px 10px;
+  border: 1px solid var(--line); border-radius: var(--radius-ctl); font-size: 12.5px; color: var(--muted);
+}
+.d-track-item b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.d-list { padding-left: 22px; list-style: decimal; font-size: 14px; line-height: 1.95; }
+.d-src { margin-top: 12px; display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; }
 
 /* 页脚 */
 .footer { border-top: 1px solid var(--line); margin-top: 80px; }

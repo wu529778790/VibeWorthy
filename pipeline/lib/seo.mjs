@@ -20,6 +20,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { REGIONS } from "../regions.mjs";
 import { collectWeekly, rankDays } from "./newsletter.mjs";
+import { parseFrontMatter, renderMarkdown } from "./markdown.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SITE = (process.env.SITE_URL ?? "https://vibeworthy.shenzjd.com").replace(/\/+$/, "");
@@ -97,6 +98,7 @@ ${GEN_MARK}
   <nav>
     <a href="/">今日情报</a>
     <a href="/weekly/">每周精选</a>
+    <a href="/articles/">文章</a>
     <a href="/daily/">历史日报</a>
     <a href="/chart/">榜单存档</a>
   </nav>
@@ -108,7 +110,7 @@ ${body}
 <footer class="seo-foot">
   <p>数据来自 Apple 官方榜单 RSS 与 Search API、Hacker News、TrustMRR、Indie Hackers、Product Hunt、微信小游戏官方榜（应用宝）、抖音热榜，每天北京时间 04:00 自动抓取归档。赚钱证据分三档：<b>验证</b>（榜单上榜 / 支付渠道验证）· <b>自报</b>（Indie Hackers，未验证）· <b>估算</b>（榜单排名代理）。</p>
   <p class="seo-foot-links">
-    <a href="/">今日情报</a> · <a href="/weekly/">每周精选</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">榜单存档</a> ·
+    <a href="/">今日情报</a> · <a href="/weekly/">每周精选</a> · <a href="/articles/">文章</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">榜单存档</a> ·
     <a href="/data/new.xml">RSS·新动态</a> · <a href="/data/signals.xml">RSS·赚钱信号</a> ·
     <a href="/data/arbitrage.xml">RSS·搬运机会</a> · <a href="/data/web.xml">RSS·Web 动态</a>
   </p>
@@ -591,13 +593,115 @@ function renderWeeklyIndexPage({ weeks, counts }) {
   });
 }
 
+// ===== 内容层：手写文章（content/*.md，front matter 驱动）=====
+// 为什么需要：pSEO 页面覆盖的是「榜单 / 日期」这类长尾，但拿不到外链、也建立不了专业可信度。
+// 文章是唯一能被别人主动链接的资产，所以它与数据页是两条腿。
+async function loadArticles(contentDir) {
+  const files = (await readdir(contentDir, { withFileTypes: true }).catch(() => []))
+    .filter((e) => e.isFile() && e.name.endsWith(".md"))
+    .map((e) => e.name);
+  const out = [];
+  for (const f of files) {
+    const raw = await readFile(join(contentDir, f), "utf8").catch(() => null);
+    if (raw == null) continue;
+    const { meta, body } = parseFrontMatter(raw);
+    // 缺 title 或标了 draft: true 的文件一律不发布（草稿放 content/drafts/ 更稳妥）
+    if (!meta.title || String(meta.draft).toLowerCase() === "true") continue;
+    const slug = f.replace(/\.md$/, "");
+    const chars = body.replace(/\s/g, "").length;
+    out.push({
+      slug,
+      title: meta.title,
+      date: meta.date ?? "",
+      description: meta.description ?? "",
+      tags: (meta.tags ?? "").split(/[,，]/).map((s) => s.trim()).filter(Boolean),
+      html: renderMarkdown(body),
+      minutes: Math.max(1, Math.round(chars / 400)),
+      path: `/articles/${slug}/`,
+    });
+  }
+  return out.sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.slug.localeCompare(b.slug));
+}
+
+const articleJsonLd = (a) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: a.title,
+  description: a.description || a.title,
+  inLanguage: "zh-CN",
+  mainEntityOfPage: `${SITE}${a.path}`,
+  ...(a.date ? { datePublished: a.date, dateModified: a.date } : {}),
+  ...(a.tags.length ? { keywords: a.tags.join(", ") } : {}),
+  author: { "@type": "Organization", name: "VibeWorthy", url: `${SITE}/` },
+  publisher: { "@type": "Organization", name: "VibeWorthy", logo: { "@type": "ImageObject", url: `${SITE}/assets/favicon.svg` } },
+});
+
+// 文章结尾的「边看边验」：把内容流量导向数据页（内链同时也是给爬虫的路径）
+const RELATED_LINKS = `<div class="seo-more seo-related">边看边验：<a href="/weekly/">每周精选</a>（本周持续在榜的信号） · <a href="/daily/">历史日报</a> · <a href="/chart/">8 区榜单存档</a></div>`;
+
+function renderArticlePage({ a, prev, next }) {
+  const body = `<article class="seo-article">
+<h1>${esc(a.title)}</h1>
+<p class="seo-article-meta">${a.date ? `<time datetime="${esc(a.date)}">${esc(a.date)}</time> · ` : ""}阅读约 ${a.minutes} 分钟${a.tags.length ? ` · ${a.tags.map((t) => esc(t)).join(" / ")}` : ""}</p>
+${a.description ? `<p class="seo-lead">${esc(a.description)}</p>` : ""}
+<div class="seo-prose">
+${a.html}
+</div>
+</article>
+${RELATED_LINKS}
+<div class="seo-daynav">
+  ${prev ? `<a href="${prev.path}">← ${esc(prev.title)}</a>` : `<span class="off">← 没有更新的文章</span>`}
+  <a href="/articles/">全部文章</a>
+  ${next ? `<a href="${next.path}">${esc(next.title)} →</a>` : `<span class="off">没有更早的文章 →</span>`}
+</div>`;
+  return shell({
+    title: `${a.title} - VibeWorthy`,
+    description: a.description || a.title,
+    path: a.path,
+    body,
+    jsonLd: [articleJsonLd(a)],
+    crumbs: [{ name: "VibeWorthy", path: "/" }, { name: "文章", path: "/articles/" }, { name: a.title, path: a.path }],
+  });
+}
+
+function renderArticlesHubPage({ articles }) {
+  const rows = articles.map((a) => `<li>
+<a class="seo-post-title" href="${a.path}">${esc(a.title)}</a>
+<span class="seo-meta">${esc(a.date)} · 阅读约 ${a.minutes} 分钟${a.tags.length ? ` · ${a.tags.map((t) => esc(t)).join(" / ")}` : ""}</span>
+${a.description ? `<p class="seo-empty">${esc(a.description)}</p>` : ""}</li>`).join("");
+  const title = "文章：App 榜单选品与跨区搬运的方法论";
+  const description = `VibeWorthy 的方法论文章：怎么用公开榜单判断一个 App 是不是真在赚钱、跨区搬运怎么找市场空缺、以及用榜单数据做选品时最容易踩的坑。全部基于本站每天在跑的公开数据管道。`;
+  const body = `<h1>文章 · 用公开数据做选品</h1>
+<p class="seo-lead">这些文章解释的是本站数据页背后的判断标准：榜单名次到底在测什么、哪些信号算赚钱证据、
+跨区上架矩阵怎么读、以及哪些看起来像机会的东西其实是陷阱。
+所有结论都来自每天在跑的公开数据管道，不做「爆款预测」这类无法验证的判断。</p>
+<ul class="seo-posts">${rows || `<li><p class="seo-empty">还没有文章。</p></li>`}</ul>
+<p class="seo-more">配套数据页：<a href="/weekly/">每周精选</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">8 区榜单存档</a> · <a href="/">今日交互版</a></p>`;
+  return shell({
+    title, description, path: "/articles/", body,
+    jsonLd: [{
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      name: "VibeWorthy 文章",
+      url: `${SITE}/articles/`,
+      inLanguage: "zh-CN",
+      blogPost: articles.map((a) => ({
+        "@type": "BlogPosting", headline: a.title, url: `${SITE}${a.path}`, ...(a.date ? { datePublished: a.date } : {}),
+      })),
+    }],
+    crumbs: [{ name: "VibeWorthy", path: "/" }, { name: "文章", path: "/articles/" }],
+  });
+}
+
 // ===== sitemap =====
-function buildSitemap({ dates, chartLatest, weeks }) {
+function buildSitemap({ dates, chartLatest, weeks, articles }) {
   const url = (loc, { changefreq, priority, lastmod } = {}) =>
     `  <url>\n    <loc>${esc(loc)}</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ""}${changefreq ? `    <changefreq>${changefreq}</changefreq>\n` : ""}${priority ? `    <priority>${priority}</priority>\n` : ""}  </url>`;
   const items = [
     url(`${SITE}/`, { changefreq: "daily", priority: "1.0", lastmod: dates.at(-1) }),
     url(`${SITE}/weekly/`, { changefreq: "weekly", priority: "0.8", lastmod: dates.at(-1) }),
+    url(`${SITE}/articles/`, { changefreq: "weekly", priority: "0.8", lastmod: articles[0]?.date || dates.at(-1) }),
+    ...articles.map((a) => url(`${SITE}${a.path}`, { changefreq: "monthly", priority: "0.7", lastmod: a.date || undefined })),
     url(`${SITE}/daily/`, { changefreq: "daily", priority: "0.8", lastmod: dates.at(-1) }),
     ...dates.map((d) => url(`${SITE}/daily/${d}/`, { changefreq: "monthly", priority: "0.6", lastmod: d })),
     ...[...weeks.entries()].map(([k, days]) => url(`${SITE}/weekly/${k}/`, { changefreq: "weekly", priority: "0.7", lastmod: days.at(-1) })),
@@ -631,7 +735,7 @@ ${col("🔥 赚钱信号", g.fresh, simpleApp)}
 ${col("🌍 搬运机会", g.opps, (r) => `<li><a href="https://apps.apple.com/${esc(r.source_region ?? "us")}/app/id${esc(r.id)}" target="_blank" rel="noopener">${esc(r.name)}</a><span class="seo-meta">可执行度 ${esc(r.score ?? "-")}/10 · ${esc(r.arbitrage_hint)}</span></li>`, 6)}
 ${col("🎮 小游戏", g.wxBoard, (x) => `<li><a href="${esc(x.url ?? "#")}" target="_blank" rel="noopener">${esc(x.name)}</a><span class="seo-meta">畅销榜 #${esc(x.rank)}${x.developer ? ` · ${esc(x.developer)}` : ""}</span></li>`, 6)}
 </div>
-<p class="seo-more"><a href="/daily/${latest}/">查看 ${latest} 完整日报 →</a> · <a href="/weekly/${isoWeek(latest)}/">本周精选</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">8 区榜单存档</a></p>
+<p class="seo-more"><a href="/daily/${latest}/">查看 ${latest} 完整日报 →</a> · <a href="/weekly/${isoWeek(latest)}/">本周精选</a> · <a href="/articles/">方法论文章</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">8 区榜单存档</a></p>
 </section>
 ${HOME_END}`;
 }
@@ -731,25 +835,41 @@ export async function buildSeo({ dataRoot, today, dates, insights }) {
   await writeFile(weekCountsFile, JSON.stringify(weekCounts, null, 1));
   await writeFile(join(pagesRoot, "weekly", "index.html"), renderWeeklyIndexPage({ weeks, counts: weekCounts }));
 
-  // 4) sitemap（放数据卷根：与 RSS 同级，nginx 直接 alias 到 /sitemap.xml）
-  await writeFile(join(dataRoot, "sitemap.xml"), buildSitemap({ dates: allDates, chartLatest, weeks }));
+  // 4) 内容层：手写文章（整档重写；content/ 里的 .md 改了，下次运行即生效）
+  const articles = await loadArticles(join(ROOT, "content"));
+  await mkdir(join(pagesRoot, "articles"), { recursive: true });
+  for (let i = 0; i < articles.length; i += 1) {
+    const a = articles[i];
+    await mkdir(join(pagesRoot, "articles", a.slug), { recursive: true });
+    await writeFile(
+      join(pagesRoot, "articles", a.slug, "index.html"),
+      renderArticlePage({ a, prev: articles[i - 1] ?? null, next: articles[i + 1] ?? null }),
+    );
+  }
+  await writeFile(join(pagesRoot, "articles", "index.html"), renderArticlesHubPage({ articles }));
 
-  // 5) 首页「今日文字版」快照（写回 index.html 的标记区间）
+  // 5) sitemap（放数据卷根：与 RSS 同级，nginx 直接 alias 到 /sitemap.xml）
+  await writeFile(join(dataRoot, "sitemap.xml"), buildSitemap({ dates: allDates, chartLatest, weeks, articles }));
+
+  // 6) 首页「今日文字版」快照（写回 index.html 的标记区间）
   const home = await injectHome(await renderHomeSnapshot({ dataRoot, latest: allDates.at(-1), sources, verdicts }));
 
   // 本次运行「内容有变化」的 URL：交给收录提交（IndexNow / 百度主动推送）
   const urls = [
     `${SITE}/`,
     `${SITE}/weekly/`,
+    `${SITE}/articles/`,
     `${SITE}/daily/`,
     `${SITE}/chart/`,
     `${SITE}/daily/${today}/`,
+    ...articles.map((a) => `${SITE}${a.path}`),
     ...[...weeks.keys()].map((k) => `${SITE}/weekly/${k}/`),
     ...Object.keys(chartLatest).flatMap((cc) => CHART_ORDER.map((c) => `${SITE}/chart/${cc}/${c}/`)),
   ];
 
   return {
     daily, chart, weekly,
+    articles: articles.length,
     dates: allDates.length,
     home: home.skipped ? `跳过（${home.skipped}）` : home.changed ? "已更新" : "无变化",
     urls,

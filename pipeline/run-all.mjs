@@ -424,7 +424,7 @@ export async function main() {
   console.log(`[${today}] SEO 静态页…`);
   try {
     const seo = await buildSeo({ dataRoot: DATA_ROOT, today, dates, insights });
-    console.log(`  日报 ${seo.daily} 页 / 榜单 ${seo.chart} 页 / 周报 ${seo.weekly} 页（归档共 ${seo.dates} 天）/ sitemap 已重生成 / 首页文字版：${seo.home}`);
+    console.log(`  日报 ${seo.daily} 页 / 榜单 ${seo.chart} 页 / 周报 ${seo.weekly} 页 / 文章 ${seo.articles} 篇（归档共 ${seo.dates} 天）/ sitemap 已重生成 / 首页文字版：${seo.home}`);
     // 收录提交：把本次变化的 URL 推给搜索引擎（IndexNow 即时收录 + 百度主动推送）。
     // 只在 CI 或显式 SEO_SUBMIT=1 时真正发起——本地跑管道不该去骚扰搜索引擎。
     try {

@@ -125,3 +125,51 @@
   .seo-body .seo-main { padding: 20px 16px 48px; }
   .seo-snapshot { padding: 18px 16px; }
 }
+
+/* ===== 文章（/articles/）：正文字号比数据页大一点，行宽收窄到好读的区间 ===== */
+.seo-article { max-width: 720px; }
+.seo-article-meta {
+  margin: 10px 0 4px; color: var(--muted); font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.seo-prose { margin-top: 22px; max-width: 720px; }
+/* 注意：这些规则必须排在 .seo-main h2 之后——同优先级下靠后者生效 */
+.seo-prose h2 {
+  font-size: 21px; line-height: 1.45; margin: 34px 0 12px;
+  padding-top: 18px; border-top: 1px solid var(--line);
+}
+.seo-prose h3 { font-size: 17px; margin: 24px 0 10px; }
+.seo-prose p { margin: 14px 0; line-height: 1.85; }
+.seo-prose ul, .seo-prose ol { margin: 14px 0 14px 22px; }
+.seo-prose li { margin: 7px 0; line-height: 1.8; }
+.seo-prose a { color: var(--accent); border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+.seo-prose a:hover { border-bottom-color: var(--accent); }
+.seo-prose strong { font-weight: 650; }
+.seo-prose code {
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 5px;
+  padding: 1px 5px; font-size: 13px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.seo-prose pre {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-card);
+  padding: 14px 16px; overflow-x: auto; margin: 16px 0;
+}
+.seo-prose pre code { background: none; border: 0; padding: 0; font-size: 13px; }
+.seo-prose blockquote {
+  margin: 16px 0; padding: 2px 0 2px 16px;
+  border-left: 3px solid var(--line-hover); color: var(--muted);
+}
+.seo-prose blockquote p { margin: 8px 0; }
+.seo-prose hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+.seo-prose table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13.5px; }
+.seo-prose th, .seo-prose td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.seo-prose th { background: var(--panel-2); font-weight: 650; white-space: nowrap; }
+.seo-related { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); }
+
+/* 文章列表 */
+.seo-posts { list-style: none; }
+.seo-posts > li { padding: 18px 0; border-bottom: 1px dashed var(--line); }
+.seo-posts > li:last-child { border-bottom: 0; }
+.seo-posts .seo-post-title { display: block; font-weight: 650; font-size: 16.5px; }
+.seo-posts .seo-post-title:hover { color: var(--accent); }
+.seo-posts .seo-empty { margin-top: 6px; font-size: 13.5px; }
+

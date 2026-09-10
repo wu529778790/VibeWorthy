@@ -49,7 +49,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/index.json` — 日期清单 + 区域列表 + `sources`（各可选源的首现日期，如 `wxyx: 2026-09-08`）；前端据此跳过"该日期尚无此文件"的请求（避免 404 噪音）
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 - `data/weekly-digest.md` — 每周精选草稿（跨 7 天快照聚合去重：在榜天数、最高分搬运机会含疑似同类）。**发送前需人工精选**，粘贴到邮件工具手动发出；这是未来付费单元（每周 3–5 条可执行机会 + 证据链）的原型
-- `data/pages/` — 管道生成的 SEO 静态页（每日归档页 / 周报页 / 榜单页 / 首页文字版片段，见「SEO」一节）
+- `data/pages/` — 管道生成的 SEO 静态页（文章 / 周报页 / 每日归档页 / 榜单页 / 首页文字版片段，见「SEO」一节）
 - `data/sitemap.xml` — sitemap，每日重生成（首页 + 周报 + 全部每日归档页 + 24 个榜单页）
 - `data/<32位十六进制>.txt` — IndexNow 站点归属密钥文件（首次运行自动生成，见「SEO」一节的收录提交）
 
@@ -65,6 +65,8 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 | URL | 文件 | 说明 |
 |---|---|---|
+| `/articles/<slug>/` | `content/<slug>.md` → `data/pages/articles/<slug>/index.html` | 内容层文章：由 `content/*.md` 的 front matter 驱动，零依赖 Markdown 渲染（`pipeline/lib/markdown.mjs`）。pSEO 页面拿不到外链，文章才是能建立可信度与外链的资产 |
+| `/articles/` | `data/pages/articles/index.html` | 文章列表（`Blog` 结构化数据） |
 | `/daily/<日期>/` | `data/pages/daily/<日期>/index.html` | 每日归档页：新 App 冲榜 / 赚钱信号 / 搬运机会 / 小游戏 / Web 动态 / 抖音热词，含结论理由与 App Store 链接，URL 永久保留 |
 | `/daily/` | `data/pages/daily/index.html` | 日报总目录（全部日期 + 各日条目数）。条目数缓存于 `data/pages/daily-counts.json`，总目录不必每天重读大 JSON |
 | `/weekly/<ISO周>/` | `data/pages/weekly/<ISO周>/index.html` | 周报页：按 ISO 周（如 `2026-W37`）把 7 天快照跨日去重，按**本周在榜天数**排序——日流给不出的持续性信号，也是邮件版「每周精选」的公开原型 |
@@ -87,8 +89,10 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - **写入规则（避免 git 噪音）**：今天必重生成（同日可能重跑）；历史日期只在「页面文件缺失」或「生成器 `GEN` 版本号变化」时补生成。周报页同理：含今天的周每次重生成，已过去的周内容冻结（窗口末日变化才重写），旧页面不会被无意义改写。
 - **首页不会被整文件重写**：只替换两个标记之间的内容；标记缺失或重复时跳过并打日志，绝不动 `index.html` 其他部分。
 - **合规**：TrustMRR 的 AUP 禁止批量转载与「为 SEO 而生的公开数据页」，因此生成页里 TrustMRR 条目只保留项目名 / 分类 / 链回原站，**不落具体收入数值**（数值仍留在站内交互页）。
-- **robots**：`/data/` 整体 Disallow（原始 JSON 没有页面价值），用更长的 `Allow: /data/*.xml` 保住 RSS 可抓；IndexNow 密钥文件走站点根路径，不受影响。
-- **第二期待办**：内容层文章 `/articles/`（手写或半自动的数据解读，是拿外链的唯一抓手）、单品详情页 `/app/<地区>/<id>/`（长尾，但要控制页面数量避免仓库膨胀）、Google Search Console / 百度站长平台各提交一次并观察收录。
+- **robots**：`/data/` 整体 Disallow（原始 JSON 没有页面价值），用更长的 `Allow: /data/*.xml` 保住 RSS 可抓；站点根路径的散装文件（IndexNow 密钥、各站长平台验证文件）走单独的 regex location，不受影响。
+- **站长平台验证文件**：nginx 有一条「根路径单段文件」规则（`^/[A-Za-z0-9_.-]+[.](txt|html|xml)$`），会**优先从数据卷取同名文件**。所以 Google / 百度给的验证文件直接丢进 `data/` 并跑一次管道就生效，不必改 Dockerfile、也不必重建镜像；镜像内的同名文件仍作兜底。
+- **追加文章**：在 `content/` 新建 `<slug>.md`，写 front matter（`title` / `date` / `description` / `tags`），提交后手动触发一次 `daily-intel` 工作流即可生成 `/articles/<slug>/`（或等次日自动跑）。带 `draft: true` 的文件不发布——社交平台短文草稿放在 `content/drafts/`。
+- **第二期待办**：单品详情页 `/app/<地区>/<id>/`（吃「搜具体 App 名」的长尾，但页面数量增长快、内容偏薄，需要先想清楚如何控制）、把文章同步发到即刻 / 小红书 / 公众号并带链接（这是真正的外链来源）、Google Search Console 与百度站长平台各提交一次并观察收录曲线。
 
 ## Turso 历史库 + 结论层 + MCP
 

@@ -19,6 +19,9 @@
   --tag-indie-bg: rgba(77,159,255,.12);
   --radius-card: 14px;
   --radius-ctl: 8px;
+  /* 滚动条（弹窗/截图横滑）：默认系统滚动条太粗太抢眼，这里统一收细并跟随主题 */
+  --scroll-thumb: color-mix(in srgb, var(--muted) 38%, transparent);
+  --scroll-thumb-hover: color-mix(in srgb, var(--muted) 68%, transparent);
 }
 /* 浅色令牌：跟随系统 + :root.light 可手动覆盖预览 */
 @media (prefers-color-scheme: light) {
@@ -342,6 +345,14 @@ body.modal-open { overflow: hidden; }
 }
 .d-track-item b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
 .d-list { padding-left: 22px; list-style: decimal; font-size: 14px; line-height: 1.95; }
+/* 弹窗内滚动条收细（macOS 之外的系统默认样式又粗又占位） */
+.modal-card, .d-shots { scrollbar-width: thin; scrollbar-color: var(--scroll-thumb) transparent; }
+.modal-card::-webkit-scrollbar { width: 8px; }
+.d-shots::-webkit-scrollbar { height: 8px; }
+.modal-card::-webkit-scrollbar-track, .d-shots::-webkit-scrollbar-track { background: transparent; }
+.modal-card::-webkit-scrollbar-thumb, .d-shots::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 999px; }
+.modal-card::-webkit-scrollbar-thumb:hover, .d-shots::-webkit-scrollbar-thumb:hover { background: var(--scroll-thumb-hover); }
+.modal-card::-webkit-scrollbar-corner, .d-shots::-webkit-scrollbar-corner { background: transparent; }
 .d-src { margin-top: 12px; display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; }
 
 /* 页脚 */

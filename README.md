@@ -5,6 +5,7 @@
 ## 本地运行
 
 ```bash
+npm run dev                        # 本地预览页面（http://localhost:8088/）
 node pipeline/run-all.mjs          # 今天
 node pipeline/run-all.mjs 2026-09-03   # 指定日期
 TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key 时自动跳过该源）

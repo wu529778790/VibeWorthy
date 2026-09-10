@@ -1,16 +1,38 @@
 {
  "window_hours": 24,
  "min_points": 3,
- "scanned": 157,
+ "scanned": 146,
  "items": [
+  {
+   "id": "49637385",
+   "name": "Show HN: What if the speed of light was 5 km/h?",
+   "url": "https://rivendell.dmitrybrant.com/relativity/",
+   "hn_url": "https://news.ycombinator.com/item?id=49637385",
+   "author": "dmitrybrant",
+   "points": 157,
+   "comments": 72,
+   "created_at": "2026-09-10T01:58:00Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49623398",
+   "name": "Show HN: Compute polynomials twice as fast",
+   "url": "https://thomasahle.com/fast-polynomials/",
+   "hn_url": "https://news.ycombinator.com/item?id=49623398",
+   "author": "thomasahle",
+   "points": 53,
+   "comments": 10,
+   "created_at": "2026-09-09T08:53:58Z",
+   "source": "show_hn"
+  },
   {
    "id": "49627646",
    "name": "Show HN: Geiger – See every AI agent on your machine and what it can touch",
    "url": "https://github.com/Atomburstofficial/geiger",
    "hn_url": "https://news.ycombinator.com/item?id=49627646",
    "author": "atomburst",
-   "points": 41,
-   "comments": 19,
+   "points": 44,
+   "comments": 21,
    "created_at": "2026-09-09T14:54:49Z",
    "source": "show_hn"
   },
@@ -20,8 +42,8 @@
    "url": "https://github.com/OtoDock/oto-dock",
    "hn_url": "https://news.ycombinator.com/item?id=49630606",
    "author": "dimitrismrtzs",
-   "points": 32,
-   "comments": 8,
+   "points": 43,
+   "comments": 10,
    "created_at": "2026-09-09T17:57:55Z",
    "source": "show_hn"
   },
@@ -31,20 +53,9 @@
    "url": "https://rdltr.app/",
    "hn_url": "https://news.ycombinator.com/item?id=49629747",
    "author": "eduardosasso",
-   "points": 18,
-   "comments": 15,
+   "points": 22,
+   "comments": 17,
    "created_at": "2026-09-09T17:06:21Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49618955",
-   "name": "Show HN: VolAnti – Open-source acoustic detector for fibre-optic FPV drones",
-   "url": "https://github.com/agamrossen/VolAnti",
-   "hn_url": "https://news.ycombinator.com/item?id=49618955",
-   "author": "agamrossen",
-   "points": 15,
-   "comments": 0,
-   "created_at": "2026-09-09T00:08:13Z",
    "source": "show_hn"
   },
   {
@@ -53,7 +64,7 @@
    "url": "https://news.ycombinator.com/item?id=49627872",
    "hn_url": "https://news.ycombinator.com/item?id=49627872",
    "author": "pancomplex",
-   "points": 14,
+   "points": 17,
    "comments": 8,
    "created_at": "2026-09-09T15:09:05Z",
    "source": "show_hn"
@@ -75,7 +86,7 @@
    "url": "https://github.com/ctrlb-hq/ctrlb-decompose",
    "hn_url": "https://news.ycombinator.com/item?id=49625553",
    "author": "ruhani_grover",
-   "points": 13,
+   "points": 14,
    "comments": 0,
    "created_at": "2026-09-09T12:36:09Z",
    "source": "show_hn"
@@ -86,9 +97,20 @@
    "url": "https://github.com/yamafaktory/whetuu",
    "hn_url": "https://news.ycombinator.com/item?id=49627357",
    "author": "yamafaktory",
-   "points": 10,
+   "points": 12,
    "comments": 1,
    "created_at": "2026-09-09T14:37:07Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49634934",
+   "name": "Show HN: Hydra – Open-source agentic terminal with a PTY daemon",
+   "url": "https://github.com/hydraterm/hydra-local",
+   "hn_url": "https://news.ycombinator.com/item?id=49634934",
+   "author": "hydraterms",
+   "points": 10,
+   "comments": 4,
+   "created_at": "2026-09-09T21:51:35Z",
    "source": "show_hn"
   },
   {
@@ -97,7 +119,7 @@
    "url": "https://maxxwell.dev/",
    "hn_url": "https://news.ycombinator.com/item?id=49625975",
    "author": "mys1",
-   "points": 9,
+   "points": 10,
    "comments": 8,
    "created_at": "2026-09-09T13:10:30Z",
    "source": "show_hn"
@@ -114,25 +136,14 @@
    "source": "show_hn"
   },
   {
-   "id": "49620813",
-   "name": "Show HN: Self-host open-source LLMs on AWS with scale-to-zero",
-   "url": "https://github.com/paguasmar/veloxml-deploy",
-   "hn_url": "https://news.ycombinator.com/item?id=49620813",
-   "author": "paguasmar",
-   "points": 7,
-   "comments": 5,
-   "created_at": "2026-09-09T04:07:26Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49618637",
-   "name": "Show HN: Spinifex – 19 releases in, from 3 AWS services to 11",
-   "url": "https://mulgadc.com/blog/spinifex-1-19-0-release",
-   "hn_url": "https://news.ycombinator.com/item?id=49618637",
-   "author": "toddyholiday",
-   "points": 7,
-   "comments": 7,
-   "created_at": "2026-09-08T23:30:27Z",
+   "id": "49636147",
+   "name": "Show HN: EmbedFlow –> Upgrade embedding models without re-embedding your corpus",
+   "url": "https://github.com/arnsri33/embedflow",
+   "hn_url": "https://news.ycombinator.com/item?id=49636147",
+   "author": "coolArnav",
+   "points": 6,
+   "comments": 2,
+   "created_at": "2026-09-09T23:34:24Z",
    "source": "show_hn"
   },
   {
@@ -158,47 +169,14 @@
    "source": "show_hn"
   },
   {
-   "id": "49623398",
-   "name": "Show HN: Compute Polynomials Twice as Fast",
-   "url": "https://thomasahle.com/fast-polynomials/",
-   "hn_url": "https://news.ycombinator.com/item?id=49623398",
-   "author": "thomasahle",
-   "points": 6,
-   "comments": 0,
-   "created_at": "2026-09-09T08:53:58Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49621425",
-   "name": "Show HN: AI-first open-source alternative to Microsoft and Google Office",
-   "url": "https://github.com/injectinglabs/injoffice",
-   "hn_url": "https://news.ycombinator.com/item?id=49621425",
-   "author": "nickpismenkov",
-   "points": 6,
-   "comments": 5,
-   "created_at": "2026-09-09T05:24:20Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49621246",
-   "name": "Show HN: Estimate your AI CO2 footprint",
-   "url": "https://llmfootprint.fyi/",
-   "hn_url": "https://news.ycombinator.com/item?id=49621246",
-   "author": "wyre",
-   "points": 6,
-   "comments": 0,
-   "created_at": "2026-09-09T05:02:44Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49620394",
-   "name": "Show HN: Raven – Encrypted messages hidden inside ordinary text",
-   "url": "https://sendraven.ink",
-   "hn_url": "https://news.ycombinator.com/item?id=49620394",
-   "author": "willhieb",
-   "points": 6,
-   "comments": 0,
-   "created_at": "2026-09-09T03:11:49Z",
+   "id": "49637555",
+   "name": "Show HN: They chose your competitor. Find out why",
+   "url": "https://drop.space",
+   "hn_url": "https://news.ycombinator.com/item?id=49637555",
+   "author": "zhangchen0411",
+   "points": 5,
+   "comments": 1,
+   "created_at": "2026-09-10T02:20:02Z",
    "source": "show_hn"
   },
   {
@@ -235,6 +213,17 @@
    "source": "show_hn"
   },
   {
+   "id": "49626144",
+   "name": "Show HN: Persistent Jupyter kernel execution and live output streaming in VSCode",
+   "url": "https://github.com/rnoro/tithon",
+   "hn_url": "https://news.ycombinator.com/item?id=49626144",
+   "author": "rnoro_",
+   "points": 5,
+   "comments": 1,
+   "created_at": "2026-09-09T13:23:45Z",
+   "source": "show_hn"
+  },
+  {
    "id": "49625722",
    "name": "Show HN: GuardRail, shell guards that stop Claude Code before it pushes to main",
    "url": "https://github.com/FvdHMBAI/guardrail",
@@ -268,25 +257,14 @@
    "source": "show_hn"
   },
   {
-   "id": "49620825",
-   "name": "Show HN: GitHub Actions Aibom Generation",
-   "url": "https://github.com/marketplace/actions/generate-operational-aibom",
-   "hn_url": "https://news.ycombinator.com/item?id=49620825",
-   "author": "thepsychguy",
-   "points": 5,
+   "id": "49637541",
+   "name": "Show HN: Find your next client on X",
+   "url": "https://tiny.opencreators.ai",
+   "hn_url": "https://news.ycombinator.com/item?id=49637541",
+   "author": "zhangchen0411",
+   "points": 4,
    "comments": 0,
-   "created_at": "2026-09-09T04:08:52Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49619076",
-   "name": "Show HN: Browser-based Nginx config generator with live preview",
-   "url": "https://tools.techtransit.org/nginx-generator",
-   "hn_url": "https://news.ycombinator.com/item?id=49619076",
-   "author": "techgpt",
-   "points": 5,
-   "comments": 0,
-   "created_at": "2026-09-09T00:22:27Z",
+   "created_at": "2026-09-10T02:18:33Z",
    "source": "show_hn"
   },
   {
@@ -301,6 +279,39 @@
    "source": "show_hn"
   },
   {
+   "id": "49631258",
+   "name": "Show HN: I created a search engine to quickly find things in my source code",
+   "url": "https://github.com/mrmcsoftware/SearchEngineSuite",
+   "hn_url": "https://news.ycombinator.com/item?id=49631258",
+   "author": "mrmcsoftware",
+   "points": 4,
+   "comments": 2,
+   "created_at": "2026-09-09T18:25:46Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49630394",
+   "name": "Show HN: I'm not a PostgREST fan this is why I'm building an alternative",
+   "url": "https://github.com/rustrum/xepak",
+   "hn_url": "https://news.ycombinator.com/item?id=49630394",
+   "author": "rumatoest",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-09T17:47:41Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "49629055",
+   "name": "Show HN: 2K Animated Images",
+   "url": "https://gifrun.com/filix",
+   "hn_url": "https://news.ycombinator.com/item?id=49629055",
+   "author": "builderone",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-09-09T16:22:49Z",
+   "source": "show_hn"
+  },
+  {
    "id": "49626385",
    "name": "Show HN: Skrivant – premise in, first-draft novel out, with continuity tracking",
    "url": "https://skrivant.com",
@@ -312,25 +323,14 @@
    "source": "show_hn"
   },
   {
-   "id": "49625804",
-   "name": "Show HN: Revliu – Multi-touch attribution from acquisition to revenue",
-   "url": "https://www.revliu.com/demo",
-   "hn_url": "https://news.ycombinator.com/item?id=49625804",
-   "author": "TychiqueY",
-   "points": 4,
-   "comments": 0,
-   "created_at": "2026-09-09T12:57:33Z",
-   "source": "show_hn"
-  },
-  {
-   "id": "49625739",
-   "name": "Show HN: Seams handles access, spend caps, and metering on one request path",
-   "url": "https://ourseams.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=49625739",
-   "author": "kositheastro",
+   "id": "49626282",
+   "name": "Show HN: Deploy unlimited small/medium-size apps with fixed price",
+   "url": "https://pocketbasecloud.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=49626282",
+   "author": "tungnt620",
    "points": 4,
    "comments": 1,
-   "created_at": "2026-09-09T12:51:23Z",
+   "created_at": "2026-09-09T13:33:43Z",
    "source": "show_hn"
   }
  ]

@@ -35,92 +35,6 @@
  ],
  "candidates": [
   {
-   "id": "460177396",
-   "name": "Twitch: Live Streaming",
-   "developer": "Twitch Interactive, Inc.",
-   "category": "Photo & Video",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2011-10-26T07:00:00Z",
-   "age_days": 5432,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "grossing 榜 #83（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": true,
-     "name": "Twitch: ライブ配信"
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": true,
-     "name": "Twitch：Live 實況"
-    },
-    "hk": {
-     "available": true,
-     "name": "Twitch：Live 實況"
-    },
-    "gb": {
-     "available": true,
-     "name": "Twitch: Live Streaming"
-    },
-    "de": {
-     "available": true,
-     "name": "Twitch: Live-Streaming"
-    }
-   },
-   "cn_similar": [
-    {
-     "id": "6446202561",
-     "name": "Kick - Live Streaming",
-     "developer": "Kick Streaming",
-     "releaseDate": "2023-03-26T07:00:00Z",
-     "genre": "Photo & Video",
-     "genre_id": "6008",
-     "url": "https://apps.apple.com/cn/app/kick-live-streaming/id6446202561?uo=4",
-     "age_days": 1263,
-     "name_overlap": 2
-    },
-    {
-     "id": "1489861629",
-     "name": "Stream Tracker for Twitch Live",
-     "developer": "Edouard Barbier",
-     "releaseDate": "2019-12-05T08:00:00Z",
-     "genre": "Photo & Video",
-     "genre_id": "6008",
-     "url": "https://apps.apple.com/cn/app/stream-tracker-for-twitch-live/id1489861629?uo=4",
-     "age_days": 2470,
-     "name_overlap": 2
-    },
-    {
-     "id": "1606492996",
-     "name": "VOD Saver: Save for Twitch",
-     "developer": "Thinh Truong",
-     "releaseDate": "2022-01-25T08:00:00Z",
-     "genre": "Photo & Video",
-     "genre_id": "6008",
-     "url": "https://apps.apple.com/cn/app/vod-saver-save-for-twitch/id1606492996?uo=4",
-     "age_days": 1688,
-     "name_overlap": 1
-    }
-   ],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：Kick - Live Streaming、Stream Tracker for Twitch Live、VOD Saver: Save for Twitch",
-   "missing_regions": [
-    "cn",
-    "kr"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
    "id": "364387007",
    "name": "The Wall Street Journal. News",
    "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
@@ -135,7 +49,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "grossing 榜 #84（美国）"
+     "evidence": "grossing 榜 #86（美国）"
     },
     "cn": {
      "available": true,
@@ -164,6 +78,57 @@
     "de": {
      "available": true,
      "name": "The Wall Street Journal. News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "360256797",
+   "name": "10bii Financial Calculator",
+   "developer": "K2 Cashflow, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-10-04T21:57:03Z",
+   "age_days": 5819,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "jp": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "kr": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "tw": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "hk": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "gb": {
+     "available": true,
+     "name": "10bii Financial Calculator"
+    },
+    "de": {
+     "available": true,
+     "name": "10bii Financial Calculator"
     }
    },
    "cn_similar": null,
@@ -186,7 +151,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #53（美国）"
+     "evidence": "paid 榜 #66（美国）"
     },
     "cn": {
      "available": true,
@@ -215,6 +180,57 @@
     "de": {
      "available": true,
      "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335862325",
+   "name": "Blower",
+   "developer": "Qneo",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-14T16:54:27Z",
+   "age_days": 6143,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #83（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Blower"
+    },
+    "jp": {
+     "available": true,
+     "name": "Blower"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blower"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blower"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blower"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blower"
+    },
+    "de": {
+     "available": true,
+     "name": "Blower"
     }
    },
    "cn_similar": null,
@@ -237,7 +253,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #79（美国）"
+     "evidence": "paid 榜 #90（美国）"
     },
     "cn": {
      "available": true,
@@ -274,21 +290,123 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "601159497",
-   "name": "ecMobile",
-   "developer": "e-Courier, Inc.",
-   "category": "Business",
+   "id": "6755342612",
+   "name": "iScore5 AP Human Geography",
+   "developer": "iScore5app, LLC",
+   "category": "Education",
    "is_game": false,
    "is_indie": null,
-   "score": 4,
-   "direction": "in",
+   "score": 2,
+   "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2013-02-16T00:22:27Z",
-   "age_days": 4953,
+   "releaseDate": "2026-01-22T08:00:00Z",
+   "age_days": 230,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "paid 榜 #81（美国）"
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iScore5 AP Human Geography"
+    },
+    "jp": {
+     "available": true,
+     "name": "iScore5 AP Human Geography"
+    },
+    "kr": {
+     "available": true,
+     "name": "iScore5 AP Human Geography"
+    },
+    "tw": {
+     "available": true,
+     "name": "iScore5 AP Human Geography"
+    },
+    "hk": {
+     "available": true,
+     "name": "iScore5 AP Human Geography"
+    },
+    "gb": {
+     "available": true,
+     "name": "iScore5 AP Human Geography"
+    },
+    "de": {
+     "available": true,
+     "name": "iScore5 AP Human Geography"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5615,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T07:00:00Z",
+   "age_days": 2248,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #5（美国）"
     },
     "cn": {
      "available": false
@@ -314,40 +432,40 @@
    },
    "cn_similar": [
     {
-     "id": "6468574606",
-     "name": "EC Mobile as a Service",
-     "developer": "Quorum Business Solutions, Inc",
-     "releaseDate": "2023-10-13T07:00:00Z",
-     "genre": "Business",
-     "genre_id": "6000",
-     "url": "https://apps.apple.com/cn/app/ec-mobile-as-a-service/id6468574606?uo=4",
-     "age_days": 1062,
-     "name_overlap": 0
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 947,
+     "name_overlap": 2
     },
     {
-     "id": "1589220941",
-     "name": "EC Mobile",
-     "developer": "Quorum Business Solutions, Inc",
-     "releaseDate": "2021-10-08T07:00:00Z",
-     "genre": "Business",
-     "genre_id": "6000",
-     "url": "https://apps.apple.com/cn/app/ec-mobile/id1589220941?uo=4",
-     "age_days": 1797,
-     "name_overlap": 0
+     "id": "979227482",
+     "name": "JustWatch - Movies & TV Shows",
+     "developer": "JustWatch GmbH",
+     "releaseDate": "2015-06-24T14:10:55Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/justwatch-movies-tv-shows/id979227482?uo=4",
+     "age_days": 4095,
+     "name_overlap": 2
     },
     {
-     "id": "1125311603",
-     "name": "Bizpower多用户商城系统",
-     "developer": "Tianjin Netcity Networking Limited",
-     "releaseDate": "2016-06-22T21:47:13Z",
-     "genre": "Business",
-     "genre_id": "6000",
-     "url": "https://apps.apple.com/cn/app/bizpower%E5%A4%9A%E7%94%A8%E6%88%B7%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F/id1125311603?uo=4",
-     "age_days": 3731,
-     "name_overlap": 0
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5853,
+     "name_overlap": 2
     }
    ],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：EC Mobile as a Service、EC Mobile、Bizpower多用户商城系统",
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Originals for Peacock TV、JustWatch - Movies & TV Shows、Plex: Find Movies and TV Shows",
    "missing_regions": [
     "cn",
     "jp",
@@ -360,174 +478,21 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "430234732",
-   "name": "Site Audit Pro",
-   "developer": "Veam Studios Ltd",
-   "category": "Productivity",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2011-04-26T17:07:48Z",
-   "age_days": 5615,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #93（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "jp": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "kr": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "tw": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "hk": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "gb": {
-     "available": true,
-     "name": "Site Audit Pro"
-    },
-    "de": {
-     "available": true,
-     "name": "Site Audit Pro"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "335862325",
-   "name": "Blower",
-   "developer": "Qneo",
-   "category": "Entertainment",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2009-11-14T16:54:27Z",
-   "age_days": 6143,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #97（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Blower"
-    },
-    "jp": {
-     "available": true,
-     "name": "Blower"
-    },
-    "kr": {
-     "available": true,
-     "name": "Blower"
-    },
-    "tw": {
-     "available": true,
-     "name": "Blower"
-    },
-    "hk": {
-     "available": true,
-     "name": "Blower"
-    },
-    "gb": {
-     "available": true,
-     "name": "Blower"
-    },
-    "de": {
-     "available": true,
-     "name": "Blower"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
-   "id": "327963391",
-   "name": "Pedi STAT",
-   "developer": "James M Kempema MD PA",
-   "category": "Medical",
-   "is_game": false,
-   "is_indie": null,
-   "score": 2,
-   "direction": "cross",
-   "source_region": "us",
-   "releaseDate": "2009-08-29T03:28:38Z",
-   "age_days": 6220,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "paid 榜 #98（美国）"
-    },
-    "cn": {
-     "available": true,
-     "name": "Pedi STAT"
-    },
-    "jp": {
-     "available": true,
-     "name": "Pedi STAT"
-    },
-    "kr": {
-     "available": true,
-     "name": "Pedi STAT"
-    },
-    "tw": {
-     "available": true,
-     "name": "Pedi STAT"
-    },
-    "hk": {
-     "available": true,
-     "name": "Pedi STAT"
-    },
-    "gb": {
-     "available": true,
-     "name": "Pedi STAT"
-    },
-    "de": {
-     "available": true,
-     "name": "Pedi STAT"
-    }
-   },
-   "cn_similar": null,
-   "arbitrage_hint": null,
-   "missing_regions": [],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
    "id": "6478868302",
    "name": "AI Video - AI Video Generator",
    "developer": "HUBX",
    "category": "Photo & Video",
-   "is_game": false,
+   "is_game": null,
    "is_indie": null,
-   "score": 6,
+   "score": 4,
    "direction": "in",
    "source_region": "us",
-   "releaseDate": "2024-03-29T07:00:00Z",
-   "age_days": 894,
+   "releaseDate": "2024-03-29T00:00:00-07:00",
+   "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #38（美国）"
+     "evidence": "free 榜 #58（美国）"
     },
     "cn": {
      "available": false
@@ -588,7 +553,7 @@
      "genre": "Photo & Video",
      "genre_id": "6008",
      "url": "https://apps.apple.com/cn/app/lightroom-ai-%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8-%E4%BF%AE%E5%9B%BE%E8%BD%AF%E4%BB%B6/id878783582?uo=4",
-     "age_days": 4462,
+     "age_days": 4463,
      "name_overlap": 1
     }
    ],
@@ -599,96 +564,21 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1375031369",
-   "name": "DraftKings: Sports & Casino",
-   "developer": "DraftKings",
-   "category": "Sports",
-   "is_game": false,
-   "is_indie": null,
-   "score": 4,
-   "direction": "in",
-   "source_region": "us",
-   "releaseDate": "2018-08-03T10:09:19Z",
-   "age_days": 2959,
-   "regions": {
-    "us": {
-     "available": true,
-     "evidence": "free 榜 #57（美国）"
-    },
-    "cn": {
-     "available": false
-    },
-    "jp": {
-     "available": false
-    },
-    "kr": {
-     "available": false
-    },
-    "tw": {
-     "available": false
-    },
-    "hk": {
-     "available": false
-    },
-    "gb": {
-     "available": false
-    },
-    "de": {
-     "available": false
-    }
-   },
-   "cn_similar": [
-    {
-     "id": "1545572184",
-     "name": "Zenit Bet: Live Sports Betting",
-     "developer": "BETZENIT N.V.",
-     "releaseDate": "2023-11-07T08:00:00Z",
-     "genre": "Sports",
-     "genre_id": "6004",
-     "url": "https://apps.apple.com/cn/app/zenit-bet-live-sports-betting/id1545572184?uo=4",
-     "age_days": 1037,
-     "name_overlap": 1
-    },
-    {
-     "id": "6751814471",
-     "name": "Betlytics: Props & Projections",
-     "developer": "Allyson, Inc.",
-     "releaseDate": "2025-12-12T08:00:00Z",
-     "genre": "Sports",
-     "genre_id": "6004",
-     "url": "https://apps.apple.com/cn/app/betlytics-props-projections/id6751814471?uo=4",
-     "age_days": 271,
-     "name_overlap": 0
-    }
-   ],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Zenit Bet: Live Sports Betting、Betlytics: Props & Projections",
-   "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
-    "gb",
-    "de"
-   ],
-   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
-  },
-  {
    "id": "552602056",
    "name": "ClassDojo",
    "developer": "ClassDojo, Inc.",
    "category": "Education",
-   "is_game": false,
+   "is_game": null,
    "is_indie": null,
-   "score": 2,
+   "score": 1,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2012-09-10T07:00:00Z",
-   "age_days": 5112,
+   "releaseDate": "2012-09-10T00:00:00-07:00",
+   "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #73（美国）"
+     "evidence": "free 榜 #74（美国）"
     },
     "cn": {
      "available": true,
@@ -725,54 +615,140 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "444553167",
-   "name": "ADP Mobile Solutions",
-   "developer": "ADP, Inc",
-   "category": "Business",
-   "is_game": false,
+   "id": "389781154",
+   "name": "NFL",
+   "developer": "NFL Enterprises LLC",
+   "category": "Sports",
+   "is_game": null,
    "is_indie": null,
-   "score": 2,
+   "score": 1,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2011-07-13T14:01:08Z",
-   "age_days": 5537,
+   "releaseDate": "2010-09-09T19:13:00-07:00",
+   "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #86（美国）"
+     "evidence": "free 榜 #80（美国）"
     },
     "cn": {
      "available": true,
-     "name": "ADP Mobile Solutions"
+     "name": "NFL"
     },
     "jp": {
      "available": true,
-     "name": "ADP Mobile Solutions"
+     "name": "NFL"
     },
     "kr": {
      "available": true,
-     "name": "ADP Mobile Solutions"
+     "name": "NFL"
     },
     "tw": {
      "available": true,
-     "name": "ADP Mobile Solutions"
+     "name": "NFL"
     },
     "hk": {
      "available": true,
-     "name": "ADP Mobile Solutions"
+     "name": "NFL"
     },
     "gb": {
      "available": true,
-     "name": "ADP Mobile Solutions"
+     "name": "NFL"
     },
     "de": {
      "available": true,
-     "name": "ADP Mobile Solutions"
+     "name": "NFL"
     }
    },
    "cn_similar": null,
    "arbitrage_hint": null,
    "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1542571008",
+   "name": "Gauth: AI Study Companion",
+   "developer": "GAUTHTECH PTE. LTD.",
+   "category": "Education",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-03-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Gauth: AI学習コンパニオン"
+    },
+    "kr": {
+     "available": true,
+     "name": "Gauth: AI 학습 동반자"
+    },
+    "tw": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "hk": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "gb": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "de": {
+     "available": true,
+     "name": "Gauth: KI-Lernbegleiter"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6747644241",
+     "name": "Homework AI: Study Helper",
+     "developer": "Alexander Parnev",
+     "releaseDate": "2025-08-06T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/homework-ai-study-helper/id6747644241?uo=4",
+     "age_days": 399,
+     "name_overlap": 2
+    },
+    {
+     "id": "6740720452",
+     "name": "Sovi.AI - 你的全能 AI 伴学导师",
+     "developer": "Edgewise PTE",
+     "releaseDate": "2025-08-04T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/sovi-ai-%E4%BD%A0%E7%9A%84%E5%85%A8%E8%83%BD-ai-%E4%BC%B4%E5%AD%A6%E5%AF%BC%E5%B8%88/id6740720452?uo=4",
+     "age_days": 401,
+     "name_overlap": 2
+    },
+    {
+     "id": "6748127421",
+     "name": "粤语智能口语 - Cantonese Ai 一站式粤语学习",
+     "developer": "HELLOTALK LIMITED",
+     "releaseDate": "2025-09-10T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E7%B2%A4%E8%AF%AD%E6%99%BA%E8%83%BD%E5%8F%A3%E8%AF%AD-cantonese-ai-%E4%B8%80%E7%AB%99%E5%BC%8F%E7%B2%A4%E8%AF%AD%E5%AD%A6%E4%B9%A0/id6748127421?uo=4",
+     "age_days": 364,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Homework AI: Study Helper、Sovi.AI - 你的全能 AI 伴学导师、粤语智能口语 - Cantonese Ai 一站式粤语学习",
+   "missing_regions": [
+    "cn"
+   ],
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
@@ -790,7 +766,7 @@
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #90（美国）"
+     "evidence": "free 榜 #95（美国）"
     },
     "cn": {
      "available": true,
@@ -827,49 +803,49 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "490179405",
-   "name": "Okta Verify",
-   "developer": "Okta, Inc.",
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
    "category": "Business",
    "is_game": null,
    "is_indie": null,
    "score": 1,
    "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2012-01-06T11:59:32-07:00",
+   "releaseDate": "2011-07-13T07:01:08-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #91（美国）"
+     "evidence": "free 榜 #98（美国）"
     },
     "cn": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "ADP Mobile Solutions"
     },
     "jp": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "ADP Mobile Solutions"
     },
     "kr": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "ADP Mobile Solutions"
     },
     "tw": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "ADP Mobile Solutions"
     },
     "hk": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "ADP Mobile Solutions"
     },
     "gb": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "ADP Mobile Solutions"
     },
     "de": {
      "available": true,
-     "name": "Okta Verify"
+     "name": "ADP Mobile Solutions"
     }
    },
    "cn_similar": null,
@@ -878,36 +854,41 @@
    "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
   },
   {
-   "id": "1413721906",
-   "name": "FanDuel Sportsbook & Casino",
-   "developer": "FanDuel, Inc.",
-   "category": "Sports",
+   "id": "582790430",
+   "name": "SeatGeek - Buy Event Tickets",
+   "developer": "SeatGeek, Inc.",
+   "category": "Entertainment",
    "is_game": null,
    "is_indie": null,
-   "score": 3,
-   "direction": "in",
+   "score": 2,
+   "direction": "cross",
    "source_region": "us",
-   "releaseDate": "2018-09-02T07:37:06-07:00",
+   "releaseDate": "2012-12-11T00:00:00-07:00",
    "age_days": null,
    "regions": {
     "us": {
      "available": true,
-     "evidence": "free 榜 #95（美国）"
+     "evidence": "free 榜 #99（美国）"
     },
     "cn": {
-     "available": false
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
     },
     "jp": {
-     "available": false
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
     },
     "kr": {
-     "available": false
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
     },
     "tw": {
-     "available": false
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
     },
     "hk": {
-     "available": false
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
     },
     "gb": {
      "available": false
@@ -916,26 +897,9 @@
      "available": false
     }
    },
-   "cn_similar": [
-    {
-     "id": "6751814471",
-     "name": "Betlytics: Props & Projections",
-     "developer": "Allyson, Inc.",
-     "releaseDate": "2025-12-12T08:00:00Z",
-     "genre": "Sports",
-     "genre_id": "6004",
-     "url": "https://apps.apple.com/cn/app/betlytics-props-projections/id6751814471?uo=4",
-     "age_days": 271,
-     "name_overlap": 0
-    }
-   ],
-   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Betlytics: Props & Projections",
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：英国/德国",
    "missing_regions": [
-    "cn",
-    "jp",
-    "kr",
-    "tw",
-    "hk",
     "gb",
     "de"
    ],

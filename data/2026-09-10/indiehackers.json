@@ -1,8 +1,48 @@
 {
- "fetched_at": "2026-09-09T22:21:35.403Z",
+ "fetched_at": "2026-09-10T05:47:15.562Z",
  "compared_against": "2026-09-08T23:50:11.640Z",
  "verification": "self-reported",
  "latest": [
+  {
+   "slug": "dodgeprint",
+   "name": "DodgePrint",
+   "tagline": "The All-in-One Platform for Print on Demand",
+   "revenue_monthly": 78000,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/dodgeprint"
+  },
+  {
+   "slug": "video-text-remover-2",
+   "name": "Video Text Remover",
+   "tagline": "Remove text and subtitles from videos with AI",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/video-text-remover-2"
+  },
+  {
+   "slug": "clingnote",
+   "name": "ClingNote",
+   "tagline": "Notes app that attaches the notes to your files and work",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/clingnote"
+  },
+  {
+   "slug": "letemily",
+   "name": "LetEmily",
+   "tagline": "You can't keep everything in mind. Let Emily.",
+   "revenue_monthly": null,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/letemily"
+  },
+  {
+   "slug": "vellum-pdf",
+   "name": "Vellum PDF",
+   "tagline": "Free PDF tools that never see your files",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/vellum-pdf"
+  },
   {
    "slug": "viovi-focus",
    "name": "Viovi Focus",
@@ -106,50 +146,55 @@
    "revenue_monthly": 0,
    "verification": "self-reported",
    "url": "https://www.indiehackers.com/product/imissfiles"
-  },
-  {
-   "slug": "ai-tldr",
-   "name": "AI TLDR",
-   "tagline": "New AI Releases Daily - Models, Tools & Papers",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/ai-tldr"
-  },
-  {
-   "slug": "launch-nest-ln-29",
-   "name": "Launch Nest LN",
-   "tagline": "Built Something? Tell the Story Behind Your Launch.",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/launch-nest-ln-29"
-  },
-  {
-   "slug": "runic",
-   "name": "Runic",
-   "tagline": "One Sentence In. Your Whole Life, Structured.",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/runic"
-  },
-  {
-   "slug": "castforge",
-   "name": "Castforge",
-   "tagline": "AI dev team for Claude Code, Codex, Gemini, and Copilot",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/castforge"
-  },
-  {
-   "slug": "vitaebase",
-   "name": "Vitaebase",
-   "tagline": "Evidence-based longevity research",
-   "revenue_monthly": 0,
-   "verification": "self-reported",
-   "url": "https://www.indiehackers.com/product/vitaebase"
   }
  ],
  "signals": {
   "new_faces": [
+   {
+    "slug": "dodgeprint",
+    "name": "DodgePrint",
+    "tagline": "The All-in-One Platform for Print on Demand",
+    "revenue_monthly": 78000,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/dodgeprint",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "video-text-remover-2",
+    "name": "Video Text Remover",
+    "tagline": "Remove text and subtitles from videos with AI",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/video-text-remover-2",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "clingnote",
+    "name": "ClingNote",
+    "tagline": "Notes app that attaches the notes to your files and work",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/clingnote",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "letemily",
+    "name": "LetEmily",
+    "tagline": "You can't keep everything in mind. Let Emily.",
+    "revenue_monthly": null,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/letemily",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "vellum-pdf",
+    "name": "Vellum PDF",
+    "tagline": "Free PDF tools that never see your files",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/vellum-pdf",
+    "signal": "new_in_listing"
+   },
    {
     "slug": "viovi-focus",
     "name": "Viovi Focus",
@@ -265,51 +310,6 @@
     "revenue_monthly": 0,
     "verification": "self-reported",
     "url": "https://www.indiehackers.com/product/imissfiles",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "ai-tldr",
-    "name": "AI TLDR",
-    "tagline": "New AI Releases Daily - Models, Tools & Papers",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/ai-tldr",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "launch-nest-ln-29",
-    "name": "Launch Nest LN",
-    "tagline": "Built Something? Tell the Story Behind Your Launch.",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/launch-nest-ln-29",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "runic",
-    "name": "Runic",
-    "tagline": "One Sentence In. Your Whole Life, Structured.",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/runic",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "castforge",
-    "name": "Castforge",
-    "tagline": "AI dev team for Claude Code, Codex, Gemini, and Copilot",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/castforge",
-    "signal": "new_in_listing"
-   },
-   {
-    "slug": "vitaebase",
-    "name": "Vitaebase",
-    "tagline": "Evidence-based longevity research",
-    "revenue_monthly": 0,
-    "verification": "self-reported",
-    "url": "https://www.indiehackers.com/product/vitaebase",
     "signal": "new_in_listing"
    }
   ]

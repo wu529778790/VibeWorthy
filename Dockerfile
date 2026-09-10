@@ -3,7 +3,7 @@
 FROM nginx:alpine
 
 COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
-COPY robots.txt sitemap.xml /usr/share/nginx/html/
+COPY robots.txt sitemap.xml 404.html /usr/share/nginx/html/
 COPY index.html /usr/share/nginx/html/index.html
 COPY assets/ /usr/share/nginx/html/assets/
 

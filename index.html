@@ -123,6 +123,10 @@
 
     <div id="list" class="list">
       <div class="skeleton-row"></div><div class="skeleton-row"></div><div class="skeleton-row"></div>
+      <!-- JS 被禁用时的兜底入口：noscript 在脚本开启时不会被解析成 DOM，不影响正常渲染 -->
+      <noscript>
+        <div class="day-note">本站情报列表由脚本渲染。脚本不可用时请看静态文字版：<a href="/daily/">历史日报</a> · <a href="/weekly/">每周精选</a> · <a href="/chart/">8 区榜单存档</a>。</div>
+      </noscript>
     </div>
   </section>
 

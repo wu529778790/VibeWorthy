@@ -85,6 +85,12 @@
 .seo-links li { padding: 3px 0; font-size: 13.5px; }
 .seo-links a { color: var(--accent); }
 
+/* 404 页的指路列表 */
+.seo-links-404 { margin-top: 22px; }
+.seo-links-404 li { padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: 14px; }
+.seo-links-404 li:last-child { border-bottom: 0; }
+.seo-links-404 a { font-weight: 600; }
+
 .seo-body .seo-foot {
   border-top: 1px solid var(--line); padding: 22px 24px 34px;
   max-width: 980px; margin: 0 auto; color: var(--muted); font-size: 12.5px;

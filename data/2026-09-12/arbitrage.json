@@ -1,0 +1,1005 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "364876095",
+   "name": "Jump Desktop (RDP, VNC, Fluid)",
+   "developer": "Phase Five Systems",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T18:37:48Z",
+   "age_days": 6007,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #76（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "jp": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "kr": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "tw": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "hk": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "gb": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "de": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "949490225",
+   "name": "Print to Size",
+   "developer": "Clafou Ltd",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-01-21T19:02:33Z",
+   "age_days": 4251,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Print to Size – 匹配打印"
+    },
+    "jp": {
+     "available": true,
+     "name": "Print to Size サイズ印刷"
+    },
+    "kr": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "tw": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "hk": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "gb": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "de": {
+     "available": true,
+     "name": "Print to Size"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "634158738",
+   "name": "e-Sword LT: Bible Study to Go",
+   "developer": "Rick Meyers",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-04-20T07:00:00Z",
+   "age_days": 4892,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "jp": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "kr": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "tw": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "hk": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "de": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1542571008",
+   "name": "Gauth: AI Study Companion",
+   "developer": "GAUTHTECH PTE. LTD.",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-03-31T07:00:00Z",
+   "age_days": 1990,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #79（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Gauth: AI学習コンパニオン"
+    },
+    "kr": {
+     "available": true,
+     "name": "Gauth: AI 학습 동반자"
+    },
+    "tw": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "hk": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "gb": {
+     "available": true,
+     "name": "Gauth: AI Study Companion"
+    },
+    "de": {
+     "available": true,
+     "name": "Gauth: KI-Lernbegleiter"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6777027231",
+     "name": "Homework Helper AI - Study AI",
+     "developer": "Lalsang Chauhan",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/homework-helper-ai-study-ai/id6777027231?uo=4",
+     "age_days": 88,
+     "name_overlap": 3
+    },
+    {
+     "id": "6747644241",
+     "name": "Homework AI: Study Helper",
+     "developer": "Alexander Parnev",
+     "releaseDate": "2025-08-06T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/homework-ai-study-helper/id6747644241?uo=4",
+     "age_days": 401,
+     "name_overlap": 2
+    },
+    {
+     "id": "6740720452",
+     "name": "Sovi.AI - 你的全能 AI 伴学导师",
+     "developer": "Edgewise PTE",
+     "releaseDate": "2025-08-04T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/sovi-ai-%E4%BD%A0%E7%9A%84%E5%85%A8%E8%83%BD-ai-%E4%BC%B4%E5%AD%A6%E5%AF%BC%E5%B8%88/id6740720452?uo=4",
+     "age_days": 403,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Homework Helper AI - Study AI、Homework AI: Study Helper、Sovi.AI - 你的全能 AI 伴学导师",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "545519333",
+   "name": "Amazon Prime Video",
+   "developer": "AMZN Mobile LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-07-31T07:00:00Z",
+   "age_days": 5155,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "kr": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "tw": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "hk": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "gb": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1448638891",
+     "name": "Originals for Prime Video",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2019-01-08T05:07:47Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-prime-video/id1448638891?uo=4",
+     "age_days": 2803,
+     "name_overlap": 2
+    },
+    {
+     "id": "947984433",
+     "name": "Amazon Fire TV",
+     "developer": "AMZN Mobile LLC",
+     "releaseDate": "2017-11-07T19:22:40Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/amazon-fire-tv/id947984433?uo=4",
+     "age_days": 3230,
+     "name_overlap": 1
+    },
+    {
+     "id": "6670699388",
+     "name": "Movie Plex: Movies & TV Show",
+     "developer": "Ravi Munjani",
+     "releaseDate": "2024-09-17T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movie-plex-movies-tv-show/id6670699388?uo=4",
+     "age_days": 724,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Originals for Prime Video、Amazon Fire TV、Movie Plex: Movies & TV Show",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1081,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6758667154",
+   "name": "VibeShort: AI Short Dramas",
+   "developer": "AGILE QUADRANT MEDIA LIMITED",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-02-25T08:00:00Z",
+   "age_days": 198,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VibeShort: AI人気ショートドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "VibeShort: AI 숏드라마 & 시리즈"
+    },
+    "tw": {
+     "available": true,
+     "name": "VibeShort：AI 短劇 & 熱門漫劇"
+    },
+    "hk": {
+     "available": true,
+     "name": "VibeShort：AI 短劇 & 熱門漫劇"
+    },
+    "gb": {
+     "available": true,
+     "name": "VibeShort: AI Short Dramas"
+    },
+    "de": {
+     "available": true,
+     "name": "VibeShort: AI Kurzdramen & TV"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5383,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1575,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2146,
+     "name_overlap": 0
+    },
+    {
+     "id": "1463076279",
+     "name": "Freddy’s",
+     "developer": "Freddy's Frozen Custard & Steakburgers",
+     "releaseDate": "2019-06-26T20:35:20Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/freddys/id1463076279?uo=4",
+     "age_days": 2634,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Freddy’s",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "535509415",
+   "name": "Costco",
+   "developer": "Costco Wholesale Corporation",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-07-06T15:08:48Z",
+   "age_days": 5180,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6446449789",
+     "name": "Wholesale Club",
+     "developer": "Wholesale Club Ltd",
+     "releaseDate": "2023-04-07T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/wholesale-club/id6446449789?uo=4",
+     "age_days": 1253,
+     "name_overlap": 0
+    },
+    {
+     "id": "1640436305",
+     "name": "M会员商店",
+     "developer": "上海润国信息技术有限公司",
+     "releaseDate": "2022-10-28T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/m%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97/id1640436305?uo=4",
+     "age_days": 1414,
+     "name_overlap": 0
+    },
+    {
+     "id": "1176725607",
+     "name": "iHerb中国 - 跨境直邮正品保障",
+     "developer": "iHerb LLC",
+     "releaseDate": "2016-11-23T19:17:10Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/iherb%E4%B8%AD%E5%9B%BD-%E8%B7%A8%E5%A2%83%E7%9B%B4%E9%82%AE%E6%AD%A3%E5%93%81%E4%BF%9D%E9%9A%9C/id1176725607?uo=4",
+     "age_days": 3579,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Wholesale Club、M会员商店、iHerb中国 - 跨境直邮正品保障",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-16T05:21:25Z",
+   "age_days": 4562,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2779,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3872,
+     "name_overlap": 1
+    },
+    {
+     "id": "303113127",
+     "name": "PNC Mobile Banking",
+     "developer": "PNC Bank, N.A.",
+     "releaseDate": "2009-01-30T23:34:18Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/pnc-mobile-banking/id303113127?uo=4",
+     "age_days": 6432,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、PNC Mobile Banking",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1064216828",
+   "name": "Reddit",
+   "developer": "REDDIT, INC.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-04-07T08:12:27Z",
+   "age_days": 3809,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "kr": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "tw": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "hk": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "gb": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "de": {
+     "available": true,
+     "name": "Reddit"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "979274575",
+     "name": "Apollo for Reddit",
+     "developer": "Christian Selig",
+     "releaseDate": "2017-10-23T08:48:02Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/apollo-for-reddit/id979274575?uo=4",
+     "age_days": 3245,
+     "name_overlap": 1
+    },
+    {
+     "id": "845422455",
+     "name": "Narwhal for Reddit",
+     "developer": "robot swingset, llc.",
+     "releaseDate": "2014-04-10T16:53:06Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/narwhal-for-reddit/id845422455?uo=4",
+     "age_days": 4537,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Apollo for Reddit、Narwhal for Reddit",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6751296351",
+   "name": "ReShoot: AI Face Photo Editor",
+   "developer": "HUBX",
+   "category": "Graphics & Design",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-09-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ReShoot: AI写真・編集"
+    },
+    "kr": {
+     "available": true,
+     "name": "ReShoot: AI 사진 및 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "ReShoot：AI 相片魔法師"
+    },
+    "hk": {
+     "available": true,
+     "name": "ReShoot：AI 相片魔法師"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReShoot: AI Face Photo Editor"
+    },
+    "de": {
+     "available": true,
+     "name": "ReShoot: KI-Fotos & Edits"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看英超",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看英超"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: 心脏和活动监测器",
+   "developer": "Tantsissa",
+   "category": "健康健美",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-12-07T13:15:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6469514091",
+   "name": "指南针速度仪",
+   "developer": "连辰 陈",
+   "category": "导航",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-07-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CompassSpeed"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "kr": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "tw": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "hk": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "gb": {
+     "available": true,
+     "name": "CompassSpeed"
+    },
+    "de": {
+     "available": true,
+     "name": "指南针速度仪"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

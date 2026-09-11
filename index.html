@@ -23,7 +23,7 @@
 {"@type":"Organization","name":"VibeWorthy","url":"https://vibeworthy.shenzjd.com/","logo":"https://vibeworthy.shenzjd.com/assets/favicon.svg"}
 ]}
 </script>
-<link rel="stylesheet" href="assets/style.css?v=28">
+<link rel="stylesheet" href="assets/style.css?v=27">
 <link rel="stylesheet" href="assets/seo.css?v=1">
 </head>
 <body>
@@ -40,9 +40,7 @@
       <div class="sub-wrap">
         <button id="subBtn" class="nav-plain" aria-haspopup="true" aria-expanded="false">订阅 <span class="caret">▾</span></button>
         <div class="sub-panel" id="subPanel" hidden>
-          <div class="sub-title">订阅 VibeWorthy</div>
-          <a href="#subscribe">📮 每周精选 · 邮件</a>
-          <div class="sub-title">RSS（每天 04:00 更新）</div>
+          <div class="sub-title">RSS 订阅（每天 04:00 更新）</div>
           <a href="data/new.xml">新动态 · App Store</a>
           <a href="data/signals.xml">赚钱信号 · App Store</a>
           <a href="data/arbitrage.xml">搬运机会</a>
@@ -69,16 +67,6 @@
       <div class="hero-cta">
         <a class="btn-primary" href="#intel">看今日情报</a>
         <a class="btn-ghost" href="data/new.xml">订阅 RSS</a>
-      </div>
-      <!-- 邮件订阅收集（验证期最高优先级）：配置见下方 VW_SUBSCRIBE 注释 -->
-      <div class="sub-block" id="subscribe">
-        <form class="sub-inline" id="subscribeForm" novalidate>
-          <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱地址">
-          <input type="text" name="hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn-primary" type="submit">订阅每周精选</button>
-        </form>
-        <p class="sub-msg" id="subMsg" hidden></p>
-        <p class="sub-caption">每周 3–5 条被验证的出海机会 + 证据链 · 随时退订</p>
       </div>
     </div>
     <aside class="hero-panel" id="heroPanel">
@@ -210,51 +198,6 @@
   </div>
 </div>
 
-<script>
-/* —— 邮件订阅收集配置 ——
-   过渡期（零依赖，Day 1 可用）：到 Cloudflare 后台给本域开 Email Routing，
-   把 VW_SUBSCRIBE.email 转发到你的私人邮箱；表单会打开访客的邮件客户端发订阅请求。
-   正式期：注册 ESP（Resend / Buttondown / 阿里云邮件推送）拿到提交端点后填入
-   endpoint（接收 POST {email, source} 的 URL），表单自动切换为 API 提交。
-   两处地址注意换成你自己域名的真实收件地址。 */
-window.VW_SUBSCRIBE = {
-  email: "subscribe@shenzjd.com", // 过渡期：CF Email Routing 转发到你的私人邮箱
-  endpoint: ""                    // 正式期：ESP 端点，非空即优先走 API
-};
-(function () {
-  var f = document.getElementById("subscribeForm");
-  if (!f) return;
-  var msg = document.getElementById("subMsg");
-  var say = function (t, ok) { msg.textContent = t; msg.className = "sub-msg" + (ok ? " ok" : " err"); msg.hidden = false; };
-  f.addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (f.elements.hp.value) return; // 蜜罐：机器人填了就当没看见
-    var email = f.elements.email.value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say("邮箱格式看起来不对，检查一下？", false);
-    var cfg = window.VW_SUBSCRIBE || {};
-    if (cfg.endpoint) {
-      fetch(cfg.endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: email, source: "hero", hp: f.elements.hp.value })
-      }).then(function (r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        say("已订阅！每周精选将发到 " + email, true);
-        f.reset();
-      }).catch(function () {
-        say("提交失败，稍后再试，或直接发邮件到 " + (cfg.email || "我们"), false);
-      });
-    } else if (cfg.email) {
-      location.href = "mailto:" + cfg.email
-        + "?subject=" + encodeURIComponent("订阅 VibeWorthy 每周精选")
-        + "&body=" + encodeURIComponent(email + "\n（来自首页订阅表单）");
-      say("已打开你的邮件客户端，点发送即完成订阅。", true);
-    } else {
-      say("邮件订阅配置中，可先用 RSS：data/new.xml", false);
-    }
-  });
-})();
-</script>
 <script src="assets/app.js?v=23"></script>
 </body>
 </html>

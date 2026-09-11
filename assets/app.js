@@ -33,6 +33,30 @@ function verdictChip(key) {
   return `<span class="tag ${v.v}" title="${esc(v.why ?? "")}">${v.v === "build" ? "★" : "△"} ${VERDICT_LABEL[v.v]}</span>`;
 }
 
+// 源健康度（index.json 的 health 字段，管道自检落盘）：某源当天没抓到时，
+// 前端必须说"是源故障"而不是让用户把空板块读成"今天没有信号"。
+// 展示名与 pipeline/run-all.mjs 的 HEALTH_NAMES 同一份语义，改动需两边同步。
+const HEALTH_NAMES = {
+  charts: "App 榜单", arbitrage: "搬运机会", show_hn: "Show HN", trustmrr: "TrustMRR",
+  indiehackers: "Indie Hackers", producthunt: "Product Hunt", tips: "打赏扫描",
+  wxyx: "微信小游戏", hotwords: "抖音热词", wxyx_douyin: "抖音月榜",
+  db: "历史入库", insights: "结论层", seo: "SEO 页面",
+};
+function showHealthBanner(health, latestDate) {
+  if (!health || health.date !== latestDate) return;
+  const bad = Object.entries(health.sources ?? {})
+    .filter(([, s]) => s.ok === false && !/未启用/.test(s.error ?? ""))
+    .map(([k]) => HEALTH_NAMES[k] ?? k);
+  if (!bad.length) return;
+  const host = document.getElementById("stats");
+  if (!host) return;
+  const div = document.createElement("div");
+  div.className = "health-note";
+  div.setAttribute("role", "status");
+  div.textContent = `⚠️ ${health.date} 有数据源未抓到：${bad.join("、")}。当天对应板块为空是源故障，不代表没有信号。`;
+  host.insertAdjacentElement("beforebegin", div);
+}
+
 let dates = [];
 let SOURCES = {}; // 各可选源的首现日期（index.json），用于跳过该日期尚不存在的文件请求
 let regions = []; // [{cc, label}]，来自 data/index.json
@@ -600,6 +624,7 @@ async function init() {
   }
   const cfg = await jf("data/index.json", NO_STORE);
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; SOURCES = cfg.sources ?? {}; }
+  showHealthBanner(cfg.health, dates.at(-1));
   for (const r of regions) REGION_MAP[r.cc] = r;
   // 我的市场选择器
   const homeSel = $("#homeSel");

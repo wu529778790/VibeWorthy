@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # 健康门禁失败时自动开/评论告警 issue
 
 # 防止手动触发与定时撞车：同一时间只跑一条，后来的取消前面的
 concurrency:
@@ -64,3 +65,36 @@ jobs:
           target: /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/data
           strip_components: 1
           overwrite: true
+      # 健康门禁放在数据提交/同步之后：不健康的当天数据照常发布（部分数据好过没有），
+      # 门禁只负责把"今天不可信"变成一条看得见的 issue，而不是吞掉产出。
+      # pipeline/check-health.mjs 读 run-all 落盘的健康度记录，核心源失败时 exit 1。
+      - name: Pipeline health gate
+        run: node pipeline/check-health.mjs
+      - name: Open alert issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="daily-intel 异常"
+          BODY="⚠️ 每日管道失败或健康门禁未通过。
+
+          - 运行：$RUN_URL
+          - 时间：$(date -u '+%F %T UTC')"
+
+          NUM=$(gh issue list --state open --search "daily-intel 异常 in:title" --json number --jq '.[0].number')
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$BODY"
+          else
+            gh issue create --title "$TITLE" --body "$BODY"
+          fi
+      # 恢复正常后自动关掉遗留的告警 issue，避免它永久挂着被忽略
+      - name: Close alert issue on recovery
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NUM=$(gh issue list --state open --search "daily-intel 异常 in:title" --json number --jq '.[0].number')
+          if [ -n "$NUM" ]; then
+            gh issue close "$NUM" --comment "✅ 最新一次运行已恢复正常。"
+          fi

@@ -43,10 +43,13 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/<日期>/wxyx.json` — 微信小游戏双榜快照（畅销 Top20 + 新游 Top20，含排名变动与新进榜信号）
 - `data/<日期>/hotwords.json` — 抖音热词 Top50（含游戏相关词标记）
 - `data/<日期>/wxyx-douyin.json` — 抖音小游戏月榜（ADX/GameLook 摘要，月更，当月仅一份）
-- `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道 + 结论列）
+- `data/<日期>/report.md` — 当日人肉审阅报告（含全部管道 + 结论列 + 运行健康度行）
 - `data/insights.json` — **结论层**：近 28 天历史聚合 + Build/Watch/Skip 判定 + 一句话理由（见下）
+- `data/<日期>/verdicts.json` — 当日判定快照（不可变）：结论层规则日后调整时，历史判定的语义不漂移；也是判定回看的数据源
+- `data/retro.json` — **判定回看**：拿 14–27 天前的判定快照对照当前结论层，统计"当时判 build 的，现在还在吗"。build 掉队名单直接进日报告警——建议做不是免费的，命中率要记账
+- `data/<日期>/health.json` — 当日管道自检记录（各源 ok / 条目数 / 错误信息，缺 key 记为"未启用"而非故障）
 - `data/douyin-month.json` — 抖音小游戏月榜最新快照（月更源只落在某一天，管道每日镜像到根目录供前端稳定读取，避免按日目录 404）
-- `data/index.json` — 日期清单 + 区域列表 + `sources`（各可选源的首现日期，如 `wxyx: 2026-09-08`）；前端据此跳过"该日期尚无此文件"的请求（避免 404 噪音）
+- `data/index.json` — 日期清单 + 区域列表 + `sources`（各可选源的首现日期，如 `wxyx: 2026-09-08`）+ `health`（最新一天的源健康度）；前端据此跳过"该日期尚无此文件"的请求（避免 404 噪音），并在某源当日未抓到时展示提示条——"源故障"和"今日无信号"必须可区分
 - `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
 - `data/weekly-digest.md` — 每周精选草稿（跨 7 天快照聚合去重：在榜天数、最高分搬运机会含疑似同类）。**发送前需人工精选**，粘贴到邮件工具手动发出；这是未来付费单元（每周 3–5 条可执行机会 + 证据链）的原型
 - `data/pages/` — 管道生成的 SEO 静态页（文章 / 周报页 / 每日归档页 / 榜单页 / 首页文字版片段，见「SEO」一节）
@@ -101,6 +104,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - **写入**：每日管道跑完 `pipeline/lib/db-sync.mjs` 把当日快照 upsert 入库（榜单全量 / 年轻 App / Web 信号 / 搬运机会），幂等可重跑，**只写不读**。
 - **读取**：每天只在 `insights.mjs` 聚合时发**一次批量查询**（拉 28 天窗口回 Node 聚合）。结果落成 `data/insights.json` 静态文件——**前端与 MCP 一律只读静态文件，永远不直连数据库**；这是读量的根本控制。
 - **结论层**：`insights.mjs` 给每个信号算 Build/Watch/Skip + 一句话理由（规则：规模+持续性+趋势占两项以上→build；有势头证据不足→watch；单日尖峰→skip 不展示）。report.md、weekly-digest.md 加结论列，前端列表加结论 chip（悬停看理由）。
+- **判定回看**（`lib/retro.mjs` → `data/retro.json`）：结论层要有自己的成绩单。每天的判定先快照到 `data/<日期>/verdicts.json`（不可变，规则调整后历史语义不漂移），回看拿 14–27 天前的快照对照当前结论层：当时判 build/watch 的条目现在仍被追踪吗？"掉队"（从结论层消失）的 build 判定直接列进日报——这是判定规则最直接的证伪信号，命中率攒起来后回过头校准规则（BUILD_CAP、天数阈值等）。
 - **MCP**（`mcp/server.mjs`，零依赖）：把情报接进 Claude / ChatGPT 用自然语言查。
   - stdio（Claude Desktop / Claude Code）：`node mcp/server.mjs`，env 带 `TURSO_*`；
   - HTTP（ChatGPT connectors，无状态）：`node mcp/server.mjs --http 8787`，可选 `MCP_TOKEN` 校验 Bearer；
@@ -135,6 +139,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 仓库保持私有（免费套餐的私有仓库不能用 GitHub Pages），**数据也不出私有仓库**：
 
 - **每天 04:00（北京时间）**：`.github/workflows/daily.yml` 跑 `pipeline/run-all.mjs` → `data/` 提交回本仓库存档 → scp 同步到服务器站点目录下的 `data/`。TrustMRR key 只放仓库 Secrets（`TRUSTMRR_API_KEY`），服务器上不需要任何凭据。
+- **无人值守 ≠ 无人知晓**：每日任务带两层告警。① 运行尾部自检（run-all 给每个源记 ok/条目数/错误 → `health.json` + `index.json` 的 `health` 字段）；② 数据同步之后跑 `pipeline/check-health.mjs` 门禁——核心源（榜单/搬运/结论层）失败或 health 缺失（管道中途崩溃）时 exit 1，workflow 自动开/评论标题为「daily-intel 异常」的 issue；某次运行恢复正常会自动关闭它。缺 key 的"未启用"源不算失败。前端在最新数据有源失败时于统计条上方展示提示条，日报头部有对应的健康度行。
 - **代码更新**：push 到 main → `.github/workflows/docker.yml` 构建纯 nginx 镜像推 GHCR → SSH 到服务器 `docker pull` + `docker run`（照 `shenzjd.com` 的模式）。
 - 容器只做静态服务：nginx 读镜像内的页面 + 只读挂载的 `data/` 数据卷，宿主机端口 **6712**，容器内没有定时任务和引导逻辑（数据未就位时页面正常打开、暂无当日数据）。
 - 服务器侧约定：站点目录 `/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/`，其下 `data/` 为数据卷；1Panel 建 `vibeworthy.shenzjd.com` 站点反代到 `127.0.0.1:6712`，DNS 加 A 记录。若 GHCR 镜像设为私有，服务器需 `docker login ghcr.io` 一次（PAT 带 read:packages）。

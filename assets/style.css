@@ -146,6 +146,15 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .stat b { display: block; font-size: 30px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .stat span { color: var(--muted); font-size: 13px; }
 
+/* 源健康度提示条（某数据源当日未抓到时插在统计条上方） */
+.health-note {
+  margin-top: 24px; padding: 10px 14px;
+  border: 1px solid color-mix(in srgb, var(--fresh) 35%, var(--line));
+  border-radius: var(--radius-card);
+  background: color-mix(in srgb, var(--fresh) 6%, var(--panel));
+  color: var(--text); font-size: 13px;
+}
+
 /* 区块通用 */
 section { max-width: 1160px; margin: 0 auto; padding: 84px 24px 0; }
 @media (max-width: 640px) { section { padding-top: 60px; } }

@@ -547,7 +547,15 @@ function featuredItems() {
 }
 
 function featMeta(a) {
-  if (a.type === "arb") return `${esc(hintOf(a, directionOf(a)))} · 可执行 ${scoreOf(a, directionOf(a))}`;
+  // arb 卡 meta 要短（完整 hint 放在 why/详情里），否则长文本把卡片结构撑乱
+  if (a.type === "arb") {
+    const miss = missingOf(a);
+    const missLabel = miss.length && miss.length <= 2
+      ? miss.map((cc) => REGION_MAP[cc]?.label ?? cc).join("/")
+      : miss.length ? `${miss.length} 个区` : "—";
+    const src = REGION_MAP[a.region]?.label ?? (a.region || "").toUpperCase();
+    return `${src}区在榜 · 未上架 ${missLabel} · 可执行 ${scoreOf(a, directionOf(a))}`;
+  }
   if (a.type === "webrev") return `近30天 $${Math.round(a.revenue_last30d || 0).toLocaleString("en-US")} · TrustMRR 验证`;
   if (a.type === "webopen") return `${esc(a.sourceLabel ?? "")}${a.revenue_monthly != null ? ` · 自报 $${Math.round(a.revenue_monthly).toLocaleString("en-US")}/mo` : ""}`;
   if (a.type === "wxgame") return `${esc(a.rankLabel ?? "")}${a.is_new ? " · 🆕 新进" : a.rank_delta != null && a.rank_delta > 0 ? ` · ↑${a.rank_delta}` : ""}`;

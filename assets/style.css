@@ -146,6 +146,22 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .stat b { display: block; font-size: 30px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .stat span { color: var(--muted); font-size: 13px; }
 
+/* Hero 内联邮件订阅表单：过渡期 mailto 兜底，填了 ESP endpoint 自动切 API 提交 */
+.sub-block { margin-top: 20px; }
+.sub-inline { display: flex; gap: 8px; max-width: 440px; }
+.sub-inline input[type="email"] {
+  flex: 1; min-width: 0; padding: 10px 13px; font-size: 13.5px;
+  background: var(--panel); color: var(--text);
+  border: 1px solid var(--line); border-radius: var(--radius-ctl);
+}
+.sub-inline input[type="email"]:focus { outline: none; border-color: var(--accent); }
+.sub-inline .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; } /* 蜜罐：人类不可见 */
+.sub-inline .btn-primary { padding: 10px 16px; white-space: nowrap; }
+.sub-msg { font-size: 12.5px; margin-top: 8px; }
+.sub-msg.ok { color: var(--new); }
+.sub-msg.err { color: var(--fresh); }
+.sub-caption { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
 /* 源健康度提示条（某数据源当日未抓到时插在统计条上方） */
 .health-note {
   margin-top: 24px; padding: 10px 14px;

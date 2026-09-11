@@ -144,7 +144,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - 容器只做静态服务：nginx 读镜像内的页面 + 只读挂载的 `data/` 数据卷，宿主机端口 **6712**，容器内没有定时任务和引导逻辑（数据未就位时页面正常打开、暂无当日数据）。
 - 服务器侧约定：站点目录 `/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/`，其下 `data/` 为数据卷；1Panel 建 `vibeworthy.shenzjd.com` 站点反代到 `127.0.0.1:6712`，DNS 加 A 记录。若 GHCR 镜像设为私有，服务器需 `docker login ghcr.io` 一次（PAT 带 read:packages）。
 - 仓库 Secrets（与 shenzjd.com 仓库同值）：`DEPLOY_HOST` / `DEPLOY_USER` / `DEPLOY_PASSWORD` / `TRUSTMRR_API_KEY`，另有 `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`（Turso 控制台建库获取）；`BAIDU_PUSH_TOKEN` 可选（不配则只走 IndexNow）。
-- 访问统计（可选）：Cloudflare Dashboard → Web Analytics 建站点拿 token → 仓库 Secret `CF_BEACON_TOKEN`；下次 push 构建镜像时自动注入页面。不配置则页面无任何统计脚本。
+- 访问统计：直接看 Cloudflare 后台该域名的流量分析（域名托管在 CF，无需页面埋点/统计脚本）。
 - 手动补跑某天：Actions 手动触发 `daily-intel`（跑完自动同步服务器）；或本地 `node pipeline/run-all.mjs 2026-09-04`。
 - 备份：数据同时存在于 GitHub 仓库与服务器 `data/` 目录，天然两份。
 - 本地调试：`docker compose up -d --build`（挂 `./data`，端口 127.0.0.1:8088）。

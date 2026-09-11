@@ -484,14 +484,14 @@ function renderStats() {
 function renderHero() {
   const tit = $("#heroTitle"), sub = $("#heroSub");
   const heroTitles = {
-    app: `谁的新 App，<br>正在被<span class="accent">真金白银</span>验证`,
-    web: `谁的 Web 产品，<br>正在被<span class="accent">真金白银</span>验证`,
-    mini: `谁的小游戏，<br>正在被<span class="accent">真金白银</span>验证`,
+    app: `国内卷不动了？<br>看看什么正在海外被<span class="accent">真金白银</span>验证`,
+    web: `出海找对标？<br>看哪些 Web 产品被<span class="accent">支付渠道</span>验证了收入`,
+    mini: `小游戏出海前，<br>先看看国内谁在<span class="accent">闷声赚钱</span>`,
   };
   if (tit) tit.innerHTML = heroTitles[platform] ?? heroTitles.app;
   if (sub) sub.textContent = {
-    app: "每天自动追踪 8 个热门区域的 App Store 榜单，挖出新 App 冲榜、早期赚钱证据与跨区搬运机会。",
-    web: "每天追踪 Product Hunt / Show HN 新发布与 TrustMRR 验证收入，找出海可对标的 Web 生意。",
+    app: "每天自动追踪 8 个区域的 App Store 榜单，找出上架 30 天冲榜、90 天被验证赚钱的产品，以及还没人搬的跨区空缺，每条附证据链。",
+    web: "每天追踪 Product Hunt / Show HN 新发布与 TrustMRR 支付渠道验证收入，找出海可对标的 Web 生意。",
     mini: "每天追踪微信小游戏畅销榜（应用宝官方）与抖音游戏热词，看谁在赚钱、玩家在搜什么。",
   }[platform] ?? "";
 

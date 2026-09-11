@@ -103,7 +103,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 - **写入**：每日管道跑完 `pipeline/lib/db-sync.mjs` 把当日快照 upsert 入库（榜单全量 / 年轻 App / Web 信号 / 搬运机会），幂等可重跑，**只写不读**。
 - **读取**：每天只在 `insights.mjs` 聚合时发**一次批量查询**（拉 28 天窗口回 Node 聚合）。结果落成 `data/insights.json` 静态文件——**前端与 MCP 一律只读静态文件，永远不直连数据库**；这是读量的根本控制。
-- **结论层**：`insights.mjs` 给每个信号算 Build/Watch/Skip + 一句话理由（规则：规模+持续性+趋势占两项以上→build；有势头证据不足→watch；单日尖峰→skip 不展示）。report.md、weekly-digest.md 加结论列，前端列表加结论 chip（悬停看理由）。
+- **结论层**：`insights.mjs` 给每个信号算 Build/Watch/Skip + 一句话理由（规则：规模+持续性+趋势占两项以上→build；有势头证据不足→watch；单日尖峰→skip 不展示）。小游戏线（微信榜单）封顶「继续观察」——畅销榜头部连续在榜是存量大盘不是新信号，新进榜/跃升才是变化信号。report.md、weekly-digest.md 加结论列，前端列表加结论 chip（悬停看理由）。
 - **判定回看**（`lib/retro.mjs` → `data/retro.json`）：结论层要有自己的成绩单。每天的判定先快照到 `data/<日期>/verdicts.json`（不可变，规则调整后历史语义不漂移），回看拿 14–27 天前的快照对照当前结论层：当时判 build/watch 的条目现在仍被追踪吗？"掉队"（从结论层消失）的 build 判定直接列进日报——这是判定规则最直接的证伪信号，命中率攒起来后回过头校准规则（BUILD_CAP、天数阈值等）。
 - **MCP**（`mcp/server.mjs`，零依赖）：把情报接进 Claude / ChatGPT 用自然语言查。
   - stdio（Claude Desktop / Claude Code）：`node mcp/server.mjs`，env 带 `TURSO_*`；

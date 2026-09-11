@@ -72,10 +72,11 @@ function webVerdict(a) {
       if (a.days >= 2) return ["watch", `新游榜在榜 ${a.days} 天,再观察一天`];
       return ["skip", "新游榜单日露脸"];
     }
-    // bestsell：收入排名代理
-    if (a.days >= 5 && (meta.best_rank ?? 99) <= 10) return ["build", `微信小游戏畅销榜连续 ${a.days} 天在榜,最高 #${meta.best_rank}——收入稳定在线`];
+    // 畅销榜（收入排名代理）。注意：头部游戏每天都在榜，"连续 N 天在榜"是存量大盘的
+    // 常态而非新信号——判 build 会让小游戏线永远被大盘游戏占据。这条线可操作的是
+    // 变化（新进榜/跃升），所以全档封顶 watch，不产生 build。
     if ((meta.rank_delta ?? 0) >= 5) return ["watch", `畅销榜 #${meta.prev_rank}→#${meta.rank}(+${meta.rank_delta}),收入明显上升`];
-    if (a.days >= 3) return ["watch", `微信小游戏畅销榜连续 ${a.days} 天在榜(当前 #${meta.rank ?? "?"})`];
+    if (a.days >= 5) return ["watch", `畅销榜连续 ${a.days} 天在榜,最高 #${meta.best_rank ?? "?"}——收入稳定在线(存量大盘,非新信号)`];
     if (a.days >= 2) return ["watch", `畅销榜在榜 ${a.days} 天,趋势未确认`];
     return ["skip", "畅销榜单日在榜"];
   }

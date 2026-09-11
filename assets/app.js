@@ -520,13 +520,25 @@ const FEATURE_GROUPS = {
 };
 function featuredItems() {
   if (!dayData) return [];
-  const pool = (FEATURE_GROUPS[platform] ?? []).flatMap((g) => filtered(g));
+  // 跨分组去重：同一款游戏可能同时命中「收入跃升」与「榜单」两组
+  const seen = new Set();
+  const pool = (FEATURE_GROUPS[platform] ?? [])
+    .flatMap((g) => filtered(g))
+    .filter((a) => {
+      const k = `${a.type}:${a.id}`;
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
   const weight = (a) => (verdictOf(a) === "build" ? 2 : verdictOf(a) === "watch" ? 1 : 0);
   return pool
     .map((a) => ({
       a, w: weight(a),
-      // 同级排序：搬运机会按可执行度，其余按越年轻越前（ageOf 越小越新）
-      tie: a.type === "arb" ? scoreOf(a, directionOf(a)) : -(ageOf(a) ?? 999),
+      // 同级排序：搬运机会按可执行度；小游戏优先变化信号（跃升/新进榜 > 静态在榜）；
+      // 其余按越年轻越前（ageOf 越小越新）
+      tie: a.type === "arb" ? scoreOf(a, directionOf(a))
+        : a.type === "wxgame" ? (a.rank_delta ?? 0) * 10 + (a.is_new || a.list === "newgame" ? 50 : 0)
+        : -(ageOf(a) ?? 999),
     }))
     .filter((o) => o.w > 0)
     .sort((x, y) => y.w - x.w || y.tie - x.tie)

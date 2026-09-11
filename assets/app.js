@@ -451,7 +451,26 @@ function renderList() {
     if (sig === "arb" && cat === "app") {
       html += `<div class="day-note">已默认只看应用${home === "cn" ? "：游戏进国需版号，难度完全不同。点上方「游戏」筛选可切换。" : "。"}</div>`;
     }
-    html += rows.length ? rows.map(rowHtml).join("") : `<div class="empty-block">${meta.empty}</div>`;
+    if (!rows.length) { html += `<div class="empty-block">${meta.empty}</div>`; continue; }
+    // 分层：★建议做 / △继续观察 正常展示；仅记录（skip 或无结论）默认折叠——
+    // 低信号条目不该与最强信号占同等注意力。整组都无结论时平铺（小游戏榜单等参考型板块）。
+    const tiers = { build: [], watch: [], rest: [] };
+    for (const r of rows) {
+      const v = verdictOf(r);
+      (v === "build" ? tiers.build : v === "watch" ? tiers.watch : tiers.rest).push(r);
+    }
+    const main = [...tiers.build, ...tiers.watch];
+    if (main.length) {
+      html += main.map(rowHtml).join("");
+      if (tiers.rest.length) {
+        html += `<details class="tier-rest"><summary>另有 ${tiers.rest.length} 条未达观察线（单日尖峰 / 信号弱，仅记录）</summary>${tiers.rest.map(rowHtml).join("")}</details>`;
+      }
+    } else if (rows.length > 12) {
+      html += rows.slice(0, 12).map(rowHtml).join("");
+      html += `<details class="tier-rest"><summary>其余 ${rows.length - 12} 条</summary>${rows.slice(12).map(rowHtml).join("")}</details>`;
+    } else {
+      html += rows.map(rowHtml).join("");
+    }
   }
   el.innerHTML = html;
 }
@@ -481,46 +500,80 @@ function renderStats() {
   }
 }
 
-function renderHero() {
-  const tit = $("#heroTitle"), sub = $("#heroSub");
-  const heroTitles = {
-    app: `国内卷不动了？<br>看看什么正在海外被<span class="accent">真金白银</span>验证`,
-    web: `出海找对标？<br>看哪些 Web 产品被<span class="accent">支付渠道</span>验证了收入`,
-    mini: `小游戏出海前，<br>先看看国内谁在<span class="accent">闷声赚钱</span>`,
-  };
-  if (tit) tit.innerHTML = heroTitles[platform] ?? heroTitles.app;
-  if (sub) sub.textContent = {
-    app: "每天自动追踪 8 个区域的 App Store 榜单，找出上架 30 天冲榜、90 天被验证赚钱的产品，以及还没人搬的跨区空缺，每条附证据链。",
-    web: "每天追踪 Product Hunt / Show HN 新发布与 TrustMRR 支付渠道验证收入，找出海可对标的 Web 生意。",
-    mini: "每天追踪微信小游戏畅销榜（应用宝官方）与抖音游戏热词，看谁在赚钱、玩家在搜什么。",
-  }[platform] ?? "";
+// 判定键：各类条目在 insights.verdicts 里的 key（与 verdictChip 同口径）
+function verdictKey(a) {
+  if (a.type === "arb") return `arb:${a.id}`;
+  if (a.type === "new" || a.type === "fresh") return `app:${a.id}`;
+  if (a.type === "wxgame") return `web:wxyx:${a.id.slice(3)}`;
+  if (a.type === "showhn") return `web:show_hn:${a.id.slice(3)}`;
+  if (a.type === "webrev") return `web:trustmrr:${a.id.slice(3)}`;
+  if (a.type === "webopen") return `web:${a.source}:${a.id.slice(3)}`;
+  return null;
+}
+const verdictOf = (a) => VERDICTS?.[verdictKey(a)]?.v ?? null;
 
-  const panel = $("#heroPanel");
-  if (!panel) return;
-  let rows;
-  if (platform === "mini") {
-    const risers = filtered("wxmoney").slice(0, 3);
-    const top = risers.length ? risers : filtered("wxboard").filter((a) => a.list === "bestsell").slice(0, 3);
-    rows = top.map((a) =>
-      `<div class="panel-row" data-item="${esc(a.id)}"><a href="${esc(a.url ?? "#")}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a><span class="rk">${esc(a.rankLabel ?? "")}</span><span class="age ${a.wx_kind === "money" ? "fresh" : ""}">${a.is_new ? "🆕 新进" : a.rank_delta != null && a.rank_delta > 0 ? `↑${a.rank_delta}` : "—"}</span></div>`);
-  } else if (platform === "web") {
-    const ys = [...filtered("webrev"), ...filtered("webself")].sort(SORTS.webrev).slice(0, 3);
-    rows = ys.map((a) => {
-      const rev = a.type === "webrev"
-        ? `$${Math.round(a.revenue_last30d || 0).toLocaleString("en-US")}/30天`
-        : `自报 $${Math.round(a.revenue_monthly || 0).toLocaleString("en-US")}/mo`;
-      const kind = a.type === "webrev" ? "✔ 验证" : "自报";
-      return `<div class="panel-row" data-item="${esc(a.id)}"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a><span class="rk">${rev}</span><span class="age">${kind}</span></div>`;
-    });
-  } else {
-    // App 侧不直跳他区 App Store（中国区打开会被区域劫持/打不开），与下方列表一致走站内详情弹窗
-    const row = (a, ageCls) =>
-      `<div class="panel-row" data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}"><a href="${esc(storeUrl(a))}" title="${esc(a.name)} — 站内查看详情（不跳转 App Store）">${esc(a.name)}</a><span class="rk">${esc(rankText(a))}</span><span class="age ${ageCls}">${ageCls ? "🔥 " : ""}${a.age_days}天</span></div>`;
-    rows = filtered("fresh").slice(0, 3).map((a) => row(a, "fresh"));
-    if (!rows.length) rows = filtered("new").slice(0, 3).map((a) => row(a, ""));
+// 今日精选：判定层里最强的几条（★ 优先），首屏直接给结论而不是让用户去 10 屏列表里捞
+const FEATURE_GROUPS = {
+  app: ["new", "fresh", "arb"],
+  web: ["webrev", "webself", "webnews"],
+  mini: ["wxmoney", "wxboard"],
+};
+function featuredItems() {
+  if (!dayData) return [];
+  const pool = (FEATURE_GROUPS[platform] ?? []).flatMap((g) => filtered(g));
+  const weight = (a) => (verdictOf(a) === "build" ? 2 : verdictOf(a) === "watch" ? 1 : 0);
+  return pool
+    .map((a) => ({
+      a, w: weight(a),
+      // 同级排序：搬运机会按可执行度，其余按越年轻越前（ageOf 越小越新）
+      tie: a.type === "arb" ? scoreOf(a, directionOf(a)) : -(ageOf(a) ?? 999),
+    }))
+    .filter((o) => o.w > 0)
+    .sort((x, y) => y.w - x.w || y.tie - x.tie)
+    .slice(0, 5)
+    .map((o) => o.a);
+}
+
+function featMeta(a) {
+  if (a.type === "arb") return `${esc(hintOf(a, directionOf(a)))} · 可执行 ${scoreOf(a, directionOf(a))}`;
+  if (a.type === "webrev") return `近30天 $${Math.round(a.revenue_last30d || 0).toLocaleString("en-US")} · TrustMRR 验证`;
+  if (a.type === "webopen") return `${esc(a.sourceLabel ?? "")}${a.revenue_monthly != null ? ` · 自报 $${Math.round(a.revenue_monthly).toLocaleString("en-US")}/mo` : ""}`;
+  if (a.type === "wxgame") return `${esc(a.rankLabel ?? "")}${a.is_new ? " · 🆕 新进" : a.rank_delta != null && a.rank_delta > 0 ? ` · ↑${a.rank_delta}` : ""}`;
+  if (a.type === "showhn") return `${a.points ?? 0} 分 · ${a.comments ?? 0} 评`;
+  return `${esc(rankText(a))}${a.age_days != null ? ` · 上架 ${a.age_days} 天` : ""}`;
+}
+
+function featCard(a) {
+  const key = verdictKey(a);
+  const v = VERDICTS?.[key];
+  const href = a.type === "arb" || a.type === "new" || a.type === "fresh"
+    ? storeUrl(a)
+    : (a.url ?? "#");
+  const attrs = a.region && a.region !== "web" && (a.type === "new" || a.type === "fresh" || a.type === "arb")
+    ? `data-id="${esc(a.id)}" data-region="${esc(a.region || "us")}"`
+    : `data-item="${esc(a.id)}"`;
+  const dirTag = a.type === "arb"
+    ? (directionOf(a) === "in" ? `<span class="tag fresh">搬进${homeLabel()}</span>`
+      : directionOf(a) === "out" ? `<span class="tag new">搬出${homeLabel()}</span>` : "")
+    : "";
+  return `<div class="feat-card${v?.v === "build" ? " is-build" : ""}" ${attrs}>
+    <div class="feat-top">${verdictChip(key)}${dirTag}<span class="feat-meta">${featMeta(a)}</span></div>
+    <div class="feat-title c-app"><a href="${esc(href)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a>${a.type === "new" || a.type === "fresh" ? gameTag(a) : ""}${indieHtml(a)}</div>
+    <p class="feat-why">${esc(v?.why ?? a.tagline ?? "")}</p>
+  </div>`;
+}
+
+function renderFeatured() {
+  const grid = $("#featuredGrid"), note = $("#featuredNote");
+  if (!grid) return;
+  if (!dayData) { grid.innerHTML = `<div class="loading-note">加载中…</div>`; return; }
+  if (note) note.textContent = `${dates[idx] ?? ""} · 按结论强度排序`;
+  const picks = featuredItems();
+  if (!picks.length) {
+    grid.innerHTML = `<div class="feat-empty">该日暂无带结论（★/△）的信号——结论需要连续多天在榜才会产生，看下方完整列表或切换日期。</div>`;
+    return;
   }
-  panel.querySelector(".panel-body").innerHTML = rows.length ? rows.join("") : `<div class="panel-empty">今日暂无${platform === "web" ? " Web 收入信号" : platform === "mini" ? "小游戏信号" : "赚钱信号"}</div>`;
-  panel.querySelector(".panel-title").textContent = `今日焦点 · ${platform === "web" ? "收入信号" : platform === "mini" ? "小游戏榜" : "赚钱信号"} · ${dates[idx]}`;
+  grid.innerHTML = picks.map(featCard).join("");
 }
 
 // 方法速览：4 张说明卡跟随平台联动（切平台时整组替换，避免「讲 App 的卡配着小游戏榜单」的错位）
@@ -560,7 +613,7 @@ function renderHeroAndStats() {
   if (next) next.disabled = idx >= dates.length - 1;
   renderMethod();
   renderStats();
-  renderHero();
+  renderFeatured();
 }
 
 let daySeq = 0; // 快速切换日期时丢弃过期响应
@@ -611,20 +664,12 @@ function syncChips() {
 async function init() {
   // 结论层快照(失败不阻塞页面,只是没有 chip)
   VERDICTS = await jf("data/insights.json", NO_STORE).then((d) => d.verdicts ?? {}).catch(() => null);
-  // 平台切换的滚动跟随:首屏 Hero 大按钮可见时导航栏切换器隐藏;滚过首屏后滑入右上角,回滚到顶自动隐藏
-  const heroSeg = document.querySelector(".seg-hero");
-  if (heroSeg && "IntersectionObserver" in window) {
-    new IntersectionObserver(([entry]) => {
-      document.body.classList.toggle("plat-floating", !entry.isIntersecting);
-    }, { rootMargin: "-30px 0px 0px 0px" }).observe(heroSeg);
-  } else if (heroSeg) {
-    const onScroll = () => document.body.classList.toggle("plat-floating", heroSeg.getBoundingClientRect().bottom < 0);
-    addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-  }
   const cfg = await jf("data/index.json", NO_STORE);
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; SOURCES = cfg.sources ?? {}; }
   showHealthBanner(cfg.health, dates.at(-1));
+  // 数据新鲜度：回访用户第一眼要知道"这是哪天的数据"
+  const fn = $("#freshNote");
+  if (fn) fn.textContent = `最新数据 ${dates.at(-1)} · 每天北京时间 04:00 更新 · 结论标签含义见右上「口径」`;
   for (const r of regions) REGION_MAP[r.cc] = r;
   // 我的市场选择器
   const homeSel = $("#homeSel");
@@ -644,7 +689,7 @@ async function init() {
       hideBrand = !hideBrand;
       localStorage.setItem("vw_hidebrand", hideBrand ? "1" : "0");
       syncBrandToggle();
-      renderList(); renderHero(); renderStats();
+      renderList(); renderFeatured(); renderStats();
     });
   }
   // 区域筛选 chip 动态生成（与管道配置一致）
@@ -697,15 +742,15 @@ async function init() {
     const b = e.target.closest("button"); if (!b) return;
     region = b.dataset.region;
     syncChips();
-    renderList(); renderHero(); renderStats();
+    renderList(); renderFeatured(); renderStats();
   });
   $("#catChips")?.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     cat = b.dataset.cat;
     syncChips();
-    renderList(); renderHero(); renderStats();
+    renderList(); renderFeatured(); renderStats();
   });
-  $("#search")?.addEventListener("input", (e) => { query = e.target.value; renderList(); renderStats(); renderHero(); });
+  $("#search")?.addEventListener("input", (e) => { query = e.target.value; renderList(); renderStats(); renderFeatured(); });
 
   // 点行名 → 站内详情弹窗：App 走 iTunes 实时详情，Web / 小游戏走站内快照详情。
   // 只拦「行名」链接（.c-app / .panel-row 的直接子 <a>）：行内其它外链（国区疑似同类、已上架区域等）保持默认行为。
@@ -724,7 +769,8 @@ async function init() {
     if (row.dataset.id) { e.preventDefault(); openDetail(row.dataset.id, row.dataset.region || "us"); }
   };
   $("#list")?.addEventListener("click", activateRow);
-  $("#heroPanel")?.addEventListener("click", activateRow);
+  // 今日精选卡片复用列表的详情弹窗逻辑（卡片带同样的 data-id/data-item 属性）
+  $("#featured")?.addEventListener("click", activateRow);
 
   const modal = $("#modal");
   // 「口径与边界」：导航按钮 → 弹窗（复用详情弹窗的焦点圈定 / Esc / 遮罩关闭）

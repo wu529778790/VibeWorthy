@@ -100,17 +100,43 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .nav-links a:hover { color: var(--text); }
 @media (max-width: 640px) { .nav-links > :not(:last-child) { display: none; } }
 
-/* Hero */
-.hero { max-width: 1160px; margin: 0 auto; padding: 88px 24px 0; }
-.hero-inner { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: center; }
-@media (max-width: 860px) { .hero { padding-top: 56px; } .hero-inner { grid-template-columns: 1fr; gap: 36px; } }
-.hero h1 {
-  font-size: clamp(34px, 4.6vw, 56px);
-  line-height: 1.15; letter-spacing: -0.03em; font-weight: 800;
+/* 顶部：日报头版（结论先行），不再是营销 Hero */
+.top { max-width: 1160px; margin: 0 auto; padding: 34px 24px 0; }
+.top-inner { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.slogan {
+  font-size: 21px; line-height: 1.3; letter-spacing: -0.02em; font-weight: 750;
 }
-.hero h1 .accent { color: var(--accent); }
-.hero-sub { margin-top: 18px; max-width: 34em; color: var(--muted); font-size: 16px; }
-.hero-cta { margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; }
+.slogan .accent { color: var(--accent); }
+.top-sub { margin-top: 6px; color: var(--muted); font-size: 13.5px; }
+.fresh-note { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+
+/* 今日精选：判定层最强信号的大卡片，首屏给结论 */
+.featured { margin-top: 20px; }
+.featured-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
+.featured-head b { font-size: 16px; font-weight: 750; }
+.featured-head span { color: var(--muted); font-size: 12.5px; }
+.featured-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.feat-card {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius-card); padding: 14px 16px;
+}
+.feat-card.is-build { border-color: color-mix(in srgb, var(--fresh) 55%, var(--line)); }
+.feat-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-height: 22px; }
+.feat-meta { margin-left: auto; color: var(--muted); font-size: 12px; text-align: right; }
+.feat-title { margin-top: 8px; font-size: 15.5px; font-weight: 650; }
+.feat-title a:hover { color: var(--accent); }
+.feat-why { margin-top: 6px; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
+.feat-empty {
+  grid-column: 1 / -1; color: var(--muted); font-size: 13.5px;
+  background: var(--panel); border: 1px dashed var(--line);
+  border-radius: var(--radius-card); padding: 18px 16px;
+}
+.featured-grid .skeleton-row { height: 96px; border-radius: var(--radius-card); }
+
+/* 深读入口：周报 / 文章 / 日报 / 榜单存档（原先埋在页底文字版末尾） */
+.deep-links { margin-top: 16px; font-size: 13px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
+.deep-links a:hover { color: var(--accent); }
+
 .btn-primary, .btn-ghost {
   display: inline-block; padding: 11px 22px; border-radius: var(--radius-ctl);
   font-size: 14px; font-weight: 600; transition: transform .15s, border-color .2s, background .2s;
@@ -121,30 +147,15 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .btn-ghost { border: 1px solid var(--line); color: var(--muted); }
 .btn-ghost:hover { border-color: var(--accent); color: var(--text); }
 
-/* Hero 右侧：今日焦点（真实数据小面板） */
-.hero-panel {
-  background: var(--panel); border: 1px solid var(--line);
-  border-radius: var(--radius-card); padding: 20px 22px;
-}
-.panel-title { font-size: 12px; color: var(--muted); letter-spacing: .08em; margin-bottom: 14px; }
-.panel-row { display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); }
-.panel-row:first-of-type { border-top: none; }
-.panel-row .age { margin-left: auto; color: var(--new); font-size: 12.5px; white-space: nowrap; }
-.panel-row .age.fresh { color: var(--fresh); }
-.panel-row .rk { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
-.panel-row a { font-size: 14.5px; font-weight: 550; }
-.panel-row a:hover { color: var(--accent); }
-.panel-empty { color: var(--muted); font-size: 13.5px; padding: 8px 0; }
-
-/* 统计条 */
+/* 统计条（紧凑版：数字是辅助，结论在上方精选卡） */
 .stats {
-  margin-top: 64px; display: grid; grid-template-columns: repeat(4, 1fr);
+  margin-top: 20px; display: grid; grid-template-columns: repeat(4, 1fr);
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
 }
-@media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } }
-.stat { padding: 22px 8px; text-align: center; }
-.stat b { display: block; font-size: 30px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.stat span { color: var(--muted); font-size: 13px; }
+@media (max-width: 640px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+.stat { padding: 12px 8px; text-align: center; }
+.stat b { display: block; font-size: 21px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 12px; }
 
 /* 源健康度提示条（某数据源当日未抓到时插在统计条上方） */
 .health-note {
@@ -156,9 +167,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 }
 
 /* 区块通用 */
-section { max-width: 1160px; margin: 0 auto; padding: 84px 24px 0; }
-@media (max-width: 640px) { section { padding-top: 60px; } }
-section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
+section { max-width: 1160px; margin: 0 auto; padding: 48px 24px 0; }
+@media (max-width: 640px) { section { padding-top: 36px; } }
+section h2 { font-size: 22px; letter-spacing: -0.02em; font-weight: 750; }
 
 /* 情报区 */
 .section-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
@@ -202,16 +213,16 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 
 /* 列表 */
 .list {
-  margin-top: 20px; display: flex; flex-direction: column;
+  margin-top: 16px; display: flex; flex-direction: column;
   min-height: 320px; /* 数据未就位时保留骨架高度；列表随页面自然滚动（方法/口径已收进弹窗，下方无常驻内容） */
 }
-.row { margin-bottom: 10px; }
+.row { margin-bottom: 8px; }
 .row {
   display: grid;
   grid-template-columns: minmax(200px, 2.2fr) 1fr 1.4fr 1fr 90px;
   gap: 14px; align-items: baseline;
   background: var(--panel); border: 1px solid var(--line);
-  border-radius: var(--radius-card); padding: 14px 20px;
+  border-radius: var(--radius-card); padding: 10px 16px;
   transition: border-color .2s;
 }
 .row:hover { border-color: var(--line-hover); }
@@ -249,6 +260,18 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 }
 .day-note { color: var(--muted); font-size: 13px; margin: 4px 0 10px; }
 .empty-block { color: var(--muted); font-size: 14px; padding: 18px 4px; }
+/* 仅记录层：低信号条目默认折叠，不与最强信号抢注意力 */
+.tier-rest { margin: 2px 0 8px; }
+.tier-rest summary {
+  cursor: pointer; color: var(--muted); font-size: 13px;
+  padding: 9px 16px; border: 1px dashed var(--line); border-radius: var(--radius-card);
+  background: none; list-style: none; display: flex; align-items: center; gap: 8px;
+}
+.tier-rest summary::-webkit-details-marker { display: none; }
+.tier-rest summary::before { content: "▸"; transition: transform .2s; }
+.tier-rest[open] summary::before { transform: rotate(90deg); }
+.tier-rest summary:hover { color: var(--text); border-color: var(--line-hover); }
+.tier-rest[open] summary { margin-bottom: 8px; }
 .list-head {
   display: flex; align-items: baseline; gap: 10px; margin: 18px 0 12px;
   /* 分组标题吸顶在 sticky 导航（64px）下方，长列表平铺滚动时始终知道在看哪一组 */
@@ -275,9 +298,9 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .panel-body .skeleton-row { height: 38px; border-radius: 8px; margin-bottom: 8px; }
 @keyframes shimmer { to { background-position: -200% 0; } }
 
-/* 方法速览条：hero 与情报区之间，一行看懂三条管道 + Web 信号（替代原列表下方的大卡片方法区） */
+/* 方法速览条：列表末尾的图例（看完数据再解释口径；导航「口径」弹窗有完整版） */
 .method-strip {
-  max-width: 1160px; margin: 0 auto; padding: 26px 24px 0;
+  margin-top: 34px; padding: 18px 0 0; border-top: 1px solid var(--line);
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 20px;
   scroll-margin-top: 80px; /* 锚点定位时给 sticky 导航留出高度 */
 }
@@ -287,8 +310,8 @@ section h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 750; }
 .ms-item .c-new { color: var(--new); }
 .ms-item .c-fresh { color: var(--fresh); }
 .ms-item .c-arb { color: var(--accent); }
-/* 情报区紧跟速览条，顶部间距收窄，数据尽量靠上 */
-.intel { padding-top: 44px; }
+/* 情报区紧跟精选卡，顶部间距收窄，数据尽量靠上 */
+.intel { padding-top: 30px; }
 
 /* 口径与边界：收纳在详情弹窗内（导航「口径」按钮打开） */
 .d-about h3 { font-size: 19px; letter-spacing: -0.01em; margin-bottom: 8px; }
@@ -392,12 +415,7 @@ body.modal-open { overflow: hidden; }
 .seg button { border: none; background: none; color: var(--muted); font-size: 13px; padding: 5px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap; transition: background .2s, color .2s; }
 .seg button:hover { color: var(--text); }
 .seg button.on { background: var(--accent); color: var(--btn-text); font-weight: 600; }
-/* Hero 首屏大号平台切换：三个入口第一眼可见（与导航/工具栏的小切换器同步高亮） */
-.seg-hero { margin-top: 26px; padding: 5px; gap: 4px; }
-.seg-hero button { font-size: 15px; padding: 10px 24px; }
-/* 平台切换的滚动跟随：首屏大按钮可见时导航栏切换器隐藏，滚过首屏后滑入右上角（app.js IntersectionObserver） */
-.nav-platform-wrap { overflow: hidden; max-width: 0; opacity: 0; transform: translateX(10px); transition: max-width .3s ease, opacity .25s ease, transform .3s ease; }
-body.plat-floating .nav-platform-wrap { max-width: 320px; opacity: 1; transform: none; }
+/* 平台切换器只有导航栏一份（常显）：同一个控件两份实例靠 JS 同步，只会让人困惑哪份生效 */
 
 .nav-plain { background: none; border: none; padding: 0; color: var(--muted); font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: color .2s; font-family: inherit; }
 .nav-plain:hover { color: var(--text); }
@@ -419,6 +437,10 @@ body.platform-mini .app-only { display: none !important; }
   .nav-links { gap: 10px; }
   .seg button { padding: 4px 10px; font-size: 12px; }
   .section-head-right { gap: 10px; }
+  /* 平台切换器只在导航栏这一份，移动端必须保留（原先首屏还有一个大切换器兜底，已删） */
+  .nav-links > .nav-platform-wrap { display: block; }
+  .top { padding-top: 24px; }
+  .fresh-note { white-space: normal; }
 }
 
 /* 结论层 chip:★ 建议做 / △ 继续观察(insights.json) */

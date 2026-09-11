@@ -724,8 +724,8 @@ async function renderHomeSnapshot({ dataRoot, latest, sources, verdicts }) {
   const simpleApp = (a) => `<li><a href="${esc(appUrl(a))}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="seo-meta">${appMeta(a)}</span></li>`;
 
   return `${HOME_START}
-<section class="seo-snapshot" id="text-version">
-<h2>今日情报 · 文字版（<a href="/daily/${latest}/">${latest}</a>）</h2>
+<details class="seo-fold" id="text-version">
+<summary>今日情报 · 文字版（<a href="/daily/${latest}/">${latest}</a>）· 搜索引擎与无脚本兜底</summary>
 <p class="seo-snapshot-lead">8 个地区 App Store 榜单今日快照：<b>${c.n}</b> 款上架 30 天内的新 App 冲进榜单、
 <b>${c.f}</b> 款 90 天内站稳畅销/付费榜、<b>${c.arb}</b> 条跨区搬运机会${c.mini ? `、微信小游戏畅销榜在榜 <b>${c.mini}</b> 款` : ""}。
 以下是各档前几条，完整清单与理由见 <a href="/daily/${latest}/">${latest} 日报</a>。</p>
@@ -736,7 +736,7 @@ ${col("🌍 搬运机会", g.opps, (r) => `<li><a href="https://apps.apple.com/$
 ${col("🎮 小游戏", g.wxBoard, (x) => `<li><a href="${esc(x.url ?? "#")}" target="_blank" rel="noopener">${esc(x.name)}</a><span class="seo-meta">畅销榜 #${esc(x.rank)}${x.developer ? ` · ${esc(x.developer)}` : ""}</span></li>`, 6)}
 </div>
 <p class="seo-more"><a href="/daily/${latest}/">查看 ${latest} 完整日报 →</a> · <a href="/weekly/${isoWeek(latest)}/">本周精选</a> · <a href="/articles/">方法论文章</a> · <a href="/daily/">历史日报</a> · <a href="/chart/">8 区榜单存档</a></p>
-</section>
+</details>
 ${HOME_END}`;
 }
 

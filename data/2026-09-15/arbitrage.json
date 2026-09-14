@@ -1,0 +1,878 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 390,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #65（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5858,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1438779037",
+   "name": "Skylight App",
+   "developer": "Skylight Frame",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-10-15T09:35:15Z",
+   "age_days": 2891,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "jp": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "kr": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "tw": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "hk": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "gb": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "de": {
+     "available": true,
+     "name": "Skylight App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6138,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4333,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "490179405",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-01-06T19:59:32Z",
+   "age_days": 5365,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #39（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "jp": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "kr": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "tw": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "hk": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "gb": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "de": {
+     "available": true,
+     "name": "Okta Verify"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6757434179",
+   "name": "Bangor Savings Bank",
+   "developer": "Bangor Savings Bank",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-01-26T08:00:00Z",
+   "age_days": 231,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #62（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Bangor Savings Bank"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Bangor Savings Bank"
+    },
+    "de": {
+     "available": true,
+     "name": "Bangor Savings Bank"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1608248352",
+     "name": "Bangor Mortgage",
+     "developer": "Bangor Savings Bank",
+     "releaseDate": "2023-09-26T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bangor-mortgage/id1608248352?uo=4",
+     "age_days": 1084,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Bangor Mortgage",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T08:14:14Z",
+   "age_days": 5844,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2364,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2440,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3570,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "392796698",
+   "name": "GroupMe",
+   "developer": "Skype Communications S.a.r.l",
+   "category": "Social Networking",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-25T16:16:39-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "de": {
+     "available": true,
+     "name": "GroupMe"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1444534358",
+     "name": "Wrist for GroupMe",
+     "developer": "Sana Siddiqui",
+     "releaseDate": "2018-12-01T19:32:16Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/wrist-for-groupme/id1444534358?uo=4",
+     "age_days": 2844,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/香港；国区疑似同类：Wrist for GroupMe",
+   "missing_regions": [
+    "cn",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-08-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "de": {
+     "available": true,
+     "name": "Zoom Workplace"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "730712409",
+   "name": "ProCam - 专业相机",
+   "developer": "Tinkerworks Apps",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-10-30T14:19:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "ProCam - Pro Camera"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #85（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "ProCam - プロカメラ"
+    },
+    "kr": {
+     "available": true,
+     "name": "ProCam - 프로 카메라"
+    },
+    "tw": {
+     "available": true,
+     "name": "ProCam - 專業相機"
+    },
+    "hk": {
+     "available": true,
+     "name": "ProCam - 專業相機"
+    },
+    "gb": {
+     "available": true,
+     "name": "ProCam - Pro Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "ProCam - Pro-Kamera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1064060287",
+   "name": "XP3Player",
+   "developer": "聃 张",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-03-20T07:05:21-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "kr": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "tw": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "hk": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "gb": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "de": {
+     "available": true,
+     "name": "XP3Player"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437586",
+   "name": "德语背单词",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-20T19:59:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "德语背单词"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #88（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "德语背单词"
+    },
+    "kr": {
+     "available": true,
+     "name": "德语背单词"
+    },
+    "tw": {
+     "available": true,
+     "name": "德语背单词"
+    },
+    "hk": {
+     "available": true,
+     "name": "德语背单词"
+    },
+    "gb": {
+     "available": true,
+     "name": "德语背单词"
+    },
+    "de": {
+     "available": true,
+     "name": "德语背单词"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "755018884",
+   "name": "新概念英语专业版 - 英语美语全四册",
+   "developer": "ByteTechVista LTD",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-12-19T16:39:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "kr": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "gb": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "de": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1116905928",
+   "name": "nPlayer",
+   "developer": "Newin Inc.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "kr": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "tw": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "hk": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "gb": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "de": {
+     "available": true,
+     "name": "nPlayer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1576763082",
+   "name": "女帝的日常",
+   "developer": "HydrozoaWorks Tech Ltd.",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2021-07-25T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "kr": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "tw": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "hk": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "gb": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "de": {
+     "available": true,
+     "name": "女帝的日常"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

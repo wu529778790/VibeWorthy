@@ -1,0 +1,1014 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "501527692",
+   "name": "Foundations Memory Work C3",
+   "developer": "Classical Conversations",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-02-15T21:08:26Z",
+   "age_days": 5327,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "jp": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "kr": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "tw": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "hk": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "gb": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    },
+    "de": {
+     "available": true,
+     "name": "Foundations Memory Work C3"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "364876095",
+   "name": "Jump Desktop (RDP, VNC, Fluid)",
+   "developer": "Phase Five Systems",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T18:37:48Z",
+   "age_days": 6012,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "jp": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "kr": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "tw": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "hk": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "gb": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "de": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "949490225",
+   "name": "Print to Size",
+   "developer": "Clafou Ltd",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-01-21T19:02:33Z",
+   "age_days": 4256,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Print to Size – 匹配打印"
+    },
+    "jp": {
+     "available": true,
+     "name": "Print to Size サイズ印刷"
+    },
+    "kr": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "tw": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "hk": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "gb": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "de": {
+     "available": true,
+     "name": "Print to Size"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "828392046",
+   "name": "Teach Your Monster to Read",
+   "developer": "Teach Your Monster",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T13:11:42Z",
+   "age_days": 4438,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "kr": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "tw": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "hk": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "gb": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "de": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1440502568",
+     "name": "Learn to Read - Duolingo ABC",
+     "developer": "Duolingo",
+     "releaseDate": "2023-08-09T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-duolingo-abc/id1440502568?uo=4",
+     "age_days": 1134,
+     "name_overlap": 2
+    },
+    {
+     "id": "1534938305",
+     "name": "Learn to Read - Reading.com",
+     "developer": "Teaching.com",
+     "releaseDate": "2021-12-14T08:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-reading-com/id1534938305?uo=4",
+     "age_days": 1737,
+     "name_overlap": 2
+    },
+    {
+     "id": "1149029299",
+     "name": "Jolly Phonics - Learn to Read",
+     "developer": "Jolly Learning",
+     "releaseDate": "2016-09-08T07:29:29Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/jolly-phonics-learn-to-read/id1149029299?uo=4",
+     "age_days": 3660,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Learn to Read - Duolingo ABC、Learn to Read - Reading.com、Jolly Phonics - Learn to Read",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "457494327",
+   "name": "Five Guys Burgers & Fries",
+   "developer": "Five Guys Franchisor, LLC",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-08-20T00:56:31Z",
+   "age_days": 5506,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #58（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "683336616",
+     "name": "Five Guys: Order Ahead",
+     "developer": "Five Guys JV Ltd",
+     "releaseDate": "2021-08-19T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/five-guys-order-ahead/id683336616?uo=4",
+     "age_days": 1854,
+     "name_overlap": 2
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2151,
+     "name_overlap": 0
+    },
+    {
+     "id": "1463076279",
+     "name": "Freddy’s",
+     "developer": "Freddy's Frozen Custard & Steakburgers",
+     "releaseDate": "2019-06-26T20:35:20Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/freddys/id1463076279?uo=4",
+     "age_days": 2639,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Five Guys: Order Ahead、Raising Cane's Chicken Fingers、Freddy’s",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6745274862",
+   "name": "DealSeek: Coupons & Discounts",
+   "developer": "DealSeek LLC",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-06-19T07:00:00Z",
+   "age_days": 454,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6501988733",
+     "name": "Prime Coupons",
+     "developer": "Prime Coupons",
+     "releaseDate": "2024-06-19T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/prime-coupons/id6501988733?uo=4",
+     "age_days": 819,
+     "name_overlap": 1
+    },
+    {
+     "id": "1613691426",
+     "name": "Dealo - Deals & Coupons",
+     "developer": "Worklet SRL",
+     "releaseDate": "2022-03-15T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dealo-deals-coupons/id1613691426?uo=4",
+     "age_days": 1646,
+     "name_overlap": 1
+    },
+    {
+     "id": "1272023223",
+     "name": "Vipon - Deals & Coupons",
+     "developer": "AMZTRACKER.COM LIMITED",
+     "releaseDate": "2017-08-25T02:07:26Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/vipon-deals-coupons/id1272023223?uo=4",
+     "age_days": 3309,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Prime Coupons、Dealo - Deals & Coupons、Vipon - Deals & Coupons",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "545519333",
+   "name": "Amazon Prime Video",
+   "developer": "AMZN Mobile LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-07-31T07:00:00Z",
+   "age_days": 5160,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "kr": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "tw": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "hk": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "gb": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Amazon Prime Video"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1448638891",
+     "name": "Originals for Prime Video",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2019-01-08T05:07:47Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-prime-video/id1448638891?uo=4",
+     "age_days": 2808,
+     "name_overlap": 2
+    },
+    {
+     "id": "947984433",
+     "name": "Amazon Fire TV",
+     "developer": "AMZN Mobile LLC",
+     "releaseDate": "2017-11-07T19:22:40Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/amazon-fire-tv/id947984433?uo=4",
+     "age_days": 3235,
+     "name_overlap": 1
+    },
+    {
+     "id": "6670699388",
+     "name": "Movie Plex: Movies & TV Show",
+     "developer": "Ravi Munjani",
+     "releaseDate": "2024-09-17T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movie-plex-movies-tv-show/id6670699388?uo=4",
+     "age_days": 729,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Originals for Prime Video、Amazon Fire TV、Movie Plex: Movies & TV Show",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1494523953",
+   "name": "OnePay – Mobile Banking",
+   "developer": "One Finance, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-03-25T07:00:00Z",
+   "age_days": 2366,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1549526147",
+     "name": "OnePay for Business",
+     "developer": "Sterling Bank Plc",
+     "releaseDate": "2021-02-20T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onepay-for-business/id1549526147?uo=4",
+     "age_days": 2034,
+     "name_overlap": 1
+    },
+    {
+     "id": "6751422781",
+     "name": "One Pay",
+     "developer": "Shield Bank",
+     "releaseDate": "2025-08-26T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/one-pay/id6751422781?uo=4",
+     "age_days": 386,
+     "name_overlap": 0
+    },
+    {
+     "id": "6746359129",
+     "name": "OneBank Kid",
+     "developer": "Banque Pour Le Commerce Exterieur Lao Public",
+     "releaseDate": "2025-05-28T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onebank-kid/id6746359129?uo=4",
+     "age_days": 476,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：OnePay for Business、One Pay、OneBank Kid",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "297430070",
+   "name": "Target: Shop. Style. Save.",
+   "developer": "Target",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2008-11-25T01:35:22Z",
+   "age_days": 6504,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5418,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758069512",
+     "name": "Ship2Target",
+     "developer": "Fidel Jongo Kitio",
+     "releaseDate": "2026-02-19T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/ship2target/id6758069512?uo=4",
+     "age_days": 209,
+     "name_overlap": 0
+    },
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5118,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Ship2Target、ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738114005",
+   "name": "同城约友-梦幻沉浸式交友新体验",
+   "developer": "新忠 袁",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "kr": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "tw": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "hk": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "gb": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "de": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6799672617",
+   "name": "KL烘焙曲线",
+   "developer": "Hongda Yu",
+   "category": "美食佳饮",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-08-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "KL Profile"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "KL烘焙曲线"
+    },
+    "kr": {
+     "available": true,
+     "name": "KL烘焙曲线"
+    },
+    "tw": {
+     "available": true,
+     "name": "KL烘焙曲线"
+    },
+    "hk": {
+     "available": true,
+     "name": "KL烘焙曲线"
+    },
+    "gb": {
+     "available": true,
+     "name": "KL Profile"
+    },
+    "de": {
+     "available": true,
+     "name": "KL烘焙曲线"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "651323845",
+   "name": "智行火车票-12306官网出票",
+   "developer": "Shanghai Suanya Information Technology Co., Ltd.",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-06-06T19:01:46-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "智行火车票-铁路抢票、机票酒店火车票预订平台"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #59（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "智行火车票-12306官网出票"
+    },
+    "kr": {
+     "available": true,
+     "name": "智行火车票-12306官网出票"
+    },
+    "tw": {
+     "available": true,
+     "name": "智行火車票-机票酒店火车票预定"
+    },
+    "hk": {
+     "available": true,
+     "name": "智行火車票-机票酒店火车票预定"
+    },
+    "gb": {
+     "available": true,
+     "name": "智行火车票-铁路抢票、机票酒店火车票预订平台"
+    },
+    "de": {
+     "available": true,
+     "name": "智行火车票-12306官网出票"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6503676563",
+   "name": "即梦AI - 抖音旗下AI图片和视频工具",
+   "developer": "深圳市脸萌科技有限公司",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-08-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #96（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1571652872",
+   "name": "数字人民币",
+   "developer": "数字人民币运营管理中心有限公司",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2022-01-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "e-CNY"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "数字人民币"
+    },
+    "kr": {
+     "available": true,
+     "name": "数字人民币"
+    },
+    "tw": {
+     "available": true,
+     "name": "數字人民幣"
+    },
+    "hk": {
+     "available": true,
+     "name": "數字人民幣"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-CNY"
+    },
+    "de": {
+     "available": true,
+     "name": "数字人民币"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746705608",
+   "name": "AutoSnore: いびきレコーダー",
+   "developer": "Tantsissa",
+   "category": "メディカル",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSnore: 鼾声记录器"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #92（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSnore: 코골이 녹음기"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSnore: Schnarch-Rekorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

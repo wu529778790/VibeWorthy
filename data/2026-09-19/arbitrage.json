@@ -1,0 +1,877 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "435871950",
+   "name": "HappyCow - Vegan Food Near You",
+   "developer": "HappyCow",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-05-12T07:00:00Z",
+   "age_days": 5608,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #68（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "jp": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "kr": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "tw": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "hk": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "gb": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "de": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4337,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "828392046",
+   "name": "Teach Your Monster to Read",
+   "developer": "Teach Your Monster",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T13:11:42Z",
+   "age_days": 4440,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "kr": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "tw": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "hk": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "gb": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "de": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1440502568",
+     "name": "Learn to Read - Duolingo ABC",
+     "developer": "Duolingo",
+     "releaseDate": "2023-08-09T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-duolingo-abc/id1440502568?uo=4",
+     "age_days": 1136,
+     "name_overlap": 2
+    },
+    {
+     "id": "1534938305",
+     "name": "Learn to Read - Reading.com",
+     "developer": "Teaching.com",
+     "releaseDate": "2021-12-14T08:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-reading-com/id1534938305?uo=4",
+     "age_days": 1739,
+     "name_overlap": 2
+    },
+    {
+     "id": "6745080245",
+     "name": "四海公考",
+     "developer": "沈阳大气网络科技有限公司",
+     "releaseDate": "2025-05-25T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E5%9B%9B%E6%B5%B7%E5%85%AC%E8%80%83/id6745080245?uo=4",
+     "age_days": 481,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Learn to Read - Duolingo ABC、Learn to Read - Reading.com、四海公考",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "301387274",
+   "name": "Pocket God",
+   "developer": "Bolt Creative",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-01-09T21:49:21Z",
+   "age_days": 6461,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/德国",
+   "missing_regions": [
+    "cn",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "596684220",
+   "name": "Essential Anatomy 5",
+   "developer": "3D4Medical from Elsevier",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-02-14T08:00:00Z",
+   "age_days": 4964,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "jp": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "kr": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "tw": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "hk": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "gb": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "de": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "336377331",
+   "name": "UPS",
+   "developer": "UPS",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T03:14:23Z",
+   "age_days": 6168,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #58（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "UPS"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "UPS"
+    },
+    "gb": {
+     "available": true,
+     "name": "UPS"
+    },
+    "de": {
+     "available": true,
+     "name": "UPS"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1010729050",
+     "name": "FedEx Mobile",
+     "developer": "FedEx",
+     "releaseDate": "2016-07-29T11:50:27Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/fedex-mobile/id1010729050?uo=4",
+     "age_days": 3703,
+     "name_overlap": 0
+    },
+    {
+     "id": "339597578",
+     "name": "USPS Mobile®",
+     "developer": "United States Postal Service",
+     "releaseDate": "2009-12-03T04:50:12Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/usps-mobile/id339597578?uo=4",
+     "age_days": 6133,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/台湾；国区疑似同类：FedEx Mobile、USPS Mobile®",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1010729050",
+   "name": "FedEx Mobile",
+   "developer": "FedEx",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-11-10T17:48:56Z",
+   "age_days": 3965,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #64（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FedEx Mobile"
+    },
+    "jp": {
+     "available": true,
+     "name": "FedEx Mobile"
+    },
+    "kr": {
+     "available": true,
+     "name": "FedEx Mobile"
+    },
+    "tw": {
+     "available": true,
+     "name": "FedEx Mobile"
+    },
+    "hk": {
+     "available": true,
+     "name": "FedEx Mobile"
+    },
+    "gb": {
+     "available": true,
+     "name": "FedEx Mobile"
+    },
+    "de": {
+     "available": true,
+     "name": "FedEx Mobile"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "679805463",
+   "name": "AXS Tickets",
+   "developer": "AXS",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-08-25T07:00:00Z",
+   "age_days": 4772,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AXS Tickets"
+    },
+    "jp": {
+     "available": true,
+     "name": "AXS チケット"
+    },
+    "kr": {
+     "available": true,
+     "name": "AXS Tickets"
+    },
+    "tw": {
+     "available": true,
+     "name": "AXS Tickets"
+    },
+    "hk": {
+     "available": true,
+     "name": "AXS Tickets"
+    },
+    "gb": {
+     "available": true,
+     "name": "AXS Tickets"
+    },
+    "de": {
+     "available": true,
+     "name": "AXS Tickets"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "395545555",
+   "name": "CVS Health",
+   "developer": "CVS Pharmacy",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-10-06T22:01:39Z",
+   "age_days": 5826,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1596807781",
+     "name": "Project Health Portal",
+     "developer": "Quilez and Associates Inc.",
+     "releaseDate": "2022-01-08T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/project-health-portal/id1596807781?uo=4",
+     "age_days": 1714,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Project Health Portal",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "349731802",
+   "name": "Progressive",
+   "developer": "Progressive Insurance",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-01-11T22:11:01Z",
+   "age_days": 6094,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474233312",
+   "name": "Kimi",
+   "developer": "Moonshot AI",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-01-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "de": {
+     "available": true,
+     "name": "Kimi"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6803354458",
+   "name": "班主任日常班主任工作台老师教师管理系统班级办公神器",
+   "developer": "才友 卢",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "班主任日常"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #63（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "班主任日常班主任工作台老师教师管理系统班级办公神器"
+    },
+    "kr": {
+     "available": true,
+     "name": "班主任日常班主任工作台老师教师管理系统班级办公神器"
+    },
+    "tw": {
+     "available": true,
+     "name": "班主任日常班主任工作台老师教师管理系统班级办公神器"
+    },
+    "hk": {
+     "available": true,
+     "name": "班主任日常班主任工作台老师教师管理系统班级办公神器"
+    },
+    "gb": {
+     "available": true,
+     "name": "班主任日常"
+    },
+    "de": {
+     "available": true,
+     "name": "班主任日常班主任工作台老师教师管理系统班级办公神器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6761920228",
+   "name": "Zero Reader - 超简洁 txt 小说阅读器",
+   "developer": "杰翔 康",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-06-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Zero Reader - 超简洁 txt 小说阅读器"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zero Reader - 超简洁 txt 小说阅读器"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zero Reader - 超简洁 txt 小说阅读器"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zero Reader - 超简洁 txt 小说阅读器"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zero Reader - 超简洁 txt 小说阅读器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zero Reader - 超简洁 txt 小说阅读器"
+    },
+    "de": {
+     "available": true,
+     "name": "Zero Reader - 超简洁 txt 小说阅读器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1479814602",
+   "name": "央视频-看亚运会",
+   "developer": "Yangshipin",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2019-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "央视频-看亚运会"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #11（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "央视频-看亚运会"
+    },
+    "kr": {
+     "available": true,
+     "name": "央视频-看亚运会"
+    },
+    "tw": {
+     "available": true,
+     "name": "央视频-看亚运会"
+    },
+    "hk": {
+     "available": true,
+     "name": "央视频-看亚运会"
+    },
+    "gb": {
+     "available": true,
+     "name": "央视频-看亚运会"
+    },
+    "de": {
+     "available": true,
+     "name": "央视频-看亚运会"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6736813907",
+   "name": "椰子设计 - AI抠图透明底换背景和画质超清修复助手",
+   "developer": "Beijing Jianchang Technology Co., Ltd.",
+   "category": "图形与设计",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CocoAI - BG Remover"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #83（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "CocoAI - BG Remover"
+    },
+    "kr": {
+     "available": true,
+     "name": "CocoAI - BG Remover"
+    },
+    "tw": {
+     "available": true,
+     "name": "CocoAI - BG Remover"
+    },
+    "hk": {
+     "available": true,
+     "name": "CocoAI - BG Remover"
+    },
+    "gb": {
+     "available": true,
+     "name": "CocoAI - BG Remover"
+    },
+    "de": {
+     "available": true,
+     "name": "CocoAI - BG Remover"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

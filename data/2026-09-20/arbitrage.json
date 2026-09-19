@@ -1,0 +1,971 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "887914690",
+   "name": "Feeld: Dating for the Curious",
+   "developer": "Feeld Ltd",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-06-29T05:07:31Z",
+   "age_days": 4465,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "jp": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "kr": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "tw": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "de": {
+     "available": true,
+     "name": "Feeld: Offenes Dating App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：香港",
+   "missing_regions": [
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2776,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #52（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739154126",
+     "name": "WeatherFront - Radar & Models",
+     "developer": "WeatherFront LLC",
+     "releaseDate": "2025-05-03T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherfront-radar-models/id6739154126?uo=4",
+     "age_days": 504,
+     "name_overlap": 0
+    },
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 617,
+     "name_overlap": 0
+    },
+    {
+     "id": "1644911162",
+     "name": "天气雷达 · Weather Radar",
+     "developer": "Aviator Assistant LLC",
+     "releaseDate": "2023-05-23T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E6%B0%94%E9%9B%B7%E8%BE%BE-weather-radar/id1644911162?uo=4",
+     "age_days": 1215,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WeatherFront - Radar & Models、MyRadar Live NWS Weather Radar、天气雷达 · Weather Radar",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2150,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #65（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1241909999",
+   "name": "WorkOutDoors",
+   "developer": "CCS Ltd",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-07-13T23:21:32Z",
+   "age_days": 3354,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #71（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "jp": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "kr": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "tw": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "hk": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "gb": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "de": {
+     "available": true,
+     "name": "WorkOutDoors"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746705608",
+   "name": "AutoSnore: Snoring Recorder",
+   "developer": "Tantsissa",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-11-02T07:00:00Z",
+   "age_days": 321,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSnore: 鼾声记录器"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSnore: いびきレコーダー"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSnore: 코골이 녹음기"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSnore: Schnarch-Rekorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1089,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #60（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "The Roku App (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T08:00:00Z",
+   "age_days": 5392,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #69（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "The Roku App (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6476518479",
+     "name": "Roku TV Remote Control Mobile",
+     "developer": "Benjamin Ouellet",
+     "releaseDate": "2024-04-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/roku-tv-remote-control-mobile/id6476518479?uo=4",
+     "age_days": 883,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Roku TV Remote Control Mobile",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T07:41:45Z",
+   "age_days": 4937,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6529529500",
+     "name": "Paramount Screeners",
+     "developer": "Vision Media Management & Fulfillment",
+     "releaseDate": "2024-11-06T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/paramount-screeners/id6529529500?uo=4",
+     "age_days": 682,
+     "name_overlap": 1
+    },
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1096,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2026,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Paramount Screeners、Discover Streaming Originals、CBS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "886445756",
+   "name": "Tubi: Movies & Live TV",
+   "developer": "Tubi, Inc",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-24T00:00:41Z",
+   "age_days": 4440,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Tubi: Stream Hit Movies & TV"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6670699388",
+     "name": "Movie Plex: Movies & TV Show",
+     "developer": "Ravi Munjani",
+     "releaseDate": "2024-09-17T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movie-plex-movies-tv-show/id6670699388?uo=4",
+     "age_days": 732,
+     "name_overlap": 2
+    },
+    {
+     "id": "1564334567",
+     "name": "Movies Box & TV Show",
+     "developer": "Vlad Khodiachiy",
+     "releaseDate": "2021-05-13T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movies-box-tv-show/id1564334567?uo=4",
+     "age_days": 1955,
+     "name_overlap": 2
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5863,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Movie Plex: Movies & TV Show、Movies Box & TV Show、Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO | WatchFree+",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-20T23:41:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1469330778",
+     "name": "MyAnimeList Official",
+     "developer": "MyAnimeList Co., Ltd",
+     "releaseDate": "2020-10-12T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/myanimelist-official/id1469330778?uo=4",
+     "age_days": 2168,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：MyAnimeList Official",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-25T21:14:47-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4054,
+     "name_overlap": 2
+    },
+    {
+     "id": "808796222",
+     "name": "EatSure Food Delivery",
+     "developer": "Rebel Marketplace India Private Limited",
+     "releaseDate": "2014-02-15T00:11:09Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/eatsure-food-delivery/id808796222?uo=4",
+     "age_days": 4599,
+     "name_overlap": 2
+    },
+    {
+     "id": "302920553",
+     "name": "Grubhub: Food Delivery",
+     "developer": "GrubHub.com",
+     "releaseDate": "2009-02-04T03:37:30Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/grubhub-food-delivery/id302920553?uo=4",
+     "age_days": 6436,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、EatSure Food Delivery、Grubhub: Food Delivery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6772181771",
+   "name": "毛选",
+   "developer": "powerless",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-05-25T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "毛选"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #38（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "毛选"
+    },
+    "kr": {
+     "available": true,
+     "name": "毛选"
+    },
+    "tw": {
+     "available": true,
+     "name": "毛选"
+    },
+    "hk": {
+     "available": true,
+     "name": "毛选"
+    },
+    "gb": {
+     "available": true,
+     "name": "毛选"
+    },
+    "de": {
+     "available": true,
+     "name": "毛选"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6757624445",
+   "name": "Device Lab",
+   "developer": "广聪 钟",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-01-13T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Device Lab"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #73（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Device Lab"
+    },
+    "kr": {
+     "available": true,
+     "name": "Device Lab"
+    },
+    "tw": {
+     "available": true,
+     "name": "Device Lab"
+    },
+    "hk": {
+     "available": true,
+     "name": "Device Lab"
+    },
+    "gb": {
+     "available": true,
+     "name": "Device Lab"
+    },
+    "de": {
+     "available": true,
+     "name": "Device Lab"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6758201316",
+   "name": "Store Go",
+   "developer": "Wuhan Xingyun Technology Co., Ltd.",
+   "category": "软件开发工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-02-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Store Go"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #95（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Store Go"
+    },
+    "kr": {
+     "available": true,
+     "name": "Store Go"
+    },
+    "tw": {
+     "available": true,
+     "name": "Store Go"
+    },
+    "hk": {
+     "available": true,
+     "name": "Store Go"
+    },
+    "gb": {
+     "available": true,
+     "name": "Store Go"
+    },
+    "de": {
+     "available": true,
+     "name": "Store Go"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1116905928",
+   "name": "nPlayer",
+   "developer": "Newin Inc.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "kr": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "tw": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "hk": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "gb": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "de": {
+     "available": true,
+     "name": "nPlayer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

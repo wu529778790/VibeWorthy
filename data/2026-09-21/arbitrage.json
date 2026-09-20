@@ -1,0 +1,1098 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "405075943",
+   "name": "AllTrails: Hike, Bike & Run",
+   "developer": "AllTrails, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-12-17T23:35:17Z",
+   "age_days": 5755,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "kr": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "tw": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "hk": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "gb": {
+     "available": true,
+     "name": "AllTrails: Hike, Run & Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "AllTrails: Wandern & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "447374873",
+     "name": "komoot - hike, bike & run",
+     "developer": "komoot GmbH",
+     "releaseDate": "2011-07-11T19:50:52Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/komoot-hike-bike-run/id447374873?uo=4",
+     "age_days": 5550,
+     "name_overlap": 3
+    },
+    {
+     "id": "1561001166",
+     "name": "MōTTiV: Run 5K,10K, Marathon",
+     "developer": "MOTTIV Technologies Inc.",
+     "releaseDate": "2021-05-17T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/m%C5%8Dttiv-run-5k-10k-marathon/id1561001166?uo=4",
+     "age_days": 1952,
+     "name_overlap": 1
+    },
+    {
+     "id": "1201703657",
+     "name": "Relive: Hike & Ride Memories",
+     "developer": "Relive B.V.",
+     "releaseDate": "2017-03-23T08:05:05Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/relive-hike-ride-memories/id1201703657?uo=4",
+     "age_days": 3468,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：komoot - hike, bike & run、MōTTiV: Run 5K,10K, Marathon、Relive: Hike & Ride Memories",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1140451547",
+   "name": "Shot Tracer",
+   "developer": "Visual Vertigo Software Technologies GmbH",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-09-11T01:25:04Z",
+   "age_days": 3661,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #78（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "jp": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "kr": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "tw": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "hk": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "gb": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "de": {
+     "available": true,
+     "name": "Shot Tracer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "905401434",
+   "name": "Fubo: Watch Live TV & Sports",
+   "developer": "fuboTV Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-09-08T17:03:47Z",
+   "age_days": 4395,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #14（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6670703029",
+     "name": "IPTV Smarters Player Pro Lite",
+     "developer": "Favour Mbah Tah",
+     "releaseDate": "2024-11-10T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-smarters-player-pro-lite/id6670703029?uo=4",
+     "age_days": 679,
+     "name_overlap": 0
+    },
+    {
+     "id": "6477695286",
+     "name": "IPTV Player by Smart Stream",
+     "developer": "Happy Tech LTD",
+     "releaseDate": "2024-02-22T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-player-by-smart-stream/id6477695286?uo=4",
+     "age_days": 941,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2687,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：IPTV Smarters Player Pro Lite、IPTV Player by Smart Stream、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 396,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #66（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5864,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T08:00:00Z",
+   "age_days": 2131,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1437843273",
+   "name": "PrizePicks - Sports Picks",
+   "developer": "SidePrize, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-10-16T02:42:22Z",
+   "age_days": 2896,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1627569855",
+     "name": "Arena Sports: Sports Super App",
+     "developer": "Vylo, Inc.",
+     "releaseDate": "2022-06-23T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/arena-sports-sports-super-app/id1627569855?uo=4",
+     "age_days": 1550,
+     "name_overlap": 2
+    },
+    {
+     "id": "6751739938",
+     "name": "PickFinder: Data-Driven Picks",
+     "developer": "PickFinder LLC",
+     "releaseDate": "2026-06-13T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/pickfinder-data-driven-picks/id6751739938?uo=4",
+     "age_days": 99,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758273718",
+     "name": "Edge - AI Sports Value Betting",
+     "developer": "Cool Guys Anonymous, LLC",
+     "releaseDate": "2026-02-06T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/edge-ai-sports-value-betting/id6758273718?uo=4",
+     "age_days": 226,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Arena Sports: Sports Super App、PickFinder: Data-Driven Picks、Edge - AI Sports Value Betting",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1510944943",
+   "name": "Cleanup: Phone Storage Cleaner",
+   "developer": "DEEP FLOW SOFTWARE SERVICES",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cleanup：手机存储空间清理工具"
+    },
+    "jp": {
+     "available": true,
+     "name": "Cleanup：スマホ写真をかんたん整理！"
+    },
+    "kr": {
+     "available": true,
+     "name": "Cleanup: 핸드폰 저장 공간 정리"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cleanup: 手机存储清理大师"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cleanup: 手机存储清理大师"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cleanup: Clean Storage Space"
+    },
+    "de": {
+     "available": true,
+     "name": "Cleanup: Speicher-Reiniger"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746114452",
+   "name": "CrimeRadar Dispatch Audio",
+   "developer": "Scoopz Inc.",
+   "category": "News",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-05-27T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6806774360",
+     "name": "Crime Radar",
+     "developer": "Muhtadi Muhammad",
+     "releaseDate": "2026-09-14T05:09:18Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/crime-radar/id6806774360?uo=4",
+     "age_days": 6,
+     "name_overlap": 0
+    },
+    {
+     "id": "1477440076",
+     "name": "Police Scanner: Fire Radio",
+     "developer": "Guru Network Limited Inc.",
+     "releaseDate": "2019-09-12T07:00:00Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/police-scanner-fire-radio/id1477440076?uo=4",
+     "age_days": 2565,
+     "name_overlap": 0
+    },
+    {
+     "id": "1075599309",
+     "name": "Police Scanner: Crime Radar",
+     "developer": "Sepia Software LLC",
+     "releaseDate": "2016-01-26T21:07:07Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/police-scanner-crime-radar/id1075599309?uo=4",
+     "age_days": 3890,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Crime Radar、Police Scanner: Fire Radio、Police Scanner: Crime Radar",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "297430070",
+   "name": "Target: Shop. Style. Save.",
+   "developer": "Target",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2008-11-24T17:35:22-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5422,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758069512",
+     "name": "Ship2Target",
+     "developer": "Fidel Jongo Kitio",
+     "releaseDate": "2026-02-19T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/ship2target/id6758069512?uo=4",
+     "age_days": 213,
+     "name_overlap": 0
+    },
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5122,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Ship2Target、ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382497397",
+   "name": "Sam's Club Shopping & Delivery",
+   "developer": "Sam’s Club",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-08-25T13:59:24-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1500875111",
+     "name": "京东特价版-省钱省心，好玩又便宜",
+     "developer": "Jiangsu Jingdong Information Technology Co., Ltd.",
+     "releaseDate": "2020-04-28T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E4%BA%AC%E4%B8%9C%E7%89%B9%E4%BB%B7%E7%89%88-%E7%9C%81%E9%92%B1%E7%9C%81%E5%BF%83-%E5%A5%BD%E7%8E%A9%E5%8F%88%E4%BE%BF%E5%AE%9C/id1500875111?uo=4",
+     "age_days": 2336,
+     "name_overlap": 0
+    },
+    {
+     "id": "818237113",
+     "name": "山姆会员商店",
+     "developer": "沃尔玛(中国)投资有限公司",
+     "releaseDate": "2014-02-17T21:15:30Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E5%B1%B1%E5%A7%86%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97/id818237113?uo=4",
+     "age_days": 4598,
+     "name_overlap": 0
+    },
+    {
+     "id": "375380948",
+     "name": "Apple Store",
+     "developer": "Apple",
+     "releaseDate": "2011-11-08T12:21:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/apple-store/id375380948?uo=4",
+     "age_days": 5430,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：京东特价版-省钱省心，好玩又便宜、山姆会员商店、Apple Store",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "426826309",
+   "name": "Strava: Run, Bike, Walk",
+   "developer": "Strava, Inc.",
+   "category": "Health & Fitness",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-03-23T23:41:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Strava: ランニング、ライド、ハイキング"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "hk": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "gb": {
+     "available": true,
+     "name": "Strava: Run, Bike, Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "Strava: Laufen & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1643142031",
+     "name": "Flit Coach - Run, Bike, Tri",
+     "developer": "Flit Sport",
+     "releaseDate": "2023-01-03T08:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/flit-coach-run-bike-tri/id1643142031?uo=4",
+     "age_days": 1356,
+     "name_overlap": 2
+    },
+    {
+     "id": "1490975634",
+     "name": "Cadence: Bike & Run Tracker",
+     "developer": "Seven Bold",
+     "releaseDate": "2020-05-20T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/cadence-bike-run-tracker/id1490975634?uo=4",
+     "age_days": 2314,
+     "name_overlap": 2
+    },
+    {
+     "id": "447374873",
+     "name": "komoot - hike, bike & run",
+     "developer": "komoot GmbH",
+     "releaseDate": "2011-07-11T19:50:52Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/komoot-hike-bike-run/id447374873?uo=4",
+     "age_days": 5550,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：Flit Coach - Run, Bike, Tri、Cadence: Bike & Run Tracker、komoot - hike, bike & run",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738355704",
+     "name": "OMNI Taxi - San Francisco Bay",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-19T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-taxi-san-francisco-bay/id6738355704?uo=4",
+     "age_days": 670,
+     "name_overlap": 0
+    },
+    {
+     "id": "1150570978",
+     "name": "GetTransfer: Transfers & Rides",
+     "developer": "KG GLOBAL LIMITED",
+     "releaseDate": "2016-09-15T08:02:23Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/gettransfer-transfers-rides/id1150570978?uo=4",
+     "age_days": 3657,
+     "name_overlap": 0
+    },
+    {
+     "id": "1081008679",
+     "name": "Obi - Get the cheapest ride.",
+     "developer": "Bellhop Technologies Inc",
+     "releaseDate": "2016-06-27T15:25:02Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/obi-get-the-cheapest-ride/id1081008679?uo=4",
+     "age_days": 3737,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：OMNI Taxi - San Francisco Bay、GetTransfer: Transfers & Rides、Obi - Get the cheapest ride.",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6443798663",
+   "name": "洪绘敲木鱼",
+   "developer": "兴龙 张",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-03-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "MuYu"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #95（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "MuYu"
+    },
+    "kr": {
+     "available": true,
+     "name": "MuYu"
+    },
+    "tw": {
+     "available": true,
+     "name": "敲木魚"
+    },
+    "hk": {
+     "available": true,
+     "name": "敲木魚"
+    },
+    "gb": {
+     "available": true,
+     "name": "MuYu"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6483687891",
+   "name": "炭炭口语宝",
+   "developer": "清远炭炭科技有限公司",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-07-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6469514091",
+   "name": "指南针速度仪",
+   "developer": "连辰 陈",
+   "category": "导航",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-07-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CompassSpeed"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "kr": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "tw": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "hk": {
+     "available": true,
+     "name": "指南针速度仪"
+    },
+    "gb": {
+     "available": true,
+     "name": "CompassSpeed"
+    },
+    "de": {
+     "available": true,
+     "name": "指南针速度仪"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

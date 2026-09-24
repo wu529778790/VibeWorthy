@@ -1,0 +1,945 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1658822260",
+   "name": "Momo: AI Photo & Video Maker",
+   "developer": "SCALEUP YAZILIM HIZMETLERI",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-12-31T08:00:00Z",
+   "age_days": 1363,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #69（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Momo: AI写真・動画作成"
+    },
+    "kr": {
+     "available": true,
+     "name": "Momo - AI 사진 생성기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Momo: Fotos & Videos mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6745820631",
+   "name": "Shots: Photo & Video Generator",
+   "developer": "DeePix AI",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-06-04T07:00:00Z",
+   "age_days": 477,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "jp": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "kr": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "tw": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "hk": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "gb": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "de": {
+     "available": true,
+     "name": "Shots: KI Foto & Video Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 815,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "364876095",
+   "name": "Jump Desktop (RDP, VNC, Fluid)",
+   "developer": "Phase Five Systems",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T18:37:48Z",
+   "age_days": 6020,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #68（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "jp": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "kr": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "tw": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "hk": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "gb": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "de": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "301387274",
+   "name": "Pocket God",
+   "developer": "Bolt Creative",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-01-09T21:49:21Z",
+   "age_days": 6467,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/德国",
+   "missing_regions": [
+    "cn",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1241909999",
+   "name": "WorkOutDoors",
+   "developer": "CCS Ltd",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-07-13T23:21:32Z",
+   "age_days": 3359,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "jp": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "kr": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "tw": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "hk": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "gb": {
+     "available": true,
+     "name": "WorkOutDoors"
+    },
+    "de": {
+     "available": true,
+     "name": "WorkOutDoors"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "634158738",
+   "name": "e-Sword LT: Bible Study to Go",
+   "developer": "Rick Meyers",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-04-20T07:00:00Z",
+   "age_days": 4905,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "jp": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "kr": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "tw": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "hk": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "de": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2765,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1056813463",
+   "name": "Dunkin'",
+   "developer": "Dunkin' Donuts",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-17T19:40:52Z",
+   "age_days": 3964,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #22（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738186341",
+     "name": "DUNKIN' UK",
+     "developer": "SPQ Limited (UK)",
+     "releaseDate": "2024-12-16T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uk/id6738186341?uo=4",
+     "age_days": 647,
+     "name_overlap": 1
+    },
+    {
+     "id": "6443659232",
+     "name": "Dunkin'",
+     "developer": "Dunkin' Donuts",
+     "releaseDate": "2023-05-01T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin/id6443659232?uo=4",
+     "age_days": 1242,
+     "name_overlap": 1
+    },
+    {
+     "id": "1610153202",
+     "name": "Dunkin' UAE - Rewards & Deals",
+     "developer": "CONTINENTAL FOOD EST.",
+     "releaseDate": "2022-07-07T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uae-rewards-deals/id1610153202?uo=4",
+     "age_days": 1540,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DUNKIN' UK、Dunkin'、Dunkin' UAE - Rewards & Deals",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1636235979",
+   "name": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-08-24T07:00:00Z",
+   "age_days": 1492,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ReelShort - オリジナル短尺ドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "ReelShort - 드라마 & TV 실시간"
+    },
+    "tw": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6776581028",
+     "name": "Klyp: AI Stream Drama & Shorts",
+     "developer": "Advanced Ai Applications, Inc.",
+     "releaseDate": "2026-08-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/klyp-ai-stream-drama-shorts/id6776581028?uo=4",
+     "age_days": 33,
+     "name_overlap": 2
+    },
+    {
+     "id": "6759185156",
+     "name": "DramTV – Stream Drama & Shorts",
+     "developer": "SKYINFO SOLUTION",
+     "releaseDate": "2026-02-23T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramtv-stream-drama-shorts/id6759185156?uo=4",
+     "age_days": 213,
+     "name_overlap": 2
+    },
+    {
+     "id": "6502832524",
+     "name": "Bites: Short Drama Reels & TV",
+     "developer": "Rishi Jethi",
+     "releaseDate": "2025-10-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/bites-short-drama-reels-tv/id6502832524?uo=4",
+     "age_days": 329,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Klyp: AI Stream Drama & Shorts、DramTV – Stream Drama & Shorts、Bites: Short Drama Reels & TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6756965785",
+   "name": "AI Video Generator - Vixel",
+   "developer": "FENIX MOBILE YAZILIM A.S.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-01-23T08:00:00Z",
+   "age_days": 244,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "jp": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "kr": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "tw": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "hk": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "gb": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "de": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5355,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4059,
+     "name_overlap": 2
+    },
+    {
+     "id": "808796222",
+     "name": "EatSure Food Delivery",
+     "developer": "Rebel Marketplace India Private Limited",
+     "releaseDate": "2014-02-15T00:11:09Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/eatsure-food-delivery/id808796222?uo=4",
+     "age_days": 4604,
+     "name_overlap": 2
+    },
+    {
+     "id": "302920553",
+     "name": "Grubhub: Food Delivery",
+     "developer": "GrubHub.com",
+     "releaseDate": "2009-02-04T03:37:30Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/grubhub-food-delivery/id302920553?uo=4",
+     "age_days": 6441,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、EatSure Food Delivery、Grubhub: Food Delivery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-15T22:21:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2792,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3885,
+     "name_overlap": 1
+    },
+    {
+     "id": "303113127",
+     "name": "PNC Mobile Banking",
+     "developer": "PNC Bank, N.A.",
+     "releaseDate": "2009-01-30T23:34:18Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/pnc-mobile-banking/id303113127?uo=4",
+     "age_days": 6445,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、PNC Mobile Banking",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1592397814",
+   "name": "Circle K",
+   "developer": "CircleK",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-08-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6754934177",
+   "name": "包包小屋",
+   "developer": "Hangzhou Fat Bean Information Technology Co., Ltd",
+   "category": "购物",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "包包小屋"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #85（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "包包小屋"
+    },
+    "kr": {
+     "available": true,
+     "name": "包包小屋"
+    },
+    "tw": {
+     "available": true,
+     "name": "包包小屋"
+    },
+    "hk": {
+     "available": true,
+     "name": "包包小屋"
+    },
+    "gb": {
+     "available": true,
+     "name": "包包小屋"
+    },
+    "de": {
+     "available": true,
+     "name": "包包小屋"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

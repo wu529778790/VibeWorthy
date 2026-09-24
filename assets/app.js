@@ -33,6 +33,14 @@ function verdictChip(key) {
   return `<span class="tag ${v.v}" title="${esc(v.why ?? "")}">${v.v === "build" ? "★" : "△"} ${VERDICT_LABEL[v.v]}</span>`;
 }
 
+// 证据前置：结论层的 why（管道聚合出的最强数字证据，如"付费榜连续 11 天在榜，最好 #3"）
+// 直接平铺在行内——首屏扫一眼就能看到每条信号的硬证据，不再只藏在 chip 的 tooltip 里
+function evidenceHtml(a) {
+  const v = VERDICTS?.[verdictKey(a)];
+  if (!v || v.v === "skip" || !v.why) return "";
+  return `<div class="c-evi ${esc(v.v)}">${esc(v.why)}</div>`;
+}
+
 // 源健康度（index.json 的 health 字段，管道自检落盘）：某源当天没抓到时，
 // 前端必须说"是源故障"而不是让用户把空板块读成"今天没有信号"。
 // 展示名与 pipeline/run-all.mjs 的 HEALTH_NAMES 同一份语义，改动需两边同步。
@@ -280,6 +288,7 @@ function rowHtml(a) {
       <div class="c-dev" title="${esc(a.developer ?? "—")}">${esc(a.developer ?? "-")}</div>
       <div class="c-rank">${a.points ?? 0} 分 · ${a.comments ?? 0} 评</div>
       <div class="c-age">${ageHtml(a)}</div>
+      ${evidenceHtml(a)}
     </div>`;
   }
   if (a.type === "webrev") {
@@ -291,8 +300,9 @@ function rowHtml(a) {
       <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a>${verdictChip(`web:trustmrr:${a.id.slice(3)}`)}${move}<span class="tag verified">✔ 验证收入</span>${a.on_sale ? `<span class="tag sale">出售中</span>` : ""}</div>
       <div class="c-cat" title="${esc(a.category ?? "Web 产品")}">${esc(a.category ?? "Web 产品")}</div>
       <div class="c-dev" title="收入经支付渠道验证（数据源 TrustMRR）">TrustMRR</div>
-      <div class="c-rank">近30天 ${rev}</div>
+      <div class="c-rank${a.revenue_last30d != null ? " money" : ""}">近30天 ${rev}</div>
       <div class="c-age"></div>
+      ${evidenceHtml(a)}
     </div>`;
   }
   if (a.type === "webopen") {
@@ -302,8 +312,9 @@ function rowHtml(a) {
       <div class="c-app"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)} — 站内查看详情">${esc(a.name)}</a>${verdictChip(`web:${a.source}:${a.id.slice(3)}`)}<span class="tag ${a.source === "producthunt" ? "hn" : "self"}">${esc(a.sourceLabel)}</span></div>
       <div class="c-cat">Web</div>
       <div class="c-dev" title="${pub || "-"}">${pub || "-"}</div>
-      <div class="c-rank">${esc(a.tagline ?? "")}${rev ? ` <span class="tag game">${esc(rev)}</span>` : ""}</div>
+      <div class="c-rank">${esc(a.tagline ?? "")}${rev ? ` <span class="tag money">${esc(rev)}</span>` : ""}</div>
       <div class="c-age"></div>
+      ${evidenceHtml(a)}
     </div>`;
   }
   if (a.type === "arb") {
@@ -334,6 +345,7 @@ function rowHtml(a) {
     <div class="c-dev" title="${esc(a.developer ?? "-")}">${esc(a.developer ?? "-")}</div>
     <div class="c-rank">${esc(rankText(a))}</div>
     <div class="c-age">${ageHtml(a)}</div>
+    ${evidenceHtml(a)}
   </div>`;
 }
 
@@ -475,26 +487,27 @@ function renderList() {
   el.innerHTML = html;
 }
 
+// 首屏大盘数字：当日全量口径——只排除大厂（对选品无意义），不随地区/分类/搜索变动。
+// 它讲的是"今天市场发生了什么"的规模感，行数口径与日报/SEO 摘要一致；筛选是下方列表的事
 function renderStats() {
   if (!dayData) return;
   const hl = homeLabel();
+  const count = (g) => dayData.items.filter((a) => MATCH[g](a) && !(hideBrand && a.tier === "brand")).length;
   if (platform === "mini") {
-    const board = filtered("wxboard");
-    setText("#statNew", filtered("wxnew").length); setText("#statNewLabel", "新进榜");
-    setText("#statFresh", filtered("wxmoney").length); setText("#statFreshLabel", "收入跃升");
+    setText("#statNew", count("wxnew")); setText("#statNewLabel", "新进榜");
+    setText("#statFresh", count("wxmoney")); setText("#statFreshLabel", "收入跃升");
+    const board = dayData.items.filter((a) => MATCH.wxboard(a));
     setText("#statIn", board.filter((a) => a.list === "bestsell").length); setText("#statInLabel", "微信在榜");
     setText("#statOut", board.filter((a) => a.list === "hotword").length); setText("#statOutLabel", "游戏热词");
   } else if (platform === "web") {
-    const rev = filtered("webrev");
-    setText("#statNew", filtered("webnews").length); setText("#statNewLabel", "新发布");
-    setText("#statFresh", rev.length); setText("#statFreshLabel", "验证收入");
-    setText("#statIn", filtered("webself").length); setText("#statInLabel", "自报收入");
-    setText("#statOut", rev.filter((a) => a.on_sale).length); setText("#statOutLabel", "出售中");
+    setText("#statNew", count("webnews")); setText("#statNewLabel", "新发布");
+    setText("#statFresh", count("webrev")); setText("#statFreshLabel", "验证收入");
+    setText("#statIn", count("webself")); setText("#statInLabel", "自报收入");
+    setText("#statOut", dayData.items.filter((a) => MATCH.webrev(a) && a.on_sale).length); setText("#statOutLabel", "出售中");
   } else {
-    // 与列表同口径：统计永远等于「当前筛选下列表实际展示的行数」，含隐藏大厂/地区/分类
-    const arb = filtered("arb");
-    setText("#statNew", filtered("new").length); setText("#statNewLabel", "新 App 冲榜");
-    setText("#statFresh", filtered("fresh").length); setText("#statFreshLabel", "赚钱信号");
+    const arb = dayData.items.filter((a) => MATCH.arb(a) && !(hideBrand && a.tier === "brand"));
+    setText("#statNew", count("new")); setText("#statNewLabel", "新 App 冲榜");
+    setText("#statFresh", count("fresh")); setText("#statFreshLabel", "赚钱信号");
     setText("#statIn", arb.filter((a) => directionOf(a) === "in").length); setText("#statInLabel", `搬进${hl}`);
     setText("#statOut", arb.filter((a) => directionOf(a) === "out").length); setText("#statOutLabel", `搬出${hl}`);
   }
@@ -682,9 +695,12 @@ function syncChips() {
 }
 
 async function init() {
-  // 结论层快照(失败不阻塞页面,只是没有 chip)
-  VERDICTS = await jf("data/insights.json", NO_STORE).then((d) => d.verdicts ?? {}).catch(() => null);
-  const cfg = await jf("data/index.json", NO_STORE);
+  // 结论层快照(失败不阻塞页面,只是没有 chip)与日期清单并行拉取，缩短首屏等待
+  const [verdicts, cfg] = await Promise.all([
+    jf("data/insights.json", NO_STORE).then((d) => d.verdicts ?? {}).catch(() => null),
+    jf("data/index.json", NO_STORE),
+  ]);
+  VERDICTS = verdicts;
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; SOURCES = cfg.sources ?? {}; }
   showHealthBanner(cfg.health, dates.at(-1));
   // 数据新鲜度：回访用户第一眼要知道"这是哪天的数据"

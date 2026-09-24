@@ -214,17 +214,17 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .btn-ghost { border: 1px solid var(--line); color: var(--muted); }
 .btn-ghost:hover { border-color: var(--accent); color: var(--text); }
 
-/* 统计条（紧凑版：数字是辅助，结论在上方精选卡）。
-   卡片化：整条收进一个圆角面板，四格之间用细分隔线而不是裸露的上下边框 */
+/* 今日大盘数字条：紧跟口号、在精选卡上方——首屏先给"今天市场发生了什么"的规模感。
+   数字用标题级字号（tabular-nums 保证跳动时不抖动），四格细分隔线收进一个圆角面板 */
 .stats {
-  max-width: 1160px; margin: 24px auto 0; display: grid; grid-template-columns: repeat(4, 1fr);
+  max-width: 1160px; margin: 22px auto 0; display: grid; grid-template-columns: repeat(4, 1fr);
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-card);
   overflow: hidden; box-shadow: var(--shadow-sm);
 }
 @media (max-width: 640px) { .stats { grid-template-columns: repeat(4, 1fr); } }
-.stat { padding: 14px 8px; text-align: center; }
+.stat { padding: 16px 8px 14px; text-align: center; }
 .stat + .stat { border-left: 1px solid var(--line); }
-.stat b { display: block; font-size: 24px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; font-weight: 750; }
+.stat b { display: block; font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; font-weight: 750; }
 .stat span { color: var(--muted); font-size: 12px; }
 
 /* 源健康度提示条（某数据源当日未抓到时插在统计条上方） */
@@ -320,7 +320,13 @@ section h2::before { content: ""; flex: none; width: 4px; height: 18px; border-r
   color: var(--text); font-size: 12px; transition: border-color .2s, color .2s;
 }
 .region-link:hover { border-color: var(--accent); color: var(--accent); }
-.row .c-evi { grid-column: 1 / -1; color: var(--muted); font-size: 12.5px; }
+/* 证据行：结论层 why 平铺在行内（build 着色、watch 置灰），与 c-hint 同款整行结构——
+   扫一眼就能看到每条信号的最强数字证据，不再藏在 chip 的 tooltip 里 */
+.row .c-evi { grid-column: 1 / -1; font-size: 13px; line-height: 1.55; color: var(--muted); border-top: 1px solid var(--line); padding-top: 9px; }
+.row .c-evi.build { color: var(--fresh); }
+.row .c-evi.build::before { content: "📈 "; }
+.row .c-evi.watch::before { content: "△ "; }
+.row .c-rank.money { color: var(--fresh); font-weight: 700; }
 
 .tag { display: inline-block; border-radius: 999px; padding: 1px 9px; font-size: 11.5px; margin-right: 6px; vertical-align: 1px; }
 .tag.new { background: var(--tag-new-bg); color: var(--new); }
@@ -329,6 +335,7 @@ section h2::before { content: ""; flex: none; width: 4px; height: 18px; border-r
 .tag.game { background: var(--panel-2); color: var(--muted); }
 .tag.hn { background: var(--tag-new-bg); color: var(--new); }
 .tag.verified { background: var(--tag-fresh-bg); color: var(--fresh); }
+.tag.money { background: var(--tag-fresh-bg); color: var(--fresh); font-variant-numeric: tabular-nums; font-weight: 650; }
 .score-chip {
   display: inline-block; margin-left: 6px; padding: 1px 9px; vertical-align: 1px;
   border: 1px solid color-mix(in srgb, var(--fresh) 45%, transparent);

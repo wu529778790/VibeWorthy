@@ -93,6 +93,18 @@ export async function syncDouyinMonthFile(dataRoot) {
   return null;
 }
 
+// 月更源容错：当天抓取失败时看镜像快照是否仍新鲜（maxAgeDays 天内抓到过）。
+// 板块前端读的是 data/douyin-month.json 这份镜像，快照新鲜 = 板块有数据，
+// 抓取失败只是"没能检查更新"，不该当源故障报（否则前端天天误挂横幅）。
+export async function freshDouyinSnapshot(dataRoot, today, maxAgeDays = 45) {
+  try {
+    const j = JSON.parse(await readFile(join(dataRoot, "douyin-month.json"), "utf8"));
+    const age = (Date.parse(`${today}T00:00:00Z`) - Date.parse(`${j.snapshot_date}T00:00:00Z`)) / 86_400_000;
+    if (Number.isFinite(age) && age >= 0 && age <= maxAgeDays) return j.snapshot_date;
+  } catch { /* 无镜像或解析失败 */ }
+  return null;
+}
+
 export async function runWxyxDouyin(dataRoot, today) {
   const searchHtml = await fetchHtml(SEARCH_URL);
   const article = findArticle(searchHtml);

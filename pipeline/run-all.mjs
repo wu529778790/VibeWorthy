@@ -14,7 +14,7 @@ import { buildWeeklyDigest } from "./lib/newsletter.mjs";
 import { runTips } from "./lib/tips.mjs";
 import { runWxyx } from "./lib/wxyx.mjs";
 import { runHotwords } from "./lib/hotwords.mjs";
-import { runWxyxDouyin, syncDouyinMonthFile } from "./lib/wxyx-douyin.mjs";
+import { runWxyxDouyin, syncDouyinMonthFile, freshDouyinSnapshot } from "./lib/wxyx-douyin.mjs";
 import { syncDay } from "./lib/db-sync.mjs";
 import { buildInsights, buildAppIndex } from "./lib/insights.mjs";
 import { runRetro } from "./lib/retro.mjs";
@@ -419,8 +419,15 @@ export async function main() {
     if (w.douyin.skipped) console.log(`  跳过：${w.douyin.reason}`);
     else console.log(`  ${w.douyin.month} Top10：${w.douyin.top10.slice(0, 3).join("、")}…`);
   } catch (err) {
-    markHealth("wxyx_douyin", false, null, err.message);
-    console.error(`  抖音月榜失败（跳过）：${err.message}`);
+    // 月更源：快照仍新鲜时板块有数据，抓取失败只是没检查到更新，不算源故障（与 db 的"跳过"同款 ok+备注）
+    const fresh = await freshDouyinSnapshot(DATA_ROOT, today);
+    if (fresh) {
+      markHealth("wxyx_douyin", true, 0, `抓取失败但 ${fresh} 的月榜快照仍沿用：${err.message}`);
+      console.error(`  抖音月榜抓取失败（快照 ${fresh} 仍新鲜，沿用不算故障）：${err.message}`);
+    } else {
+      markHealth("wxyx_douyin", false, null, err.message);
+      console.error(`  抖音月榜失败（跳过）：${err.message}`);
+    }
   }
   // 月更快照镜像到 data 根目录（前端读根目录，避免按日目录取文件 404）
   try {

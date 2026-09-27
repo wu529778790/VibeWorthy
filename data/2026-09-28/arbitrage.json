@@ -1,0 +1,993 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6445905219",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-04-18T07:00:00Z",
+   "age_days": 1258,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #75（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaBox（ドラマボックス） -ショートドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaBox - 영화와 숏폼 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": true,
+     "name": "DramaBox - Filme und Dramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6776581028",
+     "name": "Klyp: AI Stream Drama & Shorts",
+     "developer": "Advanced Ai Applications, Inc.",
+     "releaseDate": "2026-08-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/klyp-ai-stream-drama-shorts/id6776581028?uo=4",
+     "age_days": 36,
+     "name_overlap": 3
+    },
+    {
+     "id": "6759185156",
+     "name": "DramTV – Stream Drama & Shorts",
+     "developer": "SKYINFO SOLUTION",
+     "releaseDate": "2026-02-23T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramtv-stream-drama-shorts/id6759185156?uo=4",
+     "age_days": 216,
+     "name_overlap": 3
+    },
+    {
+     "id": "6740913417",
+     "name": "Shortly: Drama Shorts & Series",
+     "developer": "Gamegears Limited",
+     "releaseDate": "2025-08-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortly-drama-shorts-series/id6740913417?uo=4",
+     "age_days": 414,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/英国；国区疑似同类：Klyp: AI Stream Drama & Shorts、DramTV – Stream Drama & Shorts、Shortly: Drama Shorts & Series",
+   "missing_regions": [
+    "cn",
+    "gb"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6504849169",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-12T07:00:00Z",
+   "age_days": 807,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NetShort - 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "NetShort - 인기 드라마 및 TV 프로그램"
+    },
+    "tw": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "NetShort - Popular Dramas & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "NetShort -Beliebte Dramen & TV"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "459313476",
+   "name": "Tenuto",
+   "developer": "musictheory.net",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-08-30T20:12:52Z",
+   "age_days": 5507,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "de": {
+     "available": true,
+     "name": "Tenuto"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6177,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "650684932",
+   "name": "OBD Fusion",
+   "developer": "OCTech, LLC",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-06-02T02:31:24Z",
+   "age_days": 4865,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "jp": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "kr": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "tw": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "hk": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "gb": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "de": {
+     "available": true,
+     "name": "OBD Fusion"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "596026805",
+   "name": "PhotoPills",
+   "developer": "PhotoPills S.L.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-03-21T07:00:00Z",
+   "age_days": 4938,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "jp": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "kr": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "tw": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "hk": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "gb": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "de": {
+     "available": true,
+     "name": "PhotoPills"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 403,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #29（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5871,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "389781154",
+   "name": "NFL",
+   "developer": "NFL Enterprises LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-09-10T02:13:00Z",
+   "age_days": 5861,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #50（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NFL"
+    },
+    "jp": {
+     "available": true,
+     "name": "NFL"
+    },
+    "kr": {
+     "available": true,
+     "name": "NFL"
+    },
+    "tw": {
+     "available": true,
+     "name": "NFL"
+    },
+    "hk": {
+     "available": true,
+     "name": "NFL"
+    },
+    "gb": {
+     "available": true,
+     "name": "NFL"
+    },
+    "de": {
+     "available": true,
+     "name": "NFL"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1182474649",
+   "name": "Fetch: Receipts for Gift Cards",
+   "developer": "Fetch Rewards, LLC",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-12-07T22:45:08Z",
+   "age_days": 3581,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "developer": "ReciMe Pty Ltd",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-11-12T08:00:00Z",
+   "age_days": 1780,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cookbook Plan Recipe Organizer"
+    },
+    "jp": {
+     "available": true,
+     "name": "料理レシピ記録・献立カレンダー・買い物リスト: ReciMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "레시피 저장 & Meal Planner: ReciMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReciMe: Recipes & Meal Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "ReciMe: Rezepte & Essensplaner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T07:00:00Z",
+   "age_days": 2266,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 965,
+     "name_overlap": 2
+    },
+    {
+     "id": "979227482",
+     "name": "JustWatch - Movies & TV Shows",
+     "developer": "JustWatch GmbH",
+     "releaseDate": "2015-06-24T14:10:55Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/justwatch-movies-tv-shows/id979227482?uo=4",
+     "age_days": 4113,
+     "name_overlap": 2
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5871,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Originals for Peacock TV、JustWatch - Movies & TV Shows、Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "282935706",
+   "name": "Bible",
+   "developer": "Life.Church",
+   "category": "Reference",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "聖書"
+    },
+    "kr": {
+     "available": true,
+     "name": "성경 ·"
+    },
+    "tw": {
+     "available": true,
+     "name": "聖經"
+    },
+    "hk": {
+     "available": true,
+     "name": "聖經"
+    },
+    "gb": {
+     "available": true,
+     "name": "Bible"
+    },
+    "de": {
+     "available": true,
+     "name": "Bibel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "605766199",
+     "name": "Bible - The Holy Bible",
+     "developer": "SmartGym Services LLC",
+     "releaseDate": "2013-06-08T03:23:56Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/bible-the-holy-bible/id605766199?uo=4",
+     "age_days": 4859,
+     "name_overlap": 2
+    },
+    {
+     "id": "1665809215",
+     "name": "Bible: Devotional & Prayer",
+     "developer": "Hagler Mijail Galindo Potosino",
+     "releaseDate": "2023-06-08T07:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/bible-devotional-prayer/id1665809215?uo=4",
+     "age_days": 1207,
+     "name_overlap": 1
+    },
+    {
+     "id": "1372666726",
+     "name": "KJV King James Bible Offline",
+     "developer": "Korrawit Chanthong",
+     "releaseDate": "2018-05-27T00:33:24Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/kjv-king-james-bible-offline/id1372666726?uo=4",
+     "age_days": 3045,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Bible - The Holy Bible、Bible: Devotional & Prayer、KJV King James Bible Offline",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738355737",
+     "name": "OMNI Driver",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-21T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-driver/id6738355737?uo=4",
+     "age_days": 675,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355704",
+     "name": "OMNI Taxi - San Francisco Bay",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-19T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-taxi-san-francisco-bay/id6738355704?uo=4",
+     "age_days": 677,
+     "name_overlap": 0
+    },
+    {
+     "id": "1150570978",
+     "name": "GetTransfer: Transfers & Rides",
+     "developer": "KG GLOBAL LIMITED",
+     "releaseDate": "2016-09-15T08:02:23Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/gettransfer-transfers-rides/id1150570978?uo=4",
+     "age_days": 3664,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：OMNI Driver、OMNI Taxi - San Francisco Bay、GetTransfer: Transfers & Rides",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "926252661",
+   "name": "Ring - Always Home",
+   "developer": "Ring.com",
+   "category": "Lifestyle",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-11-18T23:46:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "de": {
+     "available": true,
+     "name": "Ring - Always Home"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1110145103",
+     "name": "家庭",
+     "developer": "Apple",
+     "releaseDate": "2016-06-13T18:55:15Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/%E5%AE%B6%E5%BA%AD/id1110145103?uo=4",
+     "age_days": 3758,
+     "name_overlap": 0
+    },
+    {
+     "id": "930441707",
+     "name": "Bumble - 交友，约会，扩大人际网",
+     "developer": "Bumble Holding Limited",
+     "releaseDate": "2015-05-23T12:20:55Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/bumble-%E4%BA%A4%E5%8F%8B-%E7%BA%A6%E4%BC%9A-%E6%89%A9%E5%A4%A7%E4%BA%BA%E9%99%85%E7%BD%91/id930441707?uo=4",
+     "age_days": 4145,
+     "name_overlap": 0
+    },
+    {
+     "id": "547702041",
+     "name": "Tinder - 丰富社交生活",
+     "developer": "Tinder LLC",
+     "releaseDate": "2012-08-03T01:43:39Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/tinder-%E4%B8%B0%E5%AF%8C%E7%A4%BE%E4%BA%A4%E7%94%9F%E6%B4%BB/id547702041?uo=4",
+     "age_days": 5168,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：家庭、Bumble - 交友，约会，扩大人际网、Tinder - 丰富社交生活",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

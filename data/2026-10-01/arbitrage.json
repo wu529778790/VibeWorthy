@@ -1,0 +1,1015 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1477782599",
+   "name": "Hume Health",
+   "developer": "FitTrack Inc",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-10-02T07:00:00Z",
+   "age_days": 2555,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Hume Health"
+    },
+    "jp": {
+     "available": true,
+     "name": "Hume Health"
+    },
+    "kr": {
+     "available": true,
+     "name": "Hume Health"
+    },
+    "tw": {
+     "available": true,
+     "name": "Hume Health"
+    },
+    "hk": {
+     "available": true,
+     "name": "Hume Health"
+    },
+    "gb": {
+     "available": true,
+     "name": "Hume Health"
+    },
+    "de": {
+     "available": true,
+     "name": "Hume Health"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 821,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1013961111",
+   "name": "Blink Home Monitor",
+   "developer": "Immedia Semiconductor",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-20T22:25:24Z",
+   "age_days": 3967,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6741758435",
+     "name": "Home Security: Monitor Blink.",
+     "developer": "Isaiah Ehlers",
+     "releaseDate": "2025-03-02T08:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/home-security-monitor-blink/id6741758435?uo=4",
+     "age_days": 577,
+     "name_overlap": 3
+    },
+    {
+     "id": "6503043832",
+     "name": "Blink Camera App－Wifi Analyzer",
+     "developer": "Light Apps LTD",
+     "releaseDate": "2024-07-04T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/blink-camera-app-wifi-analyzer/id6503043832?uo=4",
+     "age_days": 818,
+     "name_overlap": 1
+    },
+    {
+     "id": "1617968489",
+     "name": "Home Security - Wi-Fi Scanner",
+     "developer": "IntelliClean Technologies",
+     "releaseDate": "2022-07-01T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/home-security-wi-fi-scanner/id1617968489?uo=4",
+     "age_days": 1552,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Home Security: Monitor Blink.、Blink Camera App－Wifi Analyzer、Home Security - Wi-Fi Scanner",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "601159497",
+   "name": "ecMobile",
+   "developer": "e-Courier, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-02-16T00:22:27Z",
+   "age_days": 4974,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6468574606",
+     "name": "EC Mobile as a Service",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2023-10-13T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile-as-a-service/id6468574606?uo=4",
+     "age_days": 1083,
+     "name_overlap": 0
+    },
+    {
+     "id": "1589220941",
+     "name": "EC Mobile",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2021-10-08T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile/id1589220941?uo=4",
+     "age_days": 1818,
+     "name_overlap": 0
+    },
+    {
+     "id": "1125311603",
+     "name": "Bizpower多用户商城系统",
+     "developer": "Tianjin Netcity Networking Limited",
+     "releaseDate": "2016-06-22T21:47:13Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/bizpower%E5%A4%9A%E7%94%A8%E6%88%B7%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F/id1125311603?uo=4",
+     "age_days": 3752,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：EC Mobile as a Service、EC Mobile、Bizpower多用户商城系统",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1140451547",
+   "name": "Shot Tracer",
+   "developer": "Visual Vertigo Software Technologies GmbH",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-09-11T01:25:04Z",
+   "age_days": 3671,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "jp": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "kr": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "tw": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "hk": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "gb": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "de": {
+     "available": true,
+     "name": "Shot Tracer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "596684220",
+   "name": "Essential Anatomy 5",
+   "developer": "3D4Medical from Elsevier",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-02-14T08:00:00Z",
+   "age_days": 4976,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "jp": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "kr": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "tw": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "hk": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "gb": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    },
+    "de": {
+     "available": true,
+     "name": "Essential Anatomy 5"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5636,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2161,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5361,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4065,
+     "name_overlap": 2
+    },
+    {
+     "id": "808796222",
+     "name": "EatSure Food Delivery",
+     "developer": "Rebel Marketplace India Private Limited",
+     "releaseDate": "2014-02-15T00:11:09Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/eatsure-food-delivery/id808796222?uo=4",
+     "age_days": 4610,
+     "name_overlap": 2
+    },
+    {
+     "id": "302920553",
+     "name": "Grubhub: Food Delivery",
+     "developer": "GrubHub.com",
+     "releaseDate": "2009-02-04T03:37:30Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/grubhub-food-delivery/id302920553?uo=4",
+     "age_days": 6447,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、EatSure Food Delivery、Grubhub: Food Delivery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "349731802",
+   "name": "Progressive",
+   "developer": "Progressive Insurance",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-01-11T22:11:01Z",
+   "age_days": 6106,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6445905219",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-04-18T07:00:00Z",
+   "age_days": 1261,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaBox（ドラマボックス） -ショートドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaBox - 영화와 숏폼 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaBox - Stream Drama Shorts"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaBox - Filme und Dramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6776581028",
+     "name": "Klyp: AI Stream Drama & Shorts",
+     "developer": "Advanced Ai Applications, Inc.",
+     "releaseDate": "2026-08-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/klyp-ai-stream-drama-shorts/id6776581028?uo=4",
+     "age_days": 39,
+     "name_overlap": 3
+    },
+    {
+     "id": "6759185156",
+     "name": "DramTV – Stream Drama & Shorts",
+     "developer": "SKYINFO SOLUTION",
+     "releaseDate": "2026-02-23T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramtv-stream-drama-shorts/id6759185156?uo=4",
+     "age_days": 219,
+     "name_overlap": 3
+    },
+    {
+     "id": "6740913417",
+     "name": "Shortly: Drama Shorts & Series",
+     "developer": "Gamegears Limited",
+     "releaseDate": "2025-08-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortly-drama-shorts-series/id6740913417?uo=4",
+     "age_days": 417,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Klyp: AI Stream Drama & Shorts、DramTV – Stream Drama & Shorts、Shortly: Drama Shorts & Series",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1494523953",
+   "name": "OnePay – Mobile Banking",
+   "developer": "One Finance, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-03-25T07:00:00Z",
+   "age_days": 2380,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1549526147",
+     "name": "OnePay for Business",
+     "developer": "Sterling Bank Plc",
+     "releaseDate": "2021-02-20T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onepay-for-business/id1549526147?uo=4",
+     "age_days": 2048,
+     "name_overlap": 1
+    },
+    {
+     "id": "6751422781",
+     "name": "One Pay",
+     "developer": "Shield Bank",
+     "releaseDate": "2025-08-26T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/one-pay/id6751422781?uo=4",
+     "age_days": 400,
+     "name_overlap": 0
+    },
+    {
+     "id": "6746359129",
+     "name": "OneBank Kid",
+     "developer": "Banque Pour Le Commerce Exterieur Lao Public",
+     "releaseDate": "2025-05-28T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onebank-kid/id6746359129?uo=4",
+     "age_days": 490,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：OnePay for Business、One Pay、OneBank Kid",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "426826309",
+   "name": "Strava: Run, Bike, Walk",
+   "developer": "Strava, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-03-24T06:41:32Z",
+   "age_days": 5669,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Strava: ランニング、ライド、ハイキング"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "hk": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "gb": {
+     "available": true,
+     "name": "Strava: Run, Bike, Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "Strava: Laufen & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6760733176",
+     "name": "RideMeter: Bike, Run & Walk",
+     "developer": "Tuan Hwing",
+     "releaseDate": "2026-03-22T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/ridemeter-bike-run-walk/id6760733176?uo=4",
+     "age_days": 192,
+     "name_overlap": 3
+    },
+    {
+     "id": "1643142031",
+     "name": "Flit Coach - Run, Bike, Tri",
+     "developer": "Flit Sport",
+     "releaseDate": "2023-01-03T08:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/flit-coach-run-bike-tri/id1643142031?uo=4",
+     "age_days": 1366,
+     "name_overlap": 2
+    },
+    {
+     "id": "1490975634",
+     "name": "Cadence: Bike & Run Tracker",
+     "developer": "Seven Bold",
+     "releaseDate": "2020-05-20T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/cadence-bike-run-tracker/id1490975634?uo=4",
+     "age_days": 2324,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：RideMeter: Bike, Run & Walk、Flit Coach - Run, Bike, Tri、Cadence: Bike & Run Tracker",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1468454200",
+   "name": "番茄小说 - 热门短剧全本小说电子书阅读器",
+   "developer": "Beijing Zhending Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-07-03T21:25:53-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "kr": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "tw": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "hk": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/英国/德国",
+   "missing_regions": [
+    "us",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6812603412",
+   "name": "牛来了！",
+   "developer": "Jrgen Kussin",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "The Long Graze"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #42（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Long Graze"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Long Graze"
+    },
+    "tw": {
+     "available": true,
+     "name": "牛來！"
+    },
+    "hk": {
+     "available": true,
+     "name": "牛來！"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Long Graze"
+    },
+    "de": {
+     "available": true,
+     "name": "The Long Graze"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

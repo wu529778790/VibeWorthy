@@ -30,7 +30,8 @@
   "2026-09-29",
   "2026-09-30",
   "2026-10-01",
-  "2026-10-02"
+  "2026-10-02",
+  "2026-10-03"
  ],
  "regions": [
   {
@@ -77,31 +78,31 @@
   "wxyx-douyin": "2026-09-08"
  },
  "health": {
-  "date": "2026-10-02",
+  "date": "2026-10-03",
   "sources": {
    "charts": {
     "ok": true,
-    "items": 269
+    "items": 238
    },
    "arbitrage": {
     "ok": true,
-    "items": 7
+    "items": 9
    },
    "show_hn": {
     "ok": true,
-    "items": 30
+    "items": 28
    },
    "trustmrr": {
     "ok": true,
-    "items": 11
+    "items": 7
    },
    "indiehackers": {
-    "ok": true,
-    "items": 11
+    "ok": false,
+    "error": "HTTP 403 for https://www.indiehackers.com/products?sorting=recently-added"
    },
    "producthunt": {
     "ok": true,
-    "items": 0
+    "items": 2
    },
    "tips": {
     "ok": true
@@ -120,11 +121,11 @@
    },
    "db": {
     "ok": true,
-    "items": 2856
+    "items": 2805
    },
    "insights": {
     "ok": true,
-    "items": 1582
+    "items": 1573
    },
    "seo": {
     "ok": true,

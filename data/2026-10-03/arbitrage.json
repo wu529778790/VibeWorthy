@@ -1,0 +1,869 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4352,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #68（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "339407922",
+   "name": "iBend Pipe",
+   "developer": "Francisco Alcala",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-16T22:52:49Z",
+   "age_days": 6164,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "jp": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "kr": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "tw": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "hk": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "gb": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "de": {
+     "available": true,
+     "name": "iBend Pipe"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6767364919",
+   "name": "Trump Accounts: Official App",
+   "developer": "U.S. Department of the Treasury",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-27T07:00:00Z",
+   "age_days": 128,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #62（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "534174796",
+   "name": "起点读书-看小说听书的阅读神器",
+   "developer": "起点中文网",
+   "category": "Book",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-08-22T17:19:20Z",
+   "age_days": 5154,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "kr": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "tw": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "hk": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "gb": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "de": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6451407032",
+   "name": "红果短剧 - 海量热门短剧随心看",
+   "developer": "Beijing Bimo Liuxiang Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2023-08-13T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "红果短剧 - 海量热门短剧随心看"
+    },
+    "kr": {
+     "available": true,
+     "name": "红果短剧 - 海量热门短剧随心看"
+    },
+    "tw": {
+     "available": true,
+     "name": "红果短剧 - 海量热门短剧随心看"
+    },
+    "hk": {
+     "available": true,
+     "name": "红果短剧 - 海量热门短剧随心看"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/英国/德国",
+   "missing_regions": [
+    "us",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1468454200",
+   "name": "番茄小说 - 热门短剧全本小说电子书阅读器",
+   "developer": "Beijing Zhending Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-07-03T21:25:53-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "kr": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "tw": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "hk": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/英国/德国",
+   "missing_regions": [
+    "us",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6772103820",
+   "name": "情感反诈模拟器",
+   "developer": "广州云莺科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-07-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1422471180",
+   "name": "Dazz相机 - 复古胶片和CCD效果",
+   "developer": "DAZZ PTE. LTD.",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2018-08-17T10:24:46-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Dazz Cam - Vintage Camera"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #85（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Dazz - フィルムカメラ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Dazz - 필름카메라 & 사진 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Dazz相機 - 復古拍照軟體和影片後製"
+    },
+    "hk": {
+     "available": true,
+     "name": "Dazz相機 - 復古拍照軟體和影片後製"
+    },
+    "gb": {
+     "available": true,
+     "name": "Dazz Cam - Vintage Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "Dazz - Filter Kamera App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6758344200",
+   "name": "追番社-热门AI短剧抢先看",
+   "developer": "Tianjin Umar Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-06-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #86（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "417200582",
+   "name": "唯品会",
+   "developer": "Guangzhou Vipshop E-Commerce Co.,Ltd.",
+   "category": "购物",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-04-03T19:23:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "唯品会"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "唯品会"
+    },
+    "kr": {
+     "available": true,
+     "name": "唯品会"
+    },
+    "tw": {
+     "available": true,
+     "name": "唯品会"
+    },
+    "hk": {
+     "available": true,
+     "name": "唯品会"
+    },
+    "gb": {
+     "available": true,
+     "name": "唯品会"
+    },
+    "de": {
+     "available": true,
+     "name": "唯品会"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1477031443",
+   "name": "抖音极速版",
+   "developer": "Beijing Douyin Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-05-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #97（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1402479166",
+   "name": "雅迪智行",
+   "developer": "Yadea Technology Group co.ltd",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2018-07-26T13:53:12-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #100（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6744629457",
+   "name": "キャラぷ - 物語はキミ次第・AIチャット",
+   "developer": "Wrtn Technologies Japan Inc.",
+   "category": "エンターテインメント",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "jp",
+   "releaseDate": "2025-06-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "キャラぷ - 物語はキミ次第・AIチャット"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "grossing 榜 #94（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6794392040",
+     "name": "あの村について ―記者からの報告―",
+     "developer": "Kento Ito",
+     "releaseDate": "2026-08-18T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E3%81%82%E3%81%AE%E6%9D%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E8%A8%98%E8%80%85%E3%81%8B%E3%82%89%E3%81%AE%E5%A0%B1%E5%91%8A/id6794392040?uo=4",
+     "age_days": 45,
+     "name_overlap": 0
+    },
+    {
+     "id": "6479683428",
+     "name": "完美女友-AI模拟女友聊天互动恋爱角色扮演",
+     "developer": "邦兰 伍",
+     "releaseDate": "2024-03-27T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E5%AE%8C%E7%BE%8E%E5%A5%B3%E5%8F%8B-ai%E6%A8%A1%E6%8B%9F%E5%A5%B3%E5%8F%8B%E8%81%8A%E5%A4%A9%E4%BA%92%E5%8A%A8%E6%81%8B%E7%88%B1%E8%A7%92%E8%89%B2%E6%89%AE%E6%BC%94/id6479683428?uo=4",
+     "age_days": 919,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港/英国/德国；国区疑似同类：あの村について ―記者からの報告―、完美女友-AI模拟女友聊天互动恋爱角色扮演",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "504102949",
+   "name": "パブロフ簿記２級工業簿記",
+   "developer": "Atsuko Yoseda",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2012-03-02T17:37:48-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "cn": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #81（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "tw": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "hk": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "gb": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "de": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6467176169",
+   "name": "リスパス - リスニングで合格！英語共通テスト・大学受験対策",
+   "developer": "FALE Inc.",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2023-10-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #87（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6752115286",
+     "name": "英検®3級に受かるアプリ：単語・英作文練習・長文・面接対策",
+     "developer": "SHOJI DAICHI",
+     "releaseDate": "2025-09-10T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E8%8B%B1%E6%A4%9C-3%E7%B4%9A%E3%81%AB%E5%8F%97%E3%81%8B%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA-%E5%8D%98%E8%AA%9E-%E8%8B%B1%E4%BD%9C%E6%96%87%E7%B7%B4%E7%BF%92-%E9%95%B7%E6%96%87-%E9%9D%A2%E6%8E%A5%E5%AF%BE%E7%AD%96/id6752115286?uo=4",
+     "age_days": 387,
+     "name_overlap": 0
+    },
+    {
+     "id": "6749671644",
+     "name": "英検®準2級に受かるアプリ：単語・英作文練習・長文・面接対策",
+     "developer": "SHOJI DAICHI",
+     "releaseDate": "2025-08-10T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E8%8B%B1%E6%A4%9C-%E6%BA%962%E7%B4%9A%E3%81%AB%E5%8F%97%E3%81%8B%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA-%E5%8D%98%E8%AA%9E-%E8%8B%B1%E4%BD%9C%E6%96%87%E7%B7%B4%E7%BF%92-%E9%95%B7%E6%96%87-%E9%9D%A2%E6%8E%A5%E5%AF%BE%E7%AD%96/id6749671644?uo=4",
+     "age_days": 418,
+     "name_overlap": 0
+    },
+    {
+     "id": "6749601448",
+     "name": "英検®2級に受かるアプリ：単語・英作文練習・長文・面接対策",
+     "developer": "SHOJI DAICHI",
+     "releaseDate": "2025-08-07T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E8%8B%B1%E6%A4%9C-2%E7%B4%9A%E3%81%AB%E5%8F%97%E3%81%8B%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA-%E5%8D%98%E8%AA%9E-%E8%8B%B1%E4%BD%9C%E6%96%87%E7%B7%B4%E7%BF%92-%E9%95%B7%E6%96%87-%E9%9D%A2%E6%8E%A5%E5%AF%BE%E7%AD%96/id6749601448?uo=4",
+     "age_days": 421,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：英検®3級に受かるアプリ：単語・英作文練習・長文・面接対策、英検®準2級に受かるアプリ：単語・英作文練習・長文・面接対策、英検®2級に受かるアプリ：単語・英作文練習・長文・面接対策",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

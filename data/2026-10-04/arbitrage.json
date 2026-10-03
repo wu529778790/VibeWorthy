@@ -1,0 +1,1077 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "887914690",
+   "name": "Feeld: Dating for the Curious",
+   "developer": "Feeld Ltd",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-06-29T05:07:31Z",
+   "age_days": 4479,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "jp": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "kr": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "tw": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "de": {
+     "available": true,
+     "name": "Feeld: Offenes Dating App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：香港",
+   "missing_regions": [
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T07:00:00Z",
+   "age_days": 740,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 110,
+     "name_overlap": 1
+    },
+    {
+     "id": "6761990656",
+     "name": "FastDrama: Stream Short Dramas",
+     "developer": "NSI INTERNET SERVIS HIZMETLERI BILGISAYAR ELEKTRONIK ITHALAT IHRACAT TICARET LTD STI",
+     "releaseDate": "2026-05-11T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fastdrama-stream-short-dramas/id6761990656?uo=4",
+     "age_days": 145,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503421271",
+     "name": "Vigloo - Premier Short Dramas",
+     "developer": "Spoonlabs, Inc.",
+     "releaseDate": "2024-06-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
+     "age_days": 825,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box、FastDrama: Stream Short Dramas、Vigloo - Premier Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "435871950",
+   "name": "HappyCow - Vegan Food Near You",
+   "developer": "HappyCow",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-05-12T07:00:00Z",
+   "age_days": 5623,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "jp": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "kr": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "tw": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "hk": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "gb": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "de": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662217862",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-11-12T08:00:00Z",
+   "age_days": 690,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "de": {
+     "available": true,
+     "name": "Wipr 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "828392046",
+   "name": "Teach Your Monster to Read",
+   "developer": "Teach Your Monster",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T13:11:42Z",
+   "age_days": 4455,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "kr": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "tw": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "hk": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "gb": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "de": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1440502568",
+     "name": "Learn to Read - Duolingo ABC",
+     "developer": "Duolingo",
+     "releaseDate": "2023-08-09T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-duolingo-abc/id1440502568?uo=4",
+     "age_days": 1151,
+     "name_overlap": 2
+    },
+    {
+     "id": "1534938305",
+     "name": "Learn to Read - Reading.com",
+     "developer": "Teaching.com",
+     "releaseDate": "2021-12-14T08:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-reading-com/id1534938305?uo=4",
+     "age_days": 1754,
+     "name_overlap": 2
+    },
+    {
+     "id": "1149029299",
+     "name": "Jolly Phonics - Learn to Read",
+     "developer": "Jolly Learning",
+     "releaseDate": "2016-09-08T07:29:29Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/jolly-phonics-learn-to-read/id1149029299?uo=4",
+     "age_days": 3677,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Learn to Read - Duolingo ABC、Learn to Read - Reading.com、Jolly Phonics - Learn to Read",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 409,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #59（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5877,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T08:00:00Z",
+   "age_days": 5406,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #65（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "The Roku App (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6496851627",
+     "name": "Remote Controller for TV",
+     "developer": "LOOP MOBILE FZCO",
+     "releaseDate": "2024-05-28T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/remote-controller-for-tv/id6496851627?uo=4",
+     "age_days": 858,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Remote Controller for TV",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO | WatchFree+",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-21T06:41:49Z",
+   "age_days": 3848,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #77（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T07:41:45Z",
+   "age_days": 4951,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6529529500",
+     "name": "Paramount Screeners",
+     "developer": "Vision Media Management & Fulfillment",
+     "releaseDate": "2024-11-06T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/paramount-screeners/id6529529500?uo=4",
+     "age_days": 696,
+     "name_overlap": 1
+    },
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1110,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2040,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Paramount Screeners、Discover Streaming Originals、CBS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "297430070",
+   "name": "Target: Shop. Style. Save.",
+   "developer": "Target",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2008-11-24T17:35:22-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5435,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758069512",
+     "name": "Ship2Target",
+     "developer": "Fidel Jongo Kitio",
+     "releaseDate": "2026-02-19T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/ship2target/id6758069512?uo=4",
+     "age_days": 226,
+     "name_overlap": 0
+    },
+    {
+     "id": "686483021",
+     "name": "THE ICONIC – Fashion Shopping",
+     "developer": "Internet Services Australia 1 Pty Limited",
+     "releaseDate": "2013-09-09T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/the-iconic-fashion-shopping/id686483021?uo=4",
+     "age_days": 4772,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Ship2Target、THE ICONIC – Fashion Shopping",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "926252661",
+   "name": "Ring - Always Home",
+   "developer": "Ring.com",
+   "category": "Lifestyle",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-11-18T23:46:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "de": {
+     "available": true,
+     "name": "Ring - Always Home"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1193156184",
+     "name": "叮叮智能",
+     "developer": "LANCENS TECHNOLOGY INC.",
+     "releaseDate": "2017-08-28T18:31:53Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/%E5%8F%AE%E5%8F%AE%E6%99%BA%E8%83%BD/id1193156184?uo=4",
+     "age_days": 3323,
+     "name_overlap": 0
+    },
+    {
+     "id": "1110145103",
+     "name": "家庭",
+     "developer": "Apple",
+     "releaseDate": "2016-06-13T18:55:15Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/%E5%AE%B6%E5%BA%AD/id1110145103?uo=4",
+     "age_days": 3764,
+     "name_overlap": 0
+    },
+    {
+     "id": "930441707",
+     "name": "Bumble - 交友，约会，扩大人际网",
+     "developer": "Bumble Holding Limited",
+     "releaseDate": "2015-05-23T12:20:55Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/bumble-%E4%BA%A4%E5%8F%8B-%E7%BA%A6%E4%BC%9A-%E6%89%A9%E5%A4%A7%E4%BA%BA%E9%99%85%E7%BD%91/id930441707?uo=4",
+     "age_days": 4151,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：叮叮智能、家庭、Bumble - 交友，约会，扩大人际网",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1510944943",
+   "name": "Cleanup: Phone Storage Cleaner",
+   "developer": "DEEP FLOW SOFTWARE SERVICES",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cleanup：手机存储空间清理工具"
+    },
+    "jp": {
+     "available": true,
+     "name": "Cleanup：スマホ写真をかんたん整理！"
+    },
+    "kr": {
+     "available": true,
+     "name": "Cleanup: 핸드폰 저장 공간 정리"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cleanup: 手机存储清理大师"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cleanup: 手机存储清理大师"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cleanup: Clean Storage Space"
+    },
+    "de": {
+     "available": true,
+     "name": "Cleanup: Speicher-Reiniger"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "886445756",
+   "name": "Tubi: Movies & Live TV",
+   "developer": "Tubi, Inc",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T17:00:41-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Tubi: Stream Hit Movies & TV"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6761980738",
+     "name": "eel - Movies, Music + Live TV",
+     "developer": "EEL",
+     "releaseDate": "2026-04-18T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/eel-movies-music-live-tv/id6761980738?uo=4",
+     "age_days": 168,
+     "name_overlap": 3
+    },
+    {
+     "id": "6670699388",
+     "name": "Movie Plex: Movies & TV Show",
+     "developer": "Ravi Munjani",
+     "releaseDate": "2024-09-17T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movie-plex-movies-tv-show/id6670699388?uo=4",
+     "age_days": 746,
+     "name_overlap": 2
+    },
+    {
+     "id": "1564334567",
+     "name": "Movies Box & TV Show",
+     "developer": "Vlad Khodiachiy",
+     "releaseDate": "2021-05-13T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movies-box-tv-show/id1564334567?uo=4",
+     "age_days": 1969,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：eel - Movies, Music + Live TV、Movie Plex: Movies & TV Show、Movies Box & TV Show",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1636235979",
+   "name": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-08-24T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ReelShort - オリジナル短尺ドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "ReelShort - 드라마 & TV 실시간"
+    },
+    "tw": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6776581028",
+     "name": "Klyp: AI Stream Drama & Shorts",
+     "developer": "Advanced Ai Applications, Inc.",
+     "releaseDate": "2026-08-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/klyp-ai-stream-drama-shorts/id6776581028?uo=4",
+     "age_days": 42,
+     "name_overlap": 2
+    },
+    {
+     "id": "6759185156",
+     "name": "DramTV – Stream Drama & Shorts",
+     "developer": "SKYINFO SOLUTION",
+     "releaseDate": "2026-02-23T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramtv-stream-drama-shorts/id6759185156?uo=4",
+     "age_days": 222,
+     "name_overlap": 2
+    },
+    {
+     "id": "6502832524",
+     "name": "Bites: Short Drama Reels & TV",
+     "developer": "Rishi Jethi",
+     "releaseDate": "2025-10-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/bites-short-drama-reels-tv/id6502832524?uo=4",
+     "age_days": 338,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Klyp: AI Stream Drama & Shorts、DramTV – Stream Drama & Shorts、Bites: Short Drama Reels & TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "582790430",
+   "name": "SeatGeek - Buy Event Tickets",
+   "developer": "SeatGeek, Inc.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-12-11T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
+    },
+    "jp": {
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
+    },
+    "kr": {
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
+    },
+    "tw": {
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
+    },
+    "hk": {
+     "available": true,
+     "name": "SeatGeek - Buy Event Tickets"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：英国/德国",
+   "missing_regions": [
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

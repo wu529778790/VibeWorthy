@@ -1,0 +1,958 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "389781154",
+   "name": "NFL",
+   "developer": "NFL Enterprises LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-09-10T02:13:00Z",
+   "age_days": 5868,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #32（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NFL"
+    },
+    "jp": {
+     "available": true,
+     "name": "NFL"
+    },
+    "kr": {
+     "available": true,
+     "name": "NFL"
+    },
+    "tw": {
+     "available": true,
+     "name": "NFL"
+    },
+    "hk": {
+     "available": true,
+     "name": "NFL"
+    },
+    "gb": {
+     "available": true,
+     "name": "NFL"
+    },
+    "de": {
+     "available": true,
+     "name": "NFL"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "developer": "ReciMe Pty Ltd",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-11-12T08:00:00Z",
+   "age_days": 1787,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cookbook Plan Recipe Organizer"
+    },
+    "jp": {
+     "available": true,
+     "name": "料理レシピ記録・献立カレンダー・買い物リスト: ReciMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "레시피 저장 & Meal Planner: ReciMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReciMe: Recipes & Meal Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "ReciMe: Rezepte & Essensplaner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "484672289",
+   "name": "NBA: Live Games & Scores",
+   "developer": "NBA MEDIA VENTURES, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-10-27T07:00:00Z",
+   "age_days": 2168,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NBA：ライブゲームとスコア"
+    },
+    "kr": {
+     "available": true,
+     "name": "NBA: 실시간 스코어 & 일정"
+    },
+    "tw": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "hk": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "gb": {
+     "available": true,
+     "name": "NBA: Live Games & Scores"
+    },
+    "de": {
+     "available": true,
+     "name": "NBA: Live Ergebnisse & Termine"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6754460183",
+     "name": "Soccerway Football Live Scores",
+     "developer": "Livesport s.r.o.",
+     "releaseDate": "2025-12-22T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/soccerway-football-live-scores/id6754460183?uo=4",
+     "age_days": 286,
+     "name_overlap": 2
+    },
+    {
+     "id": "6752905324",
+     "name": "Spectate NBA: Scores & News",
+     "developer": "SPECTATE GROUP PTY LTD",
+     "releaseDate": "2025-10-09T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/spectate-nba-scores-news/id6752905324?uo=4",
+     "age_days": 360,
+     "name_overlap": 2
+    },
+    {
+     "id": "6737432107",
+     "name": "NBA Score, Football Live Score",
+     "developer": "Aasif Mansuri",
+     "releaseDate": "2024-11-07T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/nba-score-football-live-score/id6737432107?uo=4",
+     "age_days": 696,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Soccerway Football Live Scores、Spectate NBA: Scores & News、NBA Score, Football Live Score",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6514,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1532016072",
+   "name": "Cinnabon",
+   "developer": "Cinnabon® Franchisor SPV LLC.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-05-11T07:00:00Z",
+   "age_days": 1972,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #14（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1661107004",
+     "name": "Cinnabon| سينابون",
+     "developer": "Omran Radi",
+     "releaseDate": "2023-01-09T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/cinnabon-%D8%B3%D9%8A%D9%86%D8%A7%D8%A8%D9%88%D9%86/id1661107004?uo=4",
+     "age_days": 1364,
+     "name_overlap": 1
+    },
+    {
+     "id": "1610962683",
+     "name": "Cinnabon Australia Loyalty App",
+     "developer": "Leosphere Limited",
+     "releaseDate": "2022-03-06T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/cinnabon-australia-loyalty-app/id1610962683?uo=4",
+     "age_days": 1673,
+     "name_overlap": 1
+    },
+    {
+     "id": "1584309252",
+     "name": "Cinnabon-Trento",
+     "developer": "Yury Eramov",
+     "releaseDate": "2021-09-09T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/cinnabon-trento/id1584309252?uo=4",
+     "age_days": 1851,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Cinnabon| سينابون、Cinnabon Australia Loyalty App、Cinnabon-Trento",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "905401434",
+   "name": "Fubo: Watch Live TV & Sports",
+   "developer": "fuboTV Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-09-08T17:03:47Z",
+   "age_days": 4409,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #17（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6670703029",
+     "name": "IPTV Smarters Player Pro Lite",
+     "developer": "Favour Mbah Tah",
+     "releaseDate": "2024-11-10T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-smarters-player-pro-lite/id6670703029?uo=4",
+     "age_days": 693,
+     "name_overlap": 0
+    },
+    {
+     "id": "6477695286",
+     "name": "IPTV Player by Smart Stream",
+     "developer": "Happy Tech LTD",
+     "releaseDate": "2024-02-22T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-player-by-smart-stream/id6477695286?uo=4",
+     "age_days": 955,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2701,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：IPTV Smarters Player Pro Lite、IPTV Player by Smart Stream、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1605170923",
+   "name": "GoWish - Your Digital Wishlist",
+   "developer": "Onskeskyen ApS",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-04-03T07:00:00Z",
+   "age_days": 1280,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "jp": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "kr": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "tw": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "hk": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "gb": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "de": {
+     "available": true,
+     "name": "GoWish"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1320338088",
+   "name": "e-Título",
+   "developer": "Tribunal Superior Eleitoral",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-12-05T20:17:55Z",
+   "age_days": 3225,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #66（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "e-Título"
+    },
+    "jp": {
+     "available": true,
+     "name": "e-Título"
+    },
+    "kr": {
+     "available": true,
+     "name": "e-Título"
+    },
+    "tw": {
+     "available": true,
+     "name": "e-Título"
+    },
+    "hk": {
+     "available": true,
+     "name": "e-Título"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-Título"
+    },
+    "de": {
+     "available": true,
+     "name": "e-Título"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6745820631",
+   "name": "Shots: Photo & Video Generator",
+   "developer": "DeePix AI",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-06-04T07:00:00Z",
+   "age_days": 487,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "jp": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "kr": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "tw": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "hk": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "gb": {
+     "available": true,
+     "name": "Shots: Photo & Video Generator"
+    },
+    "de": {
+     "available": true,
+     "name": "Shots: KI Foto & Video Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6741739063",
+   "name": "Twin Cities In Motion",
+   "developer": "Twin Cities In Motion",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-02-11T08:00:00Z",
+   "age_days": 600,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Twin Cities In Motion"
+    },
+    "jp": {
+     "available": true,
+     "name": "Twin Cities In Motion"
+    },
+    "kr": {
+     "available": true,
+     "name": "Twin Cities In Motion"
+    },
+    "tw": {
+     "available": true,
+     "name": "Twin Cities In Motion"
+    },
+    "hk": {
+     "available": true,
+     "name": "Twin Cities In Motion"
+    },
+    "gb": {
+     "available": true,
+     "name": "Twin Cities In Motion"
+    },
+    "de": {
+     "available": true,
+     "name": "Twin Cities In Motion"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T07:05:36Z",
+   "age_days": 4010,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6755663968",
+     "name": "MaybeReal – AI Photo Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-video/id6755663968?uo=4",
+     "age_days": 288,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：MaybeReal – AI Photo Video",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 111,
+     "name_overlap": 1
+    },
+    {
+     "id": "6761990656",
+     "name": "FastDrama: Stream Short Dramas",
+     "developer": "NSI INTERNET SERVIS HIZMETLERI BILGISAYAR ELEKTRONIK ITHALAT IHRACAT TICARET LTD STI",
+     "releaseDate": "2026-05-11T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fastdrama-stream-short-dramas/id6761990656?uo=4",
+     "age_days": 146,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503421271",
+     "name": "Vigloo - Premier Short Dramas",
+     "developer": "Spoonlabs, Inc.",
+     "releaseDate": "2024-06-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
+     "age_days": 826,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box、FastDrama: Stream Short Dramas、Vigloo - Premier Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6443958997",
+   "name": "Novig: Prediction Market",
+   "developer": "Novig, Inc.",
+   "category": "Sports",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-12-16T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看WTT",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看WTT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1468454200",
+   "name": "番茄小说 - 热门短剧全本小说电子书阅读器",
+   "developer": "Beijing Zhending Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-07-03T21:25:53-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "kr": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "tw": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "hk": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/英国/德国",
+   "missing_regions": [
+    "us",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

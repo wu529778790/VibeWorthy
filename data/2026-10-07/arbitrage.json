@@ -1,0 +1,923 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 412,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #55（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5880,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1038369065",
+   "name": "Flo Cycle & Period Tracker",
+   "developer": "FLO HEALTH UK LIMITED",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-10-03T22:28:36Z",
+   "age_days": 4021,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Flo 经期日记-大姨妈助手、排卵期及安全期日历"
+    },
+    "jp": {
+     "available": true,
+     "name": "Flo｜生理管理・排卵日チェックカレンダー＆妊活サポート"
+    },
+    "kr": {
+     "available": true,
+     "name": "Flo-생리 주기 앱, 배란일 및 생리 달력, 임신"
+    },
+    "tw": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "hk": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Flo: Period & Cycle Health"
+    },
+    "de": {
+     "available": true,
+     "name": "Flo Perioden- & Zyklus-Tracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6753014026",
+   "name": "Fast AAC: School & Clinic",
+   "developer": "Martin Saetre",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-09-26T07:00:00Z",
+   "age_days": 375,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #50（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Fast AAC: School & Clinic"
+    },
+    "jp": {
+     "available": true,
+     "name": "Fast AAC: School & Clinic"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Fast AAC: School & Clinic"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Fast AAC: School & Clinic"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：韩国/香港/德国",
+   "missing_regions": [
+    "kr",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1140451547",
+   "name": "Shot Tracer",
+   "developer": "Visual Vertigo Software Technologies GmbH",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-09-11T01:25:04Z",
+   "age_days": 3677,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #73（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "jp": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "kr": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "tw": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "hk": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "gb": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "de": {
+     "available": true,
+     "name": "Shot Tracer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2314,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "301387274",
+   "name": "Pocket God",
+   "developer": "Bolt Creative",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-01-09T21:49:21Z",
+   "age_days": 6479,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/德国",
+   "missing_regions": [
+    "cn",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6160,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1449,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure",
+   "developer": "RTD",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-12-12T08:00:00Z",
+   "age_days": 4681,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NightCap 相机：长曝光"
+    },
+    "jp": {
+     "available": true,
+     "name": "NightCap カメラ：長時間露光"
+    },
+    "kr": {
+     "available": true,
+     "name": "NightCap 카메라: 장노출 촬영"
+    },
+    "tw": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "hk": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "gb": {
+     "available": true,
+     "name": "NightCap Camera: Long Exposure"
+    },
+    "de": {
+     "available": true,
+     "name": "NightCap Kamera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "327963391",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "age_days": 6247,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "de": {
+     "available": true,
+     "name": "Pedi STAT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "297430070",
+   "name": "Target: Shop. Style. Save.",
+   "developer": "Target",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2008-11-25T01:35:22Z",
+   "age_days": 6524,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #55（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5438,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758069512",
+     "name": "Ship2Target",
+     "developer": "Fidel Jongo Kitio",
+     "releaseDate": "2026-02-19T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/ship2target/id6758069512?uo=4",
+     "age_days": 229,
+     "name_overlap": 0
+    },
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5138,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Ship2Target、ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5367,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #65（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4071,
+     "name_overlap": 2
+    },
+    {
+     "id": "808796222",
+     "name": "EatSure Food Delivery",
+     "developer": "Rebel Marketplace India Private Limited",
+     "releaseDate": "2014-02-15T00:11:09Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/eatsure-food-delivery/id808796222?uo=4",
+     "age_days": 4616,
+     "name_overlap": 2
+    },
+    {
+     "id": "302920553",
+     "name": "Grubhub: Food Delivery",
+     "developer": "GrubHub.com",
+     "releaseDate": "2009-02-04T03:37:30Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/grubhub-food-delivery/id302920553?uo=4",
+     "age_days": 6453,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、EatSure Food Delivery、Grubhub: Food Delivery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5564,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6739591476",
+   "name": "TravelArrow",
+   "developer": "Travel Arrow LLC",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-12-30T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "TravelArrow"
+    },
+    "jp": {
+     "available": true,
+     "name": "TravelArrow"
+    },
+    "kr": {
+     "available": true,
+     "name": "TravelArrow"
+    },
+    "tw": {
+     "available": true,
+     "name": "TravelArrow"
+    },
+    "hk": {
+     "available": true,
+     "name": "TravelArrow"
+    },
+    "gb": {
+     "available": true,
+     "name": "TravelArrow"
+    },
+    "de": {
+     "available": true,
+     "name": "TravelArrow"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6478885776",
+   "name": "Informed Delivery® Mobile",
+   "developer": "United States Postal Service",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-09-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6450991582",
+     "name": "Nashmi-Delivery",
+     "developer": "EvoKey",
+     "releaseDate": "2023-07-17T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/nashmi-delivery/id6450991582?uo=4",
+     "age_days": 1177,
+     "name_overlap": 1
+    },
+    {
+     "id": "1181433136",
+     "name": "VIP - Delivery Custom",
+     "developer": "Vermont Information Processing, Inc",
+     "releaseDate": "2020-05-28T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/vip-delivery-custom/id1181433136?uo=4",
+     "age_days": 2322,
+     "name_overlap": 1
+    },
+    {
+     "id": "1442542960",
+     "name": "Rose Delivery | Jordan",
+     "developer": "Istanbul for Information Technology LLC.",
+     "releaseDate": "2018-12-22T20:11:47Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/rose-delivery-jordan/id1442542960?uo=4",
+     "age_days": 2845,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Nashmi-Delivery、VIP - Delivery Custom、Rose Delivery | Jordan",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

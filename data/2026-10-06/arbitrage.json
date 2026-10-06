@@ -1,0 +1,854 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal. News",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6031,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal. News"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal. News"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal. News"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal. News"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal. News"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal. News"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal. News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 826,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "289894882",
+   "name": "White Noise",
+   "developer": "TMSOFT",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-01-31T08:00:00Z",
+   "age_days": 2804,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "jp": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "kr": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "tw": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "hk": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "gb": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "de": {
+     "available": true,
+     "name": "White Noise"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "490179405",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-01-06T19:59:32Z",
+   "age_days": 5386,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #65（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "jp": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "kr": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "tw": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "hk": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "gb": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "de": {
+     "available": true,
+     "name": "Okta Verify"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T08:14:14Z",
+   "age_days": 5865,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #68（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2385,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2461,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3591,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670251421",
+   "name": "Quince: Luxury Essentials",
+   "developer": "Lastbrand Inc",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-03-02T08:00:00Z",
+   "age_days": 582,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5137,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-08-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "de": {
+     "available": true,
+     "name": "Zoom Workplace"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6742024490",
+   "name": "Reco Social",
+   "developer": "Reco Social, Inc.",
+   "category": "Social Networking",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-03-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "jp": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "kr": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "tw": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "hk": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "gb": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6812654698",
+   "name": "拷贝漫画一一靠北漫画",
+   "developer": "义洲 焦",
+   "category": "参考资料",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-09-30T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #75（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "カオベイ漫画"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6807461021",
+   "name": "别刷了喵",
+   "developer": "海莹 沈",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "PawseScroll"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #87（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "もう見ないニャ"
+    },
+    "kr": {
+     "available": true,
+     "name": "그만 봐냥"
+    },
+    "tw": {
+     "available": true,
+     "name": "别刷了喵"
+    },
+    "hk": {
+     "available": true,
+     "name": "别刷了喵"
+    },
+    "gb": {
+     "available": true,
+     "name": "PawseScroll"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1576763082",
+   "name": "女帝的日常",
+   "developer": "HydrozoaWorks Tech Ltd.",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2021-07-25T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "kr": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "tw": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "hk": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "gb": {
+     "available": true,
+     "name": "女帝的日常"
+    },
+    "de": {
+     "available": true,
+     "name": "女帝的日常"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6742782416",
+   "name": "空气PiuPiu枪-iWatch解压枪械名枪声狙击手枪模拟器",
+   "developer": "轻时空(济南)信息科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-03-04T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Gunshot sound simulator pro"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "空气PiuPiu枪-iWatch解压枪械名枪声狙击手枪模拟器"
+    },
+    "kr": {
+     "available": true,
+     "name": "총소리 시뮬레이터 프로"
+    },
+    "tw": {
+     "available": true,
+     "name": "空氣PiuPiu槍-iWatch解壓槍械名槍模擬器"
+    },
+    "hk": {
+     "available": true,
+     "name": "空氣PiuPiu槍-iWatch解壓槍械名槍模擬器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Gunshot sound simulator pro"
+    },
+    "de": {
+     "available": true,
+     "name": "空气PiuPiu枪-iWatch解压枪械名枪声狙击手枪模拟器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "908905093",
+   "name": "Lumy - 太阳追踪器 户外摄影 日出日落黄金时段",
+   "developer": "Raja Vijayaraman",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-08-27T09:42:03-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Lumy - 太陽トラッカー・アウトドアと写真"
+    },
+    "kr": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "gb": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "de": {
+     "available": true,
+     "name": "Lumy, Sonnentracker Fotografie"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6816684740",
+   "name": "高性价比人生指南",
+   "developer": "PengPeng Li",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "High-Value Life Guide"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "高性价比人生指南"
+    },
+    "kr": {
+     "available": true,
+     "name": "高性价比人生指南"
+    },
+    "tw": {
+     "available": true,
+     "name": "高性价比人生指南"
+    },
+    "hk": {
+     "available": true,
+     "name": "高性价比人生指南"
+    },
+    "gb": {
+     "available": true,
+     "name": "High-Value Life Guide"
+    },
+    "de": {
+     "available": true,
+     "name": "高性价比人生指南"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "fetched_at": "2026-10-06T01:18:11.139Z",
+ "compared_against": "2026-10-01T23:50:09.825Z",
+ "verification": "self-reported",
+ "latest": [
+  {
+   "slug": "promptbrake",
+   "name": "PromptBrake",
+   "tagline": "AI security testing for agents and chatbots",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/promptbrake"
+  },
+  {
+   "slug": "omeglevc",
+   "name": "OmegleVC",
+   "tagline": "Connect Beyond Your Circle.",
+   "revenue_monthly": 100,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/omeglevc"
+  },
+  {
+   "slug": "habitbit",
+   "name": "HabitBit",
+   "tagline": "A lightweight grid habit tracker for iOS",
+   "revenue_monthly": 200,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/habitbit"
+  },
+  {
+   "slug": "suprpost",
+   "name": "SuprPost",
+   "tagline": "Create once. Make it right everywhere.",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/suprpost"
+  },
+  {
+   "slug": "meteosource",
+   "name": "Meteosource",
+   "tagline": "Weather API for developers",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/meteosource"
+  },
+  {
+   "slug": "gaim",
+   "name": "GAIM",
+   "tagline": "Give AI a memory that stays with you.",
+   "revenue_monthly": 5,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/gaim"
+  },
+  {
+   "slug": "botgauge",
+   "name": "BotGauge",
+   "tagline": "AI Agent Red-Teaming & Evaluation Platform",
+   "revenue_monthly": 30000,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/botgauge"
+  },
+  {
+   "slug": "prisma-postgres",
+   "name": "Prisma Postgres",
+   "tagline": "Managed Postgres for TypeScript apps and AI agents",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/prisma-postgres"
+  },
+  {
+   "slug": "diskcode",
+   "name": "DiskCode",
+   "tagline": "Analyze, Clean,Search, Monitor your Harddisk",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/diskcode"
+  },
+  {
+   "slug": "bulk-image-renamer",
+   "name": "Bulk Image Renamer",
+   "tagline": "Bulk rename images using keywords. Free and browser-based.",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/bulk-image-renamer"
+  },
+  {
+   "slug": "nativeship",
+   "name": "NativeShip",
+   "tagline": "Launch your n8n integration",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/nativeship"
+  },
+  {
+   "slug": "scopeledger",
+   "name": "ScopeLedger",
+   "tagline": "Turn field changes into recovered dollars.",
+   "revenue_monthly": 4000,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/scopeledger"
+  },
+  {
+   "slug": "billinghub",
+   "name": "BillingHub",
+   "tagline": "Invoicing software with no monthly fee.",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/billinghub"
+  },
+  {
+   "slug": "oxid-mac-cleaner",
+   "name": "Oxid Mac Cleaner",
+   "tagline": "Your Mac, clean and fast again.",
+   "revenue_monthly": 57,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/oxid-mac-cleaner"
+  },
+  {
+   "slug": "sellura",
+   "name": "Sellura",
+   "tagline": "Listing SEO for Etsy, eBay, Amazon Handmade, Shopify & more",
+   "revenue_monthly": null,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/sellura"
+  },
+  {
+   "slug": "freepdftxt",
+   "name": "FreePDFTXT",
+   "tagline": "Free Online PDF & AI Tools",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/freepdftxt"
+  },
+  {
+   "slug": "person-remover",
+   "name": "Person Remover",
+   "tagline": "Remove unwanted people from photos with AI",
+   "revenue_monthly": 0,
+   "verification": "self-reported",
+   "url": "https://www.indiehackers.com/product/person-remover"
+  }
+ ],
+ "signals": {
+  "new_faces": [
+   {
+    "slug": "promptbrake",
+    "name": "PromptBrake",
+    "tagline": "AI security testing for agents and chatbots",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/promptbrake",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "omeglevc",
+    "name": "OmegleVC",
+    "tagline": "Connect Beyond Your Circle.",
+    "revenue_monthly": 100,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/omeglevc",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "habitbit",
+    "name": "HabitBit",
+    "tagline": "A lightweight grid habit tracker for iOS",
+    "revenue_monthly": 200,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/habitbit",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "suprpost",
+    "name": "SuprPost",
+    "tagline": "Create once. Make it right everywhere.",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/suprpost",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "meteosource",
+    "name": "Meteosource",
+    "tagline": "Weather API for developers",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/meteosource",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "gaim",
+    "name": "GAIM",
+    "tagline": "Give AI a memory that stays with you.",
+    "revenue_monthly": 5,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/gaim",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "botgauge",
+    "name": "BotGauge",
+    "tagline": "AI Agent Red-Teaming & Evaluation Platform",
+    "revenue_monthly": 30000,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/botgauge",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "prisma-postgres",
+    "name": "Prisma Postgres",
+    "tagline": "Managed Postgres for TypeScript apps and AI agents",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/prisma-postgres",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "diskcode",
+    "name": "DiskCode",
+    "tagline": "Analyze, Clean,Search, Monitor your Harddisk",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/diskcode",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "bulk-image-renamer",
+    "name": "Bulk Image Renamer",
+    "tagline": "Bulk rename images using keywords. Free and browser-based.",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/bulk-image-renamer",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "nativeship",
+    "name": "NativeShip",
+    "tagline": "Launch your n8n integration",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/nativeship",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "scopeledger",
+    "name": "ScopeLedger",
+    "tagline": "Turn field changes into recovered dollars.",
+    "revenue_monthly": 4000,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/scopeledger",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "billinghub",
+    "name": "BillingHub",
+    "tagline": "Invoicing software with no monthly fee.",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/billinghub",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "oxid-mac-cleaner",
+    "name": "Oxid Mac Cleaner",
+    "tagline": "Your Mac, clean and fast again.",
+    "revenue_monthly": 57,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/oxid-mac-cleaner",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "sellura",
+    "name": "Sellura",
+    "tagline": "Listing SEO for Etsy, eBay, Amazon Handmade, Shopify & more",
+    "revenue_monthly": null,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/sellura",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "freepdftxt",
+    "name": "FreePDFTXT",
+    "tagline": "Free Online PDF & AI Tools",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/freepdftxt",
+    "signal": "new_in_listing"
+   },
+   {
+    "slug": "person-remover",
+    "name": "Person Remover",
+    "tagline": "Remove unwanted people from photos with AI",
+    "revenue_monthly": 0,
+    "verification": "self-reported",
+    "url": "https://www.indiehackers.com/product/person-remover",
+    "signal": "new_in_listing"
+   }
+  ]
+ }
+}

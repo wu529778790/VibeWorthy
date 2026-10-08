@@ -1,0 +1,937 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "587366035",
+   "name": "Picsart AI Photo Editor, Video",
+   "developer": "PicsArt, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-02T22:14:40Z",
+   "age_days": 5026,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Picsart 픽스아트 AI 사진 & 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "Picsart AI Photo Editor, Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Picsart: KI Bilder bearbeiten"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "878783582",
+     "name": "Lightroom AI 照片视频编辑器・修图神器・修图软件",
+     "developer": "Adobe Inc.",
+     "releaseDate": "2014-06-22T04:35:34Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/lightroom-ai-%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8-%E4%BF%AE%E5%9B%BE%E8%BD%AF%E4%BB%B6/id878783582?uo=4",
+     "age_days": 4490,
+     "name_overlap": 1
+    },
+    {
+     "id": "515094775",
+     "name": "Bazaart百色特：AI 设计和照片与视频编辑器",
+     "developer": "Bazaart Ltd.",
+     "releaseDate": "2012-04-06T02:05:10Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/bazaart%E7%99%BE%E8%89%B2%E7%89%B9-ai-%E8%AE%BE%E8%AE%A1%E5%92%8C%E7%85%A7%E7%89%87%E4%B8%8E%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8/id515094775?uo=4",
+     "age_days": 5297,
+     "name_overlap": 1
+    },
+    {
+     "id": "6475798979",
+     "name": "炫图AI - AI修图&AI相机&P视频",
+     "developer": "上海楚进创越信息科技有限公司",
+     "releaseDate": "2024-05-24T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/%E7%82%AB%E5%9B%BEai-ai%E4%BF%AE%E5%9B%BE-ai%E7%9B%B8%E6%9C%BA-p%E8%A7%86%E9%A2%91/id6475798979?uo=4",
+     "age_days": 866,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Lightroom AI 照片视频编辑器・修图神器・修图软件、Bazaart百色特：AI 设计和照片与视频编辑器、炫图AI - AI修图&AI相机&P视频",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4357,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1413887036",
+   "name": "iMPC Pro 2 for iPhone",
+   "developer": "Akai Professional",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-12-10T08:00:00Z",
+   "age_days": 2858,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iMPC Pro 2 for iPhone"
+    },
+    "jp": {
+     "available": true,
+     "name": "iMPC Pro 2 for iPhone"
+    },
+    "kr": {
+     "available": true,
+     "name": "iMPC Pro 2 for iPhone"
+    },
+    "tw": {
+     "available": true,
+     "name": "iMPC Pro 2 for iPhone"
+    },
+    "hk": {
+     "available": true,
+     "name": "iMPC Pro 2 for iPhone"
+    },
+    "gb": {
+     "available": true,
+     "name": "iMPC Pro 2 for iPhone"
+    },
+    "de": {
+     "available": true,
+     "name": "iMPC Pro 2 for iPhone"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 3957,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #83（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1107,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #58（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "589653414",
+   "name": "7-Eleven: Rewards & Shopping",
+   "developer": "7-Eleven, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-20T05:21:09Z",
+   "age_days": 5008,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "719972451",
+     "name": "DoorDash: Food, Grocery, More",
+     "developer": "DoorDash, Inc.",
+     "releaseDate": "2013-10-10T19:46:20Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/doordash-food-grocery-more/id719972451?uo=4",
+     "age_days": 4745,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DoorDash: Food, Grocery, More",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-16T05:21:25Z",
+   "age_days": 4588,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2805,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3898,
+     "name_overlap": 1
+    },
+    {
+     "id": "303113127",
+     "name": "PNC Mobile Banking",
+     "developer": "PNC Bank, N.A.",
+     "releaseDate": "2009-01-30T23:34:18Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/pnc-mobile-banking/id303113127?uo=4",
+     "age_days": 6459,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、PNC Mobile Banking",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "392796698",
+   "name": "GroupMe",
+   "developer": "Skype Communications S.a.r.l",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-25T23:16:39Z",
+   "age_days": 5856,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "GroupMe"
+    },
+    "de": {
+     "available": true,
+     "name": "GroupMe"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1444534358",
+     "name": "Wrist for GroupMe",
+     "developer": "Sana Siddiqui",
+     "releaseDate": "2018-12-01T19:32:16Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/wrist-for-groupme/id1444534358?uo=4",
+     "age_days": 2867,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/香港；国区疑似同类：Wrist for GroupMe",
+   "missing_regions": [
+    "cn",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1494523953",
+   "name": "OnePay – Mobile Banking",
+   "developer": "One Finance, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-03-25T07:00:00Z",
+   "age_days": 2387,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1549526147",
+     "name": "OnePay for Business",
+     "developer": "Sterling Bank Plc",
+     "releaseDate": "2021-02-20T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onepay-for-business/id1549526147?uo=4",
+     "age_days": 2055,
+     "name_overlap": 1
+    },
+    {
+     "id": "6751422781",
+     "name": "One Pay",
+     "developer": "Shield Bank",
+     "releaseDate": "2025-08-26T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/one-pay/id6751422781?uo=4",
+     "age_days": 407,
+     "name_overlap": 0
+    },
+    {
+     "id": "6746359129",
+     "name": "OneBank Kid",
+     "developer": "Banque Pour Le Commerce Exterieur Lao Public",
+     "releaseDate": "2025-05-28T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onebank-kid/id6746359129?uo=4",
+     "age_days": 497,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：OnePay for Business、One Pay、OneBank Kid",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1126393139",
+   "name": "狼人杀",
+   "developer": "Langren World Network Co., Ltd",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-12-08T03:46:46Z",
+   "age_days": 3590,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #95（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "tw": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "hk": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "gb": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "de": {
+     "available": true,
+     "name": "狼人杀"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本",
+   "missing_regions": [
+    "jp"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1475216610",
+   "name": "牵手-要求越多 推的越准",
+   "developer": "携手同心科技(北京)有限公司",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-09-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #100（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "牵手-要求越多 推的越准"
+    },
+    "hk": {
+     "available": true,
+     "name": "牵手-要求越多 推的越准"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760693468",
+   "name": "对不起，我是警察",
+   "developer": "GUANGZHOU XIAOYOU CONTENT INTERACTIVE ENTERTAINMENT CO., LTD.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-04-27T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #64（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "kr": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "tw": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "hk": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "gb": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "de": {
+     "available": true,
+     "name": "对不起，我是警察"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6763889843",
+   "name": "爱日历",
+   "developer": "天从 何",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-04-28T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #81（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "kr": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "tw": {
+     "available": true,
+     "name": "愛日曆"
+    },
+    "hk": {
+     "available": true,
+     "name": "愛日曆"
+    },
+    "gb": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "de": {
+     "available": true,
+     "name": "爱日历"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437582",
+   "name": "法语背单词 - 法语单词记忆工具",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-24T02:58:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "kr": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "tw": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "de": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738114005",
+   "name": "同城约友-梦幻沉浸式交友新体验",
+   "developer": "新忠 袁",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "kr": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "tw": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "hk": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "gb": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "de": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

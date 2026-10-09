@@ -1,0 +1,933 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1658822260",
+   "name": "Momo: AI Photo & Video Maker",
+   "developer": "SCALEUP YAZILIM HIZMETLERI",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-12-31T08:00:00Z",
+   "age_days": 1377,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Momo: AI写真・動画作成"
+    },
+    "kr": {
+     "available": true,
+     "name": "Momo - AI 사진 생성기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Momo: Fotos & Videos mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2779,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #72（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "828392046",
+   "name": "Teach Your Monster to Read",
+   "developer": "Teach Your Monster",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T13:11:42Z",
+   "age_days": 4460,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "kr": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "tw": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "hk": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "gb": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "de": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1440502568",
+     "name": "Learn to Read - Duolingo ABC",
+     "developer": "Duolingo",
+     "releaseDate": "2023-08-09T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-duolingo-abc/id1440502568?uo=4",
+     "age_days": 1156,
+     "name_overlap": 2
+    },
+    {
+     "id": "1534938305",
+     "name": "Learn to Read - Reading.com",
+     "developer": "Teaching.com",
+     "releaseDate": "2021-12-14T08:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-reading-com/id1534938305?uo=4",
+     "age_days": 1759,
+     "name_overlap": 2
+    },
+    {
+     "id": "1378467217",
+     "name": "Khan Academy Kids",
+     "developer": "Khan Academy",
+     "releaseDate": "2021-03-22T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/khan-academy-kids/id1378467217?uo=4",
+     "age_days": 2026,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Learn to Read - Duolingo ABC、Learn to Read - Reading.com、Khan Academy Kids",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1763,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2316,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5644,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1569922923",
+   "name": "Air & Space Fitness Calculator",
+   "developer": "Patrick Smith",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-05-30T07:00:00Z",
+   "age_days": 1957,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "jp": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "kr": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "tw": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "hk": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "gb": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "de": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "327963391",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "age_days": 6249,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "de": {
+     "available": true,
+     "name": "Pedi STAT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5410,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1602,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2173,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2924,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "395545555",
+   "name": "CVS Health",
+   "developer": "CVS Pharmacy",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-10-06T22:01:39Z",
+   "age_days": 5846,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1596807781",
+     "name": "Project Health Portal",
+     "developer": "Quilez and Associates Inc.",
+     "releaseDate": "2022-01-08T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/project-health-portal/id1596807781?uo=4",
+     "age_days": 1734,
+     "name_overlap": 1
+    },
+    {
+     "id": "519076558",
+     "name": "Blood Pressure Monitor SmartBP",
+     "developer": "Evolve Medical Systems, LLC",
+     "releaseDate": "2012-06-28T17:07:02Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/blood-pressure-monitor-smartbp/id519076558?uo=4",
+     "age_days": 5215,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Project Health Portal、Blood Pressure Monitor SmartBP",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382698565",
+   "name": "American Airlines",
+   "developer": "American Airlines",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-07-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "kr": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "tw": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "hk": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "gb": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "de": {
+     "available": true,
+     "name": "American Airlines"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1107244812",
+     "name": "Tracker For American Airlines",
+     "developer": "fikret urgan",
+     "releaseDate": "2016-04-27T21:43:09Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/tracker-for-american-airlines/id1107244812?uo=4",
+     "age_days": 3816,
+     "name_overlap": 2
+    },
+    {
+     "id": "1041410548",
+     "name": "Frontier Airlines",
+     "developer": "Frontier Airlines",
+     "releaseDate": "2015-10-15T21:35:22Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/frontier-airlines/id1041410548?uo=4",
+     "age_days": 4011,
+     "name_overlap": 1
+    },
+    {
+     "id": "449945214",
+     "name": "United Airlines",
+     "developer": "United Airlines",
+     "releaseDate": "2011-07-20T01:48:13Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/united-airlines/id449945214?uo=4",
+     "age_days": 5559,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Tracker For American Airlines、Frontier Airlines、United Airlines",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1197275827",
+   "name": "金十数据专业版-为交易而生",
+   "developer": "Guangzhou Jinshi Information and Technology Co., Ltd.",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2017-03-27T18:42:58-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #72（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "kr": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "tw": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "hk": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "gb": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "de": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437590",
+   "name": "西语背单词",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-20T19:59:35-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "kr": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "tw": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "hk": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "gb": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "de": {
+     "available": true,
+     "name": "西语背单词"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "469338840",
+   "name": "飞常准PRO-全球航班查询机票酒店预订",
+   "developer": "FEEYO.COM E-COMMERCE CORP.",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-10-05T16:08:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "kr": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "tw": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "hk": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "gb": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "de": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "908905093",
+   "name": "Lumy - 太阳追踪器 户外摄影 日出日落黄金时段",
+   "developer": "Raja Vijayaraman",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-08-27T09:42:03-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Lumy - 太陽トラッカー・アウトドアと写真"
+    },
+    "kr": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "gb": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "de": {
+     "available": true,
+     "name": "Lumy, Sonnentracker Fotografie"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,910 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal News",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6035,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #77（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T07:00:00Z",
+   "age_days": 746,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 116,
+     "name_overlap": 1
+    },
+    {
+     "id": "6761990656",
+     "name": "FastDrama: Stream Short Dramas",
+     "developer": "NSI INTERNET SERVIS HIZMETLERI BILGISAYAR ELEKTRONIK ITHALAT IHRACAT TICARET LTD STI",
+     "releaseDate": "2026-05-11T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fastdrama-stream-short-dramas/id6761990656?uo=4",
+     "age_days": 151,
+     "name_overlap": 1
+    },
+    {
+     "id": "6745260515",
+     "name": "Shortical - Stream Dramas & TV",
+     "developer": "Short Entertainment",
+     "releaseDate": "2025-07-03T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortical-stream-dramas-tv/id6745260515?uo=4",
+     "age_days": 463,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box、FastDrama: Stream Short Dramas、Shortical - Stream Dramas & TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure",
+   "developer": "RTD",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-12-12T08:00:00Z",
+   "age_days": 4684,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #59（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NightCap 相机：长曝光"
+    },
+    "jp": {
+     "available": true,
+     "name": "NightCap カメラ：長時間露光"
+    },
+    "kr": {
+     "available": true,
+     "name": "NightCap 카메라: 장노출 촬영"
+    },
+    "tw": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "hk": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "gb": {
+     "available": true,
+     "name": "NightCap Camera: Long Exposure"
+    },
+    "de": {
+     "available": true,
+     "name": "NightCap Kamera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "596026805",
+   "name": "PhotoPills",
+   "developer": "PhotoPills S.L.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-03-21T07:00:00Z",
+   "age_days": 4950,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "jp": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "kr": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "tw": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "hk": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "gb": {
+     "available": true,
+     "name": "PhotoPills"
+    },
+    "de": {
+     "available": true,
+     "name": "PhotoPills"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "905177575",
+   "name": "Be My Eyes",
+   "developer": "Be My Eyes",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-09-24T02:31:29Z",
+   "age_days": 4398,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #5（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Be My Eyes"
+    },
+    "jp": {
+     "available": true,
+     "name": "Be My Eyes"
+    },
+    "kr": {
+     "available": true,
+     "name": "Be My Eyes"
+    },
+    "tw": {
+     "available": true,
+     "name": "Be My Eyes"
+    },
+    "hk": {
+     "available": true,
+     "name": "Be My Eyes"
+    },
+    "gb": {
+     "available": true,
+     "name": "Be My Eyes"
+    },
+    "de": {
+     "available": true,
+     "name": "Be My Eyes"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6768380647",
+   "name": "KidHub by Unleashed Brands",
+   "developer": "Unleashed Services",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-06-01T07:00:00Z",
+   "age_days": 130,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #74（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1064216828",
+   "name": "Reddit",
+   "developer": "REDDIT, INC.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-04-07T08:12:27Z",
+   "age_days": 3837,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "kr": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "tw": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "hk": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "gb": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "de": {
+     "available": true,
+     "name": "Reddit"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1445986988",
+     "name": "MultiTab for Reddit",
+     "developer": "Concerto",
+     "releaseDate": "2019-12-01T08:00:00Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/multitab-for-reddit/id1445986988?uo=4",
+     "age_days": 2504,
+     "name_overlap": 1
+    },
+    {
+     "id": "979274575",
+     "name": "Apollo for Reddit",
+     "developer": "Christian Selig",
+     "releaseDate": "2017-10-23T08:48:02Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/apollo-for-reddit/id979274575?uo=4",
+     "age_days": 3273,
+     "name_overlap": 1
+    },
+    {
+     "id": "845422455",
+     "name": "Narwhal for Reddit",
+     "developer": "robot swingset, llc.",
+     "releaseDate": "2014-04-10T16:53:06Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/narwhal-for-reddit/id845422455?uo=4",
+     "age_days": 4565,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：MultiTab for Reddit、Apollo for Reddit、Narwhal for Reddit",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6756965785",
+   "name": "AI Video Generator - Vixel",
+   "developer": "FENIX MOBILE YAZILIM A.S.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-01-23T08:00:00Z",
+   "age_days": 259,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "jp": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "kr": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "tw": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "hk": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "gb": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    },
+    "de": {
+     "available": true,
+     "name": "AI Video Generator - Vixel"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 830,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T00:41:45-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6529529500",
+     "name": "Paramount Screeners",
+     "developer": "Vision Media Management & Fulfillment",
+     "releaseDate": "2024-11-06T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/paramount-screeners/id6529529500?uo=4",
+     "age_days": 702,
+     "name_overlap": 1
+    },
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1116,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2046,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Paramount Screeners、Discover Streaming Originals、CBS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474233312",
+   "name": "Kimi",
+   "developer": "Moonshot AI",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-01-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "de": {
+     "available": true,
+     "name": "Kimi"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6503428826",
+   "name": "一万小时-长期主义计时器，专注成长记录",
+   "developer": "鸿宇 彭",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-06-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "10000 Hours - Skill Tracker"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "10000 Hours - Skill Tracker"
+    },
+    "kr": {
+     "available": true,
+     "name": "10000 Hours - Skill Tracker"
+    },
+    "tw": {
+     "available": true,
+     "name": "10000 Hours - Skill Tracker"
+    },
+    "hk": {
+     "available": true,
+     "name": "10000 Hours - Skill Tracker"
+    },
+    "gb": {
+     "available": true,
+     "name": "10000 Hours - Skill Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "10000 Hours - Skill Tracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6775141985",
+   "name": "M3U8 Spark: 网页视频嗅探&在线播放",
+   "developer": "一文 陈",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-06-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "M3U8 Spark: Web Video Player"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "M3U8 Spark: Web Video Player"
+    },
+    "kr": {
+     "available": true,
+     "name": "M3U8 Spark: Web Video Player"
+    },
+    "tw": {
+     "available": true,
+     "name": "M3U8 Spark: 網頁影片嗅探&在線播放"
+    },
+    "hk": {
+     "available": true,
+     "name": "M3U8 Spark: 網頁影片嗅探&在線播放"
+    },
+    "gb": {
+     "available": true,
+     "name": "M3U8 Spark: Web Video Player"
+    },
+    "de": {
+     "available": true,
+     "name": "M3U8 Spark: Web Video Player"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6483687891",
+   "name": "炭炭口语宝",
+   "developer": "清远炭炭科技有限公司",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-07-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #95（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6742782416",
+   "name": "空气PiuPiu枪-iWatch解压枪械名枪声狙击手枪模拟器",
+   "developer": "轻时空(济南)信息科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-03-04T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Gunshot sound simulator pro"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "空气PiuPiu枪-iWatch解压枪械名枪声狙击手枪模拟器"
+    },
+    "kr": {
+     "available": true,
+     "name": "총소리 시뮬레이터 프로"
+    },
+    "tw": {
+     "available": true,
+     "name": "空氣PiuPiu槍-iWatch解壓槍械名槍模擬器"
+    },
+    "hk": {
+     "available": true,
+     "name": "空氣PiuPiu槍-iWatch解壓槍械名槍模擬器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Gunshot sound simulator pro"
+    },
+    "de": {
+     "available": true,
+     "name": "空气PiuPiu枪-iWatch解压枪械名枪声狙击手枪模拟器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,960 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6814210373",
+   "name": "Auday - All-Day Watch Recorder",
+   "developer": "航江 郭",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": true,
+   "score": 6,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-10-01T07:00:00Z",
+   "age_days": 10,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #48（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Auday - Watch全天AI录音"
+    },
+    "jp": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "kr": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "tw": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "hk": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "gb": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "484672289",
+   "name": "NBA: Live Games & Scores",
+   "developer": "NBA MEDIA VENTURES, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-10-27T07:00:00Z",
+   "age_days": 2175,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NBA：ライブゲームとスコア"
+    },
+    "kr": {
+     "available": true,
+     "name": "NBA: 실시간 스코어 & 일정"
+    },
+    "tw": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "hk": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "gb": {
+     "available": true,
+     "name": "NBA: Live Games & Scores"
+    },
+    "de": {
+     "available": true,
+     "name": "NBA: Live Ergebnisse & Termine"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6752905324",
+     "name": "Spectate NBA: Scores & News",
+     "developer": "SPECTATE GROUP PTY LTD",
+     "releaseDate": "2025-10-09T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/spectate-nba-scores-news/id6752905324?uo=4",
+     "age_days": 367,
+     "name_overlap": 2
+    },
+    {
+     "id": "6475382945",
+     "name": "Uniscore - Live Sports Scores",
+     "developer": "Unity Future Bright Sport Limited",
+     "releaseDate": "2024-04-16T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/uniscore-live-sports-scores/id6475382945?uo=4",
+     "age_days": 908,
+     "name_overlap": 2
+    },
+    {
+     "id": "927842460",
+     "name": "Basketball Live: Scores, Stats",
+     "developer": "Sportsmate Technologies Pty Ltd",
+     "releaseDate": "2014-10-28T16:01:49Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/basketball-live-scores-stats/id927842460?uo=4",
+     "age_days": 4366,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Spectate NBA: Scores & News、Uniscore - Live Sports Scores、Basketball Live: Scores, Stats",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "887914690",
+   "name": "Feeld: Dating for the Curious",
+   "developer": "Feeld Ltd",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-06-29T05:07:31Z",
+   "age_days": 4487,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "jp": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "kr": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "tw": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Feeld: Dating for the Curious"
+    },
+    "de": {
+     "available": true,
+     "name": "Feeld: Offenes Dating App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：香港",
+   "missing_regions": [
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "405075943",
+   "name": "AllTrails: Hike, Bike & Run",
+   "developer": "AllTrails, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-12-17T23:35:17Z",
+   "age_days": 5776,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "kr": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "tw": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "hk": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "gb": {
+     "available": true,
+     "name": "AllTrails: Hike, Run & Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "AllTrails: Wandern & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "447374873",
+     "name": "komoot - hike, bike & run",
+     "developer": "komoot GmbH",
+     "releaseDate": "2011-07-11T19:50:52Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/komoot-hike-bike-run/id447374873?uo=4",
+     "age_days": 5571,
+     "name_overlap": 3
+    },
+    {
+     "id": "1561001166",
+     "name": "MōTTiV: Run 5K,10K, Marathon",
+     "developer": "MOTTIV Technologies Inc.",
+     "releaseDate": "2021-05-17T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/m%C5%8Dttiv-run-5k-10k-marathon/id1561001166?uo=4",
+     "age_days": 1973,
+     "name_overlap": 1
+    },
+    {
+     "id": "1201703657",
+     "name": "Relive: Hike & Ride Memories",
+     "developer": "Relive B.V.",
+     "releaseDate": "2017-03-23T08:05:05Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/relive-hike-ride-memories/id1201703657?uo=4",
+     "age_days": 3489,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：komoot - hike, bike & run、MōTTiV: Run 5K,10K, Marathon、Relive: Hike & Ride Memories",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "493762234",
+   "name": "Pipe Fitter Calculator",
+   "developer": "LMF.Services",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-01-14T00:04:37Z",
+   "age_days": 5384,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pipe Fitter Calculator"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pipe Fitter Calculator"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pipe Fitter Calculator"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pipe Fitter Calculator"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pipe Fitter Calculator"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pipe Fitter Calculator"
+    },
+    "de": {
+     "available": true,
+     "name": "Pipe Fitter Calculator"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "435871950",
+   "name": "HappyCow - Vegan Food Near You",
+   "developer": "HappyCow",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-05-12T07:00:00Z",
+   "age_days": 5631,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "jp": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "kr": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "tw": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "hk": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "gb": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "de": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "634158738",
+   "name": "e-Sword LT: Bible Study to Go",
+   "developer": "Rick Meyers",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-04-20T07:00:00Z",
+   "age_days": 4922,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "jp": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "kr": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "tw": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "hk": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "de": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "718145625",
+   "name": "ChiMarathon",
+   "developer": "Tata Consultancy Services",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-10-08T16:44:59Z",
+   "age_days": 4751,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #5（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ChiMarathon"
+    },
+    "jp": {
+     "available": true,
+     "name": "ChiMarathon"
+    },
+    "kr": {
+     "available": true,
+     "name": "ChiMarathon"
+    },
+    "tw": {
+     "available": true,
+     "name": "ChiMarathon"
+    },
+    "hk": {
+     "available": true,
+     "name": "ChiMarathon"
+    },
+    "gb": {
+     "available": true,
+     "name": "ChiMarathon"
+    },
+    "de": {
+     "available": true,
+     "name": "ChiMarathon"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 417,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #31（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5885,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "905401434",
+   "name": "Fubo: Watch Live TV & Sports",
+   "developer": "fuboTV Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-09-08T17:03:47Z",
+   "age_days": 4416,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #35（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5885,
+     "name_overlap": 1
+    },
+    {
+     "id": "6670703029",
+     "name": "IPTV Smarters Player Pro Lite",
+     "developer": "Favour Mbah Tah",
+     "releaseDate": "2024-11-10T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-smarters-player-pro-lite/id6670703029?uo=4",
+     "age_days": 700,
+     "name_overlap": 0
+    },
+    {
+     "id": "6477695286",
+     "name": "IPTV Player by Smart Stream",
+     "developer": "Happy Tech LTD",
+     "releaseDate": "2024-02-22T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-player-by-smart-stream/id6477695286?uo=4",
+     "age_days": 962,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows、IPTV Smarters Player Pro Lite、IPTV Player by Smart Stream",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "389781154",
+   "name": "NFL",
+   "developer": "NFL Enterprises LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-09-10T02:13:00Z",
+   "age_days": 5875,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NFL"
+    },
+    "jp": {
+     "available": true,
+     "name": "NFL"
+    },
+    "kr": {
+     "available": true,
+     "name": "NFL"
+    },
+    "tw": {
+     "available": true,
+     "name": "NFL"
+    },
+    "hk": {
+     "available": true,
+     "name": "NFL"
+    },
+    "gb": {
+     "available": true,
+     "name": "NFL"
+    },
+    "de": {
+     "available": true,
+     "name": "NFL"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1182474649",
+   "name": "Fetch: Earn Rewards Every Day",
+   "developer": "Fetch Rewards, LLC",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-12-07T22:45:08Z",
+   "age_days": 3595,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "436491861",
+   "name": "Domino's Pizza USA",
+   "developer": "Domino's Pizza LLC",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-06-07T17:37:24-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1123082626",
+     "name": "Domino's Pizza América Latina",
+     "developer": "Domino's Pizza, Inc.",
+     "releaseDate": "2026-09-29T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-am%C3%A9rica-latina/id1123082626?uo=4",
+     "age_days": 12,
+     "name_overlap": 3
+    },
+    {
+     "id": "426415753",
+     "name": "Domino's Pizza Delivery UK&ROI",
+     "developer": "Domino's Pizza Group",
+     "releaseDate": "2025-06-11T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-delivery-uk-roi/id426415753?uo=4",
+     "age_days": 487,
+     "name_overlap": 3
+    },
+    {
+     "id": "1535012493",
+     "name": "Domino’s Pizza Azerbaijan",
+     "developer": "HiTech Prime Private Limited",
+     "releaseDate": "2020-12-27T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-azerbaijan/id1535012493?uo=4",
+     "age_days": 2114,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Domino's Pizza América Latina、Domino's Pizza Delivery UK&ROI、Domino’s Pizza Azerbaijan",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1503466530",
+   "name": "迅雷-高速传输,网盘,4K原画",
+   "developer": "深圳市迅雷网络技术有限公司",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-06-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1475216610",
+   "name": "牵手-要求越多 推的越准",
+   "developer": "携手同心科技(北京)有限公司",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-09-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #100（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "牵手-要求越多 推的越准"
+    },
+    "hk": {
+     "available": true,
+     "name": "牵手-要求越多 推的越准"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

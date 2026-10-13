@@ -1,0 +1,938 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1038369065",
+   "name": "Flo Cycle & Period Tracker",
+   "developer": "FLO HEALTH UK LIMITED",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-10-03T22:28:36Z",
+   "age_days": 4027,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Flo 经期日记-大姨妈助手、排卵期及安全期日历"
+    },
+    "jp": {
+     "available": true,
+     "name": "Flo｜生理管理・排卵日チェックカレンダー＆妊活サポート"
+    },
+    "kr": {
+     "available": true,
+     "name": "Flo-생리 주기 앱, 배란일 및 생리 달력, 임신"
+    },
+    "tw": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "hk": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Flo: Period & Cycle Health"
+    },
+    "de": {
+     "available": true,
+     "name": "Flo Perioden- & Zyklus-Tracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "561551768",
+   "name": "Pipe Fitter Tools",
+   "developer": "LMF.Services",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-11-19T07:36:29Z",
+   "age_days": 5075,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #61（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pipe Fitter Tools"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pipe Fitter Tools"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pipe Fitter Tools"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pipe Fitter Tools"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pipe Fitter Tools"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pipe Fitter Tools"
+    },
+    "de": {
+     "available": true,
+     "name": "Pipe Fitter Tools"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "904237743",
+   "name": "Things 3",
+   "developer": "Cultured Code GmbH & Co. KG",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-05-18T15:10:30Z",
+   "age_days": 3434,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "jp": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "kr": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "tw": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "hk": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "gb": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "de": {
+     "available": true,
+     "name": "Things 3"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 3962,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T08:14:14Z",
+   "age_days": 5872,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2392,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2468,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3598,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6758488784",
+   "name": "Soda Reels",
+   "developer": "STATION DEPART POINT",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-02-17T08:00:00Z",
+   "age_days": 237,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #75（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Soda Reels"
+    },
+    "kr": {
+     "available": true,
+     "name": "Soda Reels"
+    },
+    "tw": {
+     "available": true,
+     "name": "Soda Reels"
+    },
+    "hk": {
+     "available": true,
+     "name": "Soda Reels"
+    },
+    "gb": {
+     "available": true,
+     "name": "Soda Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "Soda Reels"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6741064464",
+     "name": "Кинолента: Мини-драмы и рилсы",
+     "developer": "Lime HD, LLC",
+     "releaseDate": "2025-06-05T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%D0%BA%D0%B8%D0%BD%D0%BE%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%BC%D0%B8%D0%BD%D0%B8-%D0%B4%D1%80%D0%B0%D0%BC%D1%8B-%D0%B8-%D1%80%D0%B8%D0%BB%D1%81%D1%8B/id6741064464?uo=4",
+     "age_days": 494,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Кинолента: Мини-драмы и рилсы",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1668228991",
+   "name": "Dave’s Hot Chicken®",
+   "developer": "Dave's Hot Chicken",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-04-18T07:00:00Z",
+   "age_days": 1273,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6758774403",
+     "name": "Dave's Hot Chicken IR",
+     "developer": "AZZURRI CENTRAL LIMITED",
+     "releaseDate": "2026-06-22T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/daves-hot-chicken-ir/id6758774403?uo=4",
+     "age_days": 112,
+     "name_overlap": 4
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2177,
+     "name_overlap": 2
+    },
+    {
+     "id": "1369155156",
+     "name": "HOT_CHICKEN",
+     "developer": "Al Rawabi Group of Companies W.L.L",
+     "releaseDate": "2018-05-09T08:23:56Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/hot-chicken/id1369155156?uo=4",
+     "age_days": 3078,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Dave's Hot Chicken IR、Raising Cane's Chicken Fingers、HOT_CHICKEN",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-08-15T07:00:00Z",
+   "age_days": 5171,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "de": {
+     "available": true,
+     "name": "Zoom Workplace"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 980,
+     "name_overlap": 2
+    },
+    {
+     "id": "333647776",
+     "name": "TV Guide: Streaming & Live TV",
+     "developer": "TV Guide",
+     "releaseDate": "2021-01-13T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/tv-guide-streaming-live-tv/id333647776?uo=4",
+     "age_days": 2098,
+     "name_overlap": 2
+    },
+    {
+     "id": "979227482",
+     "name": "JustWatch - Movies & TV Shows",
+     "developer": "JustWatch GmbH",
+     "releaseDate": "2015-06-24T14:10:55Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/justwatch-movies-tv-shows/id979227482?uo=4",
+     "age_days": 4128,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Originals for Peacock TV、TV Guide: Streaming & Live TV、JustWatch - Movies & TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T00:05:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6755663968",
+     "name": "MaybeReal – AI Photo Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-video/id6755663968?uo=4",
+     "age_days": 296,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：MaybeReal – AI Photo Video",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474233312",
+   "name": "Kimi",
+   "developer": "Moonshot AI",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-01-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "de": {
+     "available": true,
+     "name": "Kimi"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6768513331",
+   "name": "人人视频一踏青社 - 旅行结伴与攻略话题",
+   "developer": "世强 陈",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-05-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #66（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6748784592",
+   "name": "霸王茶姬",
+   "developer": "四川茶姬企业管理有限公司",
+   "category": "美食佳饮",
+   "is_game": null,
+   "is_indie": null,
+   "score": 5,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-03-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #6（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1672267376",
+   "name": "U校园5.0",
+   "developer": "Beijing Waiyan Online Digital Technology Co., Ltd.",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2023-03-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #65（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1401729613",
+   "name": "飞书 - 字节跳动旗下 AI 工作平台",
+   "developer": "Beijing Feishu Technology Co., Ltd.",
+   "category": "商务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2018-07-29T20:30:51-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #81（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

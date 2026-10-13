@@ -1,0 +1,912 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 419,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5887,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2784,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #75（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "459313476",
+   "name": "Tenuto",
+   "developer": "musictheory.net",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-08-30T20:12:52Z",
+   "age_days": 5523,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #76（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "de": {
+     "available": true,
+     "name": "Tenuto"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1140451547",
+   "name": "Shot Tracer",
+   "developer": "Visual Vertigo Software Technologies GmbH",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-09-11T01:25:04Z",
+   "age_days": 3684,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "jp": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "kr": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "tw": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "hk": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "gb": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "de": {
+     "available": true,
+     "name": "Shot Tracer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1456,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6523,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5649,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5571,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "490179405",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-01-06T19:59:32Z",
+   "age_days": 5394,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "jp": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "kr": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "tw": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "hk": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "gb": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "de": {
+     "available": true,
+     "name": "Okta Verify"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy",
+   "developer": "Mobile Jump Pte Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-05-15T11:50:11Z",
+   "age_days": 3073,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VPN Super Unlimited 無制限 高速 安全"
+    },
+    "kr": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "gb": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    },
+    "de": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6470965257",
+     "name": "绿叶加速器-VPN全球网络加速",
+     "developer": "NewMoDeng",
+     "releaseDate": "2023-12-19T08:00:00Z",
+     "genre": "Productivity",
+     "genre_id": "6007",
+     "url": "https://apps.apple.com/cn/app/%E7%BB%BF%E5%8F%B6%E5%8A%A0%E9%80%9F%E5%99%A8-vpn%E5%85%A8%E7%90%83%E7%BD%91%E7%BB%9C%E5%8A%A0%E9%80%9F/id6470965257?uo=4",
+     "age_days": 1029,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：绿叶加速器-VPN全球网络加速",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-15T22:21:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2811,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3904,
+     "name_overlap": 1
+    },
+    {
+     "id": "303113127",
+     "name": "PNC Mobile Banking",
+     "developer": "PNC Bank, N.A.",
+     "releaseDate": "2009-01-30T23:34:18Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/pnc-mobile-banking/id303113127?uo=4",
+     "age_days": 6465,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、PNC Mobile Banking",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "395545555",
+   "name": "CVS Health",
+   "developer": "CVS Pharmacy",
+   "category": "Medical",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-10-06T15:01:39-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1596807781",
+     "name": "Project Health Portal",
+     "developer": "Quilez and Associates Inc.",
+     "releaseDate": "2022-01-08T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/project-health-portal/id1596807781?uo=4",
+     "age_days": 1739,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Project Health Portal",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6448849666",
+   "name": "Bible Chat: Daily Devotional",
+   "developer": "Book Vitals Inc.",
+   "category": "Reference",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-05-11T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Bible Chat: Daily Devotional"
+    },
+    "kr": {
+     "available": true,
+     "name": "Bible Chat: Daily Devotional"
+    },
+    "tw": {
+     "available": true,
+     "name": "Bible Chat: Daily Devotional"
+    },
+    "hk": {
+     "available": true,
+     "name": "Bible Chat: Daily Devotional"
+    },
+    "gb": {
+     "available": true,
+     "name": "Bible Chat: The Holy Scripture"
+    },
+    "de": {
+     "available": true,
+     "name": "Bible Chat - Die Bibel Deutsch"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1441920813",
+     "name": "Daily Devotional: Bible Chat",
+     "developer": "Official Human",
+     "releaseDate": "2019-12-18T08:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/daily-devotional-bible-chat/id1441920813?uo=4",
+     "age_days": 2491,
+     "name_overlap": 4
+    },
+    {
+     "id": "6764829576",
+     "name": "Holy Bible－Chat & Daily Verse",
+     "developer": "Bhavnaben Rupareliya",
+     "releaseDate": "2026-05-10T07:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/holy-bible-chat-daily-verse/id6764829576?uo=4",
+     "age_days": 156,
+     "name_overlap": 3
+    },
+    {
+     "id": "1521880762",
+     "name": "Bible Chat: Daily Devotionals",
+     "developer": "TOYIN- ISRAEL IBIYEMI",
+     "releaseDate": "2020-07-15T07:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/bible-chat-daily-devotionals/id1521880762?uo=4",
+     "age_days": 2281,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Daily Devotional: Bible Chat、Holy Bible－Chat & Daily Verse、Bible Chat: Daily Devotionals",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1039749242",
+   "name": "知识星球 - 连接一千位铁杆粉丝",
+   "developer": "ShenZhen DaChengTianXia Information Technology Co., LTD",
+   "category": "商务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-11-09T21:58:54-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "知识星球 - 连接一千位铁杆粉丝"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #84（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "知识星球 - 连接一千位铁杆粉丝"
+    },
+    "kr": {
+     "available": true,
+     "name": "知识星球 - 连接一千位铁杆粉丝"
+    },
+    "tw": {
+     "available": true,
+     "name": "知识星球 - 连接一千位铁杆粉丝"
+    },
+    "hk": {
+     "available": true,
+     "name": "知识星球 - 连接一千位铁杆粉丝"
+    },
+    "gb": {
+     "available": true,
+     "name": "知识星球 - 连接一千位铁杆粉丝"
+    },
+    "de": {
+     "available": true,
+     "name": "知识星球 - 连接一千位铁杆粉丝"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

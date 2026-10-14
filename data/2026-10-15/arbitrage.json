@@ -1,0 +1,936 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "484672289",
+   "name": "NBA: Live Games & Scores",
+   "developer": "NBA MEDIA VENTURES, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-10-27T07:00:00Z",
+   "age_days": 2178,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #84（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NBA：ライブゲームとスコア"
+    },
+    "kr": {
+     "available": true,
+     "name": "NBA: 실시간 스코어 & 일정"
+    },
+    "tw": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "hk": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "gb": {
+     "available": true,
+     "name": "NBA: Live Games & Scores"
+    },
+    "de": {
+     "available": true,
+     "name": "NBA: Live Ergebnisse & Termine"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6752905324",
+     "name": "Spectate NBA: Scores & News",
+     "developer": "SPECTATE GROUP PTY LTD",
+     "releaseDate": "2025-10-09T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/spectate-nba-scores-news/id6752905324?uo=4",
+     "age_days": 370,
+     "name_overlap": 2
+    },
+    {
+     "id": "6475382945",
+     "name": "Uniscore - Live Sports Scores",
+     "developer": "Unity Future Bright Sport Limited",
+     "releaseDate": "2024-04-16T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/uniscore-live-sports-scores/id6475382945?uo=4",
+     "age_days": 911,
+     "name_overlap": 2
+    },
+    {
+     "id": "927842460",
+     "name": "Basketball Live: Scores, Stats",
+     "developer": "Sportsmate Technologies Pty Ltd",
+     "releaseDate": "2014-10-28T16:01:49Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/basketball-live-scores-stats/id927842460?uo=4",
+     "age_days": 4369,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Spectate NBA: Scores & News、Uniscore - Live Sports Scores、Basketball Live: Scores, Stats",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "587366035",
+   "name": "Picsart AI Photo Editor, Video",
+   "developer": "PicsArt, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-02T22:14:40Z",
+   "age_days": 5033,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Picsart 픽스아트 AI 사진 & 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "Picsart AI Photo Editor, Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Picsart: KI Bilder bearbeiten"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1436732536",
+     "name": "Lensa AI: Photo Editor",
+     "developer": "Prisma labs, inc.",
+     "releaseDate": "2018-11-16T07:38:11Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/lensa-ai-photo-editor/id1436732536?uo=4",
+     "age_days": 2889,
+     "name_overlap": 3
+    },
+    {
+     "id": "878783582",
+     "name": "Lightroom AI 照片视频编辑器・修图神器・修图软件",
+     "developer": "Adobe Inc.",
+     "releaseDate": "2014-06-22T04:35:34Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/lightroom-ai-%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8-%E4%BF%AE%E5%9B%BE%E8%BD%AF%E4%BB%B6/id878783582?uo=4",
+     "age_days": 4497,
+     "name_overlap": 1
+    },
+    {
+     "id": "515094775",
+     "name": "Bazaart百色特：AI 设计和照片与视频编辑器",
+     "developer": "Bazaart Ltd.",
+     "releaseDate": "2012-04-06T02:05:10Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/bazaart%E7%99%BE%E8%89%B2%E7%89%B9-ai-%E8%AE%BE%E8%AE%A1%E5%92%8C%E7%85%A7%E7%89%87%E4%B8%8E%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8/id515094775?uo=4",
+     "age_days": 5304,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Lensa AI: Photo Editor、Lightroom AI 照片视频编辑器・修图神器・修图软件、Bazaart百色特：AI 设计和照片与视频编辑器",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2801,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #38（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 642,
+     "name_overlap": 0
+    },
+    {
+     "id": "281940292",
+     "name": "WeatherBug: Weather Forecast",
+     "developer": "WeatherBug",
+     "releaseDate": "2019-02-07T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherbug-weather-forecast/id281940292?uo=4",
+     "age_days": 2806,
+     "name_overlap": 0
+    },
+    {
+     "id": "980123924",
+     "name": "Doppler Radar Live RainViewer",
+     "developer": "MeteoLab Inc.",
+     "releaseDate": "2015-07-22T17:33:34Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/doppler-radar-live-rainviewer/id980123924?uo=4",
+     "age_days": 4102,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：MyRadar Live NWS Weather Radar、WeatherBug: Weather Forecast、Doppler Radar Live RainViewer",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6754315964",
+   "name": "Plezy: Media Server Client",
+   "developer": "Edvard Wikhall",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-10-30T07:00:00Z",
+   "age_days": 349,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #83（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "jp": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "kr": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "tw": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "hk": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "gb": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "de": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6168,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2322,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1769,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "327963391",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "age_days": 6255,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "de": {
+     "available": true,
+     "name": "Pedi STAT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1115120118",
+   "name": "Klarna: Smarter everyday money",
+   "developer": "Klarna Bank AB",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-06-22T13:33:00Z",
+   "age_days": 3766,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "kr": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "tw": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "hk": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "gb": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "de": {
+     "available": true,
+     "name": "Klarna: Verwalte Geld smarter"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1453880000",
+   "name": "Verizon Protect",
+   "developer": "Verizon Wireless",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-08-26T22:22:13Z",
+   "age_days": 2606,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6748915850",
+     "name": "Privacy Protection: Data Hawk",
+     "developer": "Bohdan Matviichuk",
+     "releaseDate": "2025-08-06T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/privacy-protection-data-hawk/id6748915850?uo=4",
+     "age_days": 434,
+     "name_overlap": 0
+    },
+    {
+     "id": "1534657013",
+     "name": "Spam Guard - Text & Call Block",
+     "developer": "Mind Vacation Inc.",
+     "releaseDate": "2020-10-07T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/spam-guard-text-call-block/id1534657013?uo=4",
+     "age_days": 2198,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Privacy Protection: Data Hawk、Spam Guard - Text & Call Block",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1503466530",
+   "name": "迅雷-高速传输,网盘,4K原画",
+   "developer": "深圳市迅雷网络技术有限公司",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-06-22T07:00:00Z",
+   "age_days": 2305,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6749500972",
+   "name": "哔咔漫岛-二次元日韩耽美漫画大全",
+   "developer": "wuhanmanciyuan",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #79（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "kr": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "tw": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "hk": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "gb": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "de": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "908905093",
+   "name": "Lumy - 太阳追踪器 户外摄影 日出日落黄金时段",
+   "developer": "Raja Vijayaraman",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-08-27T09:42:03-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #87（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Lumy - 太陽トラッカー・アウトドアと写真"
+    },
+    "kr": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "gb": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "de": {
+     "available": true,
+     "name": "Lumy, Sonnentracker Fotografie"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6504349705",
+   "name": "词令 - 关键词口令直达工具",
+   "developer": "河南草柴网络技术有限公司",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-07-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "词令 - 关键词口令直达工具"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "词令 - 关键词口令直达工具"
+    },
+    "kr": {
+     "available": true,
+     "name": "词令 - 关键词口令直达工具"
+    },
+    "tw": {
+     "available": true,
+     "name": "词令 - 关键词口令直达工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "词令 - 关键词口令直达工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "词令 - 关键词口令直达工具"
+    },
+    "de": {
+     "available": true,
+     "name": "词令 - 关键词口令直达工具"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "518966501",
+   "name": "天猫 - 好品牌，好价格，上天猫",
+   "developer": "浙江天猫网络有限公司",
+   "category": "购物",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-04-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "天猫 - 好品牌，好价格，上天猫"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #87（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "天猫 - 好品牌，好价格，上天猫"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "天猫 - 好品牌，好价格，上天猫"
+    },
+    "hk": {
+     "available": true,
+     "name": "天猫 - 好品牌，好价格，上天猫"
+    },
+    "gb": {
+     "available": true,
+     "name": "天猫 - 好品牌，好价格，上天猫"
+    },
+    "de": {
+     "available": true,
+     "name": "天猫 - 好品牌，好价格，上天猫"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：韩国",
+   "missing_regions": [
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

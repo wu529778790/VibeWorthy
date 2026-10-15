@@ -1,0 +1,945 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6786882026",
+   "name": "ALARM ROOM",
+   "developer": "Ryan Winner",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": false,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-10-13T07:00:00Z",
+   "age_days": 2,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #38（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ALARM ROOM"
+    },
+    "jp": {
+     "available": true,
+     "name": "ALARM ROOM"
+    },
+    "kr": {
+     "available": true,
+     "name": "ALARM ROOM"
+    },
+    "tw": {
+     "available": true,
+     "name": "ALARM ROOM"
+    },
+    "hk": {
+     "available": true,
+     "name": "ALARM ROOM"
+    },
+    "gb": {
+     "available": true,
+     "name": "ALARM ROOM"
+    },
+    "de": {
+     "available": true,
+     "name": "ALARM ROOM"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1444639029",
+   "name": "Nara Baby & Pregnancy Tracker",
+   "developer": "Nara",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-04T23:04:21Z",
+   "age_days": 2809,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "Nara Baby & Pregnancy Tracker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Nara Baby & Pregnancy Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "Nara Baby & Pregnancy Tracker"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6775127251",
+     "name": "LatchTime: Not a Baby Tracker",
+     "developer": "Dallan Duggar",
+     "releaseDate": "2026-07-13T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/latchtime-not-a-baby-tracker/id6775127251?uo=4",
+     "age_days": 94,
+     "name_overlap": 2
+    },
+    {
+     "id": "1169136078",
+     "name": "Huckleberry: Baby Tracker",
+     "developer": "Huckleberry Labs Inc.",
+     "releaseDate": "2017-07-04T18:17:53Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/huckleberry-baby-tracker/id1169136078?uo=4",
+     "age_days": 3390,
+     "name_overlap": 2
+    },
+    {
+     "id": "6503478717",
+     "name": "Newborn Tracker Pro - Lifeing",
+     "developer": "LIFEING LTD",
+     "releaseDate": "2024-12-04T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/newborn-tracker-pro-lifeing/id6503478717?uo=4",
+     "age_days": 680,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾；国区疑似同类：LatchTime: Not a Baby Tracker、Huckleberry: Baby Tracker、Newborn Tracker Pro - Lifeing",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4364,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "634158738",
+   "name": "e-Sword LT: Bible Study to Go",
+   "developer": "Rick Meyers",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-04-20T07:00:00Z",
+   "age_days": 4926,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "jp": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "kr": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "tw": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "hk": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "de": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6763737180",
+   "name": "YoungPhoto - Aesthetic Camera",
+   "developer": "Seungyun Kim",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-06-26T07:00:00Z",
+   "age_days": 111,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "YoungPhoto - 氛围感构图相机"
+    },
+    "jp": {
+     "available": true,
+     "name": "YoungPhoto - エモい構図カメラ"
+    },
+    "kr": {
+     "available": true,
+     "name": "영뽀또 - 감성 구도 카메라"
+    },
+    "tw": {
+     "available": true,
+     "name": "YoungPhoto - 質感構圖相機"
+    },
+    "hk": {
+     "available": true,
+     "name": "YoungPhoto - 質感構圖相機"
+    },
+    "gb": {
+     "available": true,
+     "name": "YoungPhoto - Aesthetic Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "YoungPhoto - Aesthetic Camera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1619030760",
+   "name": "zeta: AI Chat, Story, Play",
+   "developer": "Scatter Lab, Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-05-30T07:00:00Z",
+   "age_days": 1599,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "jp": {
+     "available": true,
+     "name": "zeta - AIキャラ・あなたの推しとロールプレイチャット"
+    },
+    "kr": {
+     "available": true,
+     "name": "제타(zeta) - 상상이 현실이 되는 AI 채팅"
+    },
+    "tw": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "hk": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "gb": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "de": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1182474649",
+   "name": "Fetch: Earn Rewards Every Day",
+   "developer": "Fetch Rewards, LLC",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-12-07T22:45:08Z",
+   "age_days": 3599,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 836,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5417,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1609,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2180,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2931,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6462904878",
+   "name": "BigFuture School",
+   "developer": "The College Board",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-09-28T07:00:00Z",
+   "age_days": 1113,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "jp": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "kr": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "tw": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "hk": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "gb": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "de": {
+     "available": true,
+     "name": "BigFuture School"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662982304",
+   "name": "Partiful: Party Invite Maker",
+   "developer": "Partiful",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-08-21T07:00:00Z",
+   "age_days": 1151,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6803855642",
+     "name": "Event Invite: RSVP Party Maker",
+     "developer": "Christopher Martinez",
+     "releaseDate": "2027-02-15T08:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/event-invite-rsvp-party-maker/id6803855642?uo=4",
+     "age_days": 0,
+     "name_overlap": 3
+    },
+    {
+     "id": "431685286",
+     "name": "Evite: Party Invitation Maker",
+     "developer": "Evite, Inc",
+     "releaseDate": "2016-04-09T01:03:06Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/evite-party-invitation-maker/id431685286?uo=4",
+     "age_days": 3841,
+     "name_overlap": 2
+    },
+    {
+     "id": "6743070086",
+     "name": "RSVP Text Party Invitations",
+     "developer": "AAB Creative Studio",
+     "releaseDate": "2025-03-15T07:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/rsvp-text-party-invitations/id6743070086?uo=4",
+     "age_days": 579,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/香港；国区疑似同类：Event Invite: RSVP Party Maker、Evite: Party Invitation Maker、RSVP Text Party Invitations",
+   "missing_regions": [
+    "cn",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6472232952",
+   "name": "Koupon: Promo Codes & Deals",
+   "developer": "Koupon Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-11-29T08:00:00Z",
+   "age_days": 1051,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Koupon: Vouchers & Discounts"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6810470016",
+     "name": "Kupon: Promo Codes & Deals",
+     "developer": "wyatte henderson",
+     "releaseDate": "2026-09-23T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/kupon-promo-codes-deals/id6810470016?uo=4",
+     "age_days": 22,
+     "name_overlap": 3
+    },
+    {
+     "id": "6751128151",
+     "name": "Cash Cart AI Coupon Finder",
+     "developer": "Superfime LLC",
+     "releaseDate": "2025-09-05T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/cash-cart-ai-coupon-finder/id6751128151?uo=4",
+     "age_days": 405,
+     "name_overlap": 0
+    },
+    {
+     "id": "1538885494",
+     "name": "SimplyCodes: Coupons & Rewards",
+     "developer": "Demand.io",
+     "releaseDate": "2021-07-08T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/simplycodes-coupons-rewards/id1538885494?uo=4",
+     "age_days": 1925,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Kupon: Promo Codes & Deals、Cash Cart AI Coupon Finder、SimplyCodes: Coupons & Rewards",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6751758741",
+   "name": "AutoFill – 新品抢购助手",
+   "developer": "小虎 周",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-09-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AutoFill – Flash Checkout"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #69（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoFill – Flash Checkout"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoFill – Flash Checkout"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoFill – Flash Checkout"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoFill – Flash Checkout"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoFill – Flash Checkout"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoFill – Flash Checkout"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1134126831",
+   "name": "PhET模拟实验",
+   "developer": "University of Colorado Boulder",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-10-05T10:37:55-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "PhET Simulations"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "PhET Simulations"
+    },
+    "kr": {
+     "available": true,
+     "name": "PhET Simulations"
+    },
+    "tw": {
+     "available": true,
+     "name": "PhET 互動式模擬教材"
+    },
+    "hk": {
+     "available": true,
+     "name": "PhET 互動式模擬教材"
+    },
+    "gb": {
+     "available": true,
+     "name": "PhET Simulations"
+    },
+    "de": {
+     "available": true,
+     "name": "PhET Simulationen"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6758344200",
+   "name": "追番社-热门AI短剧抢先看",
+   "developer": "Tianjin Umar Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-06-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #21（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

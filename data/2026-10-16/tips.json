@@ -1,0 +1,21 @@
+{
+ "checked_at": "2026-10-16",
+ "candidates": 42,
+ "checked": 20,
+ "found": [
+  {
+   "domain": "unfenced.land",
+   "url": "https://unfenced.land/",
+   "source": "show_hn",
+   "found": [
+    {
+     "platform": "buymeacoffee",
+     "handle": "other_waters",
+     "url": "https://buymeacoffee.com/other_waters"
+    }
+   ],
+   "error": null
+  }
+ ],
+ "errors": 3
+}

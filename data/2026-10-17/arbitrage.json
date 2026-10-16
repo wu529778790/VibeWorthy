@@ -1,0 +1,909 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1658822260",
+   "name": "Momo: AI Photo & Video Maker",
+   "developer": "SCALEUP YAZILIM HIZMETLERI",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-12-31T08:00:00Z",
+   "age_days": 1385,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Momo: AI写真・動画作成"
+    },
+    "kr": {
+     "available": true,
+     "name": "Momo - AI 사진 생성기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Momo: AI Photo & Video Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Momo: Fotos & Videos mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "405075943",
+   "name": "AllTrails: Hike, Bike & Run",
+   "developer": "AllTrails, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-12-17T23:35:17Z",
+   "age_days": 5781,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "kr": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "tw": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "hk": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "gb": {
+     "available": true,
+     "name": "AllTrails: Hike, Run & Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "AllTrails: Wandern & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "447374873",
+     "name": "komoot - hike, bike & run",
+     "developer": "komoot GmbH",
+     "releaseDate": "2011-07-11T19:50:52Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/komoot-hike-bike-run/id447374873?uo=4",
+     "age_days": 5576,
+     "name_overlap": 3
+    },
+    {
+     "id": "1561001166",
+     "name": "MōTTiV: Run 5K,10K, Marathon",
+     "developer": "MOTTIV Technologies Inc.",
+     "releaseDate": "2021-05-17T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/m%C5%8Dttiv-run-5k-10k-marathon/id1561001166?uo=4",
+     "age_days": 1978,
+     "name_overlap": 1
+    },
+    {
+     "id": "1201703657",
+     "name": "Relive: Hike & Ride Memories",
+     "developer": "Relive B.V.",
+     "releaseDate": "2017-03-23T08:05:05Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/relive-hike-ride-memories/id1201703657?uo=4",
+     "age_days": 3494,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：komoot - hike, bike & run、MōTTiV: Run 5K,10K, Marathon、Relive: Hike & Ride Memories",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1140451547",
+   "name": "Shot Tracer",
+   "developer": "Visual Vertigo Software Technologies GmbH",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-09-11T01:25:04Z",
+   "age_days": 3687,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #65（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "jp": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "kr": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "tw": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "hk": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "gb": {
+     "available": true,
+     "name": "Shot Tracer"
+    },
+    "de": {
+     "available": true,
+     "name": "Shot Tracer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2177,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1771,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6196,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1459,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1134770838",
+   "name": "Ugly's Electrical References",
+   "developer": "Informed Publishing",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-09T15:44:00Z",
+   "age_days": 3598,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ugly's Electrical References"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ugly's Electrical References"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ugly's Electrical References"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ugly's Electrical References"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ugly's Electrical References"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ugly's Electrical References"
+    },
+    "de": {
+     "available": true,
+     "name": "Ugly's Electrical References"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "339407922",
+   "name": "iBend Pipe",
+   "developer": "Francisco Alcala",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-16T22:52:49Z",
+   "age_days": 6177,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "jp": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "kr": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "tw": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "hk": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "gb": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "de": {
+     "available": true,
+     "name": "iBend Pipe"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "435871950",
+   "name": "HappyCow - Vegan Food Near You",
+   "developer": "HappyCow",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-05-12T07:00:00Z",
+   "age_days": 5636,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "jp": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "kr": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "tw": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "hk": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "gb": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    },
+    "de": {
+     "available": true,
+     "name": "HappyCow - Vegan Food Near You"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1569922923",
+   "name": "Air & Space Fitness Calculator",
+   "developer": "Patrick Smith",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-05-30T07:00:00Z",
+   "age_days": 1965,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "jp": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "kr": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "tw": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "hk": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "gb": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    },
+    "de": {
+     "available": true,
+     "name": "Air & Space Fitness Calculator"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5377,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4081,
+     "name_overlap": 2
+    },
+    {
+     "id": "434613896",
+     "name": "Zomato: Food Delivery & Dining",
+     "developer": "Zomato Media Pvt. Ltd.",
+     "releaseDate": "2011-05-24T18:02:45Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/zomato-food-delivery-dining/id434613896?uo=4",
+     "age_days": 5624,
+     "name_overlap": 2
+    },
+    {
+     "id": "302920553",
+     "name": "Grubhub: Food Delivery",
+     "developer": "GrubHub.com",
+     "releaseDate": "2009-02-04T03:37:30Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/grubhub-food-delivery/id302920553?uo=4",
+     "age_days": 6463,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、Zomato: Food Delivery & Dining、Grubhub: Food Delivery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 984,
+     "name_overlap": 2
+    },
+    {
+     "id": "979227482",
+     "name": "JustWatch - Movies & TV Shows",
+     "developer": "JustWatch GmbH",
+     "releaseDate": "2015-06-24T14:10:55Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/justwatch-movies-tv-shows/id979227482?uo=4",
+     "age_days": 4132,
+     "name_overlap": 2
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5890,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Originals for Peacock TV、JustWatch - Movies & TV Shows、Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530425820",
+   "name": "东方财富领先版-财经资讯&股票开户",
+   "developer": "东方财富信息股份有限公司",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-07-19T21:21:44-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #88（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "kr": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "tw": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "hk": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "gb": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "de": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738272916",
+   "name": "全球电视 - 国际电视直播",
+   "developer": "恒盛 程",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-16T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "NetTV: Watch Global TV"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "グローバルTV - ライブ"
+    },
+    "kr": {
+     "available": true,
+     "name": "글로벌 TV - 실시간 방송"
+    },
+    "tw": {
+     "available": true,
+     "name": "全球電視 - 國際電視直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "全球電視 - 國際電視直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "NetTV: Watch Global TV"
+    },
+    "de": {
+     "available": true,
+     "name": "Global TV - Live-Streams"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

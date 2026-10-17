@@ -1,0 +1,912 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6504849169",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-12T07:00:00Z",
+   "age_days": 827,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NetShort - 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "NetShort - 인기 드라마 및 TV 프로그램"
+    },
+    "tw": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "NetShort - Popular Dramas & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "NetShort -Beliebte Dramen & TV"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1581140954",
+   "name": "Noir - Dark Mode for Safari",
+   "developer": "Jeffrey Kuiken",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-09-20T07:00:00Z",
+   "age_days": 1853,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Noir - 为Safari添加深色模式"
+    },
+    "jp": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "kr": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "tw": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "hk": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "gb": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "de": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "634158738",
+   "name": "e-Sword LT: Bible Study to Go",
+   "developer": "Rick Meyers",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-04-20T07:00:00Z",
+   "age_days": 4928,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "jp": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "kr": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "tw": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "hk": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "de": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T08:00:00Z",
+   "age_days": 5420,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #66（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "The Roku App (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478630710",
+     "name": "Roku・TV Remote Control",
+     "developer": "Liridon Cela",
+     "releaseDate": "2024-03-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/roku-tv-remote-control/id6478630710?uo=4",
+     "age_days": 942,
+     "name_overlap": 2
+    },
+    {
+     "id": "6496851627",
+     "name": "Remote Controller for TV",
+     "developer": "LOOP MOBILE FZCO",
+     "releaseDate": "2024-05-28T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/remote-controller-for-tv/id6496851627?uo=4",
+     "age_days": 872,
+     "name_overlap": 1
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2714,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Roku・TV Remote Control、Remote Controller for TV、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1636235979",
+   "name": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-08-24T07:00:00Z",
+   "age_days": 1515,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ReelShort - オリジナル短尺ドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "ReelShort - 드라마 & TV 실시간"
+    },
+    "tw": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6776581028",
+     "name": "Klyp: AI Stream Drama & Shorts",
+     "developer": "Advanced Ai Applications, Inc.",
+     "releaseDate": "2026-08-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/klyp-ai-stream-drama-shorts/id6776581028?uo=4",
+     "age_days": 56,
+     "name_overlap": 2
+    },
+    {
+     "id": "6759185156",
+     "name": "DramTV – Stream Drama & Shorts",
+     "developer": "SKYINFO SOLUTION",
+     "releaseDate": "2026-02-23T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramtv-stream-drama-shorts/id6759185156?uo=4",
+     "age_days": 236,
+     "name_overlap": 2
+    },
+    {
+     "id": "6502832524",
+     "name": "Bites: Short Drama Reels & TV",
+     "developer": "Rishi Jethi",
+     "releaseDate": "2025-10-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/bites-short-drama-reels-tv/id6502832524?uo=4",
+     "age_days": 352,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Klyp: AI Stream Drama & Shorts、DramTV – Stream Drama & Shorts、Bites: Short Drama Reels & TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO | WatchFree+",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-20T23:41:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1605170923",
+   "name": "GoWish - Your Digital Wishlist",
+   "developer": "Onskeskyen ApS",
+   "category": "Lifestyle",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-04-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "jp": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "kr": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "tw": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "hk": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "gb": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "de": {
+     "available": true,
+     "name": "GoWish"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 231,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355737",
+     "name": "OMNI Driver",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-21T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-driver/id6738355737?uo=4",
+     "age_days": 695,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355704",
+     "name": "OMNI Taxi - San Francisco Bay",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-19T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-taxi-san-francisco-bay/id6738355704?uo=4",
+     "age_days": 697,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Hackney: Compare Rideshares、OMNI Driver、OMNI Taxi - San Francisco Bay",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1503466530",
+   "name": "迅雷-高速传输,网盘,4K原画",
+   "developer": "深圳市迅雷网络技术有限公司",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-06-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6781949759",
+   "name": "好女子",
+   "developer": "Xi'an Xichen Network Technology Co., Ltd",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 5,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-10-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #10（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6822114548",
+   "name": "Soundiary",
+   "developer": "磊 辛",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Soundiary"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #65（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Soundiary"
+    },
+    "kr": {
+     "available": true,
+     "name": "Soundiary"
+    },
+    "tw": {
+     "available": true,
+     "name": "Soundiary"
+    },
+    "hk": {
+     "available": true,
+     "name": "Soundiary"
+    },
+    "gb": {
+     "available": true,
+     "name": "Soundiary"
+    },
+    "de": {
+     "available": true,
+     "name": "Soundiary"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760693468",
+   "name": "对不起，我是警察",
+   "developer": "GUANGZHOU XIAOYOU CONTENT INTERACTIVE ENTERTAINMENT CO., LTD.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-04-27T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #71（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "kr": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "tw": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "hk": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "gb": {
+     "available": true,
+     "name": "对不起，我是警察"
+    },
+    "de": {
+     "available": true,
+     "name": "对不起，我是警察"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738114005",
+   "name": "同城约友-梦幻沉浸式交友新体验",
+   "developer": "新忠 袁",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "kr": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "tw": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "hk": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "gb": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "de": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1064060287",
+   "name": "XP3Player",
+   "developer": "聃 张",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-03-20T07:05:21-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "kr": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "tw": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "hk": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "gb": {
+     "available": true,
+     "name": "XP3Player"
+    },
+    "de": {
+     "available": true,
+     "name": "XP3Player"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6779936477",
+   "name": "废土清道夫：丧尸僵尸割草生存射击",
+   "developer": "恒盛 程",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-07-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Wasteland Scavenger: Survivor"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "ゾンビサバイバル：廃墟の掃討戦"
+    },
+    "kr": {
+     "available": true,
+     "name": "폐허 청소부: 좀비 생존 슈팅"
+    },
+    "tw": {
+     "available": true,
+     "name": "廢土清道夫：殭屍割草生存射擊"
+    },
+    "hk": {
+     "available": true,
+     "name": "廢土清道夫：殭屍割草生存射擊"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wasteland Scavenger: Survivor"
+    },
+    "de": {
+     "available": true,
+     "name": "Ödland-Sammler: Survivor"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

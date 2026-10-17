@@ -45,7 +45,8 @@
   "2026-10-14",
   "2026-10-15",
   "2026-10-16",
-  "2026-10-17"
+  "2026-10-17",
+  "2026-10-18"
  ],
  "regions": [
   {
@@ -92,23 +93,23 @@
   "wxyx-douyin": "2026-09-08"
  },
  "health": {
-  "date": "2026-10-17",
+  "date": "2026-10-18",
   "sources": {
    "charts": {
     "ok": true,
-    "items": 241
+    "items": 265
    },
    "arbitrage": {
     "ok": true,
-    "items": 4
+    "items": 7
    },
    "show_hn": {
     "ok": true,
-    "items": 30
+    "items": 24
    },
    "trustmrr": {
     "ok": true,
-    "items": 7
+    "items": 8
    },
    "indiehackers": {
     "ok": false,
@@ -135,11 +136,11 @@
    },
    "db": {
     "ok": true,
-    "items": 2813
+    "items": 2843
    },
    "insights": {
     "ok": true,
-    "items": 1495
+    "items": 1478
    },
    "seo": {
     "ok": true,

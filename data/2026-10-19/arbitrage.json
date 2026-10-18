@@ -1,0 +1,900 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal News",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6044,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1396698319",
+   "name": "Necrophonic",
+   "developer": "chris rogers",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-07-25T05:43:03Z",
+   "age_days": 3007,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #67（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "jp": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "kr": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "tw": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "hk": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "gb": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "de": {
+     "available": true,
+     "name": "Necrophonic"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1461,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6198,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4367,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 424,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #51（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1590602732",
+     "name": "我的世界 PE的SkyBlock Minecraft MC",
+     "developer": "Digital Partner Group GmbH",
+     "releaseDate": "2021-10-20T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C-pe%E7%9A%84skyblock-minecraft-mc/id1590602732?uo=4",
+     "age_days": 1824,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：我的世界 PE的SkyBlock Minecraft MC",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "905401434",
+   "name": "Fubo: Watch Live TV & Sports",
+   "developer": "fuboTV Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-09-08T17:03:47Z",
+   "age_days": 4423,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6670703029",
+     "name": "IPTV Smarters Player Pro Lite",
+     "developer": "Favour Mbah Tah",
+     "releaseDate": "2024-11-10T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-smarters-player-pro-lite/id6670703029?uo=4",
+     "age_days": 707,
+     "name_overlap": 0
+    },
+    {
+     "id": "6477695286",
+     "name": "IPTV Player by Smart Stream",
+     "developer": "Happy Tech LTD",
+     "releaseDate": "2024-02-22T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-player-by-smart-stream/id6477695286?uo=4",
+     "age_days": 969,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2715,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：IPTV Smarters Player Pro Lite、IPTV Player by Smart Stream、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "developer": "ReciMe Pty Ltd",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-11-12T08:00:00Z",
+   "age_days": 1801,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cookbook Plan Recipe Organizer"
+    },
+    "jp": {
+     "available": true,
+     "name": "料理レシピ記録・献立カレンダー・買い物リスト: ReciMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "레시피 저장 & Meal Planner: ReciMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReciMe: Recipes & Meal Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "ReciMe: Rezepte & Essensplaner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "886445756",
+   "name": "Tubi: Movies & Live TV",
+   "developer": "Tubi, Inc",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T17:00:41-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Tubi: Stream Hit Movies & TV"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1564334567",
+     "name": "Movies Box & TV Show",
+     "developer": "Vlad Khodiachiy",
+     "releaseDate": "2021-05-13T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movies-box-tv-show/id1564334567?uo=4",
+     "age_days": 1984,
+     "name_overlap": 2
+    },
+    {
+     "id": "1473663873",
+     "name": "Angel: Stream TV & Movies",
+     "developer": "Angel Studios, Inc.",
+     "releaseDate": "2019-08-03T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/angel-stream-tv-movies/id1473663873?uo=4",
+     "age_days": 2633,
+     "name_overlap": 2
+    },
+    {
+     "id": "467164083",
+     "name": "Movie App - Movies Now! + TV",
+     "developer": "Flickdirect Inc",
+     "releaseDate": "2011-09-30T20:54:17Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movie-app-movies-now-tv/id467164083?uo=4",
+     "age_days": 5497,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Movies Box & TV Show、Angel: Stream TV & Movies、Movie App - Movies Now! + TV",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6504849169",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NetShort - 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "NetShort - 인기 드라마 및 TV 프로그램"
+    },
+    "tw": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "NetShort - Popular Dramas & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "NetShort -Beliebte Dramen & TV"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T00:05:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6755663968",
+     "name": "MaybeReal – AI Photo Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-video/id6755663968?uo=4",
+     "age_days": 302,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：MaybeReal – AI Photo Video",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6775851661",
+   "name": "Agent Limbo - AI 编程助手",
+   "developer": "雨川 甘",
+   "category": "软件开发工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Agent Limbo: AI Coding"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #77（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Agent Limbo: AI Coding"
+    },
+    "kr": {
+     "available": true,
+     "name": "Agent Limbo: AI Coding"
+    },
+    "tw": {
+     "available": true,
+     "name": "Agent Limbo: AI Coding"
+    },
+    "hk": {
+     "available": true,
+     "name": "Agent Limbo: AI Coding"
+    },
+    "gb": {
+     "available": true,
+     "name": "Agent Limbo: AI Coding"
+    },
+    "de": {
+     "available": true,
+     "name": "Agent Limbo: AI Coding"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "432850619",
+   "name": "FL Studio Mobile",
+   "developer": "Image Line Software",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-06-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "kr": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "tw": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "hk": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "gb": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "de": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437582",
+   "name": "法语背单词 - 法语单词记忆工具",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-24T02:58:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "kr": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "tw": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "de": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

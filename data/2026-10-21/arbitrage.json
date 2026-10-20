@@ -1,0 +1,913 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "484672289",
+   "name": "NBA: Live Games & Scores",
+   "developer": "NBA MEDIA VENTURES, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-10-27T07:00:00Z",
+   "age_days": 2184,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #85（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NBA：ライブゲームとスコア"
+    },
+    "kr": {
+     "available": true,
+     "name": "NBA: 실시간 스코어 & 일정"
+    },
+    "tw": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "hk": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "gb": {
+     "available": true,
+     "name": "NBA: Live Games & Scores"
+    },
+    "de": {
+     "available": true,
+     "name": "NBA: Live Ergebnisse & Termine"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6752905324",
+     "name": "Spectate Basketball: NBA Live",
+     "developer": "SPECTATE GROUP PTY LTD",
+     "releaseDate": "2025-10-09T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/spectate-basketball-nba-live/id6752905324?uo=4",
+     "age_days": 376,
+     "name_overlap": 2
+    },
+    {
+     "id": "6475382945",
+     "name": "Uniscore - Live Sports Scores",
+     "developer": "Unity Future Bright Sport Limited",
+     "releaseDate": "2024-04-16T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/uniscore-live-sports-scores/id6475382945?uo=4",
+     "age_days": 917,
+     "name_overlap": 2
+    },
+    {
+     "id": "927842460",
+     "name": "Basketball Live: Scores, Stats",
+     "developer": "Sportsmate Technologies Pty Ltd",
+     "releaseDate": "2014-10-28T16:01:49Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/basketball-live-scores-stats/id927842460?uo=4",
+     "age_days": 4375,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Spectate Basketball: NBA Live、Uniscore - Live Sports Scores、Basketball Live: Scores, Stats",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "949490225",
+   "name": "Print to Size",
+   "developer": "Clafou Ltd",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-01-21T19:02:33Z",
+   "age_days": 4290,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #59（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Print to Size – 匹配打印"
+    },
+    "jp": {
+     "available": true,
+     "name": "Print to Size サイズ印刷"
+    },
+    "kr": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "tw": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "hk": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "gb": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "de": {
+     "available": true,
+     "name": "Print to Size"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6174,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "904237743",
+   "name": "Things 3",
+   "developer": "Cultured Code GmbH & Co. KG",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-05-18T15:10:30Z",
+   "age_days": 3442,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "jp": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "kr": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "tw": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "hk": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "gb": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "de": {
+     "available": true,
+     "name": "Things 3"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "301387274",
+   "name": "Pocket God",
+   "developer": "Bolt Creative",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-01-09T21:49:21Z",
+   "age_days": 6493,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/德国",
+   "missing_regions": [
+    "cn",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2328,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382497397",
+   "name": "Sam's Club Shopping & Delivery",
+   "developer": "Sam’s Club",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-08-25T20:59:24Z",
+   "age_days": 5900,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #56（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "818237113",
+     "name": "山姆会员商店",
+     "developer": "沃尔玛(中国)投资有限公司",
+     "releaseDate": "2014-02-17T21:15:30Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E5%B1%B1%E5%A7%86%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97/id818237113?uo=4",
+     "age_days": 4628,
+     "name_overlap": 0
+    },
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5452,
+     "name_overlap": 0
+    },
+    {
+     "id": "375380948",
+     "name": "Apple Store",
+     "developer": "Apple",
+     "releaseDate": "2011-11-08T12:21:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/apple-store/id375380948?uo=4",
+     "age_days": 5460,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：山姆会员商店、Etsy: Shop from Real People、Apple Store",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6504849169",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NetShort - 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "NetShort - 인기 드라마 및 TV 프로그램"
+    },
+    "tw": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "NetShort - Popular Dramas & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "NetShort -Beliebte Dramen & TV"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-15T22:21:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2818,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3911,
+     "name_overlap": 1
+    },
+    {
+     "id": "303113127",
+     "name": "PNC Mobile Banking",
+     "developer": "PNC Bank, N.A.",
+     "releaseDate": "2009-01-30T23:34:18Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/pnc-mobile-banking/id303113127?uo=4",
+     "age_days": 6471,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、PNC Mobile Banking",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6796376003",
+   "name": "VNPlayer-视觉小说模拟器",
+   "developer": "艺锋 甘",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-30T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "VNPlayer – Visual Novel Player"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #67（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "kr": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "tw": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "hk": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "gb": {
+     "available": true,
+     "name": "VNPlayer – Visual Novel Player"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6747717070",
+   "name": "VoidLink",
+   "developer": "伟敏 张",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2025-07-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #99（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "VoidLink"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1515215584",
+   "name": "RakugakiAR",
+   "developer": "Whatever Co.",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2020-07-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "RakugakiAR"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "らくがきAR"
+    },
+    "kr": {
+     "available": true,
+     "name": "RakugakiAR"
+    },
+    "tw": {
+     "available": true,
+     "name": "RakugakiAR"
+    },
+    "hk": {
+     "available": true,
+     "name": "RakugakiAR"
+    },
+    "gb": {
+     "available": true,
+     "name": "RakugakiAR"
+    },
+    "de": {
+     "available": true,
+     "name": "RakugakiAR"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670396916",
+   "name": "可灵AI - AI图片&视频创作工具",
+   "developer": "Beijing Kwai Technology Co., Ltd.",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-11-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #94（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "491024740",
+   "name": "驾考宝典-2026驾校学车考驾照科目一科目四理论培训题库软件",
+   "developer": "武汉木仓科技股份有限公司",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-01-20T22:51:15-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "驾考宝典-科一科四驾驶证考试驾考通模拟考驾照摩托车考试"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "驾考宝典-2026驾校学车考驾照科目一科目四理论培训题库软件"
+    },
+    "kr": {
+     "available": true,
+     "name": "驾考宝典-2026驾校学车考驾照科目一科目四理论培训题库软件"
+    },
+    "tw": {
+     "available": true,
+     "name": "驾考宝典-2026驾校学车考驾照驾考科目一学车模拟摩托车考试"
+    },
+    "hk": {
+     "available": true,
+     "name": "驾考宝典-2026驾校学车考驾照驾考科目一学车模拟摩托车考试"
+    },
+    "gb": {
+     "available": true,
+     "name": "驾考宝典-科目一模拟考试练习科目四驾驶考试学车模拟摩托车考试"
+    },
+    "de": {
+     "available": true,
+     "name": "驾考宝典-2026驾校学车考驾照科目一科目四理论培训题库软件"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

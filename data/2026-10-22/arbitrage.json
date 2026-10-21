@@ -1,0 +1,1016 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6760676546",
+   "name": "Very Good Camera",
+   "developer": "Gray Ribbon, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": true,
+   "score": 5,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-10-21T07:00:00Z",
+   "age_days": 0,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #54（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "jp": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "kr": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "tw": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "hk": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "gb": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "Very Good Camera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "587366035",
+   "name": "Picsart AI Photo Editor, Video",
+   "developer": "PicsArt, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-02T22:14:40Z",
+   "age_days": 5040,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Picsart 픽스아트 AI 사진 & 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "Picsart AI Photo Editor, Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Picsart: KI Bilder bearbeiten"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "878783582",
+     "name": "Lightroom AI 照片视频编辑器・修图神器・修图软件",
+     "developer": "Adobe Inc.",
+     "releaseDate": "2014-06-22T04:35:34Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/lightroom-ai-%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8-%E4%BF%AE%E5%9B%BE%E8%BD%AF%E4%BB%B6/id878783582?uo=4",
+     "age_days": 4504,
+     "name_overlap": 1
+    },
+    {
+     "id": "515094775",
+     "name": "Bazaart百色特：AI 设计和照片与视频编辑器",
+     "developer": "Bazaart Ltd.",
+     "releaseDate": "2012-04-06T02:05:10Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/bazaart%E7%99%BE%E8%89%B2%E7%89%B9-ai-%E8%AE%BE%E8%AE%A1%E5%92%8C%E7%85%A7%E7%89%87%E4%B8%8E%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8/id515094775?uo=4",
+     "age_days": 5311,
+     "name_overlap": 1
+    },
+    {
+     "id": "6475798979",
+     "name": "炫图AI - AI修图&AI相机&P视频",
+     "developer": "上海楚进创越信息科技有限公司",
+     "releaseDate": "2024-05-24T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/%E7%82%AB%E5%9B%BEai-ai%E4%BF%AE%E5%9B%BE-ai%E7%9B%B8%E6%9C%BA-p%E8%A7%86%E9%A2%91/id6475798979?uo=4",
+     "age_days": 880,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Lightroom AI 照片视频编辑器・修图神器・修图软件、Bazaart百色特：AI 设计和照片与视频编辑器、炫图AI - AI修图&AI相机&P视频",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1776,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #77（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2808,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #79（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739154126",
+     "name": "WeatherFront - Radar & Models",
+     "developer": "WeatherFront LLC",
+     "releaseDate": "2025-05-03T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherfront-radar-models/id6739154126?uo=4",
+     "age_days": 536,
+     "name_overlap": 0
+    },
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 649,
+     "name_overlap": 0
+    },
+    {
+     "id": "1644911162",
+     "name": "天气雷达 · Weather Radar",
+     "developer": "Aviator Assistant LLC",
+     "releaseDate": "2023-05-23T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E6%B0%94%E9%9B%B7%E8%BE%BE-weather-radar/id1644911162?uo=4",
+     "age_days": 1247,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WeatherFront - Radar & Models、MyRadar Live NWS Weather Radar、天气雷达 · Weather Radar",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2792,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "828392046",
+   "name": "Teach Your Monster to Read",
+   "developer": "Teach Your Monster",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T13:11:42Z",
+   "age_days": 4473,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "kr": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "tw": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "hk": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "gb": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    },
+    "de": {
+     "available": true,
+     "name": "Teach Your Monster to Read"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1440502568",
+     "name": "Learn to Read - Duolingo ABC",
+     "developer": "Duolingo",
+     "releaseDate": "2023-08-09T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-duolingo-abc/id1440502568?uo=4",
+     "age_days": 1169,
+     "name_overlap": 2
+    },
+    {
+     "id": "1534938305",
+     "name": "Learn to Read - Reading.com",
+     "developer": "Teaching.com",
+     "releaseDate": "2021-12-14T08:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/learn-to-read-reading-com/id1534938305?uo=4",
+     "age_days": 1772,
+     "name_overlap": 2
+    },
+    {
+     "id": "1149029299",
+     "name": "Jolly Phonics - Learn to Read",
+     "developer": "Jolly Learning",
+     "releaseDate": "2016-09-08T07:29:29Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/jolly-phonics-learn-to-read/id1149029299?uo=4",
+     "age_days": 3695,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Learn to Read - Duolingo ABC、Learn to Read - Reading.com、Jolly Phonics - Learn to Read",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6201,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1644169294",
+   "name": "athenaPatient",
+   "developer": "athenahealth",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-11-16T08:00:00Z",
+   "age_days": 1435,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #11（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1056813463",
+   "name": "Dunkin'",
+   "developer": "Dunkin' Donuts",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-17T19:40:52Z",
+   "age_days": 3991,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #30（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738186341",
+     "name": "DUNKIN' UK",
+     "developer": "SPQ Limited (UK)",
+     "releaseDate": "2024-12-16T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uk/id6738186341?uo=4",
+     "age_days": 674,
+     "name_overlap": 1
+    },
+    {
+     "id": "6443659232",
+     "name": "Dunkin'",
+     "developer": "Dunkin' Donuts",
+     "releaseDate": "2023-05-01T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin/id6443659232?uo=4",
+     "age_days": 1269,
+     "name_overlap": 1
+    },
+    {
+     "id": "1610153202",
+     "name": "Dunkin' UAE - Rewards & Deals",
+     "developer": "CONTINENTAL FOOD EST.",
+     "releaseDate": "2022-07-07T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uae-rewards-deals/id1610153202?uo=4",
+     "age_days": 1567,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DUNKIN' UK、Dunkin'、Dunkin' UAE - Rewards & Deals",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1494523953",
+   "name": "OnePay – Mobile Banking",
+   "developer": "One Finance, Inc.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-03-25T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1549526147",
+     "name": "OnePay for Business",
+     "developer": "Sterling Bank Plc",
+     "releaseDate": "2021-02-20T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onepay-for-business/id1549526147?uo=4",
+     "age_days": 2069,
+     "name_overlap": 1
+    },
+    {
+     "id": "6751422781",
+     "name": "One Pay",
+     "developer": "Shield Bank",
+     "releaseDate": "2025-08-26T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/one-pay/id6751422781?uo=4",
+     "age_days": 421,
+     "name_overlap": 0
+    },
+    {
+     "id": "6746359129",
+     "name": "OneBank Kid",
+     "developer": "Banque Pour Le Commerce Exterieur Lao Public",
+     "releaseDate": "2025-05-28T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onebank-kid/id6746359129?uo=4",
+     "age_days": 511,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：OnePay for Business、One Pay、OneBank Kid",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "638323895",
+   "name": "BURGER KING® App",
+   "developer": "Burger King Corporation",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-05-08T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6766710958",
+     "name": "Burger King® CO",
+     "developer": "Tillster",
+     "releaseDate": "2026-06-18T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/burger-king-co/id6766710958?uo=4",
+     "age_days": 125,
+     "name_overlap": 2
+    },
+    {
+     "id": "1582757157",
+     "name": "Burger King Finland",
+     "developer": "Restel Oy",
+     "releaseDate": "2024-11-13T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/burger-king-finland/id1582757157?uo=4",
+     "age_days": 707,
+     "name_overlap": 2
+    },
+    {
+     "id": "1516627543",
+     "name": "Burger King India",
+     "developer": "Burger King India Private Limited",
+     "releaseDate": "2020-06-11T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/burger-king-india/id1516627543?uo=4",
+     "age_days": 2323,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Burger King® CO、Burger King Finland、Burger King India",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1659211813",
+   "name": "动森圈圈",
+   "developer": "Beijing Stardust Universal Technology Co., Ltd.",
+   "category": "参考资料",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-03-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Nook Circle - ACNH Guide"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Nook Circle - あつ森図鑑"
+    },
+    "kr": {
+     "available": true,
+     "name": "动森圈圈"
+    },
+    "tw": {
+     "available": true,
+     "name": "動森圈圈"
+    },
+    "hk": {
+     "available": true,
+     "name": "動森圈圈"
+    },
+    "gb": {
+     "available": true,
+     "name": "Nook Circle - ACNH Guide"
+    },
+    "de": {
+     "available": true,
+     "name": "动森圈圈"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6820959536",
+   "name": "葫芦小侠一游岛 - 游戏社区与攻略分享",
+   "developer": "明澳 刘",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-10-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #87（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6443444977",
+   "name": "广西普通高考信息管理平台",
+   "developer": "山东山大鸥玛软件有限公司",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2022-09-27T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "广西普通高考信息管理平台"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #88（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "广西普通高考信息管理平台"
+    },
+    "kr": {
+     "available": true,
+     "name": "广西普通高考信息管理平台"
+    },
+    "tw": {
+     "available": true,
+     "name": "广西普通高考信息管理平台"
+    },
+    "hk": {
+     "available": true,
+     "name": "广西普通高考信息管理平台"
+    },
+    "gb": {
+     "available": true,
+     "name": "广西普通高考信息管理平台"
+    },
+    "de": {
+     "available": true,
+     "name": "广西普通高考信息管理平台"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

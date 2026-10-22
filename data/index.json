@@ -50,7 +50,8 @@
   "2026-10-19",
   "2026-10-20",
   "2026-10-21",
-  "2026-10-22"
+  "2026-10-22",
+  "2026-10-23"
  ],
  "regions": [
   {
@@ -97,19 +98,19 @@
   "wxyx-douyin": "2026-09-08"
  },
  "health": {
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "sources": {
    "charts": {
     "ok": true,
-    "items": 239
+    "items": 226
    },
    "arbitrage": {
     "ok": true,
-    "items": 9
+    "items": 8
    },
    "show_hn": {
     "ok": true,
-    "items": 29
+    "items": 30
    },
    "trustmrr": {
     "ok": true,
@@ -136,11 +137,12 @@
    },
    "wxyx_douyin": {
     "ok": true,
-    "items": 0
+    "items": 0,
+    "error": "抓取失败但 2026-09-08 的月榜快照仍沿用：fetch failed"
    },
    "db": {
     "ok": true,
-    "items": 2817
+    "items": 2795
    },
    "insights": {
     "ok": true,

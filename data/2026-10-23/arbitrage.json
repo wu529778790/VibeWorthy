@@ -1,0 +1,903 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6504849169",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-12T07:00:00Z",
+   "age_days": 832,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NetShort - 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "NetShort - 인기 드라마 및 TV 프로그램"
+    },
+    "tw": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "NetShort - Popular Dramas & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "NetShort -Beliebte Dramen & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6807409133",
+     "name": "DramaPlay - Watch Drama Shorts",
+     "developer": "IAPPTECHNOLOGIES LLP",
+     "releaseDate": "2026-10-21T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramaplay-watch-drama-shorts/id6807409133?uo=4",
+     "age_days": 1,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaPlay - Watch Drama Shorts",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure",
+   "developer": "RTD",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-12-12T08:00:00Z",
+   "age_days": 4697,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NightCap 相机：长曝光"
+    },
+    "jp": {
+     "available": true,
+     "name": "NightCap カメラ：長時間露光"
+    },
+    "kr": {
+     "available": true,
+     "name": "NightCap 카메라: 장노출 촬영"
+    },
+    "tw": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "hk": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "gb": {
+     "available": true,
+     "name": "NightCap Camera: Long Exposure"
+    },
+    "de": {
+     "available": true,
+     "name": "NightCap Kamera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6462904878",
+   "name": "BigFuture School",
+   "developer": "The College Board",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-09-28T07:00:00Z",
+   "age_days": 1120,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #38（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "jp": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "kr": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "tw": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "hk": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "gb": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "de": {
+     "available": true,
+     "name": "BigFuture School"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1122,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #47（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738025472",
+     "name": "BoostPlay: Real Money Games",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2024-11-11T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/boostplay-real-money-games/id6738025472?uo=4",
+     "age_days": 710,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：BoostPlay: Real Money Games",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1437843273",
+   "name": "PrizePicks - Sports Picks",
+   "developer": "SidePrize, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-10-16T02:42:22Z",
+   "age_days": 2928,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #74（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1627569855",
+     "name": "Arena Sports: Sports Super App",
+     "developer": "Vylo, Inc.",
+     "releaseDate": "2022-06-23T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/arena-sports-sports-super-app/id1627569855?uo=4",
+     "age_days": 1582,
+     "name_overlap": 2
+    },
+    {
+     "id": "6758273718",
+     "name": "Edge - AI Sports Value Betting",
+     "developer": "Cool Guys Anonymous, LLC",
+     "releaseDate": "2026-02-06T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/edge-ai-sports-value-betting/id6758273718?uo=4",
+     "age_days": 258,
+     "name_overlap": 1
+    },
+    {
+     "id": "987367543",
+     "name": "Sleeper - Fantasy Sports",
+     "developer": "Blitz Studios",
+     "releaseDate": "2015-05-01T15:19:26Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/sleeper-fantasy-sports/id987367543?uo=4",
+     "age_days": 4192,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Arena Sports: Sports Super App、Edge - AI Sports Value Betting、Sleeper - Fantasy Sports",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5424,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1616,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2187,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2938,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6819720065",
+   "name": "P's Pocket",
+   "developer": "宇华 伍",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "P's Pocket"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #64（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "P's Pocket"
+    },
+    "tw": {
+     "available": true,
+     "name": "P's Pocket"
+    },
+    "hk": {
+     "available": true,
+     "name": "P's Pocket"
+    },
+    "gb": {
+     "available": true,
+     "name": "P's Pocket"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本/德国",
+   "missing_regions": [
+    "jp",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6822176433",
+   "name": "屋序",
+   "developer": "星宇 刘",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-20T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Hoomu"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #82（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "屋序"
+    },
+    "kr": {
+     "available": true,
+     "name": "屋序"
+    },
+    "tw": {
+     "available": true,
+     "name": "屋序"
+    },
+    "hk": {
+     "available": true,
+     "name": "屋序"
+    },
+    "gb": {
+     "available": true,
+     "name": "Hoomu"
+    },
+    "de": {
+     "available": true,
+     "name": "屋序"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738342400",
+   "name": "Tampermonkey",
+   "developer": "Jan Biniok",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "de": {
+     "available": true,
+     "name": "Tampermonkey"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6772103820",
+   "name": "情感反诈模拟器",
+   "developer": "广州云莺科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-07-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530425820",
+   "name": "东方财富领先版-财经资讯&股票开户",
+   "developer": "东方财富信息股份有限公司",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-07-19T21:21:44-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "kr": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "tw": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "hk": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "gb": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "de": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1592620261",
+   "name": "MOON-月球",
+   "developer": "Beidou Hanglu Technology Co.,Ltd.",
+   "category": "天气",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2021-11-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "MOON-月球"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #62（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "MOON-月球"
+    },
+    "kr": {
+     "available": true,
+     "name": "MOON-月球"
+    },
+    "tw": {
+     "available": true,
+     "name": "MOON-月球"
+    },
+    "hk": {
+     "available": true,
+     "name": "MOON-月球"
+    },
+    "gb": {
+     "available": true,
+     "name": "MOON-月球"
+    },
+    "de": {
+     "available": true,
+     "name": "MOON-月球"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "660036257",
+   "name": "MOON - Current Moon Phase",
+   "developer": "MOON CALENDAR",
+   "category": "天气",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-06-17T14:36:54-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "MOON - Current Moon Phase"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #72（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "MOON - Current Moon Phase"
+    },
+    "kr": {
+     "available": true,
+     "name": "MOON - Current Moon Phase"
+    },
+    "tw": {
+     "available": true,
+     "name": "MOON - Current Moon Phase"
+    },
+    "hk": {
+     "available": true,
+     "name": "MOON - Current Moon Phase"
+    },
+    "gb": {
+     "available": true,
+     "name": "MOON - Current Moon Phase"
+    },
+    "de": {
+     "available": true,
+     "name": "MOON - Current Moon Phase"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670396916",
+   "name": "可灵AI - AI图片&视频创作工具",
+   "developer": "Beijing Kwai Technology Co., Ltd.",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-11-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #90（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1475221397",
+   "name": "ポケコロツイン　かわいいふたごのアバター着せ替えゲーム",
+   "developer": "ENSAPIA Corporation",
+   "category": "ソーシャルネットワーキング",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "jp",
+   "releaseDate": "2020-01-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "ポケコロツイン　かわいいふたごのアバター着せ替えゲーム"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "grossing 榜 #75（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "ポケコロツイン　かわいいふたごのアバター着せ替えゲーム"
+    },
+    "tw": {
+     "available": true,
+     "name": "ポケコロツイン　かわいいふたごのアバター着せ替えゲーム"
+    },
+    "hk": {
+     "available": true,
+     "name": "ポケコロツイン　かわいいふたごのアバター着せ替えゲーム"
+    },
+    "gb": {
+     "available": true,
+     "name": "ポケコロツイン　かわいいふたごのアバター着せ替えゲーム"
+    },
+    "de": {
+     "available": true,
+     "name": "ポケコロツイン　かわいいふたごのアバター着せ替えゲーム"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

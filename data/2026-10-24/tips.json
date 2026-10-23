@@ -1,0 +1,21 @@
+{
+ "checked_at": "2026-10-24",
+ "candidates": 40,
+ "checked": 20,
+ "found": [
+  {
+   "domain": "zapfast.rocks",
+   "url": "https://zapfast.rocks/",
+   "source": "show_hn",
+   "found": [
+    {
+     "platform": "github_sponsors",
+     "handle": "crmne",
+     "url": "https://github.com/sponsors/crmne"
+    }
+   ],
+   "error": null
+  }
+ ],
+ "errors": 2
+}

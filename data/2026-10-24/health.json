@@ -1,0 +1,57 @@
+{
+ "date": "2026-10-24",
+ "generated_at": "2026-10-23T23:03:09.697Z",
+ "sources": {
+  "charts": {
+   "ok": true,
+   "items": 222
+  },
+  "arbitrage": {
+   "ok": true,
+   "items": 7
+  },
+  "show_hn": {
+   "ok": true,
+   "items": 29
+  },
+  "trustmrr": {
+   "ok": true,
+   "items": 10
+  },
+  "indiehackers": {
+   "ok": false,
+   "error": "HTTP 403 for https://www.indiehackers.com/products?sorting=recently-added"
+  },
+  "producthunt": {
+   "ok": true,
+   "items": 5
+  },
+  "tips": {
+   "ok": true
+  },
+  "wxyx": {
+   "ok": true,
+   "items": 40
+  },
+  "hotwords": {
+   "ok": true,
+   "items": 50
+  },
+  "wxyx_douyin": {
+   "ok": true,
+   "items": 0
+  },
+  "db": {
+   "ok": true,
+   "items": 2805
+  },
+  "insights": {
+   "ok": true,
+   "items": 1463
+  },
+  "seo": {
+   "ok": true,
+   "items": 28
+  }
+ }
+}

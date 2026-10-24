@@ -1,0 +1,984 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "405075943",
+   "name": "AllTrails: Hike, Bike & Run",
+   "developer": "AllTrails, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-12-17T23:35:17Z",
+   "age_days": 5789,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "kr": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "tw": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "hk": {
+     "available": true,
+     "name": "AllTrails: Hike, Bike & Run"
+    },
+    "gb": {
+     "available": true,
+     "name": "AllTrails: Hike, Run & Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "AllTrails: Wandern & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "447374873",
+     "name": "komoot - hike, bike & run",
+     "developer": "komoot GmbH",
+     "releaseDate": "2011-07-11T19:50:52Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/komoot-hike-bike-run/id447374873?uo=4",
+     "age_days": 5584,
+     "name_overlap": 3
+    },
+    {
+     "id": "1561001166",
+     "name": "MōTTiV: Run 5K,10K, Marathon",
+     "developer": "MOTTIV Technologies Inc.",
+     "releaseDate": "2021-05-17T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/m%C5%8Dttiv-run-5k-10k-marathon/id1561001166?uo=4",
+     "age_days": 1986,
+     "name_overlap": 1
+    },
+    {
+     "id": "1201703657",
+     "name": "Relive: Hike & Ride Memories",
+     "developer": "Relive B.V.",
+     "releaseDate": "2017-03-23T08:05:05Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/relive-hike-ride-memories/id1201703657?uo=4",
+     "age_days": 3502,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：komoot - hike, bike & run、MōTTiV: Run 5K,10K, Marathon、Relive: Hike & Ride Memories",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1252497129",
+   "name": "PictureThis - Plant Identifier",
+   "developer": "Glority Global Group Ltd.",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2017-07-20T10:21:00Z",
+   "age_days": 3383,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PictureThis：植物識別・育て方園芸図鑑"
+    },
+    "kr": {
+     "available": true,
+     "name": "PictureThis：식물 식별 및 관리 가이드"
+    },
+    "tw": {
+     "available": true,
+     "name": "PictureThis - 形色識花識別植物"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PictureThis - Plant Identifier"
+    },
+    "de": {
+     "available": true,
+     "name": "PictureThis: Blumen und Bäume"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6740989625",
+     "name": "Plant Net: AI Plant Identifier",
+     "developer": "Yogesh Ukani",
+     "releaseDate": "2025-06-30T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/plant-net-ai-plant-identifier/id6740989625?uo=4",
+     "age_days": 481,
+     "name_overlap": 3
+    },
+    {
+     "id": "1566479952",
+     "name": "AI Plant Identifier - Plant ID",
+     "developer": "EVOLLY.APP",
+     "releaseDate": "2021-05-11T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/ai-plant-identifier-plant-id/id1566479952?uo=4",
+     "age_days": 1992,
+     "name_overlap": 3
+    },
+    {
+     "id": "1580002537",
+     "name": "Plant Finder: Plant Scanner",
+     "developer": "FAMO Connect LLC",
+     "releaseDate": "2021-08-08T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/plant-finder-plant-scanner/id1580002537?uo=4",
+     "age_days": 1903,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/香港；国区疑似同类：Plant Net: AI Plant Identifier、AI Plant Identifier - Plant ID、Plant Finder: Plant Scanner",
+   "missing_regions": [
+    "cn",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2185,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #71（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6777792345",
+   "name": "Blueprint 4-Track",
+   "developer": "MAX B HELGEMO",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-07-17T07:00:00Z",
+   "age_days": 99,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #72（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "jp": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "de": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 3974,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1673159329",
+   "name": "Reflex - Flexible Retail Work",
+   "developer": "Reflex Careers, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-07-06T07:00:00Z",
+   "age_days": 1206,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #41（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1619030760",
+   "name": "zeta: AI Chat, Story, Play",
+   "developer": "Scatter Lab, Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-05-30T07:00:00Z",
+   "age_days": 1608,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #65（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "jp": {
+     "available": true,
+     "name": "zeta - AIキャラ・あなたの推しとロールプレイチャット"
+    },
+    "kr": {
+     "available": true,
+     "name": "제타(zeta) - 상상이 현실이 되는 AI 채팅"
+    },
+    "tw": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "hk": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "gb": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "de": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 430,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #66（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1255382005",
+     "name": "Live US Radio FM Stations - United of America USA",
+     "developer": "Thanh Nguyen",
+     "releaseDate": "2017-07-06T17:41:25Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/live-us-radio-fm-stations-united-of-america-usa/id1255382005?uo=4",
+     "age_days": 3397,
+     "name_overlap": 1
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5898,
+     "name_overlap": 1
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2721,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Live US Radio FM Stations - United of America USA、Plex: Find Movies and TV Shows、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1605170923",
+   "name": "GoWish - Your Digital Wishlist",
+   "developer": "Onskeskyen ApS",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-04-03T07:00:00Z",
+   "age_days": 1300,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #67（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "jp": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "kr": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "tw": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "hk": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "gb": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "de": {
+     "available": true,
+     "name": "GoWish"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1124,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #71（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738025472",
+     "name": "BoostPlay: Real Money Games",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2024-11-11T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/boostplay-real-money-games/id6738025472?uo=4",
+     "age_days": 712,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：BoostPlay: Real Money Games",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO Remote (Official)",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-21T06:41:49Z",
+   "age_days": 3869,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #72（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #76（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "The Roku App (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6496851627",
+     "name": "Remote Controller for TV",
+     "developer": "LOOP MOBILE FZCO",
+     "releaseDate": "2024-05-28T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/remote-controller-for-tv/id6496851627?uo=4",
+     "age_days": 879,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Remote Controller for TV",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 238,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355737",
+     "name": "OMNI Driver",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-21T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-driver/id6738355737?uo=4",
+     "age_days": 702,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355704",
+     "name": "OMNI Taxi - San Francisco Bay",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-19T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-taxi-san-francisco-bay/id6738355704?uo=4",
+     "age_days": 704,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Hackney: Compare Rideshares、OMNI Driver、OMNI Taxi - San Francisco Bay",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836767708",
+   "name": "Wayfair – Shop All Things Home",
+   "developer": "Wayfair LLC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-29T23:54:08-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Wayfair – Shop All Things Home"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "474175190",
+     "name": "Zara Home",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2011-10-26T07:21:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara-home/id474175190?uo=4",
+     "age_days": 5477,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Zara Home",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474233312",
+   "name": "Kimi",
+   "developer": "Moonshot AI",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-01-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kimi - Kimi K3 is Live"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kimi - あなた専用のAIエージェント"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kimi - Your Personal AI Agent"
+    },
+    "de": {
+     "available": true,
+     "name": "Kimi"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

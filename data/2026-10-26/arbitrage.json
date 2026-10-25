@@ -1,0 +1,855 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6205,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6467168326",
+   "name": "MCM Events",
+   "developer": "Dilltree Inc",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-10-06T07:00:00Z",
+   "age_days": 1115,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #39（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "MCM Events"
+    },
+    "jp": {
+     "available": true,
+     "name": "MCM Events"
+    },
+    "kr": {
+     "available": true,
+     "name": "MCM Events"
+    },
+    "tw": {
+     "available": true,
+     "name": "MCM Events"
+    },
+    "hk": {
+     "available": true,
+     "name": "MCM Events"
+    },
+    "gb": {
+     "available": true,
+     "name": "MCM Events"
+    },
+    "de": {
+     "available": true,
+     "name": "MCM Events"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "905401434",
+   "name": "Fubo: Watch Live TV & Sports",
+   "developer": "fuboTV Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-09-08T17:03:47Z",
+   "age_days": 4430,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6670703029",
+     "name": "IPTV Smarters Player Pro Lite",
+     "developer": "Favour Mbah Tah",
+     "releaseDate": "2024-11-10T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-smarters-player-pro-lite/id6670703029?uo=4",
+     "age_days": 714,
+     "name_overlap": 0
+    },
+    {
+     "id": "6477695286",
+     "name": "IPTV Player by Smart Stream",
+     "developer": "Happy Tech LTD",
+     "releaseDate": "2024-02-22T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-player-by-smart-stream/id6477695286?uo=4",
+     "age_days": 976,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2722,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：IPTV Smarters Player Pro Lite、IPTV Player by Smart Stream、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T00:05:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6755663968",
+     "name": "MaybeReal – AI Photo Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-video/id6755663968?uo=4",
+     "age_days": 309,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：MaybeReal – AI Photo Video",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "developer": "ReciMe Pty Ltd",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-11-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cookbook Plan Recipe Organizer"
+    },
+    "jp": {
+     "available": true,
+     "name": "料理レシピ記録・献立カレンダー・買い物リスト: ReciMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "레시피 저장 & Meal Planner: ReciMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReciMe: Recipes & Meal Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "ReciMe: Rezepte & Essensplaner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1503466530",
+   "name": "迅雷-高速传输,网盘,4K原画",
+   "developer": "深圳市迅雷网络技术有限公司",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-06-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #96（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6772103820",
+   "name": "情感反诈模拟器",
+   "developer": "广州云莺科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-07-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #85（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "469338840",
+   "name": "飞常准PRO-全球航班查询机票酒店预订",
+   "developer": "FEEYO.COM E-COMMERCE CORP.",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-10-05T16:08:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "kr": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "tw": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "hk": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "gb": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "de": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1116905928",
+   "name": "nPlayer",
+   "developer": "Newin Inc.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "kr": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "tw": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "hk": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "gb": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "de": {
+     "available": true,
+     "name": "nPlayer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "908905093",
+   "name": "Lumy - 太阳追踪器 户外摄影 日出日落黄金时段",
+   "developer": "Raja Vijayaraman",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-08-27T09:42:03-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Lumy - 太陽トラッカー・アウトドアと写真"
+    },
+    "kr": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "gb": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "de": {
+     "available": true,
+     "name": "Lumy, Sonnentracker Fotografie"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6756371706",
+   "name": "逻辑训练-扫雷无广告·2048·数独·华容道·俄罗斯方块经典",
+   "developer": "哲庆 史",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-06-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Minesweeper: Classic Puzzles"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "マインスイーパー - 定番パズル集"
+    },
+    "kr": {
+     "available": true,
+     "name": "지뢰찾기 - 클래식 퍼즐 모음"
+    },
+    "tw": {
+     "available": true,
+     "name": "踩地雷 - 經典益智合集"
+    },
+    "hk": {
+     "available": true,
+     "name": "踩地雷 - 經典益智合集"
+    },
+    "gb": {
+     "available": true,
+     "name": "Minesweeper: Classic Puzzles"
+    },
+    "de": {
+     "available": true,
+     "name": "Minesweeper – Rätselsammlung"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1477031443",
+   "name": "抖音极速版",
+   "developer": "Beijing Douyin Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-05-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #97（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "803781859",
+   "name": "作业帮-新学期高效伴学 中小学家长作业检查辅导",
+   "developer": "Guangzhou Polar Future Culture Technology Co., Ltd",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-03-18T17:28:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "作业帮-中小学家长作业检查和辅导工具"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "作业帮-新学期高效伴学 中小学家长作业检查辅导"
+    },
+    "kr": {
+     "available": true,
+     "name": "作业帮-新学期高效伴学 中小学家长作业检查辅导"
+    },
+    "tw": {
+     "available": true,
+     "name": "作業幫-中小學家長作業檢查和輔導工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "作業幫-中小學家長作業檢查和輔導工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "作业帮-中小学家长作业检查和辅导工具"
+    },
+    "de": {
+     "available": true,
+     "name": "作业帮-新学期高效伴学 中小学家长作业检查辅导"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "582566462",
+   "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活",
+   "developer": "株式会社Omiai",
+   "category": "ソーシャルネットワーキング",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2013-01-04T20:45:09-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活"
+    },
+    "cn": {
+     "available": true,
+     "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "grossing 榜 #95（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活"
+    },
+    "tw": {
+     "available": true,
+     "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活"
+    },
+    "hk": {
+     "available": true,
+     "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活"
+    },
+    "gb": {
+     "available": true,
+     "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活"
+    },
+    "de": {
+     "available": true,
+     "name": "マッチングアプリはOmiai｜婚活・出会い・マッチング・恋活"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6809374544",
+   "name": "FLKB",
+   "developer": "Shota Hori",
+   "category": "仕事効率化",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2026-09-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #13（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,911 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "550221096",
+   "name": "STARZ",
+   "developer": "Starz Entertainment, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-10-01T07:00:00Z",
+   "age_days": 5138,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1488739001",
+     "name": "aha - 100% Local Entertainment",
+     "developer": "Arha Media and Broadcasting Pvt Ltd",
+     "releaseDate": "2019-12-31T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/aha-100-local-entertainment/id1488739001?uo=4",
+     "age_days": 2491,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2723,
+     "name_overlap": 0
+    },
+    {
+     "id": "533055404",
+     "name": "夜星 (Night Stars)",
+     "developer": "Oscar Tsang",
+     "releaseDate": "2012-07-29T00:28:24Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%9C%E6%98%9F-night-stars/id533055404?uo=4",
+     "age_days": 5202,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：aha - 100% Local Entertainment、视频、夜星 (Night Stars)",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "929822826",
+   "name": "US Debt Clock .org",
+   "developer": "Chrono Numeric Labs LLC",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-10-22T17:21:18Z",
+   "age_days": 4387,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #38（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "US Debt Clock .org"
+    },
+    "jp": {
+     "available": true,
+     "name": "US Debt Clock .org"
+    },
+    "kr": {
+     "available": true,
+     "name": "US Debt Clock .org"
+    },
+    "tw": {
+     "available": true,
+     "name": "US Debt Clock .org"
+    },
+    "hk": {
+     "available": true,
+     "name": "US Debt Clock .org"
+    },
+    "gb": {
+     "available": true,
+     "name": "US Debt Clock .org"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1164801111",
+   "name": "AutoSleep: Watch Sleep Tracker",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-20T04:18:30Z",
+   "age_days": 3597,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSleep 睡眠の追跡をWatchで"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSleep - Watch를 이용한 수면 분석"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSleep: Watch Sleep Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSleep - Schlaftracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "317809458",
+   "name": "LiveATC Air Radio",
+   "developer": "Dave Pascoe",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-06-09T21:22:59Z",
+   "age_days": 6348,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "jp": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "kr": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "tw": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "hk": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "gb": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "de": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6741474933",
+   "name": "BerryFilm - Korean Style Cam",
+   "developer": "Seungyun Kim",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-02-27T08:00:00Z",
+   "age_days": 606,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Berry胶片相机 - 韩系自拍神器"
+    },
+    "jp": {
+     "available": true,
+     "name": "Berryフィルム - 韓国風セルフィー"
+    },
+    "kr": {
+     "available": true,
+     "name": "베리필름 Berryfilm - 60만 팬이 사랑한 필터"
+    },
+    "tw": {
+     "available": true,
+     "name": "Berry底片相機 - 韓系奶霜感攝影"
+    },
+    "hk": {
+     "available": true,
+     "name": "Berry底片相機 - 韓系奶霜感攝影"
+    },
+    "gb": {
+     "available": true,
+     "name": "BerryFilm - Korean Style Cam"
+    },
+    "de": {
+     "available": true,
+     "name": "BerryFilm - Korean Style Cam"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4376,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1129523589",
+   "name": "DAZN: Stream Live Sports",
+   "developer": "DAZN Limited",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 7,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-09-11T08:27:56Z",
+   "age_days": 2967,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #6（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DAZN (ダゾーン) スポーツをライブ中継"
+    },
+    "kr": {
+     "available": true,
+     "name": "DAZN: Stream Live Sports"
+    },
+    "tw": {
+     "available": true,
+     "name": "DAZN (運動賽事直播 )"
+    },
+    "hk": {
+     "available": true,
+     "name": "DAZN (運動賽事直播 )"
+    },
+    "gb": {
+     "available": true,
+     "name": "DAZN: Stream Live Sports"
+    },
+    "de": {
+     "available": true,
+     "name": "DAZN Sport Live Stream"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478971501",
+     "name": "Football Live Match: Sports TV",
+     "developer": "Aleksandr Alekseev",
+     "releaseDate": "2024-03-19T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/football-live-match-sports-tv/id6478971501?uo=4",
+     "age_days": 951,
+     "name_overlap": 2
+    },
+    {
+     "id": "6746752729",
+     "name": "Football Live TV: Match Score",
+     "developer": "Ramesh Patel",
+     "releaseDate": "2025-06-11T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/football-live-tv-match-score/id6746752729?uo=4",
+     "age_days": 502,
+     "name_overlap": 1
+    },
+    {
+     "id": "6450192111",
+     "name": "FootyTV+ Live Football TV",
+     "developer": "HAN3 DIGITAL LTD",
+     "releaseDate": "2023-06-13T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/footytv-live-football-tv/id6450192111?uo=4",
+     "age_days": 1231,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Football Live Match: Sports TV、Football Live TV: Match Score、FootyTV+ Live Football TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T08:14:14Z",
+   "age_days": 5886,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #61（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2406,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2482,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3612,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "490179405",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-01-06T11:59:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "jp": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "kr": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "tw": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "hk": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "gb": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "de": {
+     "available": true,
+     "name": "Okta Verify"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-08-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "de": {
+     "available": true,
+     "name": "Zoom Workplace"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738114005",
+   "name": "同城约友-梦幻沉浸式交友新体验",
+   "developer": "新忠 袁",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #95（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "kr": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "tw": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "hk": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "gb": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    },
+    "de": {
+     "available": true,
+     "name": "同城约友-梦幻沉浸式交友新体验"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437582",
+   "name": "法语背单词 - 法语单词记忆工具",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-24T02:58:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "kr": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "tw": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "de": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6743828427",
+   "name": "蚂蚁阿福-蚂蚁旗下AI健康助手",
+   "developer": "Ant Yikang (Guangzhou) Information Technology Co., Ltd.",
+   "category": "医疗",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-07-16T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "阿福"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "蚂蚁阿福-蚂蚁旗下AI健康助手"
+    },
+    "kr": {
+     "available": true,
+     "name": "蚂蚁阿福-蚂蚁旗下AI健康助手"
+    },
+    "tw": {
+     "available": true,
+     "name": "AQ-螞蟻旗下 AI 健康助手"
+    },
+    "hk": {
+     "available": true,
+     "name": "AQ-螞蟻旗下 AI 健康助手"
+    },
+    "gb": {
+     "available": true,
+     "name": "阿福"
+    },
+    "de": {
+     "available": true,
+     "name": "蚂蚁阿福-蚂蚁旗下AI健康助手"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1401729613",
+   "name": "飞书 - 字节跳动旗下 AI 工作平台",
+   "developer": "Beijing Feishu Technology Co., Ltd.",
+   "category": "商务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2018-07-29T20:30:51-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #89（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6503676563",
+   "name": "即梦AI - 抖音旗下AI图片和视频工具",
+   "developer": "深圳市脸萌科技有限公司",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-08-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #95（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

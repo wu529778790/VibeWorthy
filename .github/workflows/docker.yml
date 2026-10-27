@@ -61,7 +61,21 @@ jobs:
           script: |
             IMAGE="ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]'):latest"
             CONTAINER="${{ github.event.repository.name }}"
-            SITE_DIR="/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index"
+            # 站点目录定位（2026-10-27）：1Panel 升级后 OpenResty 站点根从
+            #   /opt/1panel/apps/openresty/openresty/www/sites
+            # 迁到 /opt/1panel/www/sites。SITE_DIR 是 data/ 数据卷的挂载点，
+            # 路径写错不会报错，而是挂到空目录、页面「暂无数据」。
+            SITE_DIR=""
+            for candidate in \
+              /opt/1panel/www/sites/vibeworthy.shenzjd.com/index \
+              /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index; do
+              if [ -d "$candidate" ]; then SITE_DIR="$candidate"; break; fi
+            done
+            if [ -z "$SITE_DIR" ]; then
+              echo "FATAL: 找不到站点目录（1Panel 站点根可能又变了），拒绝部署，旧容器未动" >&2
+              exit 1
+            fi
+            echo "站点目录: $SITE_DIR"
             sudo docker pull "$IMAGE"
             sudo docker stop "$CONTAINER" || true
             sudo docker rm "$CONTAINER" || true

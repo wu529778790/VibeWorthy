@@ -53,8 +53,30 @@ jobs:
           username: ${{ secrets.DEPLOY_USER }}
           password: ${{ secrets.DEPLOY_PASSWORD }}
           script: |
-            sudo mkdir -p /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/data
-            sudo chown -R "$(id -u):$(id -g)" /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/data
+            set -e
+            # 站点目录定位（2026-10-27）：1Panel 升级后站点根迁到 /opt/1panel/www/sites。
+            # 这里的目录必须与下面 scp 的 target 完全一致，否则每天的数据会写进
+            # 另一个目录、站点页面「暂无数据」，而且全程不报错——所以不一致时
+            # 直接失败并提示同步修改，而不是自己挑一个继续跑。
+            SITE_DIR=""
+            for c in \
+              /opt/1panel/www/sites/vibeworthy.shenzjd.com/index \
+              /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index; do
+              if [ -d "$c" ]; then SITE_DIR="$c"; break; fi
+            done
+            if [ -z "$SITE_DIR" ]; then
+              echo "FATAL: 找不到 vibeworthy 站点目录（1Panel 站点根可能又变了）" >&2
+              exit 1
+            fi
+            echo "站点目录: $SITE_DIR"
+            EXPECTED="/opt/1panel/www/sites/vibeworthy.shenzjd.com/index"
+            if [ "$SITE_DIR" != "$EXPECTED" ]; then
+              echo "FATAL: 站点目录为 $SITE_DIR，与 scp target（$EXPECTED/data）不一致。" >&2
+              echo "       请同步更新本文件「Sync data to server」的 target 后再运行。" >&2
+              exit 1
+            fi
+            sudo mkdir -p "$SITE_DIR/data"
+            sudo chown -R "$(id -u):$(id -g)" "$SITE_DIR/data"
       - name: Sync data to server
         uses: appleboy/scp-action@v1
         with:
@@ -62,7 +84,7 @@ jobs:
           username: ${{ secrets.DEPLOY_USER }}
           password: ${{ secrets.DEPLOY_PASSWORD }}
           source: "data/*"
-          target: /opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/data
+          target: /opt/1panel/www/sites/vibeworthy.shenzjd.com/index/data
           strip_components: 1
           overwrite: true
       # 健康门禁放在数据提交/同步之后：不健康的当天数据照常发布（部分数据好过没有），

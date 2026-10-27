@@ -1,0 +1,900 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6814210373",
+   "name": "Auday - All-Day Watch Recorder",
+   "developer": "航江 郭",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": true,
+   "score": 5,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-10-01T07:00:00Z",
+   "age_days": 26,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Auday - Watch全天AI录音"
+    },
+    "jp": {
+     "available": true,
+     "name": "Auday - Watch録音とAIの振り返り"
+    },
+    "kr": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "tw": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "hk": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "gb": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1038369065",
+   "name": "Flo Cycle & Period Tracker",
+   "developer": "FLO HEALTH UK LIMITED",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-10-03T22:28:36Z",
+   "age_days": 4042,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Flo 经期日记-大姨妈助手、排卵期及安全期日历"
+    },
+    "jp": {
+     "available": true,
+     "name": "Flo｜生理管理・排卵日チェックカレンダー＆妊活サポート"
+    },
+    "kr": {
+     "available": true,
+     "name": "Flo-생리 주기 앱, 배란일 및 생리 달력, 임신"
+    },
+    "tw": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "hk": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Flo: Period & Cycle Health"
+    },
+    "de": {
+     "available": true,
+     "name": "Flo Perioden- & Zyklus-Tracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal News",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6053,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "493619333",
+   "name": "MLB",
+   "developer": "MLB",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-02-29T12:29:04Z",
+   "age_days": 5354,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "MLB"
+    },
+    "jp": {
+     "available": true,
+     "name": "MLB"
+    },
+    "kr": {
+     "available": true,
+     "name": "MLB"
+    },
+    "tw": {
+     "available": true,
+     "name": "MLB"
+    },
+    "hk": {
+     "available": true,
+     "name": "MLB"
+    },
+    "gb": {
+     "available": true,
+     "name": "MLB"
+    },
+    "de": {
+     "available": true,
+     "name": "MLB"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 433,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5901,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6537,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #77（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6181,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6748837351",
+   "name": "Moment Pro Camera II",
+   "developer": "Moment Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-11-14T08:00:00Z",
+   "age_days": 347,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Moment Pro Camera II"
+    },
+    "jp": {
+     "available": true,
+     "name": "Moment Pro Camera II"
+    },
+    "kr": {
+     "available": true,
+     "name": "Moment Pro Camera II"
+    },
+    "tw": {
+     "available": true,
+     "name": "Moment Pro Camera II"
+    },
+    "hk": {
+     "available": true,
+     "name": "Moment Pro Camera II"
+    },
+    "gb": {
+     "available": true,
+     "name": "Moment Pro Camera II"
+    },
+    "de": {
+     "available": true,
+     "name": "Moment Pro Camera II"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5585,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "395545555",
+   "name": "CVS Health",
+   "developer": "CVS Pharmacy",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-10-06T22:01:39Z",
+   "age_days": 5865,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1596807781",
+     "name": "Project Health Portal",
+     "developer": "Quilez and Associates Inc.",
+     "releaseDate": "2022-01-08T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/project-health-portal/id1596807781?uo=4",
+     "age_days": 1753,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Project Health Portal",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6525,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5388,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4092,
+     "name_overlap": 2
+    },
+    {
+     "id": "434613896",
+     "name": "Zomato: Food Delivery & Dining",
+     "developer": "Zomato Media Pvt. Ltd.",
+     "releaseDate": "2011-05-24T18:02:45Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/zomato-food-delivery-dining/id434613896?uo=4",
+     "age_days": 5635,
+     "name_overlap": 2
+    },
+    {
+     "id": "302920553",
+     "name": "Grubhub: Food Delivery",
+     "developer": "GrubHub.com",
+     "releaseDate": "2009-02-04T03:37:30Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/grubhub-food-delivery/id302920553?uo=4",
+     "age_days": 6474,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、Zomato: Food Delivery & Dining、Grubhub: Food Delivery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-15T22:21:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2825,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3918,
+     "name_overlap": 1
+    },
+    {
+     "id": "303113127",
+     "name": "PNC Mobile Banking",
+     "developer": "PNC Bank, N.A.",
+     "releaseDate": "2009-01-30T23:34:18Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/pnc-mobile-banking/id303113127?uo=4",
+     "age_days": 6479,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、PNC Mobile Banking",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "963152777",
+   "name": "帆书-「原樊登读书」精选好书，轻松阅读",
+   "developer": "Shanghai Soybean Network Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-02-17T20:59:27-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "帆书-通勤听书，高效读懂经典"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #89（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "帆书-原樊登读书"
+    },
+    "kr": {
+     "available": true,
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "帆书-听书读书讲书社区"
+    },
+    "gb": {
+     "available": true,
+     "name": "帆书-AI精讲，听遍经典智慧"
+    },
+    "de": {
+     "available": true,
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474479684",
+   "name": "Spark - Ren'Py 小说们",
+   "developer": "Devon Lewis",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-12-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #53（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spark - Ren'Py ノベルズ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spark - Ren'Py 소설들"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "de": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

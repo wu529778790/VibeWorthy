@@ -1,0 +1,935 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "587366035",
+   "name": "Picsart AI Photo Editor, Video",
+   "developer": "PicsArt, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-02T22:14:40Z",
+   "age_days": 5047,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Picsart 픽스아트 AI 사진 & 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "Picsart AI Photo Editor, Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Picsart: KI Bilder bearbeiten"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1489090374",
+     "name": "VivaCut - AI 专业级视频剪辑编辑软件",
+     "developer": "Hangzhou Quwei Technology Co., Ltd",
+     "releaseDate": "2019-11-28T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/vivacut-ai-%E4%B8%93%E4%B8%9A%E7%BA%A7%E8%A7%86%E9%A2%91%E5%89%AA%E8%BE%91%E7%BC%96%E8%BE%91%E8%BD%AF%E4%BB%B6/id1489090374?uo=4",
+     "age_days": 2526,
+     "name_overlap": 1
+    },
+    {
+     "id": "515094775",
+     "name": "Bazaart百色特：AI 设计和照片与视频编辑器",
+     "developer": "Bazaart Ltd.",
+     "releaseDate": "2012-04-06T02:05:10Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/bazaart%E7%99%BE%E8%89%B2%E7%89%B9-ai-%E8%AE%BE%E8%AE%A1%E5%92%8C%E7%85%A7%E7%89%87%E4%B8%8E%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8/id515094775?uo=4",
+     "age_days": 5318,
+     "name_overlap": 1
+    },
+    {
+     "id": "1635310187",
+     "name": "逗图相机 - 回忆小时候的样子，漫画头像生成，试发型发色",
+     "developer": "Bytenergy",
+     "releaseDate": "2022-07-27T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/%E9%80%97%E5%9B%BE%E7%9B%B8%E6%9C%BA-%E5%9B%9E%E5%BF%86%E5%B0%8F%E6%97%B6%E5%80%99%E7%9A%84%E6%A0%B7%E5%AD%90-%E6%BC%AB%E7%94%BB%E5%A4%B4%E5%83%8F%E7%94%9F%E6%88%90-%E8%AF%95%E5%8F%91%E5%9E%8B%E5%8F%91%E8%89%B2/id1635310187?uo=4",
+     "age_days": 1554,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：VivaCut - AI 专业级视频剪辑编辑软件、Bazaart百色特：AI 设计和照片与视频编辑器、逗图相机 - 回忆小时候的样子，漫画头像生成，试发型发色",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T07:00:00Z",
+   "age_days": 765,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 135,
+     "name_overlap": 1
+    },
+    {
+     "id": "6761990656",
+     "name": "FastDrama: Stream Short Dramas",
+     "developer": "NSI INTERNET SERVIS HIZMETLERI BILGISAYAR ELEKTRONIK ITHALAT IHRACAT TICARET LTD STI",
+     "releaseDate": "2026-05-11T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fastdrama-stream-short-dramas/id6761990656?uo=4",
+     "age_days": 170,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503421271",
+     "name": "Vigloo - Premier Short Dramas",
+     "developer": "Spoonlabs, Inc.",
+     "releaseDate": "2024-06-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
+     "age_days": 850,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box、FastDrama: Stream Short Dramas、Vigloo - Premier Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6754315964",
+   "name": "Plezy: Media Server Client",
+   "developer": "Edvard Wikhall",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-10-30T07:00:00Z",
+   "age_days": 363,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #60（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "jp": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "kr": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "tw": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "hk": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "gb": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "de": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6777792345",
+   "name": "Blueprint 4-Track",
+   "developer": "MAX B HELGEMO",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-07-17T07:00:00Z",
+   "age_days": 103,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #70（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "jp": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "de": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "459313476",
+   "name": "Tenuto",
+   "developer": "musictheory.net",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-08-30T20:12:52Z",
+   "age_days": 5538,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "de": {
+     "available": true,
+     "name": "Tenuto"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5664,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "327963391",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "age_days": 6269,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "de": {
+     "available": true,
+     "name": "Pedi STAT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 434,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1255382005",
+     "name": "Live US Radio FM Stations - United of America USA",
+     "developer": "Thanh Nguyen",
+     "releaseDate": "2017-07-06T17:41:25Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/live-us-radio-fm-stations-united-of-america-usa/id1255382005?uo=4",
+     "age_days": 3401,
+     "name_overlap": 1
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5902,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Live US Radio FM Stations - United of America USA、Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "500003565",
+   "name": "Ticketmaster－Buy, Sell Tickets",
+   "developer": "Ticketmaster",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-02-23T02:09:55Z",
+   "age_days": 5361,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Ticketmaster－Buy, Sell Tickets"
+    },
+    "de": {
+     "available": true,
+     "name": "Ticketmaster - Tickets kaufen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "932337449",
+     "name": "TicketSwap: Buy & Sell Tickets",
+     "developer": "TicketSwap B.V.",
+     "releaseDate": "2014-11-18T11:25:39Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/ticketswap-buy-sell-tickets/id932337449?uo=4",
+     "age_days": 4362,
+     "name_overlap": 3
+    },
+    {
+     "id": "582790430",
+     "name": "SeatGeek - Buy Event Tickets",
+     "developer": "SeatGeek, Inc.",
+     "releaseDate": "2012-12-10T20:44:33Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/seatgeek-buy-event-tickets/id582790430?uo=4",
+     "age_days": 5070,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：TicketSwap: Buy & Sell Tickets、SeatGeek - Buy Event Tickets",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1556928106",
+   "name": "Posh – Create & Find Events",
+   "developer": "Posh Group Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-03-31T07:00:00Z",
+   "age_days": 2037,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Posh – Create & Find Events"
+    },
+    "kr": {
+     "available": true,
+     "name": "Posh – Create & Find Events"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "Posh – Create & Find Events"
+    },
+    "gb": {
+     "available": true,
+     "name": "Posh – Create & Find Events"
+    },
+    "de": {
+     "available": true,
+     "name": "Posh – Create & Find Events"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾",
+   "missing_regions": [
+    "cn",
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 849,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy",
+   "developer": "Mobile Jump Pte Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-05-15T11:50:11Z",
+   "age_days": 3088,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VPN Super Unlimited 無制限 高速 安全"
+    },
+    "kr": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "gb": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    },
+    "de": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6470965257",
+     "name": "绿叶加速器-VPN全球网络加速",
+     "developer": "NewMoDeng",
+     "releaseDate": "2023-12-19T08:00:00Z",
+     "genre": "Productivity",
+     "genre_id": "6007",
+     "url": "https://apps.apple.com/cn/app/%E7%BB%BF%E5%8F%B6%E5%8A%A0%E9%80%9F%E5%99%A8-vpn%E5%85%A8%E7%90%83%E7%BD%91%E7%BB%9C%E5%8A%A0%E9%80%9F/id6470965257?uo=4",
+     "age_days": 1044,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：绿叶加速器-VPN全球网络加速",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6744356917",
+   "name": "开局五个亿-超现实模拟经营真人互动影游",
+   "developer": "TIANJIN KUNYU TECHNOLOGY CO LTD",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-08-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #62（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "kr": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "tw": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "hk": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "gb": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "de": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6803383251",
+   "name": "薪动-实时薪资",
+   "developer": "林海 王",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-08-23T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "薪动-实时薪资"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #80（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "薪动-实时薪资"
+    },
+    "kr": {
+     "available": true,
+     "name": "薪动-实时薪资"
+    },
+    "tw": {
+     "available": true,
+     "name": "薪动-实时薪资"
+    },
+    "hk": {
+     "available": true,
+     "name": "薪动-实时薪资"
+    },
+    "gb": {
+     "available": true,
+     "name": "薪动-实时薪资"
+    },
+    "de": {
+     "available": true,
+     "name": "薪动-实时薪资"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738342400",
+   "name": "Tampermonkey",
+   "developer": "Jan Biniok",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "de": {
+     "available": true,
+     "name": "Tampermonkey"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

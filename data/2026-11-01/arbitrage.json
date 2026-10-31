@@ -1,0 +1,1016 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "887914690",
+   "name": "Feeld: Open & Curious Dating",
+   "developer": "Feeld Ltd",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-06-29T05:07:31Z",
+   "age_days": 4507,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "jp": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "kr": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "tw": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "de": {
+     "available": true,
+     "name": "Feeld: Offenes Dating App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：香港",
+   "missing_regions": [
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449893235",
+   "name": "Earthquake Network",
+   "developer": "Futura Innovation SRL",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-06-05T12:39:10Z",
+   "age_days": 2705,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #67（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "jp": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "kr": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "tw": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "hk": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "gb": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "de": {
+     "available": true,
+     "name": "Earthquake Network"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1396698319",
+   "name": "Necrophonic",
+   "developer": "chris rogers",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-07-25T05:43:03Z",
+   "age_days": 3020,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "jp": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "kr": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "tw": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "hk": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "gb": {
+     "available": true,
+     "name": "Necrophonic"
+    },
+    "de": {
+     "available": true,
+     "name": "Necrophonic"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2818,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739154126",
+     "name": "WeatherFront - Radar & Models",
+     "developer": "WeatherFront LLC",
+     "releaseDate": "2025-05-03T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherfront-radar-models/id6739154126?uo=4",
+     "age_days": 546,
+     "name_overlap": 0
+    },
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 659,
+     "name_overlap": 0
+    },
+    {
+     "id": "1644911162",
+     "name": "天气雷达 · Weather Radar",
+     "developer": "Aviator Assistant LLC",
+     "releaseDate": "2023-05-23T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E6%B0%94%E9%9B%B7%E8%BE%BE-weather-radar/id1644911162?uo=4",
+     "age_days": 1257,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WeatherFront - Radar & Models、MyRadar Live NWS Weather Radar、天气雷达 · Weather Radar",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6742177802",
+   "name": "New York Road Runners",
+   "developer": "New York Road Runners, Inc.",
+   "category": "Sports",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-02-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #47（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "New York Road Runners"
+    },
+    "jp": {
+     "available": true,
+     "name": "New York Road Runners"
+    },
+    "kr": {
+     "available": true,
+     "name": "New York Road Runners"
+    },
+    "tw": {
+     "available": true,
+     "name": "New York Road Runners"
+    },
+    "hk": {
+     "available": true,
+     "name": "New York Road Runners"
+    },
+    "gb": {
+     "available": true,
+     "name": "New York Road Runners"
+    },
+    "de": {
+     "available": true,
+     "name": "New York Road Runners"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "336860594",
+   "name": "Victoria's Secret—Bras & More",
+   "developer": "Victoria's Secret",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-11-02T20:48:23-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #62（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1581473888",
+     "name": "Juicy Couture",
+     "developer": "Juicy Couture",
+     "releaseDate": "2021-09-03T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/juicy-couture/id1581473888?uo=4",
+     "age_days": 1884,
+     "name_overlap": 0
+    },
+    {
+     "id": "1446565964",
+     "name": "Oh Polly - Clothing & Fashion",
+     "developer": "Oh Polly Ltd",
+     "releaseDate": "2020-01-27T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/oh-polly-clothing-fashion/id1446565964?uo=4",
+     "age_days": 2469,
+     "name_overlap": 0
+    },
+    {
+     "id": "1367363988",
+     "name": "Fashion Nova: Trendy Shopping",
+     "developer": "Fashion Nova Inc.",
+     "releaseDate": "2018-05-11T22:18:40Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/fashion-nova-trendy-shopping/id1367363988?uo=4",
+     "age_days": 3095,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Juicy Couture、Oh Polly - Clothing & Fashion、Fashion Nova: Trendy Shopping",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "487922291",
+   "name": "Eventbrite",
+   "developer": "Eventbrite",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-12-18T11:03:15-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #68（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Eventbrite"
+    },
+    "jp": {
+     "available": true,
+     "name": "Eventbrite"
+    },
+    "kr": {
+     "available": true,
+     "name": "Eventbrite"
+    },
+    "tw": {
+     "available": true,
+     "name": "Eventbrite"
+    },
+    "hk": {
+     "available": true,
+     "name": "Eventbrite"
+    },
+    "gb": {
+     "available": true,
+     "name": "Eventbrite"
+    },
+    "de": {
+     "available": true,
+     "name": "Eventbrite"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #70（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "The Roku App (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO Remote (Official)",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-20T23:41:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #75（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #77（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 245,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355737",
+     "name": "OMNI Driver",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-21T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-driver/id6738355737?uo=4",
+     "age_days": 709,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355704",
+     "name": "OMNI Taxi - San Francisco Bay",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-19T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-taxi-san-francisco-bay/id6738355704?uo=4",
+     "age_days": 711,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Hackney: Compare Rideshares、OMNI Driver、OMNI Taxi - San Francisco Bay",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1605170923",
+   "name": "GoWish - Your Digital Wishlist",
+   "developer": "Onskeskyen ApS",
+   "category": "Lifestyle",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-04-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "jp": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "kr": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "tw": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "hk": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "gb": {
+     "available": true,
+     "name": "GoWish - Your Digital Wishlist"
+    },
+    "de": {
+     "available": true,
+     "name": "GoWish"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "297430070",
+   "name": "Target: Shop. Style. Save.",
+   "developer": "Target",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2008-11-24T17:35:22-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5463,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758069512",
+     "name": "Ship2Target",
+     "developer": "Fidel Jongo Kitio",
+     "releaseDate": "2026-02-19T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/ship2target/id6758069512?uo=4",
+     "age_days": 254,
+     "name_overlap": 0
+    },
+    {
+     "id": "686483021",
+     "name": "THE ICONIC – Fashion Shopping",
+     "developer": "Internet Services Australia 1 Pty Limited",
+     "releaseDate": "2013-09-09T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/the-iconic-fashion-shopping/id686483021?uo=4",
+     "age_days": 4800,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Ship2Target、THE ICONIC – Fashion Shopping",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1619030760",
+   "name": "zeta: AI Chat, Story, Play",
+   "developer": "Scatter Lab, Inc.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-05-30T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "jp": {
+     "available": true,
+     "name": "zeta - AIキャラ・あなたの推しとロールプレイチャット"
+    },
+    "kr": {
+     "available": true,
+     "name": "제타(zeta) - 상상이 현실이 되는 AI 채팅"
+    },
+    "tw": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "hk": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "gb": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    },
+    "de": {
+     "available": true,
+     "name": "zeta: AI Chat, Story, Play"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6751181562",
+     "name": "Stream TV+",
+     "developer": "Morgan Rai",
+     "releaseDate": "2025-08-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/stream-tv/id6751181562?uo=4",
+     "age_days": 438,
+     "name_overlap": 2
+    },
+    {
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 999,
+     "name_overlap": 2
+    },
+    {
+     "id": "333647776",
+     "name": "TV Guide: Streaming & Live TV",
+     "developer": "TV Guide",
+     "releaseDate": "2021-01-13T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/tv-guide-streaming-live-tv/id333647776?uo=4",
+     "age_days": 2117,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Stream TV+、Originals for Peacock TV、TV Guide: Streaming & Live TV",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1129523589",
+   "name": "DAZN: Stream Live Sports",
+   "developer": "DAZN Limited",
+   "category": "Sports",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-09-11T01:27:56-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DAZN (ダゾーン) スポーツをライブ中継"
+    },
+    "kr": {
+     "available": true,
+     "name": "DAZN: Stream Live Sports"
+    },
+    "tw": {
+     "available": true,
+     "name": "DAZN (運動賽事直播 )"
+    },
+    "hk": {
+     "available": true,
+     "name": "DAZN (運動賽事直播 )"
+    },
+    "gb": {
+     "available": true,
+     "name": "DAZN: Stream Live Sports"
+    },
+    "de": {
+     "available": true,
+     "name": "DAZN Sport Live Stream"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478971501",
+     "name": "Football Live Match: Sports TV",
+     "developer": "Aleksandr Alekseev",
+     "releaseDate": "2024-03-19T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/football-live-match-sports-tv/id6478971501?uo=4",
+     "age_days": 956,
+     "name_overlap": 2
+    },
+    {
+     "id": "6746752729",
+     "name": "Football Live TV: Match Score",
+     "developer": "Ramesh Patel",
+     "releaseDate": "2025-06-11T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/football-live-tv-match-score/id6746752729?uo=4",
+     "age_days": 507,
+     "name_overlap": 1
+    },
+    {
+     "id": "6450192111",
+     "name": "FootyTV+ Live Football TV",
+     "developer": "HAN3 DIGITAL LTD",
+     "releaseDate": "2023-06-13T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/footytv-live-football-tv/id6450192111?uo=4",
+     "age_days": 1236,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Football Live Match: Sports TV、Football Live TV: Match Score、FootyTV+ Live Football TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

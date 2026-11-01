@@ -1,0 +1,282 @@
+{
+ "window_hours": 24,
+ "min_points": 3,
+ "scanned": 110,
+ "items": [
+  {
+   "id": "50326821",
+   "name": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+   "url": "https://hackerbooks.org",
+   "hn_url": "https://news.ycombinator.com/item?id=50326821",
+   "author": "roansh",
+   "points": 779,
+   "comments": 162,
+   "created_at": "2026-11-01T15:58:28Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50325253",
+   "name": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
+   "url": "https://github.com/ivankovic/omnidiff",
+   "hn_url": "https://news.ycombinator.com/item?id=50325253",
+   "author": "FabCH",
+   "points": 129,
+   "comments": 37,
+   "created_at": "2026-11-01T13:02:30Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50321522",
+   "name": "Show HN: BBRouter – Ben Eater's 8-bit computer, simulated on 3D breadboards",
+   "url": "https://bbrouter.com/bbrouter/ben-eater-sap-1",
+   "hn_url": "https://news.ycombinator.com/item?id=50321522",
+   "author": "creack",
+   "points": 48,
+   "comments": 10,
+   "created_at": "2026-11-01T00:10:30Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50321663",
+   "name": "Show HN: Vela, a New Linux Desktop Environment",
+   "url": "https://velade.org/blog/vela-0-1/",
+   "hn_url": "https://news.ycombinator.com/item?id=50321663",
+   "author": "BrandoDev_it",
+   "points": 12,
+   "comments": 14,
+   "created_at": "2026-11-01T00:36:10Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50327582",
+   "name": "Show HN: A browser game where you navigate home to Earth using pulsars",
+   "url": "https://lightyears-home.pages.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=50327582",
+   "author": "gagarwal123",
+   "points": 5,
+   "comments": 0,
+   "created_at": "2026-11-01T17:19:55Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50325296",
+   "name": "Show HN: Egres, A Postgres-compatible database for heavy, multi-tenant workloads",
+   "url": "https://manishrjain.com/egres/",
+   "hn_url": "https://news.ycombinator.com/item?id=50325296",
+   "author": "mrjn",
+   "points": 5,
+   "comments": 1,
+   "created_at": "2026-11-01T13:07:16Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50322886",
+   "name": "Show HN: Multi-Layer ASCII Art",
+   "url": "https://typeart.mitpit.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50322886",
+   "author": "MitPitt",
+   "points": 5,
+   "comments": 1,
+   "created_at": "2026-11-01T05:11:28Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50326850",
+   "name": "Show HN: PewPewPew – Multiplayer Asteroids with deterministic rollback at 60hz",
+   "url": "https://pewpewpew.io/",
+   "hn_url": "https://news.ycombinator.com/item?id=50326850",
+   "author": "Benjaminsen",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-11-01T16:02:24Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50322757",
+   "name": "Show HN: Create a Dumbphone on Android",
+   "url": "https://beeswax.getflourish.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=50322757",
+   "author": "privacyishuman",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-11-01T04:39:54Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50330601",
+   "name": "Show HN: CheckOwners to find your repo's hidden single points of failure",
+   "url": "https://github.com/smusali/checkOwners",
+   "hn_url": "https://news.ycombinator.com/item?id=50330601",
+   "author": "smusali",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T22:29:45Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50329627",
+   "name": "Show HN: Quarter – A TUI launcher to browse, search and launch your games",
+   "url": "https://github.com/stronxyo/quarter",
+   "hn_url": "https://news.ycombinator.com/item?id=50329627",
+   "author": "stronxyo",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T20:40:43Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50329086",
+   "name": "Show HN: Jik – a self-hosted language using region-based memory management",
+   "url": "https://github.com/jik-lang/jik",
+   "hn_url": "https://news.ycombinator.com/item?id=50329086",
+   "author": "scorched_soy",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T19:51:54Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50327900",
+   "name": "Show HN: Hacker News – HackerBooks, but for all the posts on HN",
+   "url": "https://news.ycombinator.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50327900",
+   "author": "techscruggs",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T17:53:58Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50326635",
+   "name": "Show HN: Sweet-search – local code search for agents (5–33% cheaper runs)",
+   "url": "https://github.com/mrsladoje/sweet-search",
+   "hn_url": "https://news.ycombinator.com/item?id=50326635",
+   "author": "mrsladoje",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T15:36:02Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50326217",
+   "name": "Show HN: Jumble, a Word Game",
+   "url": "https://www.quizingo.app/jumble",
+   "hn_url": "https://news.ycombinator.com/item?id=50326217",
+   "author": "coder97",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-11-01T14:48:41Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50325860",
+   "name": "Show HN: When a CEO buys their stock, does it beat the S&P 500? Check any trade",
+   "url": "https://www.insiderprint.com/spy-mode",
+   "hn_url": "https://news.ycombinator.com/item?id=50325860",
+   "author": "insiderprint",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-11-01T14:09:04Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50325595",
+   "name": "Show HN: Breath of the Wild's Hyrule digital diorama",
+   "url": "https://legendofhyrule.com/map/",
+   "hn_url": "https://news.ycombinator.com/item?id=50325595",
+   "author": "jsomau",
+   "points": 3,
+   "comments": 2,
+   "created_at": "2026-11-01T13:39:38Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50325252",
+   "name": "Show HN: Learn to beatmatch on Winamp-skinned decks (vibe-coded, desktop only)",
+   "url": "https://bit-cheer.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50325252",
+   "author": "fi3",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T13:02:20Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50324087",
+   "name": "Show HN: HackerTube by Andrej Karpathy",
+   "url": "https://hackertube.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=50324087",
+   "author": "paaloeye",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-11-01T10:00:00Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50323694",
+   "name": "Show HN: Geop – Open-source Nurbs CAD with MCP (MicroDuck example)",
+   "url": "https://app.geop-cad.dev/?example=duck",
+   "hn_url": "https://news.ycombinator.com/item?id=50323694",
+   "author": "TobiasJacob",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T08:40:45Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50323266",
+   "name": "Show HN: Janet LSP with VS Code Extension",
+   "url": "https://marketplace.visualstudio.com/items?itemName=kulkarniniraj.yajlsp",
+   "hn_url": "https://news.ycombinator.com/item?id=50323266",
+   "author": "kulkarniniraj",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T06:52:46Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50322277",
+   "name": "Show HN: Show HN: Fig and Verse – daily Bible puzzles and trivia",
+   "url": "https://figandverse.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50322277",
+   "author": "connctdev",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T02:42:30Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50322013",
+   "name": "Show HN: Make Python Great Again – Free tools and desktop apps built with Python",
+   "url": "https://pythongreatagain.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50322013",
+   "author": "elharakimm",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-11-01T01:45:24Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50321911",
+   "name": "Show HN: Analog Video Feedback Fractals",
+   "url": "https://www.youtube.com/watch?v=znkzM9-FVzw",
+   "hn_url": "https://news.ycombinator.com/item?id=50321911",
+   "author": "i2pi",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T01:25:24Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50321554",
+   "name": "Show HN: Bobby – Over Engineering PR Reviews",
+   "url": "https://bobby.viraj.computer/",
+   "hn_url": "https://news.ycombinator.com/item?id=50321554",
+   "author": "angrybayblade",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-01T00:15:39Z",
+   "source": "show_hn"
+  }
+ ]
+}

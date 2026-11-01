@@ -1,0 +1,959 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "389781154",
+   "name": "NFL",
+   "developer": "NFL Enterprises LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-09-10T02:13:00Z",
+   "age_days": 5896,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #69（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NFL"
+    },
+    "jp": {
+     "available": true,
+     "name": "NFL"
+    },
+    "kr": {
+     "available": true,
+     "name": "NFL"
+    },
+    "tw": {
+     "available": true,
+     "name": "NFL"
+    },
+    "hk": {
+     "available": true,
+     "name": "NFL"
+    },
+    "gb": {
+     "available": true,
+     "name": "NFL"
+    },
+    "de": {
+     "available": true,
+     "name": "NFL"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "426826309",
+   "name": "Strava: Run, Bike, Walk",
+   "developer": "Strava, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-03-24T06:41:32Z",
+   "age_days": 5701,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Strava: ランニング、ライド、ハイキング"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "hk": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "gb": {
+     "available": true,
+     "name": "Strava: Run, Bike, Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "Strava: Laufen & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6792856589",
+     "name": "Vayra: Run, Bike, Walk",
+     "developer": "Tanveer Dhaliwal",
+     "releaseDate": "2026-08-12T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/vayra-run-bike-walk/id6792856589?uo=4",
+     "age_days": 81,
+     "name_overlap": 3
+    },
+    {
+     "id": "6760733176",
+     "name": "RideMeter: Bike, Run & Walk",
+     "developer": "Tuan Hwing",
+     "releaseDate": "2026-03-22T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/ridemeter-bike-run-walk/id6760733176?uo=4",
+     "age_days": 224,
+     "name_overlap": 3
+    },
+    {
+     "id": "1490975634",
+     "name": "Cadence: Bike & Run Tracker",
+     "developer": "Seven Bold",
+     "releaseDate": "2020-05-20T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/cadence-bike-run-tracker/id1490975634?uo=4",
+     "age_days": 2356,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：Vayra: Run, Bike, Walk、RideMeter: Bike, Run & Walk、Cadence: Bike & Run Tracker",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "550221096",
+   "name": "STARZ",
+   "developer": "Starz Entertainment, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-10-01T07:00:00Z",
+   "age_days": 5144,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1488739001",
+     "name": "aha - 100% Local Entertainment",
+     "developer": "Arha Media and Broadcasting Pvt Ltd",
+     "releaseDate": "2019-12-31T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/aha-100-local-entertainment/id1488739001?uo=4",
+     "age_days": 2497,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2729,
+     "name_overlap": 0
+    },
+    {
+     "id": "533055404",
+     "name": "夜星 (Night Stars)",
+     "developer": "Oscar Tsang",
+     "releaseDate": "2012-07-29T00:28:24Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%9C%E6%98%9F-night-stars/id533055404?uo=4",
+     "age_days": 5208,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：aha - 100% Local Entertainment、视频、夜星 (Night Stars)",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 438,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #75（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5906,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "960804043",
+   "name": "LineLeap",
+   "developer": "LineLeap",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-02-04T18:38:31Z",
+   "age_days": 4288,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "LineLeap"
+    },
+    "jp": {
+     "available": true,
+     "name": "LineLeap"
+    },
+    "kr": {
+     "available": true,
+     "name": "LineLeap"
+    },
+    "tw": {
+     "available": true,
+     "name": "LineLeap"
+    },
+    "hk": {
+     "available": true,
+     "name": "LineLeap"
+    },
+    "gb": {
+     "available": true,
+     "name": "LineLeap"
+    },
+    "de": {
+     "available": true,
+     "name": "LineLeap"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6749303003",
+   "name": "WayShot:Aesthetic Photo Editor",
+   "developer": "Romangic Lab LLC",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "WayShot:Aesthetic Photo Editor"
+    },
+    "kr": {
+     "available": true,
+     "name": "WayShot:Aesthetic Photo Editor"
+    },
+    "tw": {
+     "available": true,
+     "name": "WayShot:Aesthetic Photo Editor"
+    },
+    "hk": {
+     "available": true,
+     "name": "WayShot:Aesthetic Photo Editor"
+    },
+    "gb": {
+     "available": true,
+     "name": "WayShot:Aesthetic Photo Editor"
+    },
+    "de": {
+     "available": true,
+     "name": "WayShot:Aesthetic Photo Editor"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1393061654",
+     "name": "Tezza: Aesthetic Photo Editor",
+     "developer": "Tezza App LLC",
+     "releaseDate": "2018-07-07T11:44:46Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/tezza-aesthetic-photo-editor/id1393061654?uo=4",
+     "age_days": 3039,
+     "name_overlap": 3
+    },
+    {
+     "id": "6757448890",
+     "name": "Pecra: Digital Camera Effect",
+     "developer": "PECRAS Technologies Inc.",
+     "releaseDate": "2026-01-17T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/pecra-digital-camera-effect/id6757448890?uo=4",
+     "age_days": 288,
+     "name_overlap": 0
+    },
+    {
+     "id": "1325756279",
+     "name": "Prequel: 照片 处理、图像 编辑器 & 特效果",
+     "developer": "Prequel Inc.",
+     "releaseDate": "2018-03-29T04:36:29Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/prequel-%E7%85%A7%E7%89%87-%E5%A4%84%E7%90%86-%E5%9B%BE%E5%83%8F-%E7%BC%96%E8%BE%91%E5%99%A8-%E7%89%B9%E6%95%88%E6%9E%9C/id1325756279?uo=4",
+     "age_days": 3139,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Tezza: Aesthetic Photo Editor、Pecra: Digital Camera Effect、Prequel: 照片 处理、图像 编辑器 & 特效果",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6768240254",
+   "name": "FreeDrama: Watch Short Stories",
+   "developer": "Kuku Technologies Limited",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-06-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "jp": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "kr": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "tw": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "hk": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "gb": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "de": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "878577184",
+   "name": "SHEIN - Shopping Online",
+   "developer": "ROADGET BUSINESS PTE. LTD.",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-05-19T20:45:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "SHEIN - オンラインショッピング"
+    },
+    "kr": {
+     "available": true,
+     "name": "SHEIN - 온라인 쇼핑"
+    },
+    "tw": {
+     "available": true,
+     "name": "SHEIN購物：線上購物"
+    },
+    "hk": {
+     "available": true,
+     "name": "SHEIN購物：線上購物"
+    },
+    "gb": {
+     "available": true,
+     "name": "SHEIN-Shopping Online"
+    },
+    "de": {
+     "available": true,
+     "name": "SHEIN - Shopping Online"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1457958492",
+     "name": "Meesho: Online Shopping",
+     "developer": "Meesho Inc.",
+     "releaseDate": "2019-10-22T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/meesho-online-shopping/id1457958492?uo=4",
+     "age_days": 2567,
+     "name_overlap": 2
+    },
+    {
+     "id": "978058048",
+     "name": "Daraz Online Shopping App",
+     "developer": "Daraz DMCC",
+     "releaseDate": "2015-05-20T17:53:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/daraz-online-shopping-app/id978058048?uo=4",
+     "age_days": 4183,
+     "name_overlap": 2
+    },
+    {
+     "id": "624639017",
+     "name": "ZALORA-Online Fashion Shopping",
+     "developer": "Zalora South East Asia Pte Ltd.",
+     "releaseDate": "2014-08-27T09:51:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zalora-online-fashion-shopping/id624639017?uo=4",
+     "age_days": 4449,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Meesho: Online Shopping、Daraz Online Shopping App、ZALORA-Online Fashion Shopping",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760255621",
+   "name": "Race Recorder",
+   "developer": "晟豪 李",
+   "category": "体育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-04-06T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Race Recorder Track Club"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #48（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Race Recorder サーキット記録"
+    },
+    "kr": {
+     "available": true,
+     "name": "Race Recorder 서킷 기록"
+    },
+    "tw": {
+     "available": true,
+     "name": "Race Recorder 賽道記錄"
+    },
+    "hk": {
+     "available": true,
+     "name": "Race Recorder 賽道記錄"
+    },
+    "gb": {
+     "available": true,
+     "name": "Race Recorder Track Club"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746705608",
+   "name": "AutoSnore: 鼾声记录器",
+   "developer": "Tantsissa",
+   "category": "医疗",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSnore: いびきレコーダー"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSnore: 코골이 녹음기"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSnore: Schnarch-Rekorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6747717070",
+   "name": "VoidLink",
+   "developer": "伟敏 张",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2025-07-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "VoidLink"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1080235640",
+   "name": "CNU - 顶尖视觉精选",
+   "developer": "淮 宋",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-02-16T18:04:57-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CNU - 顶尖视觉精选"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "CNU - 顶尖视觉精选"
+    },
+    "kr": {
+     "available": true,
+     "name": "CNU - 顶尖视觉精选"
+    },
+    "tw": {
+     "available": true,
+     "name": "CNU - 顶尖视觉精选"
+    },
+    "hk": {
+     "available": true,
+     "name": "CNU - 顶尖视觉精选"
+    },
+    "gb": {
+     "available": true,
+     "name": "CNU - 顶尖视觉精选"
+    },
+    "de": {
+     "available": true,
+     "name": "CNU - 顶尖视觉精选"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6763889843",
+   "name": "爱日历",
+   "developer": "天从 何",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-04-28T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "kr": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "tw": {
+     "available": true,
+     "name": "愛日曆"
+    },
+    "hk": {
+     "available": true,
+     "name": "愛日曆"
+    },
+    "gb": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "de": {
+     "available": true,
+     "name": "爱日历"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1477031443",
+   "name": "抖音极速版",
+   "developer": "Beijing Douyin Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-05-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #90（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

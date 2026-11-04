@@ -1,0 +1,1084 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "587366035",
+   "name": "Picsart AI Photo Editor, Video",
+   "developer": "PicsArt, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-02T22:14:40Z",
+   "age_days": 5053,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Picsart 픽스아트 AI 사진 & 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "Picsart圖片視頻編輯工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "Picsart AI Photo Editor, Video"
+    },
+    "de": {
+     "available": true,
+     "name": "Picsart: KI Bilder bearbeiten"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "515094775",
+     "name": "Bazaart百色特：AI 设计和照片与视频编辑器",
+     "developer": "Bazaart Ltd.",
+     "releaseDate": "2012-04-06T02:05:10Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/bazaart%E7%99%BE%E8%89%B2%E7%89%B9-ai-%E8%AE%BE%E8%AE%A1%E5%92%8C%E7%85%A7%E7%89%87%E4%B8%8E%E8%A7%86%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8/id515094775?uo=4",
+     "age_days": 5324,
+     "name_overlap": 1
+    },
+    {
+     "id": "1470373330",
+     "name": "Remini - 人工智能修图",
+     "developer": "BENDING SPOONS OPERATIONS SPA",
+     "releaseDate": "2023-06-11T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/remini-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BF%AE%E5%9B%BE/id1470373330?uo=4",
+     "age_days": 1241,
+     "name_overlap": 0
+    },
+    {
+     "id": "1635310187",
+     "name": "逗图相机 - 回忆小时候的样子，漫画头像生成，试发型发色",
+     "developer": "Bytenergy",
+     "releaseDate": "2022-07-27T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/%E9%80%97%E5%9B%BE%E7%9B%B8%E6%9C%BA-%E5%9B%9E%E5%BF%86%E5%B0%8F%E6%97%B6%E5%80%99%E7%9A%84%E6%A0%B7%E5%AD%90-%E6%BC%AB%E7%94%BB%E5%A4%B4%E5%83%8F%E7%94%9F%E6%88%90-%E8%AF%95%E5%8F%91%E5%9E%8B%E5%8F%91%E8%89%B2/id1635310187?uo=4",
+     "age_days": 1560,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Bazaart百色特：AI 设计和照片与视频编辑器、Remini - 人工智能修图、逗图相机 - 回忆小时候的样子，漫画头像生成，试发型发色",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 855,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1038369065",
+   "name": "Flo Cycle & Period Tracker",
+   "developer": "FLO HEALTH UK LIMITED",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-10-03T22:28:36Z",
+   "age_days": 4049,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Flo 经期日记-大姨妈助手、排卵期及安全期日历"
+    },
+    "jp": {
+     "available": true,
+     "name": "Flo｜生理管理・排卵日チェックカレンダー＆妊活サポート"
+    },
+    "kr": {
+     "available": true,
+     "name": "Flo-생리 주기 앱, 배란일 및 생리 달력, 임신"
+    },
+    "tw": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "hk": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Flo: Period & Cycle Health"
+    },
+    "de": {
+     "available": true,
+     "name": "Flo Perioden- & Zyklus-Tracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2342,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1134,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #42（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6781877642",
+     "name": "Playful Rewards - Earn Money",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2026-07-07T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/playful-rewards-earn-money/id6781877642?uo=4",
+     "age_days": 119,
+     "name_overlap": 3
+    },
+    {
+     "id": "6743372884",
+     "name": "Fast Cash Farkle: Earn Rewards",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2025-03-26T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fast-cash-farkle-earn-rewards/id6743372884?uo=4",
+     "age_days": 587,
+     "name_overlap": 2
+    },
+    {
+     "id": "6738025472",
+     "name": "BoostPlay: Real Money Games",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2024-11-11T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/boostplay-real-money-games/id6738025472?uo=4",
+     "age_days": 722,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Playful Rewards - Earn Money、Fast Cash Farkle: Earn Rewards、BoostPlay: Real Money Games",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "284862083",
+   "name": "NYTimes: US and World News",
+   "developer": "The New York Times Company",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-01-31T08:00:00Z",
+   "age_days": 2833,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #57（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NYTimes: US and World News"
+    },
+    "kr": {
+     "available": true,
+     "name": "NYTimes: US and World News"
+    },
+    "tw": {
+     "available": true,
+     "name": "NYTimes: US and World News"
+    },
+    "hk": {
+     "available": true,
+     "name": "NYTimes: US and World News"
+    },
+    "gb": {
+     "available": true,
+     "name": "NYTimes: Breaking World News"
+    },
+    "de": {
+     "available": true,
+     "name": "NYTimes: US and World News"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "409128287",
+     "name": "The Guardian - UK & World News",
+     "developer": "Guardian News and Media Limited",
+     "releaseDate": "2014-08-07T12:29:40Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/the-guardian-uk-world-news/id409128287?uo=4",
+     "age_days": 4471,
+     "name_overlap": 2
+    },
+    {
+     "id": "664459597",
+     "name": "US Political News: Government",
+     "developer": "Loyal Foundry, Inc.",
+     "releaseDate": "2013-07-01T19:42:56Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/us-political-news-government/id664459597?uo=4",
+     "age_days": 4873,
+     "name_overlap": 2
+    },
+    {
+     "id": "331786748",
+     "name": "CNN: Live & Breaking News",
+     "developer": "CNN Interactive Group, Inc.",
+     "releaseDate": "2010-12-14T06:20:13Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/cnn-live-breaking-news/id331786748?uo=4",
+     "age_days": 5803,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：The Guardian - UK & World News、US Political News: Government、CNN: Live & Breaking News",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6472232952",
+   "name": "Koupon: Promo Codes & Deals",
+   "developer": "Koupon Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-11-29T08:00:00Z",
+   "age_days": 1070,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #81（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Koupon: Vouchers & Discounts"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6810470016",
+     "name": "Kupon: Promo Codes & Deals",
+     "developer": "wyatte henderson",
+     "releaseDate": "2026-09-23T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/kupon-promo-codes-deals/id6810470016?uo=4",
+     "age_days": 41,
+     "name_overlap": 3
+    },
+    {
+     "id": "352683833",
+     "name": "Groupon - Local Deals Near Me",
+     "developer": "Groupon, Inc.",
+     "releaseDate": "2010-02-27T16:51:57Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/groupon-local-deals-near-me/id352683833?uo=4",
+     "age_days": 6093,
+     "name_overlap": 1
+    },
+    {
+     "id": "6751128151",
+     "name": "Cash Cart AI Coupon Finder",
+     "developer": "Superfime LLC",
+     "releaseDate": "2025-09-05T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/cash-cart-ai-coupon-finder/id6751128151?uo=4",
+     "age_days": 424,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Kupon: Promo Codes & Deals、Groupon - Local Deals Near Me、Cash Cart AI Coupon Finder",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5436,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1628,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2199,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2950,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1494523953",
+   "name": "OnePay – Mobile Banking",
+   "developer": "One Finance, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-03-25T07:00:00Z",
+   "age_days": 2414,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1549526147",
+     "name": "OnePay for Business",
+     "developer": "Sterling Bank Plc",
+     "releaseDate": "2021-02-20T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onepay-for-business/id1549526147?uo=4",
+     "age_days": 2082,
+     "name_overlap": 1
+    },
+    {
+     "id": "6751422781",
+     "name": "One Pay",
+     "developer": "Shield Bank",
+     "releaseDate": "2025-08-26T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/one-pay/id6751422781?uo=4",
+     "age_days": 434,
+     "name_overlap": 0
+    },
+    {
+     "id": "6746359129",
+     "name": "OneBank Kid",
+     "developer": "Banque Pour Le Commerce Exterieur Lao Public",
+     "releaseDate": "2025-05-28T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/onebank-kid/id6746359129?uo=4",
+     "age_days": 524,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：OnePay for Business、One Pay、OneBank Kid",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-16T05:21:25Z",
+   "age_days": 4615,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2832,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3925,
+     "name_overlap": 1
+    },
+    {
+     "id": "1160481993",
+     "name": "Apple 钱包",
+     "developer": "Apple",
+     "releaseDate": "2019-03-26T04:22:47Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/apple-%E9%92%B1%E5%8C%85/id1160481993?uo=4",
+     "age_days": 2779,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、Apple 钱包",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "314855255",
+   "name": "Best Buy: Tech Deals & Savings",
+   "developer": "Best Buy Co., Inc.",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-05-16T03:06:47-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1053794732",
+     "name": "eDealinfo: Best Deals & Offers",
+     "developer": "eDealinfo USA Inc.",
+     "releaseDate": "2016-01-23T17:14:08Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/edealinfo-best-deals-offers/id1053794732?uo=4",
+     "age_days": 3937,
+     "name_overlap": 2
+    },
+    {
+     "id": "345188269",
+     "name": "Newegg - Tech Shopping Online",
+     "developer": "Newegg Inc.",
+     "releaseDate": "2009-12-18T18:38:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/newegg-tech-shopping-online/id345188269?uo=4",
+     "age_days": 6164,
+     "name_overlap": 1
+    },
+    {
+     "id": "375380948",
+     "name": "Apple Store",
+     "developer": "Apple",
+     "releaseDate": "2011-11-08T12:21:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/apple-store/id375380948?uo=4",
+     "age_days": 5474,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：eDealinfo: Best Deals & Offers、Newegg - Tech Shopping Online、Apple Store",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "963152777",
+   "name": "帆书-「原樊登读书」精选好书，轻松阅读",
+   "developer": "Shanghai Soybean Network Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-02-17T20:59:27-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "帆书-通勤听书，高效读懂经典"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #88（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "帆书-原樊登读书"
+    },
+    "kr": {
+     "available": true,
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "帆书-听书读书讲书社区"
+    },
+    "gb": {
+     "available": true,
+     "name": "帆书-AI精讲，听遍经典智慧"
+    },
+    "de": {
+     "available": true,
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530425820",
+   "name": "东方财富领先版-财经资讯&股票开户",
+   "developer": "东方财富信息股份有限公司",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-07-19T21:21:44-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #85（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "kr": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "tw": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "hk": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "gb": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    },
+    "de": {
+     "available": true,
+     "name": "东方财富领先版-财经资讯&股票开户"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752695482",
+   "name": "莫比乌斯之恋 - 真人悬疑恋爱互动影游",
+   "developer": "天津思索信科软件科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-01-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Love of Mobius"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "ムービウスの愛- 実写恋愛サスペンス"
+    },
+    "kr": {
+     "available": true,
+     "name": "뫼비우스 연애"
+    },
+    "tw": {
+     "available": true,
+     "name": "莫比烏斯之戀 - 真人戀愛懸疑互動影遊"
+    },
+    "hk": {
+     "available": true,
+     "name": "莫比烏斯之戀 - 真人戀愛懸疑互動影遊"
+    },
+    "gb": {
+     "available": true,
+     "name": "Love of Mobius"
+    },
+    "de": {
+     "available": true,
+     "name": "莫比乌斯之恋 - 真人悬疑恋爱互动影游"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6822356428",
+   "name": "腕记 - 手表录音笔·AI录音转文字",
+   "developer": "悦茨 宿",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "WristMemo - Watch Voice Notes"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #92（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "腕记 - 手表录音笔·AI录音转文字"
+    },
+    "kr": {
+     "available": true,
+     "name": "腕记 - 手表录音笔·AI录音转文字"
+    },
+    "tw": {
+     "available": true,
+     "name": "腕记 - 手表录音笔·AI录音转文字"
+    },
+    "hk": {
+     "available": true,
+     "name": "腕记 - 手表录音笔·AI录音转文字"
+    },
+    "gb": {
+     "available": true,
+     "name": "WristMemo - Watch Voice Notes"
+    },
+    "de": {
+     "available": true,
+     "name": "腕记 - 手表录音笔·AI录音转文字"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,878 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal News",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6061,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6189,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449893235",
+   "name": "Earthquake Network",
+   "developer": "Futura Innovation SRL",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-06-05T12:39:10Z",
+   "age_days": 2709,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "jp": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "kr": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "tw": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "hk": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "gb": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "de": {
+     "available": true,
+     "name": "Earthquake Network"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1288339409",
+   "name": "Trust: Crypto & Bitcoin Wallet",
+   "developer": "DApps Platform Software Services Ltd.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2017-09-27T04:36:37Z",
+   "age_days": 3325,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #46（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Trust: 仮想通貨・ビットコインウォレット"
+    },
+    "kr": {
+     "available": true,
+     "name": "Trust: Crypto & Bitcoin Wallet"
+    },
+    "tw": {
+     "available": true,
+     "name": "Trust: 加密货币 & 比特币钱包"
+    },
+    "hk": {
+     "available": true,
+     "name": "Trust: 加密货币 & 比特币钱包"
+    },
+    "gb": {
+     "available": true,
+     "name": "Trust: Crypto & Bitcoin Wallet"
+    },
+    "de": {
+     "available": true,
+     "name": "Trust: Crypto & Bitcoin Wallet"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6746611205",
+     "name": "Bitcoin Mining – Crypto Miner",
+     "developer": "Thien Le Nguyen Anh",
+     "releaseDate": "2025-06-03T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bitcoin-mining-crypto-miner/id6746611205?uo=4",
+     "age_days": 519,
+     "name_overlap": 2
+    },
+    {
+     "id": "1636783050",
+     "name": "Crypto Signals - Trading Alert",
+     "developer": "Bich Van Tran Dang",
+     "releaseDate": "2022-08-13T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/crypto-signals-trading-alert/id1636783050?uo=4",
+     "age_days": 1544,
+     "name_overlap": 1
+    },
+    {
+     "id": "1572339432",
+     "name": "Top Crypto Coins & NFT Creator",
+     "developer": "Top Crypto Apps",
+     "releaseDate": "2021-10-14T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/top-crypto-coins-nft-creator/id1572339432?uo=4",
+     "age_days": 1847,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Bitcoin Mining – Crypto Miner、Crypto Signals - Trading Alert、Top Crypto Coins & NFT Creator",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6514312894",
+   "name": "FlickReels - AI Story & Drama",
+   "developer": "FARSUN PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-17T07:00:00Z",
+   "age_days": 840,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #55（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "FlickReels - AIストーリー＆ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "FlickReels - AI 스토리 & 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "FlickReels - AI故事短劇 重新定義敘事邊界"
+    },
+    "hk": {
+     "available": true,
+     "name": "FlickReels - AI故事短劇 重新定義敘事邊界"
+    },
+    "gb": {
+     "available": true,
+     "name": "FlickReels - AI Story & Drama"
+    },
+    "de": {
+     "available": true,
+     "name": "FlickReels - AI Story & Drama"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6756442328",
+   "name": "Instants, an Instagram app",
+   "developer": "Instagram, Inc.",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-12T07:00:00Z",
+   "age_days": 176,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Instants、Instagramアプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Instagram 앱, Instants"
+    },
+    "tw": {
+     "available": true,
+     "name": "Instants 是一款 Instagram 應用程式"
+    },
+    "hk": {
+     "available": true,
+     "name": "Instants 是一款 Instagram 應用程式"
+    },
+    "gb": {
+     "available": true,
+     "name": "Instants – an Instagram app"
+    },
+    "de": {
+     "available": true,
+     "name": "Instants, eine Instagram-App"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "285688934",
+     "name": "IM+ Instant Messenger",
+     "developer": "SHAPE GmbH",
+     "releaseDate": "2019-01-31T08:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/im-instant-messenger/id285688934?uo=4",
+     "age_days": 2834,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：IM+ Instant Messenger",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 856,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "500003565",
+   "name": "Ticketmaster－Buy, Sell Tickets",
+   "developer": "Ticketmaster",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-02-23T02:09:55Z",
+   "age_days": 5368,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Ticketmaster－Buy, Sell Tickets"
+    },
+    "de": {
+     "available": true,
+     "name": "Ticketmaster - Tickets kaufen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "932337449",
+     "name": "TicketSwap: Buy & Sell Tickets",
+     "developer": "TicketSwap B.V.",
+     "releaseDate": "2014-11-18T11:25:39Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/ticketswap-buy-sell-tickets/id932337449?uo=4",
+     "age_days": 4369,
+     "name_overlap": 3
+    },
+    {
+     "id": "582790430",
+     "name": "SeatGeek - Buy Event Tickets",
+     "developer": "SeatGeek, Inc.",
+     "releaseDate": "2012-12-10T20:44:33Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/seatgeek-buy-event-tickets/id582790430?uo=4",
+     "age_days": 5077,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：TicketSwap: Buy & Sell Tickets、SeatGeek - Buy Event Tickets",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6767364919",
+   "name": "Trump Accounts: Official App",
+   "developer": "U.S. Department of the Treasury",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-27T07:00:00Z",
+   "age_days": 161,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474479684",
+   "name": "Spark - Ren'Py 小说们",
+   "developer": "Devon Lewis",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-12-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spark - Ren'Py ノベルズ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spark - Ren'Py 소설들"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "de": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738342400",
+   "name": "Tampermonkey",
+   "developer": "Jan Biniok",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "de": {
+     "available": true,
+     "name": "Tampermonkey"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6757261831",
+   "name": "伯虎光影 - AI构图&复古胶片相机",
+   "developer": "厦门阿斯加德彩虹科技有限公司",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-01-28T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #93（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1130498044",
+   "name": "Apple 支持",
+   "developer": "Apple",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2017-01-31T10:31:16-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Apple Support"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Apple サポート"
+    },
+    "kr": {
+     "available": true,
+     "name": "Apple 지원"
+    },
+    "tw": {
+     "available": true,
+     "name": "Apple 支援"
+    },
+    "hk": {
+     "available": true,
+     "name": "Apple 支援"
+    },
+    "gb": {
+     "available": true,
+     "name": "Apple Support"
+    },
+    "de": {
+     "available": true,
+     "name": "Apple Support"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "ミュージック",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2019-02-28T10:02:40-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #66（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "364876095",
+   "name": "Jump Desktop (RDP, VNC, Fluid)",
+   "developer": "Phase Five Systems",
+   "category": "ビジネス",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2010-04-01T11:37:48-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "cn": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #79（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "tw": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "hk": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "gb": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    },
+    "de": {
+     "available": true,
+     "name": "Jump Desktop (RDP, VNC, Fluid)"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

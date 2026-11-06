@@ -1,0 +1,876 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6828573950",
+   "name": "Fold by Fold",
+   "developer": "Gregory Mckeithan",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": false,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-11-01T07:00:00Z",
+   "age_days": 4,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Fold by Fold"
+    },
+    "jp": {
+     "available": true,
+     "name": "Fold by Fold"
+    },
+    "kr": {
+     "available": true,
+     "name": "Fold by Fold"
+    },
+    "tw": {
+     "available": true,
+     "name": "Fold by Fold"
+    },
+    "hk": {
+     "available": true,
+     "name": "Fold by Fold"
+    },
+    "gb": {
+     "available": true,
+     "name": "Fold by Fold"
+    },
+    "de": {
+     "available": true,
+     "name": "Fold by Fold"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6547,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #64（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 3986,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "793232740",
+   "name": "Cadrage Director's Viewfinder",
+   "developer": "Cadrage GmbH",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-01-19T17:10:11Z",
+   "age_days": 4673,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cadrage Director's Viewfinder"
+    },
+    "jp": {
+     "available": true,
+     "name": "Cadrage Director's Viewfinder"
+    },
+    "kr": {
+     "available": true,
+     "name": "Cadrage Director's Viewfinder"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cadrage Director's Viewfinder"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cadrage Director's Viewfinder"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cadrage Director's Viewfinder"
+    },
+    "de": {
+     "available": true,
+     "name": "Cadrage Director's Viewfinder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6462904878",
+   "name": "BigFuture School",
+   "developer": "The College Board",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-09-28T07:00:00Z",
+   "age_days": 1134,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #58（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "jp": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "kr": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "tw": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "hk": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "gb": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "de": {
+     "available": true,
+     "name": "BigFuture School"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "297430070",
+   "name": "Target: Shop. Style. Save.",
+   "developer": "Target",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2008-11-25T01:35:22Z",
+   "age_days": 6554,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5468,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758069512",
+     "name": "Ship2Target",
+     "developer": "Fidel Jongo Kitio",
+     "releaseDate": "2026-02-19T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/ship2target/id6758069512?uo=4",
+     "age_days": 259,
+     "name_overlap": 0
+    },
+    {
+     "id": "686483021",
+     "name": "THE ICONIC – Fashion Shopping",
+     "developer": "Internet Services Australia 1 Pty Limited",
+     "releaseDate": "2013-09-09T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/the-iconic-fashion-shopping/id686483021?uo=4",
+     "age_days": 4805,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Ship2Target、THE ICONIC – Fashion Shopping",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "314855255",
+   "name": "Best Buy: Tech Deals & Savings",
+   "developer": "Best Buy Co., Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-05-16T10:06:47Z",
+   "age_days": 6382,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1053794732",
+     "name": "eDealinfo: Best Deals & Offers",
+     "developer": "eDealinfo USA Inc.",
+     "releaseDate": "2016-01-23T17:14:08Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/edealinfo-best-deals-offers/id1053794732?uo=4",
+     "age_days": 3939,
+     "name_overlap": 2
+    },
+    {
+     "id": "345188269",
+     "name": "Newegg - Tech Shopping Online",
+     "developer": "Newegg Inc.",
+     "releaseDate": "2009-12-18T18:38:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/newegg-tech-shopping-online/id345188269?uo=4",
+     "age_days": 6166,
+     "name_overlap": 1
+    },
+    {
+     "id": "375380948",
+     "name": "Apple Store",
+     "developer": "Apple",
+     "releaseDate": "2011-11-08T12:21:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/apple-store/id375380948?uo=4",
+     "age_days": 5476,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：eDealinfo: Best Deals & Offers、Newegg - Tech Shopping Online、Apple Store",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1524942626",
+   "name": "ئېلىپبە",
+   "developer": "Erhan Inc.",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2020-07-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "ئېلىپبە"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #45（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "ئېلىپبە"
+    },
+    "kr": {
+     "available": true,
+     "name": "ئېلىپبە"
+    },
+    "tw": {
+     "available": true,
+     "name": "ئېلىپبە"
+    },
+    "hk": {
+     "available": true,
+     "name": "ئېلىپبە"
+    },
+    "gb": {
+     "available": true,
+     "name": "ئېلىپبە"
+    },
+    "de": {
+     "available": true,
+     "name": "ئېلىپبە"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6822176433",
+   "name": "屋序",
+   "developer": "星宇 刘",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-20T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Hoomu"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #66（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "屋序"
+    },
+    "kr": {
+     "available": true,
+     "name": "屋序"
+    },
+    "tw": {
+     "available": true,
+     "name": "屋序"
+    },
+    "hk": {
+     "available": true,
+     "name": "屋序"
+    },
+    "gb": {
+     "available": true,
+     "name": "Hoomu"
+    },
+    "de": {
+     "available": true,
+     "name": "屋序"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6796376003",
+   "name": "VNPlayer-视觉小说模拟器",
+   "developer": "艺锋 甘",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-30T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "VNPlayer – Visual Novel Player"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "kr": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "tw": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "hk": {
+     "available": true,
+     "name": "VNPlayer-视觉小说模拟器"
+    },
+    "gb": {
+     "available": true,
+     "name": "VNPlayer – Visual Novel Player"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437590",
+   "name": "西语背单词",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-20T19:59:35-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "kr": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "tw": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "hk": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "gb": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "de": {
+     "available": true,
+     "name": "西语背单词"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "519411018",
+   "name": "iGuzheng - 爱古筝",
+   "developer": "Supertintin Co., Ltd",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-04-23T08:27:29-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "kr": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "tw": {
+     "available": true,
+     "name": "iGuzheng - 愛古箏"
+    },
+    "hk": {
+     "available": true,
+     "name": "iGuzheng - 愛古箏"
+    },
+    "gb": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "de": {
+     "available": true,
+     "name": "iGuzheng"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437582",
+   "name": "法语背单词 - 法语单词记忆工具",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-24T02:58:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "kr": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "tw": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    },
+    "de": {
+     "available": true,
+     "name": "法语背单词 - 法语单词记忆工具"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "472208016",
+   "name": "酷狗音乐 - 就是歌多",
+   "developer": "Guangzhou KuGou Technology CO. , LTD",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2011-11-01T03:56:19-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #98（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "酷狗音乐 - 就是歌多"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "818237113",
+   "name": "山姆会员商店",
+   "developer": "沃尔玛(中国)投资有限公司",
+   "category": "购物",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-02-17T13:15:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "山姆会员商店 Sam's Club China"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "山姆会员商店 Sam's Club China"
+    },
+    "kr": {
+     "available": true,
+     "name": "山姆会员商店 Sam's Club China"
+    },
+    "tw": {
+     "available": true,
+     "name": "山姆会员商店 Sam's Club China"
+    },
+    "hk": {
+     "available": true,
+     "name": "山姆会员商店 Sam's Club China"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：英国/德国",
+   "missing_regions": [
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

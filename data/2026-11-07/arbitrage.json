@@ -1,0 +1,878 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "338893931",
+   "name": "Prepware Aviation Maintenance",
+   "developer": "ASA",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-24T20:24:32Z",
+   "age_days": 6191,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #73（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "jp": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "kr": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "tw": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "hk": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "gb": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    },
+    "de": {
+     "available": true,
+     "name": "Prepware Aviation Maintenance"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "634158738",
+   "name": "e-Sword LT: Bible Study to Go",
+   "developer": "Rick Meyers",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-04-20T07:00:00Z",
+   "age_days": 4948,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #75（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "jp": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "kr": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "tw": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "hk": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "gb": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    },
+    "de": {
+     "available": true,
+     "name": "e-Sword LT: Bible Study to Go"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "357421934",
+   "name": "PeakFinder",
+   "developer": "PeakFinder GmbH",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-03-12T08:00:00Z",
+   "age_days": 6083,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "jp": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "kr": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "tw": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "hk": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "gb": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "de": {
+     "available": true,
+     "name": "PeakFinder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1115120118",
+   "name": "Klarna: Smarter everyday money",
+   "developer": "Klarna Bank AB",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-06-22T13:33:00Z",
+   "age_days": 3789,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "kr": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "tw": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "hk": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "gb": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "de": {
+     "available": true,
+     "name": "Klarna: Verwalte Geld smarter"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6804621931",
+   "name": "闪电浏览器 - 星海浏览极速安全上网",
+   "developer": "宇杰 王",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-08-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "755018884",
+   "name": "新概念英语专业版 - 英语美语全四册",
+   "developer": "ByteTechVista LTD",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-12-19T16:39:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "kr": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "gb": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "de": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "469338840",
+   "name": "飞常准PRO-全球航班查询机票酒店预订",
+   "developer": "FEEYO.COM E-COMMERCE CORP.",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-10-05T16:08:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "kr": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "tw": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "hk": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "gb": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "de": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6763889843",
+   "name": "爱日历",
+   "developer": "天从 何",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-04-28T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "kr": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "tw": {
+     "available": true,
+     "name": "愛日曆"
+    },
+    "hk": {
+     "available": true,
+     "name": "愛日曆"
+    },
+    "gb": {
+     "available": true,
+     "name": "爱日历"
+    },
+    "de": {
+     "available": true,
+     "name": "爱日历"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1437885179",
+   "name": "StageCameraPro2 - 高画質のマナーカメラ",
+   "developer": "sky-nexus Inc.",
+   "category": "写真／ビデオ",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2018-10-27T13:00:45-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #82（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746705608",
+   "name": "AutoSnore: いびきレコーダー",
+   "developer": "Tantsissa",
+   "category": "メディカル",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSnore: 鼾声记录器"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #89（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSnore: 코골이 녹음기"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSnore: Schnarch-Rekorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1272481966",
+   "name": "CHARGESPOT チャージスポット スマホ充電レンタル",
+   "developer": "INFORICH ASIA HONG KONG LIMITED",
+   "category": "ライフスタイル",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2017-08-24T14:34:19-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CHARGESPOT 自助租借移動電源"
+    },
+    "cn": {
+     "available": true,
+     "name": "CHARGESPOT 自助租借移動電源"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #65（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "CHARGESPOT 차지스팟"
+    },
+    "tw": {
+     "available": true,
+     "name": "CHARGESPOT 自助租借移動電源"
+    },
+    "hk": {
+     "available": true,
+     "name": "CHARGESPOT 自助租借移動電源"
+    },
+    "gb": {
+     "available": true,
+     "name": "CHARGESPOT"
+    },
+    "de": {
+     "available": true,
+     "name": "CHARGESPOT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1345275897",
+   "name": "焼肉きんぐ公式アプリ",
+   "developer": "The Monogatari Corporation",
+   "category": "フード／ドリンク",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2018-03-25T07:19:39-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #71（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739668441",
+     "name": "肉匠坂井 公式アプリ",
+     "developer": "YAKINIKU SAKAI HOLDINGS INC.",
+     "releaseDate": "2025-03-10T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/%E8%82%89%E5%8C%A0%E5%9D%82%E4%BA%95-%E5%85%AC%E5%BC%8F%E3%82%A2%E3%83%97%E3%83%AA/id6739668441?uo=4",
+     "age_days": 606,
+     "name_overlap": 0
+    },
+    {
+     "id": "1563848765",
+     "name": "炭火焼肉　おおつか（すみびやきにくおおつか）公式スマホアプリ",
+     "developer": "Akihiro Ootsuka",
+     "releaseDate": "2021-04-27T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/%E7%82%AD%E7%81%AB%E7%84%BC%E8%82%89-%E3%81%8A%E3%81%8A%E3%81%A4%E3%81%8B-%E3%81%99%E3%81%BF%E3%81%B3%E3%82%84%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%8A%E3%81%8A%E3%81%A4%E3%81%8B-%E5%85%AC%E5%BC%8F%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%A2%E3%83%97%E3%83%AA/id1563848765?uo=4",
+     "age_days": 2019,
+     "name_overlap": 0
+    },
+    {
+     "id": "1535727084",
+     "name": "焼肉処たけ家",
+     "developer": "TAKESHITA MEAT, K.K.",
+     "releaseDate": "2020-10-14T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/%E7%84%BC%E8%82%89%E5%87%A6%E3%81%9F%E3%81%91%E5%AE%B6/id1535727084?uo=4",
+     "age_days": 2214,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：肉匠坂井 公式アプリ、炭火焼肉　おおつか（すみびやきにくおおつか）公式スマホアプリ、焼肉処たけ家",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "662011115",
+   "name": "松屋フーズ公式アプリ",
+   "developer": "Matsuya Foods Co., Ltd.",
+   "category": "フード／ドリンク",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2013-06-30T20:10:52-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "松屋フーズ公式アプリ"
+    },
+    "cn": {
+     "available": true,
+     "name": "松屋フーズ公式アプリ"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #78（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "松屋フーズ公式アプリ"
+    },
+    "tw": {
+     "available": true,
+     "name": "松屋フーズ公式アプリ"
+    },
+    "hk": {
+     "available": true,
+     "name": "松屋フーズ公式アプリ"
+    },
+    "gb": {
+     "available": true,
+     "name": "松屋フーズ公式アプリ"
+    },
+    "de": {
+     "available": true,
+     "name": "松屋フーズ公式アプリ"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1523009390",
+   "name": "はま寿司",
+   "developer": "HAMAZUSHI CO., LTD.",
+   "category": "フード／ドリンク",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2020-11-24T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #94（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1630058362",
+     "name": "はま楽",
+     "developer": "HAMAZUSHI CO., LTD.",
+     "releaseDate": "2023-08-06T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/%E3%81%AF%E3%81%BE%E6%A5%BD/id1630058362?uo=4",
+     "age_days": 1188,
+     "name_overlap": 0
+    },
+    {
+     "id": "1467855418",
+     "name": "香港壽司郎",
+     "developer": "株式会社あきんどスシロー",
+     "releaseDate": "2019-08-13T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/%E9%A6%99%E6%B8%AF%E5%A3%BD%E5%8F%B8%E9%83%8E/id1467855418?uo=4",
+     "age_days": 2642,
+     "name_overlap": 0
+    },
+    {
+     "id": "1452441389",
+     "name": "すき家 公式アプリ",
+     "developer": "ZENSHO CO.,LTD.",
+     "releaseDate": "2019-05-16T21:20:44Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/%E3%81%99%E3%81%8D%E5%AE%B6-%E5%85%AC%E5%BC%8F%E3%82%A2%E3%83%97%E3%83%AA/id1452441389?uo=4",
+     "age_days": 2731,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：はま楽、香港壽司郎、すき家 公式アプリ",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6807055784",
+   "name": "アントラーズ公式アプリ supported by 常陽銀行",
+   "developer": "KASHIMA ANTLERS FOOTBALL CLUB CO., LTD.",
+   "category": "スポーツ",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2026-11-04T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #95（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

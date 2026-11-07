@@ -1,0 +1,994 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "887914690",
+   "name": "Feeld: Open & Curious Dating",
+   "developer": "Feeld Ltd",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-06-29T05:07:31Z",
+   "age_days": 4514,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "jp": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "kr": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "tw": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "de": {
+     "available": true,
+     "name": "Feeld: Offenes Dating App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：香港",
+   "missing_regions": [
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662217862",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-11-12T08:00:00Z",
+   "age_days": 725,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #67（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "de": {
+     "available": true,
+     "name": "Wipr 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2809,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6768593043",
+   "name": "BlinkDrama - Short Dramas",
+   "developer": "Atlas Ventures Culture & Technology Limited",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-29T07:00:00Z",
+   "age_days": 162,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #70（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "BlinkDrama：人気のショートドラマが満載"
+    },
+    "kr": {
+     "available": true,
+     "name": "BlinkDrama - 틈새시간에 숏드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "BlinkDrama：每日短劇精選"
+    },
+    "hk": {
+     "available": true,
+     "name": "BlinkDrama：每日短劇精選"
+    },
+    "gb": {
+     "available": true,
+     "name": "BlinkDrama - Short Dramas"
+    },
+    "de": {
+     "available": true,
+     "name": "BlinkDrama: Kurze Dramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6761335845",
+     "name": "DramaTok - Drama Reels",
+     "developer": "IgKnight Technologies Ltd",
+     "releaseDate": "2026-06-25T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramatok-drama-reels/id6761335845?uo=4",
+     "age_days": 135,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaTok - Drama Reels",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T08:00:00Z",
+   "age_days": 2529,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 252,
+     "name_overlap": 0
+    },
+    {
+     "id": "1439601871",
+     "name": "BART (Official)",
+     "developer": "San Francisco Bay Area Rapid Transit District",
+     "releaseDate": "2018-11-12T05:08:13Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/bart-official/id1439601871?uo=4",
+     "age_days": 2917,
+     "name_overlap": 0
+    },
+    {
+     "id": "1283089531",
+     "name": "BTaxi",
+     "developer": "CO.TA.BO. Soc. Coop.",
+     "releaseDate": "2017-09-20T09:13:53Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/btaxi/id1283089531?uo=4",
+     "age_days": 3335,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Hackney: Compare Rideshares、BART (Official)、BTaxi",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #79（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Roku Remote (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "342792281",
+   "name": "Old Navy: Shop for New Clothes",
+   "developer": "Gap Inc.",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-12-11T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #81（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5470,
+     "name_overlap": 1
+    },
+    {
+     "id": "1367363988",
+     "name": "Fashion Nova: Trendy Shopping",
+     "developer": "Fashion Nova Inc.",
+     "releaseDate": "2018-05-11T22:18:40Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/fashion-nova-trendy-shopping/id1367363988?uo=4",
+     "age_days": 3102,
+     "name_overlap": 0
+    },
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5170,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Fashion Nova: Trendy Shopping、ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO Remote (Official)",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-20T23:41:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382497397",
+   "name": "Sam's Club Shopping & Delivery",
+   "developer": "Sam’s Club",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-08-25T13:59:24-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6737541723",
+     "name": "沃尔玛",
+     "developer": "沃尔玛(中国)投资有限公司",
+     "releaseDate": "2025-03-29T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E6%B2%83%E5%B0%94%E7%8E%9B/id6737541723?uo=4",
+     "age_days": 588,
+     "name_overlap": 0
+    },
+    {
+     "id": "818237113",
+     "name": "山姆会员商店",
+     "developer": "沃尔玛(中国)投资有限公司",
+     "releaseDate": "2014-02-17T21:15:30Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E5%B1%B1%E5%A7%86%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97/id818237113?uo=4",
+     "age_days": 4646,
+     "name_overlap": 0
+    },
+    {
+     "id": "375380948",
+     "name": "Apple Store",
+     "developer": "Apple",
+     "releaseDate": "2011-11-08T12:21:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/apple-store/id375380948?uo=4",
+     "age_days": 5478,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：沃尔玛、山姆会员商店、Apple Store",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "878577184",
+   "name": "SHEIN - Shopping Online",
+   "developer": "ROADGET BUSINESS PTE. LTD.",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-05-19T20:45:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "SHEIN - オンラインショッピング"
+    },
+    "kr": {
+     "available": true,
+     "name": "SHEIN - 온라인 쇼핑"
+    },
+    "tw": {
+     "available": true,
+     "name": "SHEIN購物：線上購物"
+    },
+    "hk": {
+     "available": true,
+     "name": "SHEIN購物：線上購物"
+    },
+    "gb": {
+     "available": true,
+     "name": "SHEIN-Shopping Online"
+    },
+    "de": {
+     "available": true,
+     "name": "SHEIN - Shopping Online"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1457958492",
+     "name": "Meesho: Online Shopping",
+     "developer": "Meesho Inc.",
+     "releaseDate": "2019-10-22T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/meesho-online-shopping/id1457958492?uo=4",
+     "age_days": 2573,
+     "name_overlap": 2
+    },
+    {
+     "id": "978058048",
+     "name": "Daraz Online Shopping App",
+     "developer": "Daraz DMCC",
+     "releaseDate": "2015-05-20T17:53:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/daraz-online-shopping-app/id978058048?uo=4",
+     "age_days": 4189,
+     "name_overlap": 2
+    },
+    {
+     "id": "624639017",
+     "name": "ZALORA-Online Fashion Shopping",
+     "developer": "Zalora South East Asia Pte Ltd.",
+     "releaseDate": "2014-08-27T09:51:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zalora-online-fashion-shopping/id624639017?uo=4",
+     "age_days": 4455,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Meesho: Online Shopping、Daraz Online Shopping App、ZALORA-Online Fashion Shopping",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-25T21:14:47-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4103,
+     "name_overlap": 2
+    },
+    {
+     "id": "808796222",
+     "name": "EatSure Food Delivery",
+     "developer": "Rebel Marketplace India Private Limited",
+     "releaseDate": "2014-02-15T00:11:09Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/eatsure-food-delivery/id808796222?uo=4",
+     "age_days": 4648,
+     "name_overlap": 2
+    },
+    {
+     "id": "434613896",
+     "name": "Zomato: Food Delivery & Dining",
+     "developer": "Zomato Media Pvt. Ltd.",
+     "releaseDate": "2011-05-24T18:02:45Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/zomato-food-delivery-dining/id434613896?uo=4",
+     "age_days": 5646,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、EatSure Food Delivery、Zomato: Food Delivery & Dining",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看CBA",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看CBA"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6810281811",
+   "name": "悟空游戏厅-悟饭经典版模拟器",
+   "developer": "思容 姚",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "悟空游戏厅-悟饭经典版模拟器"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #87（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "悟空游戏厅-悟饭经典版模拟器"
+    },
+    "kr": {
+     "available": true,
+     "name": "悟空游戏厅-悟饭经典版模拟器"
+    },
+    "tw": {
+     "available": true,
+     "name": "悟空游戏厅-悟饭经典版模拟器"
+    },
+    "hk": {
+     "available": true,
+     "name": "悟空游戏厅-悟饭经典版模拟器"
+    },
+    "gb": {
+     "available": true,
+     "name": "悟空游戏厅-悟饭经典版模拟器"
+    },
+    "de": {
+     "available": true,
+     "name": "悟空游戏厅-悟饭经典版模拟器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6472380172",
+   "name": "Kino - Pro Video Camera",
+   "developer": "Lux Optics Incorporated",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-05-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kino - プロ用ビデオカメラ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kino - 프로페셔널 비디오 카메라"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "Kino - Pro Videokamera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752695482",
+   "name": "莫比乌斯之恋 - 真人悬疑恋爱互动影游",
+   "developer": "天津思索信科软件科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-01-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Love of Mobius"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "ムービウスの愛- 実写恋愛サスペンス"
+    },
+    "kr": {
+     "available": true,
+     "name": "뫼비우스 연애"
+    },
+    "tw": {
+     "available": true,
+     "name": "莫比烏斯之戀 - 真人戀愛懸疑互動影遊"
+    },
+    "hk": {
+     "available": true,
+     "name": "莫比烏斯之戀 - 真人戀愛懸疑互動影遊"
+    },
+    "gb": {
+     "available": true,
+     "name": "Love of Mobius"
+    },
+    "de": {
+     "available": true,
+     "name": "莫比乌斯之恋 - 真人悬疑恋爱互动影游"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,1006 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6464002625",
+   "name": "ShortMax - Short Dramas & TV",
+   "developer": "SHORTTV LIMITED",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-11T07:00:00Z",
+   "age_days": 1154,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ShortMax - ショートドラマ・短編ドラマが見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "ShortMax - 숏폼 드라마, 영화 & TV 시리즈"
+    },
+    "tw": {
+     "available": true,
+     "name": "ShortMax - 海量熱門短劇、全網爽劇盡情觀賞！"
+    },
+    "hk": {
+     "available": true,
+     "name": "ShortMax - 海量熱門短劇、全網爽劇盡情觀賞！"
+    },
+    "gb": {
+     "available": true,
+     "name": "ShortMax - Short Dramas & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "ShortMax - Short Drama & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6761990656",
+     "name": "FastDrama: Stream Short Dramas",
+     "developer": "NSI INTERNET SERVIS HIZMETLERI BILGISAYAR ELEKTRONIK ITHALAT IHRACAT TICARET LTD STI",
+     "releaseDate": "2026-05-11T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fastdrama-stream-short-dramas/id6761990656?uo=4",
+     "age_days": 181,
+     "name_overlap": 2
+    },
+    {
+     "id": "6502832524",
+     "name": "Bites: Short Drama Reels & TV",
+     "developer": "Rishi Jethi",
+     "releaseDate": "2025-10-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/bites-short-drama-reels-tv/id6502832524?uo=4",
+     "age_days": 374,
+     "name_overlap": 2
+    },
+    {
+     "id": "6498713494",
+     "name": "My Drama - Stream Short Dramas",
+     "developer": "Holy Water Limited",
+     "releaseDate": "2024-05-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/my-drama-stream-short-dramas/id6498713494?uo=4",
+     "age_days": 913,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：FastDrama: Stream Short Dramas、Bites: Short Drama Reels & TV、My Drama - Stream Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2200,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #77（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1371288324",
+   "name": "HamStudy.org",
+   "developer": "Signal Stuff",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-05-10T11:27:08Z",
+   "age_days": 3104,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "jp": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "kr": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "tw": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "hk": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "gb": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "de": {
+     "available": true,
+     "name": "HamStudy.org"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T07:00:00Z",
+   "age_days": 2308,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #52（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6751181562",
+     "name": "Stream TV+",
+     "developer": "Morgan Rai",
+     "releaseDate": "2025-08-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/stream-tv/id6751181562?uo=4",
+     "age_days": 446,
+     "name_overlap": 2
+    },
+    {
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 1007,
+     "name_overlap": 2
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5913,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Stream TV+、Originals for Peacock TV、Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T07:41:45Z",
+   "age_days": 4987,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #59（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6529529500",
+     "name": "Paramount Screeners",
+     "developer": "Vision Media Management & Fulfillment",
+     "releaseDate": "2024-11-06T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/paramount-screeners/id6529529500?uo=4",
+     "age_days": 732,
+     "name_overlap": 1
+    },
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1146,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2076,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Paramount Screeners、Discover Streaming Originals、CBS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 445,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #67（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5913,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1450175505",
+   "name": "Giftful - Wishlist & Registry",
+   "developer": "Giftful LLC",
+   "category": "Lifestyle",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-11-04T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Giftful - Wishlist & Registry"
+    },
+    "jp": {
+     "available": true,
+     "name": "Giftful - Wishlist & Registry"
+    },
+    "kr": {
+     "available": true,
+     "name": "Giftful - Wishlist & Registry"
+    },
+    "tw": {
+     "available": true,
+     "name": "Giftful - Wishlist & Registry"
+    },
+    "hk": {
+     "available": true,
+     "name": "Giftful - Wishlist & Registry"
+    },
+    "gb": {
+     "available": true,
+     "name": "Giftful - Wishlist & Registry"
+    },
+    "de": {
+     "available": true,
+     "name": "Giftful – Wunschliste & Tisch"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1182474649",
+   "name": "Fetch: Earn Rewards Every Day",
+   "developer": "Fetch Rewards, LLC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-12-07T14:45:08-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "developer": "ReciMe Pty Ltd",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-11-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cookbook Plan Recipe Organizer"
+    },
+    "jp": {
+     "available": true,
+     "name": "料理レシピ記録・献立カレンダー・買い物リスト: ReciMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "레시피 저장 & Meal Planner: ReciMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReciMe: Recipes & Meal Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "ReciMe: Rezepte & Essensplaner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "905401434",
+   "name": "Fubo: Watch Live TV & Sports",
+   "developer": "fuboTV Inc.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-09-08T10:03:47-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6670703029",
+     "name": "IPTV Smarters Player Pro Lite",
+     "developer": "Favour Mbah Tah",
+     "releaseDate": "2024-11-10T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-smarters-player-pro-lite/id6670703029?uo=4",
+     "age_days": 728,
+     "name_overlap": 0
+    },
+    {
+     "id": "6477695286",
+     "name": "IPTV Player by Smart Stream",
+     "developer": "Happy Tech LTD",
+     "releaseDate": "2024-02-22T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/iptv-player-by-smart-stream/id6477695286?uo=4",
+     "age_days": 990,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2736,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：IPTV Smarters Player Pro Lite、IPTV Player by Smart Stream、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6768240254",
+   "name": "FreeDrama: Watch Short Stories",
+   "developer": "Kuku Technologies Limited",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-06-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "jp": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "kr": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "tw": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "hk": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "gb": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "de": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T00:05:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478868302",
+     "name": "AI Video - AI 视频创作大师",
+     "developer": "HUBX",
+     "releaseDate": "2024-03-29T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai-video-ai-%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%A4%A7%E5%B8%88/id6478868302?uo=4",
+     "age_days": 954,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：AI Video - AI 视频创作大师",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "886445756",
+   "name": "Tubi: Movies & Live TV",
+   "developer": "Tubi, Inc",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-07-23T17:00:41-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Tubi: Stream Hit Movies & TV"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1564334567",
+     "name": "Movies Box & TV Show",
+     "developer": "Vlad Khodiachiy",
+     "releaseDate": "2021-05-13T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movies-box-tv-show/id1564334567?uo=4",
+     "age_days": 2005,
+     "name_overlap": 2
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5913,
+     "name_overlap": 2
+    },
+    {
+     "id": "1475108459",
+     "name": "Movies Box",
+     "developer": "Rounding Squares BV",
+     "releaseDate": "2019-12-01T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/movies-box/id1475108459?uo=4",
+     "age_days": 2534,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Movies Box & TV Show、Plex: Find Movies and TV Shows、Movies Box",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1468454200",
+   "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+   "developer": "Beijing Zhending Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-07-03T21:25:53-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+    },
+    "kr": {
+     "available": true,
+     "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+    },
+    "tw": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "hk": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/英国/德国",
+   "missing_regions": [
+    "us",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "469338840",
+   "name": "飞常准PRO-全球航班查询机票酒店预订",
+   "developer": "FEEYO.COM E-COMMERCE CORP.",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-10-05T16:08:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "kr": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "tw": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "hk": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "gb": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "de": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

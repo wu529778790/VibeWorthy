@@ -1,0 +1,935 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6823045499",
+   "name": "IvyPod",
+   "developer": "Jeremy Siegel",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": true,
+   "score": 8,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-11-06T08:00:00Z",
+   "age_days": 3,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #22（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "hk": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "gb": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "de": {
+     "available": true,
+     "name": "IvyPod"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal News",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6066,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1010311475",
+   "name": "QuickBend: Conduit Bending",
+   "developer": "Bret Hardman",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-07-28T16:04:32Z",
+   "age_days": 4122,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #50（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "jp": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "kr": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "tw": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "hk": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "gb": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "de": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6777792345",
+   "name": "Blueprint 4-Track",
+   "developer": "MAX B HELGEMO",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-07-17T07:00:00Z",
+   "age_days": 115,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #72（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "jp": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "de": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6551,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #74（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662217862",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-11-12T08:00:00Z",
+   "age_days": 727,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "de": {
+     "available": true,
+     "name": "Wipr 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2811,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 3990,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1140,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #18（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6781877642",
+     "name": "Playful Rewards - Earn Money",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2026-07-07T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/playful-rewards-earn-money/id6781877642?uo=4",
+     "age_days": 125,
+     "name_overlap": 3
+    },
+    {
+     "id": "6743372884",
+     "name": "Fast Cash Farkle: Earn Rewards",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2025-03-26T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fast-cash-farkle-earn-rewards/id6743372884?uo=4",
+     "age_days": 593,
+     "name_overlap": 2
+    },
+    {
+     "id": "6738025472",
+     "name": "BoostPlay: Real Money Games",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2024-11-11T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/boostplay-real-money-games/id6738025472?uo=4",
+     "age_days": 728,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Playful Rewards - Earn Money、Fast Cash Farkle: Earn Rewards、BoostPlay: Real Money Games",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T08:14:14Z",
+   "age_days": 5900,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #45（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2420,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2496,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3626,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "454719277",
+   "name": "Wingstop",
+   "developer": "Wingstop Restaurants, Inc.",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-08-08T16:50:44-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "426415753",
+     "name": "Domino's Pizza Delivery UK&ROI",
+     "developer": "Domino's Pizza Group",
+     "releaseDate": "2025-06-11T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-delivery-uk-roi/id426415753?uo=4",
+     "age_days": 516,
+     "name_overlap": 0
+    },
+    {
+     "id": "1662451643",
+     "name": "Keeta - 外卖送递及自取",
+     "developer": "Kangaroo Limited",
+     "releaseDate": "2023-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/keeta-%E5%A4%96%E5%8D%96%E9%80%81%E9%80%92%E5%8F%8A%E8%87%AA%E5%8F%96/id1662451643?uo=4",
+     "age_days": 1269,
+     "name_overlap": 0
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2205,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Domino's Pizza Delivery UK&ROI、Keeta - 外卖送递及自取、Raising Cane's Chicken Fingers",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6742024490",
+   "name": "Reco Social",
+   "developer": "Reco Social, Inc.",
+   "category": "Social Networking",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-03-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #78（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "jp": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "kr": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "tw": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "hk": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "gb": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-08-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "de": {
+     "available": true,
+     "name": "Zoom Workplace"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "395545555",
+   "name": "CVS Health",
+   "developer": "CVS Pharmacy",
+   "category": "Medical",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-10-06T15:01:39-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1596807781",
+     "name": "Project Health Portal",
+     "developer": "Quilez and Associates Inc.",
+     "releaseDate": "2022-01-08T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/project-health-portal/id1596807781?uo=4",
+     "age_days": 1766,
+     "name_overlap": 1
+    },
+    {
+     "id": "519076558",
+     "name": "Blood Pressure Monitor SmartBP",
+     "developer": "Evolve Medical Systems, LLC",
+     "releaseDate": "2012-06-28T17:07:02Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/blood-pressure-monitor-smartbp/id519076558?uo=4",
+     "age_days": 5247,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Project Health Portal、Blood Pressure Monitor SmartBP",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "963152777",
+   "name": "帆书-「原樊登读书」精选好书，轻松阅读",
+   "developer": "Shanghai Soybean Network Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-02-17T20:59:27-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "帆书-通勤听书，高效读懂经典"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "帆书-原樊登读书"
+    },
+    "kr": {
+     "available": true,
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "帆书-听书读书讲书社区"
+    },
+    "gb": {
+     "available": true,
+     "name": "帆书-AI精讲，听遍经典智慧"
+    },
+    "de": {
+     "available": true,
+     "name": "帆书-「原樊登读书」精选好书，轻松阅读"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

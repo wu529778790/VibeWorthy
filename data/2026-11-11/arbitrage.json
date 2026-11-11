@@ -1,0 +1,876 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1581140954",
+   "name": "Noir - Dark Mode for Safari",
+   "developer": "Jeffrey Kuiken",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-09-20T07:00:00Z",
+   "age_days": 1877,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Noir - 为Safari添加深色模式"
+    },
+    "jp": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "kr": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "tw": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "hk": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "gb": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "de": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6221,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1796,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1056813463",
+   "name": "Dunkin'",
+   "developer": "Dunkin' Donuts",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-17T19:40:52Z",
+   "age_days": 4011,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #56（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738186341",
+     "name": "DUNKIN' UK",
+     "developer": "SPQ Limited (UK)",
+     "releaseDate": "2024-12-16T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uk/id6738186341?uo=4",
+     "age_days": 694,
+     "name_overlap": 1
+    },
+    {
+     "id": "1610153202",
+     "name": "Dunkin' UAE - Rewards & Deals",
+     "developer": "CONTINENTAL FOOD EST.",
+     "releaseDate": "2022-07-07T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uae-rewards-deals/id1610153202?uo=4",
+     "age_days": 1587,
+     "name_overlap": 1
+    },
+    {
+     "id": "1584955566",
+     "name": "Wendy’s, DUNKIN’ & SUBWAY GEO",
+     "developer": "W-Geo Restaurantes LTD",
+     "releaseDate": "2022-04-04T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/wendys-dunkin-subway-geo/id1584955566?uo=4",
+     "age_days": 1681,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DUNKIN' UK、Dunkin' UAE - Rewards & Deals、Wendy’s, DUNKIN’ & SUBWAY GEO",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1064216828",
+   "name": "Reddit",
+   "developer": "REDDIT, INC.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-04-07T08:12:27Z",
+   "age_days": 3869,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #77（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "kr": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "tw": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "hk": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "gb": {
+     "available": true,
+     "name": "Reddit"
+    },
+    "de": {
+     "available": true,
+     "name": "Reddit"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6470203216",
+     "name": "lurkur for reddit",
+     "developer": "Lars van Houwelingen",
+     "releaseDate": "2023-10-27T07:00:00Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/lurkur-for-reddit/id6470203216?uo=4",
+     "age_days": 1110,
+     "name_overlap": 1
+    },
+    {
+     "id": "1445986988",
+     "name": "MultiTab for Reddit",
+     "developer": "Concerto",
+     "releaseDate": "2019-12-01T08:00:00Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/multitab-for-reddit/id1445986988?uo=4",
+     "age_days": 2536,
+     "name_overlap": 1
+    },
+    {
+     "id": "979274575",
+     "name": "Apollo for Reddit",
+     "developer": "Christian Selig",
+     "releaseDate": "2017-10-23T08:48:02Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/apollo-for-reddit/id979274575?uo=4",
+     "age_days": 3305,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：lurkur for reddit、MultiTab for Reddit、Apollo for Reddit",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5599,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #83（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1115120118",
+   "name": "Klarna: Smarter everyday money",
+   "developer": "Klarna Bank AB",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-06-22T13:33:00Z",
+   "age_days": 3793,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "kr": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "tw": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "hk": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "gb": {
+     "available": true,
+     "name": "Klarna: Smarter everyday money"
+    },
+    "de": {
+     "available": true,
+     "name": "Klarna: Verwalte Geld smarter"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6539,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "490179405",
+   "name": "Okta Verify",
+   "developer": "Okta, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-01-06T19:59:32Z",
+   "age_days": 5422,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "jp": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "kr": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "tw": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "hk": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "gb": {
+     "available": true,
+     "name": "Okta Verify"
+    },
+    "de": {
+     "available": true,
+     "name": "Okta Verify"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看CBA",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T19:01:06Z",
+   "age_days": 4682,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #85（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看CBA"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "534174796",
+   "name": "起点读书-看小说听书的阅读神器",
+   "developer": "起点中文网",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-08-22T10:19:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "kr": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "tw": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "hk": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "gb": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "de": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6828383349",
+   "name": "DuoFridge",
+   "developer": "Bigear Company Co., Ltd.",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-08T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #21（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "kr": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "tw": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "hk": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "gb": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "de": {
+     "available": true,
+     "name": "DuoFridge"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "998437590",
+   "name": "西语背单词",
+   "developer": "EUSOFT",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-07-20T19:59:35-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "kr": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "tw": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "hk": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "gb": {
+     "available": true,
+     "name": "西语背单词"
+    },
+    "de": {
+     "available": true,
+     "name": "西语背单词"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "469338840",
+   "name": "飞常准PRO-全球航班查询机票酒店预订",
+   "developer": "FEEYO.COM E-COMMERCE CORP.",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-10-05T16:08:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "kr": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "tw": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "hk": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "gb": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "de": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6483687891",
+   "name": "炭炭口语宝",
+   "developer": "清远炭炭科技有限公司",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-07-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

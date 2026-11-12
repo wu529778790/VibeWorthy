@@ -1,0 +1,936 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1498327873",
+   "name": "discovery+ | Stream TV Shows",
+   "developer": "Discovery Communications",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-01-03T08:00:00Z",
+   "age_days": 2138,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6447647611",
+     "name": "Moviez - TV Shows & Movies",
+     "developer": "Timur Powenda",
+     "releaseDate": "2023-05-10T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/moviez-tv-shows-movies/id6447647611?uo=4",
+     "age_days": 1281,
+     "name_overlap": 2
+    },
+    {
+     "id": "6457263386",
+     "name": "ReelMatch: Movie Discovery",
+     "developer": "Digital Space Agency",
+     "releaseDate": "2024-01-16T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/reelmatch-movie-discovery/id6457263386?uo=4",
+     "age_days": 1030,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758133256",
+     "name": "Platform：电影推荐与追剧记录",
+     "developer": "Labrus",
+     "releaseDate": "2026-01-26T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/platform-%E7%94%B5%E5%BD%B1%E6%8E%A8%E8%8D%90%E4%B8%8E%E8%BF%BD%E5%89%A7%E8%AE%B0%E5%BD%95/id6758133256?uo=4",
+     "age_days": 289,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Moviez - TV Shows & Movies、ReelMatch: Movie Discovery、Platform：电影推荐与追剧记录",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 448,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5916,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1485,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #83（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5678,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "459313476",
+   "name": "Tenuto",
+   "developer": "musictheory.net",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-08-30T20:12:52Z",
+   "age_days": 5552,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "de": {
+     "available": true,
+     "name": "Tenuto"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "601159497",
+   "name": "ecMobile",
+   "developer": "e-Courier, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-02-16T00:22:27Z",
+   "age_days": 5017,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6468574606",
+     "name": "EC Mobile as a Service",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2023-10-13T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile-as-a-service/id6468574606?uo=4",
+     "age_days": 1125,
+     "name_overlap": 0
+    },
+    {
+     "id": "1589220941",
+     "name": "EC Mobile",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2021-10-08T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile/id1589220941?uo=4",
+     "age_days": 1860,
+     "name_overlap": 0
+    },
+    {
+     "id": "1125311603",
+     "name": "Bizpower多用户商城系统",
+     "developer": "Tianjin Netcity Networking Limited",
+     "releaseDate": "2016-06-22T21:47:13Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/bizpower%E5%A4%9A%E7%94%A8%E6%88%B7%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F/id1125311603?uo=4",
+     "age_days": 3794,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：EC Mobile as a Service、EC Mobile、Bizpower多用户商城系统",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "589653414",
+   "name": "7-Eleven: Rewards & Shopping",
+   "developer": "7-Eleven, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-20T05:21:09Z",
+   "age_days": 5043,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #30（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "719972451",
+     "name": "DoorDash: Food, Grocery, More",
+     "developer": "DoorDash, Inc.",
+     "releaseDate": "2013-10-10T19:46:20Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/doordash-food-grocery-more/id719972451?uo=4",
+     "age_days": 4780,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DoorDash: Food, Grocery, More",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5444,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1636,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2207,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2958,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6768240254",
+   "name": "FreeDrama: Watch Short Stories",
+   "developer": "Kuku Technologies Limited",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-06-14T07:00:00Z",
+   "age_days": 150,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "jp": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "kr": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "tw": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "hk": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "gb": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    },
+    "de": {
+     "available": true,
+     "name": "FreeDrama: Watch Short Stories"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 863,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1126393139",
+   "name": "狼人杀",
+   "developer": "Langren World Network Co., Ltd",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-12-07T19:46:46-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #42（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "tw": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "hk": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "gb": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "de": {
+     "available": true,
+     "name": "狼人杀"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本",
+   "missing_regions": [
+    "jp"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6829215393",
+   "name": "手表弹钢琴",
+   "developer": "ZHENGZHOU CREATION INFORMATION TECHNOLOGY CO., LTD.",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Wrist Piano"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #40（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wrist Piano"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wrist Piano"
+    },
+    "tw": {
+     "available": true,
+     "name": "手錶彈鋼琴"
+    },
+    "hk": {
+     "available": true,
+     "name": "手錶彈鋼琴"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wrist Piano"
+    },
+    "de": {
+     "available": true,
+     "name": "Wrist Piano"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1152396902",
+   "name": "凤凰新闻专业版",
+   "developer": "Beijing TianyingJiuzhou Network Technology Co. Ltd",
+   "category": "新闻",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-10-07T19:08:40-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #74（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "kr": {
+     "available": true,
+     "name": "凤凰新闻专业版"
+    },
+    "tw": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "hk": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "gb": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "de": {
+     "available": true,
+     "name": "凤凰新闻专业版"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "755018884",
+   "name": "新概念英语专业版 - 英语美语全四册",
+   "developer": "ByteTechVista LTD",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-12-19T16:39:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #89（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "kr": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "gb": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "de": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "908905093",
+   "name": "Lumy - 太阳追踪器 户外摄影 日出日落黄金时段",
+   "developer": "Raja Vijayaraman",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-08-27T09:42:03-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Lumy - 太陽トラッカー・アウトドアと写真"
+    },
+    "kr": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "gb": {
+     "available": true,
+     "name": "Lumy"
+    },
+    "de": {
+     "available": true,
+     "name": "Lumy, Sonnentracker Fotografie"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

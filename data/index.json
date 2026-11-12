@@ -70,7 +70,8 @@
   "2026-11-08",
   "2026-11-09",
   "2026-11-10",
-  "2026-11-11"
+  "2026-11-11",
+  "2026-11-12"
  ],
  "regions": [
   {
@@ -117,23 +118,23 @@
   "wxyx-douyin": "2026-09-08"
  },
  "health": {
-  "date": "2026-11-11",
+  "date": "2026-11-12",
   "sources": {
    "charts": {
     "ok": true,
-    "items": 235
+    "items": 225
    },
    "arbitrage": {
     "ok": true,
-    "items": 5
+    "items": 7
    },
    "show_hn": {
     "ok": true,
     "items": 30
    },
    "trustmrr": {
-    "ok": true,
-    "items": 7
+    "ok": false,
+    "error": "HTTP 500 for https://trustmrr.com/api/v1/startups?onSale=true&sort=listed-desc&limit=10"
    },
    "indiehackers": {
     "ok": false,
@@ -141,7 +142,7 @@
    },
    "producthunt": {
     "ok": true,
-    "items": 6
+    "items": 3
    },
    "tips": {
     "ok": true
@@ -155,16 +156,16 @@
     "items": 50
    },
    "wxyx_douyin": {
-    "ok": true,
-    "items": 0
+    "ok": false,
+    "error": "fetch failed"
    },
    "db": {
     "ok": true,
-    "items": 2835
+    "items": 2801
    },
    "insights": {
     "ok": true,
-    "items": 1492
+    "items": 1478
    },
    "seo": {
     "ok": true,

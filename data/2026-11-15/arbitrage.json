@@ -1,0 +1,1089 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 451,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #79（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5919,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1013961111",
+   "name": "Blink Home Monitor",
+   "developer": "Immedia Semiconductor",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-20T22:25:24Z",
+   "age_days": 4012,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6741758435",
+     "name": "Home Security: Monitor Blink.",
+     "developer": "Isaiah Ehlers",
+     "releaseDate": "2025-03-02T08:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/home-security-monitor-blink/id6741758435?uo=4",
+     "age_days": 622,
+     "name_overlap": 3
+    },
+    {
+     "id": "6503043832",
+     "name": "Blink Camera App－Wifi Analyzer",
+     "developer": "Light Apps LTD",
+     "releaseDate": "2024-07-04T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/blink-camera-app-wifi-analyzer/id6503043832?uo=4",
+     "age_days": 863,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503432969",
+     "name": "Security Blink Detector",
+     "developer": "Security App LTD",
+     "releaseDate": "2024-06-09T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/security-blink-detector/id6503432969?uo=4",
+     "age_days": 888,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Home Security: Monitor Blink.、Blink Camera App－Wifi Analyzer、Security Blink Detector",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1371288324",
+   "name": "HamStudy.org",
+   "developer": "Signal Stuff",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-05-10T11:27:08Z",
+   "age_days": 3110,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #64（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "jp": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "kr": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "tw": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "hk": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "gb": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "de": {
+     "available": true,
+     "name": "HamStudy.org"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662217862",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-11-12T08:00:00Z",
+   "age_days": 732,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "de": {
+     "available": true,
+     "name": "Wipr 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382233851",
+   "name": "Flightradar24 | Flight Tracker",
+   "developer": "Flightradar24 AB",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-07-21T16:30:25Z",
+   "age_days": 5960,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #32（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Flightradar24 | フライトトラッカー"
+    },
+    "kr": {
+     "available": true,
+     "name": "Flightradar24 | Flight Tracker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Flightradar24 | Flight Tracker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Flightradar24 | Flight Tracker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Flightradar24 | Flight Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "Flightradar24 | Flugradar"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6740584454",
+     "name": "AirTraffic flight tracker",
+     "developer": "Stephane Coutant",
+     "releaseDate": "2025-03-26T07:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/airtraffic-flight-tracker/id6740584454?uo=4",
+     "age_days": 598,
+     "name_overlap": 2
+    },
+    {
+     "id": "6477562652",
+     "name": "Flight Tracker: Weather Radar",
+     "developer": "Digital Edge Creations",
+     "releaseDate": "2024-04-22T07:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/flight-tracker-weather-radar/id6477562652?uo=4",
+     "age_days": 936,
+     "name_overlap": 2
+    },
+    {
+     "id": "6478918286",
+     "name": "Flight Tracker - Flights25",
+     "developer": "Rocketech sp. z o.o.",
+     "releaseDate": "2024-03-05T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/flight-tracker-flights25/id6478918286?uo=4",
+     "age_days": 984,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：AirTraffic flight tracker、Flight Tracker: Weather Radar、Flight Tracker - Flights25",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1116186798",
+   "name": "NFHS Network",
+   "developer": "NFHS Network",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-05-23T20:53:36Z",
+   "age_days": 3827,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #53（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6759406148",
+     "name": "VolleyRef: Volleyball Referee",
+     "developer": "Dan Zrobok",
+     "releaseDate": "2026-03-24T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/volleyref-volleyball-referee/id6759406148?uo=4",
+     "age_days": 235,
+     "name_overlap": 0
+    },
+    {
+     "id": "6482231158",
+     "name": "PressBox Football Stats",
+     "developer": "thePITman Solutions, LLC",
+     "releaseDate": "2024-08-09T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/pressbox-football-stats/id6482231158?uo=4",
+     "age_days": 827,
+     "name_overlap": 0
+    },
+    {
+     "id": "1627633813",
+     "name": "Lacrosse Timer (Lax)",
+     "developer": "Brad Evans",
+     "releaseDate": "2022-06-08T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/lacrosse-timer-lax/id1627633813?uo=4",
+     "age_days": 1620,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：VolleyRef: Volleyball Referee、PressBox Football Stats、Lacrosse Timer (Lax)",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T08:00:00Z",
+   "age_days": 5448,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #70（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Roku Remote (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382698565",
+   "name": "American Airlines",
+   "developer": "American Airlines",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-07-26T07:00:00Z",
+   "age_days": 5955,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "kr": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "tw": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "hk": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "gb": {
+     "available": true,
+     "name": "American Airlines"
+    },
+    "de": {
+     "available": true,
+     "name": "American Airlines"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1107244812",
+     "name": "Tracker For American Airlines",
+     "developer": "fikret urgan",
+     "releaseDate": "2016-04-27T21:43:09Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/tracker-for-american-airlines/id1107244812?uo=4",
+     "age_days": 3853,
+     "name_overlap": 2
+    },
+    {
+     "id": "1041410548",
+     "name": "Frontier Airlines",
+     "developer": "Frontier Airlines",
+     "releaseDate": "2015-10-15T21:35:22Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/frontier-airlines/id1041410548?uo=4",
+     "age_days": 4048,
+     "name_overlap": 1
+    },
+    {
+     "id": "449945214",
+     "name": "United Airlines",
+     "developer": "United Airlines",
+     "releaseDate": "2011-07-20T01:48:13Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/united-airlines/id449945214?uo=4",
+     "age_days": 5596,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Tracker For American Airlines、Frontier Airlines、United Airlines",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382497397",
+   "name": "Sam's Club Shopping & Delivery",
+   "developer": "Sam’s Club",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-08-25T20:59:24Z",
+   "age_days": 5925,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6737541723",
+     "name": "沃尔玛",
+     "developer": "沃尔玛(中国)投资有限公司",
+     "releaseDate": "2025-03-29T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E6%B2%83%E5%B0%94%E7%8E%9B/id6737541723?uo=4",
+     "age_days": 595,
+     "name_overlap": 0
+    },
+    {
+     "id": "818237113",
+     "name": "山姆会员商店",
+     "developer": "沃尔玛(中国)投资有限公司",
+     "releaseDate": "2014-02-17T21:15:30Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E5%B1%B1%E5%A7%86%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97/id818237113?uo=4",
+     "age_days": 4653,
+     "name_overlap": 0
+    },
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5477,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：沃尔玛、山姆会员商店、Etsy: Shop from Real People",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752552771",
+   "name": "GovAuctions.com - Shop Surplus",
+   "developer": "Auctions",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-09-26T07:00:00Z",
+   "age_days": 414,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "965782383",
+     "name": "DealDash - Bid & Save Auctions",
+     "developer": "DealDash Oyj",
+     "releaseDate": "2015-03-04T04:30:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dealdash-bid-save-auctions/id965782383?uo=4",
+     "age_days": 4273,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DealDash - Bid & Save Auctions",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "410896080",
+   "name": "PlayStation App",
+   "developer": "PlayStation Mobile Inc.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-11-12T21:01:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PlayStation App"
+    },
+    "kr": {
+     "available": true,
+     "name": "PlayStation App"
+    },
+    "tw": {
+     "available": true,
+     "name": "PlayStation App"
+    },
+    "hk": {
+     "available": true,
+     "name": "PlayStation App"
+    },
+    "gb": {
+     "available": true,
+     "name": "PlayStation App"
+    },
+    "de": {
+     "available": true,
+     "name": "PlayStation App"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6789358730",
+     "name": "PSN Trophy Tracker",
+     "developer": "Melanie Noetzel",
+     "releaseDate": "2026-07-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/psn-trophy-tracker/id6789358730?uo=4",
+     "age_days": 107,
+     "name_overlap": 0
+    },
+    {
+     "id": "1638586503",
+     "name": "PXPlay: Remote Play",
+     "developer": "Florian Grill",
+     "releaseDate": "2023-03-14T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/pxplay-remote-play/id1638586503?uo=4",
+     "age_days": 1341,
+     "name_overlap": 0
+    },
+    {
+     "id": "1324408585",
+     "name": "网易BUFF游戏饰品交易平台",
+     "developer": "Guangzhou Boguan Telecommunication Technology Limited.",
+     "releaseDate": "2017-12-18T03:43:54Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93buff%E6%B8%B8%E6%88%8F%E9%A5%B0%E5%93%81%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0/id1324408585?uo=4",
+     "age_days": 3253,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：PSN Trophy Tracker、PXPlay: Remote Play、网易BUFF游戏饰品交易平台",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "561311442",
+   "name": "Dollar General-Digital Coupons",
+   "developer": "Dolgencorp, LLC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-09-19T23:40:01-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1659445743",
+     "name": "Dollar Tree",
+     "developer": "Dollar Tree Stores",
+     "releaseDate": "2024-02-29T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dollar-tree/id1659445743?uo=4",
+     "age_days": 989,
+     "name_overlap": 1
+    },
+    {
+     "id": "461062822",
+     "name": "The Coupons App",
+     "developer": "The Coupons App, LLC",
+     "releaseDate": "2011-10-22T01:26:52Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/the-coupons-app/id461062822?uo=4",
+     "age_days": 5502,
+     "name_overlap": 1
+    },
+    {
+     "id": "1438730963",
+     "name": "Free Stuff Finder - Save Money",
+     "developer": "Simple Life Media, LLC",
+     "releaseDate": "2019-04-06T16:43:53Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/free-stuff-finder-save-money/id1438730963?uo=4",
+     "age_days": 2779,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Dollar Tree、The Coupons App、Free Stuff Finder - Save Money",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670251421",
+   "name": "Quince: Luxury Essentials",
+   "developer": "Lastbrand Inc",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-03-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Quince: Luxury Essentials"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5177,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "344542975",
+   "name": "Southwest Airlines: Travel App",
+   "developer": "Southwest Airlines Co.",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-12-17T21:08:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Southwest Airlines: Travel App"
+    },
+    "jp": {
+     "available": true,
+     "name": "Southwest Airlines: Travel App"
+    },
+    "kr": {
+     "available": true,
+     "name": "Southwest Airlines: Travel App"
+    },
+    "tw": {
+     "available": true,
+     "name": "Southwest Airlines: Travel App"
+    },
+    "hk": {
+     "available": true,
+     "name": "Southwest Airlines: Travel App"
+    },
+    "gb": {
+     "available": true,
+     "name": "Southwest Airlines: Travel App"
+    },
+    "de": {
+     "available": true,
+     "name": "Southwest Airlines: Travel App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6833608280",
+   "name": "FarView 远迹",
+   "developer": "Haoran Song",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-11-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #27（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

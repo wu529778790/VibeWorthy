@@ -1,0 +1,949 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6777792345",
+   "name": "Blueprint 4-Track",
+   "developer": "MAX B HELGEMO",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-07-17T07:00:00Z",
+   "age_days": 119,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "jp": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "de": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4394,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6462904878",
+   "name": "BigFuture School",
+   "developer": "The College Board",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-09-28T07:00:00Z",
+   "age_days": 1142,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #8（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "jp": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "kr": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "tw": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "hk": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "gb": {
+     "available": true,
+     "name": "BigFuture School"
+    },
+    "de": {
+     "available": true,
+     "name": "BigFuture School"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO Remote (Official)",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-21T06:41:49Z",
+   "age_days": 3889,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #44（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1288339409",
+   "name": "Trust: Crypto & Bitcoin Wallet",
+   "developer": "DApps Platform Software Services Ltd.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2017-09-27T04:36:37Z",
+   "age_days": 3334,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #70（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Trust: 仮想通貨・ビットコインウォレット"
+    },
+    "kr": {
+     "available": true,
+     "name": "Trust: Crypto & Bitcoin Wallet"
+    },
+    "tw": {
+     "available": true,
+     "name": "Trust: 加密货币 & 比特币钱包"
+    },
+    "hk": {
+     "available": true,
+     "name": "Trust: 加密货币 & 比特币钱包"
+    },
+    "gb": {
+     "available": true,
+     "name": "Trust: Crypto & Bitcoin Wallet"
+    },
+    "de": {
+     "available": true,
+     "name": "Trust: Crypto & Bitcoin Wallet"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6746611205",
+     "name": "Bitcoin Mining – Crypto Miner",
+     "developer": "Thien Le Nguyen Anh",
+     "releaseDate": "2025-06-03T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bitcoin-mining-crypto-miner/id6746611205?uo=4",
+     "age_days": 528,
+     "name_overlap": 2
+    },
+    {
+     "id": "1636783050",
+     "name": "Crypto Signals - Trading Alert",
+     "developer": "Bich Van Tran Dang",
+     "releaseDate": "2022-08-13T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/crypto-signals-trading-alert/id1636783050?uo=4",
+     "age_days": 1553,
+     "name_overlap": 1
+    },
+    {
+     "id": "1572339432",
+     "name": "Top Crypto Coins & NFT Creator",
+     "developer": "Top Crypto Apps",
+     "releaseDate": "2021-10-14T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/top-crypto-coins-nft-creator/id1572339432?uo=4",
+     "age_days": 1856,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Bitcoin Mining – Crypto Miner、Crypto Signals - Trading Alert、Top Crypto Coins & NFT Creator",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T07:00:00Z",
+   "age_days": 781,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 151,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503421271",
+     "name": "Vigloo - Premier Short Dramas",
+     "developer": "Spoonlabs, Inc.",
+     "releaseDate": "2024-06-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
+     "age_days": 866,
+     "name_overlap": 1
+    },
+    {
+     "id": "6498713494",
+     "name": "My Drama - Stream Short Dramas",
+     "developer": "Holy Water Limited",
+     "releaseDate": "2024-05-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/my-drama-stream-short-dramas/id6498713494?uo=4",
+     "age_days": 918,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box、Vigloo - Premier Short Dramas、My Drama - Stream Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6753807741",
+   "name": "frenzy - friends only",
+   "developer": "Fire Apps Ltd",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-12-12T08:00:00Z",
+   "age_days": 336,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "frenzy - friends only"
+    },
+    "de": {
+     "available": true,
+     "name": "frenzy - friends only"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T08:00:00Z",
+   "age_days": 2535,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 258,
+     "name_overlap": 0
+    },
+    {
+     "id": "6738355737",
+     "name": "OMNI Driver",
+     "developer": "WEGO TECHNOLOGIES LLC (US)",
+     "releaseDate": "2024-11-21T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/omni-driver/id6738355737?uo=4",
+     "age_days": 722,
+     "name_overlap": 0
+    },
+    {
+     "id": "6475395031",
+     "name": "Hopp: Get a Ride",
+     "developer": "BOLT TECHNOLOGY OU",
+     "releaseDate": "2024-11-19T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hopp-get-a-ride/id6475395031?uo=4",
+     "age_days": 724,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Hackney: Compare Rideshares、OMNI Driver、Hopp: Get a Ride",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "967040652",
+   "name": "Affirm: Buy now, pay over time",
+   "developer": "Affirm, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-08-24T18:58:53Z",
+   "age_days": 4099,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Affirm: Pay over time"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-15T22:21:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2842,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3935,
+     "name_overlap": 1
+    },
+    {
+     "id": "1160481993",
+     "name": "Apple 钱包",
+     "developer": "Apple",
+     "releaseDate": "2019-03-26T04:22:47Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/apple-%E9%92%B1%E5%8C%85/id1160481993?uo=4",
+     "age_days": 2789,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、Apple 钱包",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6829688301",
+   "name": "千秋家录",
+   "developer": "弄影 李",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-11T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "千秋家录"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #39（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "千秋家录"
+    },
+    "kr": {
+     "available": true,
+     "name": "千秋家录"
+    },
+    "tw": {
+     "available": true,
+     "name": "千秋家錄"
+    },
+    "hk": {
+     "available": true,
+     "name": "千秋家錄"
+    },
+    "gb": {
+     "available": true,
+     "name": "千秋家录"
+    },
+    "de": {
+     "available": true,
+     "name": "千秋家录"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6781949759",
+   "name": "好女子",
+   "developer": "Xi'an Xichen Network Technology Co., Ltd",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-10-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #55（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6832432299",
+   "name": "喵扑 Meowpuut",
+   "developer": "Wang Tianyu",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Meowpuut"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "喵撲 Meowpuut"
+    },
+    "kr": {
+     "available": true,
+     "name": "喵撲 Meowpuut"
+    },
+    "tw": {
+     "available": true,
+     "name": "喵撲 Meowpuut"
+    },
+    "hk": {
+     "available": true,
+     "name": "喵撲 Meowpuut"
+    },
+    "gb": {
+     "available": true,
+     "name": "Meowpuut"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6747717070",
+   "name": "VoidLink",
+   "developer": "伟敏 张",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2025-07-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "VoidLink"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474479684",
+   "name": "Spark - Ren'Py 小说们",
+   "developer": "Devon Lewis",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-12-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spark - Ren'Py ノベルズ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spark - Ren'Py 소설들"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "de": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

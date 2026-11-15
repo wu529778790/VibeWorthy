@@ -1,0 +1,949 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2207,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #68（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 3996,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T07:41:45Z",
+   "age_days": 4994,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #14（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6529529500",
+     "name": "Paramount Screeners",
+     "developer": "Vision Media Management & Fulfillment",
+     "releaseDate": "2024-11-06T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/paramount-screeners/id6529529500?uo=4",
+     "age_days": 739,
+     "name_overlap": 1
+    },
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1153,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2083,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Paramount Screeners、Discover Streaming Originals、CBS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 452,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #34（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5920,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "920098546",
+   "name": "lululemon",
+   "developer": "lululemon athletica canada inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-10-02T17:08:00Z",
+   "age_days": 4427,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #64（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6746192256",
+     "name": "MUJI无印良品",
+     "developer": "无印良品(上海)商业有限公司",
+     "releaseDate": "2025-07-30T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/muji%E6%97%A0%E5%8D%B0%E8%89%AF%E5%93%81/id6746192256?uo=4",
+     "age_days": 473,
+     "name_overlap": 0
+    },
+    {
+     "id": "6743926892",
+     "name": "JoyOrders",
+     "developer": "上海悦单网络科技有限公司",
+     "releaseDate": "2025-04-23T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/joyorders/id6743926892?uo=4",
+     "age_days": 571,
+     "name_overlap": 0
+    },
+    {
+     "id": "1139155460",
+     "name": "Gymshark: Shop Black Friday",
+     "developer": "Gymshark Ltd",
+     "releaseDate": "2022-05-18T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/gymshark-shop-black-friday/id1139155460?uo=4",
+     "age_days": 1642,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：MUJI无印良品、JoyOrders、Gymshark: Shop Black Friday",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "556653197",
+   "name": "DICK’S Sporting Goods",
+   "developer": "Dick's Sporting Goods",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-09-13T07:00:00Z",
+   "age_days": 5176,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #72（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1139155460",
+     "name": "Gymshark: Shop Black Friday",
+     "developer": "Gymshark Ltd",
+     "releaseDate": "2022-05-18T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/gymshark-shop-black-friday/id1139155460?uo=4",
+     "age_days": 1642,
+     "name_overlap": 0
+    },
+    {
+     "id": "966758561",
+     "name": "GOAT – 全球正品风尚平台",
+     "developer": "1661, Inc.",
+     "releaseDate": "2015-05-30T04:53:33Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/goat-%E5%85%A8%E7%90%83%E6%AD%A3%E5%93%81%E9%A3%8E%E5%B0%9A%E5%B9%B3%E5%8F%B0/id966758561?uo=4",
+     "age_days": 4187,
+     "name_overlap": 0
+    },
+    {
+     "id": "881599819",
+     "name": "StockX：运动鞋和服饰",
+     "developer": "StockX LLC",
+     "releaseDate": "2014-06-06T02:57:27Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/stockx-%E8%BF%90%E5%8A%A8%E9%9E%8B%E5%92%8C%E6%9C%8D%E9%A5%B0/id881599819?uo=4",
+     "age_days": 4545,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Gymshark: Shop Black Friday、GOAT – 全球正品风尚平台、StockX：运动鞋和服饰",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "developer": "ReciMe Pty Ltd",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-11-12T08:00:00Z",
+   "age_days": 1829,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cookbook Plan Recipe Organizer"
+    },
+    "jp": {
+     "available": true,
+     "name": "料理レシピ記録・献立カレンダー・買い物リスト: ReciMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "레시피 저장 & Meal Planner: ReciMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReciMe: Recipes & Meal Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "ReciMe: Rezepte & Essensplaner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836767708",
+   "name": "Wayfair – Shop All Things Home",
+   "developer": "Wayfair LLC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-29T23:54:08-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Wayfair – Shop All Things Home"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "474175190",
+     "name": "Zara Home",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2011-10-26T07:21:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara-home/id474175190?uo=4",
+     "age_days": 5499,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Zara Home",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6756442328",
+   "name": "Instants, an Instagram app",
+   "developer": "Instagram, Inc.",
+   "category": "Social Networking",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Instants、Instagramアプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Instagram 앱, Instants"
+    },
+    "tw": {
+     "available": true,
+     "name": "Instants 是一款 Instagram 應用程式"
+    },
+    "hk": {
+     "available": true,
+     "name": "Instants 是一款 Instagram 應用程式"
+    },
+    "gb": {
+     "available": true,
+     "name": "Instants – an Instagram app"
+    },
+    "de": {
+     "available": true,
+     "name": "Instants, eine Instagram-App"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "285688934",
+     "name": "IM+ Instant Messenger",
+     "developer": "SHAPE GmbH",
+     "releaseDate": "2019-01-31T08:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/im-instant-messenger/id285688934?uo=4",
+     "age_days": 2845,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：IM+ Instant Messenger",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看NBA",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #87（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看NBA"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1468454200",
+   "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+   "developer": "Beijing Zhending Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-07-03T21:25:53-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #95（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+    },
+    "kr": {
+     "available": true,
+     "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+    },
+    "tw": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "hk": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/英国/德国",
+   "missing_regions": [
+    "us",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1503466530",
+   "name": "迅雷-高速传输,网盘,4K原画",
+   "developer": "深圳市迅雷网络技术有限公司",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-06-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #99（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6743526212",
+   "name": "AutoSeat 2",
+   "developer": "梦婷 郑",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-06-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AutoSeat 2"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSeat 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSeat 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSeat 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSeat 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSeat 2"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSeat 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738342400",
+   "name": "Tampermonkey",
+   "developer": "Jan Biniok",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "de": {
+     "available": true,
+     "name": "Tampermonkey"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

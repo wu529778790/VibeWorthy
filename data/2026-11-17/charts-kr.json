@@ -1,0 +1,3008 @@
+{
+ "grossing": [
+  {
+   "id": "6448311069",
+   "bundleId": "com.openai.chat",
+   "name": "ChatGPT",
+   "developer": "OpenAI OpCo, LLC",
+   "releaseDate": "2023-05-24T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 1
+  },
+  {
+   "id": "544007664",
+   "bundleId": "com.google.ios.youtube",
+   "name": "YouTube",
+   "developer": "Google",
+   "releaseDate": "2012-09-11T00:23:19-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 2
+  },
+  {
+   "id": "362057947",
+   "bundleId": "com.iwilab.KakaoTalk",
+   "name": "카카오톡 KakaoTalk",
+   "developer": "Kakao Corp.",
+   "releaseDate": "2010-03-17T20:17:28-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 3
+  },
+  {
+   "id": "315795555",
+   "bundleId": "com.nhncorp.NaverWebtoon",
+   "name": "네이버 웹툰 - Naver Webtoon",
+   "developer": "NAVER WEBTOON Ltd.",
+   "releaseDate": "2009-05-29T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 4
+  },
+  {
+   "id": "6473753684",
+   "bundleId": "com.anthropic.claude",
+   "name": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "releaseDate": "2024-05-01T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 5
+  },
+  {
+   "id": "400101401",
+   "bundleId": "com.tving.iphone001",
+   "name": "TVING",
+   "developer": "Tving Co.,Ltd",
+   "releaseDate": "2010-10-30T22:26:41-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 6
+  },
+  {
+   "id": "6739616715",
+   "bundleId": "com.nexon.ma",
+   "name": "메이플 키우기",
+   "developer": "NEXON Company",
+   "releaseDate": "2025-11-05T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 7
+  },
+  {
+   "id": "389801252",
+   "bundleId": "com.burbn.instagram",
+   "name": "Instagram",
+   "developer": "Instagram, Inc.",
+   "releaseDate": "2010-10-06T01:12:41-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 8
+  },
+  {
+   "id": "1094591345",
+   "bundleId": "com.nianticlabs.pokemongo",
+   "name": "Pokémon GO",
+   "developer": "Scopely Explore, Inc.",
+   "releaseDate": "2017-01-23T14:37:26-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 9
+  },
+  {
+   "id": "1474589366",
+   "bundleId": "com.ncsoft.lineagem19",
+   "name": "리니지M",
+   "developer": "NC Corp.",
+   "releaseDate": "2019-09-24T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 10
+  },
+  {
+   "id": "1623318294",
+   "bundleId": "com.mergegame.icookie",
+   "name": "가십하버: 합성 & 스토리 게임",
+   "developer": "Microfun Limited",
+   "releaseDate": "2022-06-02T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 11
+  },
+  {
+   "id": "6482291732",
+   "bundleId": "com.percent.ios.luckydefense",
+   "name": "운빨존많겜",
+   "developer": "111%",
+   "releaseDate": "2024-05-26T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 12
+  },
+  {
+   "id": "1235601864",
+   "bundleId": "com.ss.iphone.ugc.Ame",
+   "name": "TikTok 틱톡",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2017-05-30T18:35:48-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 13
+  },
+  {
+   "id": "6443575749",
+   "bundleId": "com.gof.global",
+   "name": "WOS: 화이트아웃 서바이벌",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2023-02-12T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 14
+  },
+  {
+   "id": "431946152",
+   "bundleId": "com.roblox.robloxmobile",
+   "name": "로블록스(Roblox)",
+   "developer": "Roblox Corporation",
+   "releaseDate": "2011-11-01T23:04:20-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 15
+  },
+  {
+   "id": "1536885649",
+   "bundleId": "com.coupang.play",
+   "name": "쿠팡플레이",
+   "developer": "Coupang Corp.",
+   "releaseDate": "2021-01-05T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 16
+  },
+  {
+   "id": "1482155847",
+   "bundleId": "com.dreamgames.royalmatch",
+   "name": "로얄 매치 (Royal Match)",
+   "developer": "Dream Games",
+   "releaseDate": "2021-02-25T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 17
+  },
+  {
+   "id": "6758975161",
+   "bundleId": "com.kakaogames.dokkaebi",
+   "name": "도깨비의세계",
+   "developer": "Kakao Games Corp.",
+   "releaseDate": "2026-10-05T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 18
+  },
+  {
+   "id": "1458848044",
+   "bundleId": "com.com2us.futurecpb.ios.apple.global.normal",
+   "name": "컴투스프로야구V26",
+   "developer": "Com2uS Corp.",
+   "releaseDate": "2022-04-03T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 19
+  },
+  {
+   "id": "6761901736",
+   "bundleId": "com.lycq.kr.ios",
+   "name": "미르의 전설2: 레볼루션",
+   "developer": "KODA DUCK GAMES COMPANY LIMITED",
+   "releaseDate": "2026-11-11T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 20
+  },
+  {
+   "id": "6471045672",
+   "bundleId": "com.fatmerge.global",
+   "name": "테이스티 트레블: 합성 게임",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2024-07-29T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 21
+  },
+  {
+   "id": "416048305",
+   "bundleId": "com.meitu.mtxx",
+   "name": "메이투 Meitu - 얼굴보정·인물 리터치·AI기능",
+   "developer": "Meitu Technology Co., Ltd.",
+   "releaseDate": "2011-02-14T18:52:45-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 22
+  },
+  {
+   "id": "1553717881",
+   "bundleId": "com.nexon.mod",
+   "name": "메이플스토리 월드",
+   "developer": "Toben Studio Inc.",
+   "releaseDate": "2022-08-31T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 23
+  },
+  {
+   "id": "1017492454",
+   "bundleId": "com.google.ios.youtubemusic",
+   "name": "YouTube Music",
+   "developer": "Google",
+   "releaseDate": "2016-12-05T13:49:39-07:00",
+   "category": "음악",
+   "category_id": "6011",
+   "rank": 24
+  },
+  {
+   "id": "1585915174",
+   "bundleId": "com.proximabeta.nikke",
+   "name": "승리의 여신: 니케",
+   "developer": "Level Infinite",
+   "releaseDate": "2022-11-02T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 25
+  },
+  {
+   "id": "6504849169",
+   "bundleId": "com.netshort.abroad",
+   "name": "NetShort - 인기 드라마 및 TV 프로그램",
+   "developer": "NETSTORY PTE. LTD.",
+   "releaseDate": "2024-07-13T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 26
+  },
+  {
+   "id": "6670430706",
+   "bundleId": "com.dramabuzz.app",
+   "name": "DramaWave -일본 / 한국 / 인기 단편 드라마",
+   "developer": "SKYWORK AI PTE LTD",
+   "releaseDate": "2024-10-02T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 27
+  },
+  {
+   "id": "6767834940",
+   "bundleId": "com.topking.ios",
+   "name": "탑 로드",
+   "developer": "GAME SPARK PTE. LTD.",
+   "releaseDate": "2026-06-01T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 28
+  },
+  {
+   "id": "1117270703",
+   "bundleId": "jp.konami.pesactionmobile",
+   "name": "eFootball™",
+   "developer": "KONAMI",
+   "releaseDate": "2017-05-23T20:14:53-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 29
+  },
+  {
+   "id": "1500855883",
+   "bundleId": "com.lemon.lvoverseas",
+   "name": "CapCut: 사진 및 동영상 에디터",
+   "developer": "Bytedance Pte. Ltd",
+   "releaseDate": "2020-04-14T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 30
+  },
+  {
+   "id": "1105855019",
+   "bundleId": "com.playrix.gardenscapes-m3-ios",
+   "name": "Gardenscapes",
+   "developer": "Playrix",
+   "releaseDate": "2016-08-24T21:13:46-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 31
+  },
+  {
+   "id": "1478371252",
+   "bundleId": "com.nexon.fmk",
+   "name": "FC 모바일",
+   "developer": "NEXON Company",
+   "releaseDate": "2020-06-09T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 32
+  },
+  {
+   "id": "6755455500",
+   "bundleId": "com.hollywood.merge",
+   "name": "할리우드 머지",
+   "developer": "VoyagerOne",
+   "releaseDate": "2026-05-08T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 33
+  },
+  {
+   "id": "616643813",
+   "bundleId": "com.kakao.page",
+   "name": "카카오페이지",
+   "developer": "Kakao Entertainment Corp.",
+   "releaseDate": "2013-04-09T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 34
+  },
+  {
+   "id": "6762359394",
+   "bundleId": "com.zjcs.ios.kr",
+   "name": "소드 x 스태프: 화산귀환 콜라보",
+   "developer": "Boltray Games",
+   "releaseDate": "2026-11-03T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 35
+  },
+  {
+   "id": "6739554056",
+   "bundleId": "com.run.tower.defense",
+   "name": "킹샷:Kingshot",
+   "developer": "Century Games Pte. Ltd.",
+   "releaseDate": "2025-02-22T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 36
+  },
+  {
+   "id": "987782077",
+   "bundleId": "kr.co.captv.pooqV2",
+   "name": "Wavve (웨이브)",
+   "developer": "Content Wavve Corp.",
+   "releaseDate": "2015-06-13T20:47:37-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 37
+  },
+  {
+   "id": "6443755785",
+   "bundleId": "com.mf.cupcake",
+   "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
+   "developer": "Microfun Limited",
+   "releaseDate": "2022-10-19T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 38
+  },
+  {
+   "id": "6753713932",
+   "bundleId": "io.whif",
+   "name": "위프 - 웹툰 웹소설 속 주인공이 되는 AI채팅",
+   "developer": "bunkerkids",
+   "releaseDate": "2025-10-29T00:00:00-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 39
+  },
+  {
+   "id": "1366526331",
+   "bundleId": "com.pubg.krmobile",
+   "name": "배틀그라운드",
+   "developer": "KRAFTON Inc",
+   "releaseDate": "2018-05-15T13:49:12-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 40
+  },
+  {
+   "id": "433592412",
+   "bundleId": "com.nhncorp.NaverBooks",
+   "name": "SERIES - 네이버 시리즈",
+   "developer": "NAVER WEBTOON Ltd.",
+   "releaseDate": "2011-10-19T22:04:19-07:00",
+   "category": "도서",
+   "category_id": "6018",
+   "rank": 41
+  },
+  {
+   "id": "6445905219",
+   "bundleId": "com.storymatrix.drama",
+   "name": "DramaBox - 영화와 숏폼 드라마",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 42
+  },
+  {
+   "id": "6477489729",
+   "bundleId": "com.google.gemini",
+   "name": "Google Gemini",
+   "developer": "Google",
+   "releaseDate": "2024-11-13T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 43
+  },
+  {
+   "id": "547702041",
+   "bundleId": "com.cardify.tinder",
+   "name": "Tinder 틴더",
+   "developer": "Tinder LLC",
+   "releaseDate": "2012-08-02T18:43:39-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 44
+  },
+  {
+   "id": "1599719154",
+   "bundleId": "com.HoYoverse.hkrpgoversea",
+   "name": "붕괴: 스타레일",
+   "developer": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2023-04-22T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 45
+  },
+  {
+   "id": "1006605757",
+   "bundleId": "com.videotel.camtalkalpha",
+   "name": "캠톡 CamTalk - 캠톡커와 팬을 위한 공간",
+   "developer": "Cho Su moon",
+   "releaseDate": "2015-08-26T19:24:15-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 46
+  },
+  {
+   "id": "1261209014",
+   "bundleId": "net.nrise.wippy",
+   "name": "위피 - 동네친구가 필요할 때",
+   "developer": "NRISE.INC.",
+   "releaseDate": "2017-09-03T10:41:15-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 47
+  },
+  {
+   "id": "1446075923",
+   "bundleId": "com.disney.disneyplus",
+   "name": "Disney+",
+   "developer": "Disney",
+   "releaseDate": "2021-11-11T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 48
+  },
+  {
+   "id": "6503702666",
+   "bundleId": "com.supermagic.ios.cooptd",
+   "name": "협타디: 협동 타워 디펜스",
+   "developer": "SuperMagic",
+   "releaseDate": "2024-10-28T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 49
+  },
+  {
+   "id": "6740223370",
+   "bundleId": "com.wrtn.character",
+   "name": "크랙 - 내가 주인공인 웹소설, AI 채팅",
+   "developer": "wrtn technologies Inc.",
+   "releaseDate": "2025-04-01T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 50
+  },
+  {
+   "id": "6504389641",
+   "bundleId": "com.com2us.es.ios.apple.kr.normal",
+   "name": "제우스: 오만의 신",
+   "developer": "Com2uS Corp.",
+   "releaseDate": "2026-08-24T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 51
+  },
+  {
+   "id": "6780387121",
+   "bundleId": "com.iyagames.flotshelter.global",
+   "name": "아쿠아랜드: 크레이지 서바이벌",
+   "developer": "Hong Kong Just Game Technology Limited",
+   "releaseDate": "2026-09-01T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 52
+  },
+  {
+   "id": "570060128",
+   "bundleId": "com.duolingo.DuolingoMobile",
+   "name": "듀오링고(Duolingo): 언어 학습",
+   "developer": "Duolingo",
+   "releaseDate": "2012-11-13T00:00:00-07:00",
+   "category": "교육",
+   "category_id": "6017",
+   "rank": 53
+  },
+  {
+   "id": "1195621598",
+   "bundleId": "com.playrix.gardenscapes-sweethome",
+   "name": "Homescapes",
+   "developer": "Playrix",
+   "releaseDate": "2017-09-19T03:45:36-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 54
+  },
+  {
+   "id": "1273957743",
+   "bundleId": "com.nexon.fo4m",
+   "name": "FC 온라인 M",
+   "developer": "NEXON Company",
+   "releaseDate": "2018-08-01T08:43:24-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 55
+  },
+  {
+   "id": "6789467258",
+   "bundleId": "com.survivor.ace",
+   "name": "탕탕에이스",
+   "developer": "Gorilla Games",
+   "releaseDate": "2026-10-23T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 56
+  },
+  {
+   "id": "529479190",
+   "bundleId": "com.supercell.magic",
+   "name": "클래시 오브 클랜",
+   "developer": "Supercell",
+   "releaseDate": "2012-08-02T01:24:58-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 57
+  },
+  {
+   "id": "1577705074",
+   "bundleId": "com.snowcorp.epik",
+   "name": "EPIK 에픽 - AI 사진 & 영상 편집",
+   "developer": "SNOW Corporation",
+   "releaseDate": "2021-08-14T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 58
+  },
+  {
+   "id": "6503421271",
+   "bundleId": "com.vigloo",
+   "name": "Vigloo - 숏폼드라마",
+   "developer": "Spoonlabs, Inc.",
+   "releaseDate": "2024-06-30T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 59
+  },
+  {
+   "id": "338813698",
+   "bundleId": "com.initialcoms.BOM",
+   "name": "만화 웹툰 웹소설 도서는 리디",
+   "developer": "RIDI Corporation",
+   "releaseDate": "2009-11-15T17:52:32-07:00",
+   "category": "도서",
+   "category_id": "6018",
+   "rank": 60
+  },
+  {
+   "id": "6618142292",
+   "bundleId": "com.mf.cola",
+   "name": "핫레스토랑: 머지&쿠킹",
+   "developer": "Microfun Limited",
+   "releaseDate": "2025-01-19T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 61
+  },
+  {
+   "id": "1471942989",
+   "bundleId": "com.NHNEnt.MSudda",
+   "name": "한게임 섯다&맞고",
+   "developer": "NHN Corp.",
+   "releaseDate": "2019-08-22T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 62
+  },
+  {
+   "id": "962194608",
+   "bundleId": "com.google.photos",
+   "name": "Google 포토",
+   "developer": "Google",
+   "releaseDate": "2015-05-28T13:53:27-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 63
+  },
+  {
+   "id": "6776891493",
+   "bundleId": "com.ryonggame.dragonknightidle",
+   "name": "드래곤 나이트 키우기",
+   "developer": "Ryong Game Co., Ltd",
+   "releaseDate": "2026-10-28T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 64
+  },
+  {
+   "id": "1022267439",
+   "bundleId": "com.campmobile.snow",
+   "name": "SNOW 스노우 - AI 프로필 & 고화질 카메라",
+   "developer": "SNOW Corporation",
+   "releaseDate": "2015-09-13T20:01:36-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 65
+  },
+  {
+   "id": "6670324846",
+   "bundleId": "ai.x.GrokApp",
+   "name": "Grok",
+   "developer": "X Corp.",
+   "releaseDate": "2025-01-24T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 66
+  },
+  {
+   "id": "1473903308",
+   "bundleId": "com.YoStarKR.Arknights",
+   "name": "명일방주",
+   "developer": "YOSTAR LIMITED",
+   "releaseDate": "2020-01-15T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 67
+  },
+  {
+   "id": "638689075",
+   "bundleId": "com.playrix.township-ios",
+   "name": "꿈의 마을 (Township)",
+   "developer": "Playrix",
+   "releaseDate": "2013-10-23T06:38:15-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 68
+  },
+  {
+   "id": "6448786147",
+   "bundleId": "com.lastwar.ios",
+   "name": "라스트 워: 서바이벌",
+   "developer": "FUNFLY PTE. LTD.",
+   "releaseDate": "2023-08-02T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 69
+  },
+  {
+   "id": "585173084",
+   "bundleId": "com.nhncorp.ndrive",
+   "name": "네이버 MYBOX - NAVER MYBOX",
+   "developer": "NAVER Corp.",
+   "releaseDate": "2012-12-19T19:10:05-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 70
+  },
+  {
+   "id": "1441742921",
+   "bundleId": "com.nexon.devcat.mm",
+   "name": "마비노기 모바일",
+   "developer": "NEXON Company",
+   "releaseDate": "2025-03-24T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 71
+  },
+  {
+   "id": "1128255542",
+   "bundleId": "com.ncsoft.lineagem",
+   "name": "리니지M(12)",
+   "developer": "NC Corp.",
+   "releaseDate": "2017-06-19T19:53:28-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 72
+  },
+  {
+   "id": "1471486284",
+   "bundleId": "com.nhnent.Qpoker",
+   "name": "한게임 포커",
+   "developer": "NHN Corp.",
+   "releaseDate": "2019-08-25T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 73
+  },
+  {
+   "id": "1480616990",
+   "bundleId": "com.riotgames.league.wildrift",
+   "name": "리그 오브 레전드: 와일드 리프트",
+   "developer": "Riot Games",
+   "releaseDate": "2020-10-27T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 74
+  },
+  {
+   "id": "1606549505",
+   "bundleId": "com.dreamgames.royalkingdom",
+   "name": "로얄 킹덤 (Royal Kingdom)",
+   "developer": "Dream Games",
+   "releaseDate": "2024-11-21T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 75
+  },
+  {
+   "id": "6756989323",
+   "bundleId": "com.phs.global.ios",
+   "name": "라스트 어사일럼: 페스트",
+   "developer": "WISENESS GAME ONLINE INTERNATIONAL LTD",
+   "releaseDate": "2026-03-02T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 76
+  },
+  {
+   "id": "6764201639",
+   "bundleId": "com.Chodun.CatGunner",
+   "name": "총잡이 고양이 - 방치형 키우기",
+   "developer": "Neptune Company",
+   "releaseDate": "2026-05-03T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 77
+  },
+  {
+   "id": "6763262759",
+   "bundleId": "com.garena.game.mho",
+   "name": "몬스터헌터 아웃랜더스",
+   "developer": "Garena Online Private Ltd",
+   "releaseDate": "2026-10-28T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 78
+  },
+  {
+   "id": "1058232900",
+   "bundleId": "com.cupist.Charmy",
+   "name": "글램 : 탈퇴하세요, 함께 - 소개팅 데이트 만남",
+   "developer": "Cupist Inc.",
+   "releaseDate": "2016-03-01T07:06:17-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 79
+  },
+  {
+   "id": "6475757306",
+   "bundleId": "com.superplaystudios.disneysolitairedreams",
+   "name": "Disney Solitaire 디즈니 솔리테어",
+   "developer": "SuperPlay",
+   "releaseDate": "2025-04-16T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 80
+  },
+  {
+   "id": "1096493180",
+   "bundleId": "com.frograms.WATCHAPLAY",
+   "name": "왓챠 - WATCHA",
+   "developer": "Watcha, Inc.",
+   "releaseDate": "2016-05-23T07:29:27-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 81
+  },
+  {
+   "id": "1521236603",
+   "bundleId": "io.randomco.travel",
+   "name": "Travel Town - 결합 어드벤처",
+   "developer": "Moon Active",
+   "releaseDate": "2022-02-21T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 82
+  },
+  {
+   "id": "1643509748",
+   "bundleId": "com.merge.cooking.theme.restaurant.food",
+   "name": "머지 쿠킹 테마 레스토랑（Merge Cooking）",
+   "developer": "Happibits",
+   "releaseDate": "2022-11-28T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 83
+  },
+  {
+   "id": "1524791715",
+   "bundleId": "com.qookkagame.sgzzlb6.kr",
+   "name": "삼국지 전략판",
+   "developer": "Qookka Entertainment Limited",
+   "releaseDate": "2021-02-22T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 84
+  },
+  {
+   "id": "6753862216",
+   "bundleId": "com.merge.game.foodstars",
+   "name": "푸드스타（Foodstars）: 합쳐서 요리하기",
+   "developer": "Happibits",
+   "releaseDate": "2025-12-11T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 85
+  },
+  {
+   "id": "1507872328",
+   "bundleId": "com.zempot.wplpoker",
+   "name": "WPL : 홀덤, 토너먼트, 오마하, 올인폴드, 픽앤고",
+   "developer": "Zempot Inc.",
+   "releaseDate": "2020-12-11T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 86
+  },
+  {
+   "id": "686449807",
+   "bundleId": "ph.telegra.Telegraph",
+   "name": "Telegram Messenger",
+   "developer": "Telegram FZ-LLC",
+   "releaseDate": "2013-08-13T17:12:31-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 87
+  },
+  {
+   "id": "6475033368",
+   "bundleId": "com.kurogame.wutheringwaves.global",
+   "name": "명조:워더링 웨이브",
+   "developer": "KURO GAMES",
+   "releaseDate": "2024-05-21T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 88
+  },
+  {
+   "id": "1466736988",
+   "bundleId": "com.nexon.kart",
+   "name": "카트라이더 러쉬플러스",
+   "developer": "NEXON Company",
+   "releaseDate": "2020-05-11T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 89
+  },
+  {
+   "id": "6503603603",
+   "bundleId": "com.cedargames.mysterytown",
+   "name": "미스터리 타운: 합성 게임 (Mystery Town)",
+   "developer": "Cedar Games Studio",
+   "releaseDate": "2025-02-14T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 90
+  },
+  {
+   "id": "1213788923",
+   "bundleId": "kr.co.millie.MillieShelf",
+   "name": "밀리의서재",
+   "developer": "kt millie seojae Co.,Ltd",
+   "releaseDate": "2017-03-16T16:52:40-07:00",
+   "category": "도서",
+   "category_id": "6018",
+   "rank": 91
+  },
+  {
+   "id": "6745810835",
+   "bundleId": "chat.melting.app",
+   "name": "멜팅 - 여성향 로맨스 AI 캐릭터 채팅",
+   "developer": "주식회사 와트니",
+   "releaseDate": "2025-06-19T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 92
+  },
+  {
+   "id": "6760822948",
+   "bundleId": "com.riftsky.mhg.kr.ios",
+   "name": "더 코지 플로리스트",
+   "developer": "RiftSky Games",
+   "releaseDate": "2026-05-07T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 93
+  },
+  {
+   "id": "6443477650",
+   "bundleId": "com.nhn.AApoker",
+   "name": "한게임 로얄홀덤",
+   "developer": "NHN Corp.",
+   "releaseDate": "2023-01-28T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 94
+  },
+  {
+   "id": "1169440095",
+   "bundleId": "net.laftel.Laftel",
+   "name": "라프텔",
+   "developer": "Laftel Inc.",
+   "releaseDate": "2017-06-28T12:06:20-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 95
+  },
+  {
+   "id": "6752886832",
+   "bundleId": "com.fatr.global",
+   "name": "호텔 레거시",
+   "developer": "Century Games Innovation Pte. Ltd.",
+   "releaseDate": "2026-03-06T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 96
+  },
+  {
+   "id": "553834731",
+   "bundleId": "com.midasplayer.apps.candycrushsaga",
+   "name": "캔디크러쉬사가",
+   "developer": "King",
+   "releaseDate": "2012-11-14T06:41:32-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 97
+  },
+  {
+   "id": "6444112366",
+   "bundleId": "com.ProjectMoon.LimbusCompany",
+   "name": "Limbus Company",
+   "developer": "Project Moon Co., Ltd.",
+   "releaseDate": "2023-02-27T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 98
+  },
+  {
+   "id": "6793854765",
+   "bundleId": "com.korea.mrtgd2.ios",
+   "name": "후더덕 서바이벌",
+   "developer": "Joy Net Games",
+   "releaseDate": "2026-09-17T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 99
+  },
+  {
+   "id": "1582390510",
+   "bundleId": "com.nhnent.pokerclassic",
+   "name": "한게임포커 클래식 - 7포커 홀덤 섯다 훌라 슬롯",
+   "developer": "NHN Corp.",
+   "releaseDate": "2021-11-05T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 100
+  }
+ ],
+ "paid": [
+  {
+   "id": "479516143",
+   "bundleId": "com.mojang.minecraftpe",
+   "name": "Minecraft 온라인으로 친구들과 함께 플레이하세요",
+   "developer": "Mojang",
+   "releaseDate": "2011-11-17T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 1
+  },
+  {
+   "id": "6801113954",
+   "bundleId": "com.fundaygames.boosterpackheroes",
+   "name": "부스터 팩 히어로즈",
+   "developer": "Funday Games ApS",
+   "releaseDate": "2026-11-10T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 2
+  },
+  {
+   "id": "6763737180",
+   "bundleId": "com.seesun.ophoto",
+   "name": "영뽀또 - 감성 구도 카메라",
+   "developer": "Seungyun Kim",
+   "releaseDate": "2026-06-26T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 3
+  },
+  {
+   "id": "6741474933",
+   "bundleId": "com.seesun.berryFilm",
+   "name": "베리필름 Berryfilm - 60만 팬이 사랑한 필터",
+   "developer": "Seungyun Kim",
+   "releaseDate": "2025-02-27T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 4
+  },
+  {
+   "id": "6827968626",
+   "bundleId": "com.dinomon",
+   "name": "디노몬",
+   "developer": "SOTHAM KIM",
+   "releaseDate": "2026-10-29T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 5
+  },
+  {
+   "id": "6830070340",
+   "bundleId": "com.yjy.patina",
+   "name": "다락: 수상한 중고 복원",
+   "developer": "JUNYONG YOU",
+   "releaseDate": "2026-11-06T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 6
+  },
+  {
+   "id": "6760838876",
+   "bundleId": "com.seancho.Oldi",
+   "name": "올디 Oldi - Phone Camera",
+   "developer": "Sean Cho",
+   "releaseDate": "2026-03-20T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 7
+  },
+  {
+   "id": "6827752976",
+   "bundleId": "co.offroutestudio.game.idoltycoon",
+   "name": "아이돌 키우기: 기획사 대표가 되다",
+   "developer": "Hyunseok Yang",
+   "releaseDate": "2026-11-08T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 8
+  },
+  {
+   "id": "992047786",
+   "bundleId": "com.ordinaryfactory.analogwedding",
+   "name": "Analog Wedding",
+   "developer": "ordinaryfactory Inc.",
+   "releaseDate": "2015-06-26T13:11:35-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 9
+  },
+  {
+   "id": "1406710800",
+   "bundleId": "com.chucklefish.stardewvalley",
+   "name": "Stardew Valley",
+   "developer": "ConcernedApe",
+   "releaseDate": "2018-10-23T08:26:39-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 10
+  },
+  {
+   "id": "6832831433",
+   "bundleId": "com.playfold.wolseescape",
+   "name": "월세 탈출기",
+   "developer": "Hyunsoo Kim",
+   "releaseDate": "2026-11-11T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 11
+  },
+  {
+   "id": "6755822636",
+   "bundleId": "kr.noahproject.gika",
+   "name": "GIKA 기카 - 독보적인 올드폰 감성 카메라",
+   "developer": "Noahproject Inc.",
+   "releaseDate": "2025-12-01T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 12
+  },
+  {
+   "id": "6818571409",
+   "bundleId": "com.yjy.korea1950",
+   "name": "6·25 한국전쟁",
+   "developer": "JUNYONG YOU",
+   "releaseDate": "2026-10-21T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 13
+  },
+  {
+   "id": "1456547302",
+   "bundleId": "com.7thbeat.adofai",
+   "name": "A Dance of Fire and Ice",
+   "developer": "7th Beat Games S.A.C.",
+   "releaseDate": "2019-04-22T12:56:48-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 14
+  },
+  {
+   "id": "6828269621",
+   "bundleId": "com.ttat.endlessdungeon",
+   "name": "Enlevel Dungeon",
+   "developer": "Seongyul Jeon",
+   "releaseDate": "2026-11-04T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 15
+  },
+  {
+   "id": "6443723657",
+   "bundleId": "app.arttic.filmhwa",
+   "name": "filmhwa (필름화) - 화민 필터",
+   "developer": "ARTTIC CO., LTD.",
+   "releaseDate": "2022-11-09T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 16
+  },
+  {
+   "id": "575154654",
+   "bundleId": "me.pou.app",
+   "name": "Pou",
+   "developer": "Zakeh Limited",
+   "releaseDate": "2012-11-26T11:41:27-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 17
+  },
+  {
+   "id": "6766557247",
+   "bundleId": "com.skyroutes.game",
+   "name": "Sky Routes: 항공사 경영",
+   "developer": "Yves Flueckiger",
+   "releaseDate": "2026-10-19T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 18
+  },
+  {
+   "id": "6801980968",
+   "bundleId": "com.givepro.towerguild",
+   "name": "탑과 용병단",
+   "developer": "KEUNSIK JANG",
+   "releaseDate": "2026-08-17T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 19
+  },
+  {
+   "id": "625334537",
+   "bundleId": "com.robtop.geometryjump",
+   "name": "Geometry Dash",
+   "developer": "RobTop Games AB",
+   "releaseDate": "2013-08-13T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 20
+  },
+  {
+   "id": "6825610973",
+   "bundleId": "com.swlee60.astratactics",
+   "name": "아스트라 택틱스",
+   "developer": "Seungwoo Lee",
+   "releaseDate": "2026-10-28T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 21
+  },
+  {
+   "id": "373493387",
+   "bundleId": "net.ichi2.anki",
+   "name": "AnkiMobile Flashcards",
+   "developer": "Anki Software, LLC",
+   "releaseDate": "2010-05-26T21:04:06-07:00",
+   "category": "교육",
+   "category_id": "6017",
+   "rank": 22
+  },
+  {
+   "id": "6771652722",
+   "bundleId": "jp.co.bandainamcoent.BNEI0461",
+   "name": "원피스 그랜드 레스토랑",
+   "developer": "Bandai Namco Entertainment Inc.",
+   "releaseDate": "2026-10-22T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 23
+  },
+  {
+   "id": "6762192063",
+   "bundleId": "com.playdigious.absolum",
+   "name": "Absolum",
+   "developer": "Playdigious",
+   "releaseDate": "2026-11-05T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 24
+  },
+  {
+   "id": "6820612711",
+   "bundleId": "jp.co.hachiware.picocraft",
+   "name": "PicoCraft: 채굴 성장 게임",
+   "developer": "Hachiware, LLC.",
+   "releaseDate": "2026-11-01T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 25
+  },
+  {
+   "id": "525818839",
+   "bundleId": "com.ndemiccreations.plagueinc",
+   "name": "Plague Inc. (전염병 주식회사)",
+   "developer": "Ndemic Creations",
+   "releaseDate": "2012-05-25T17:54:37-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 26
+  },
+  {
+   "id": "6805318319",
+   "bundleId": "com.mayacrew.rollies",
+   "name": "롤리즈: 감성 필름 카메라",
+   "developer": "마야크루",
+   "releaseDate": "2026-09-28T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 27
+  },
+  {
+   "id": "6502453075",
+   "bundleId": "com.playstack.balatropremium",
+   "name": "Balatro",
+   "developer": "Playstack Ltd",
+   "releaseDate": "2024-09-27T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 28
+  },
+  {
+   "id": "6827308965",
+   "bundleId": "com.matteodallombra.Widezilla",
+   "name": "Widezilla Browser",
+   "developer": "Matteo Dall'Ombra",
+   "releaseDate": "2026-11-01T00:00:00-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 29
+  },
+  {
+   "id": "6822738484",
+   "bundleId": "com.facewitness.ios.c6b1091fa0a1",
+   "name": "Face Witness",
+   "developer": "Denis Michkarev",
+   "releaseDate": "2026-11-06T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 30
+  },
+  {
+   "id": "932747118",
+   "bundleId": "com.liguangming.Shadowrocket",
+   "name": "Shadowrocket",
+   "developer": "Shadow Launch Technology Limited",
+   "releaseDate": "2015-04-13T19:09:18-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 31
+  },
+  {
+   "id": "1455054515",
+   "bundleId": "com.yongcalcompany.jlptvip",
+   "name": "회독JLPT VIP",
+   "developer": "LEE YONGHEE",
+   "releaseDate": "2019-03-07T00:24:50-07:00",
+   "category": "교육",
+   "category_id": "6017",
+   "rank": 32
+  },
+  {
+   "id": "6801799964",
+   "bundleId": "com.sangsanglyeog.iy2k",
+   "name": "iY2K - 올인원 카메라 어플",
+   "developer": "SANGSANGLYEOG",
+   "releaseDate": "2026-08-21T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 33
+  },
+  {
+   "id": "6820143017",
+   "bundleId": "com.yoram.strikercareer",
+   "name": "스트라이커 키우기: 세계 정상을 향해",
+   "developer": "YORAM CHOI",
+   "releaseDate": "2026-10-10T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 34
+  },
+  {
+   "id": "640364616",
+   "bundleId": "com.505games.terraria",
+   "name": "Terraria",
+   "developer": "505 Games (US), Inc.",
+   "releaseDate": "2013-08-28T18:48:49-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 35
+  },
+  {
+   "id": "6748751735",
+   "bundleId": "com.RustyLake.ServantOfTheLake",
+   "name": "Servant of the Lake",
+   "developer": "Rusty Lake",
+   "releaseDate": "2026-08-13T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 36
+  },
+  {
+   "id": "1637438059",
+   "bundleId": "me.swifter.ytdistract",
+   "name": "UnTrap for YouTube",
+   "developer": "Yevhen Tretiakov",
+   "releaseDate": "2022-08-08T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 37
+  },
+  {
+   "id": "6786246807",
+   "bundleId": "net.kairosoft.iOS.fashion",
+   "name": "패션몰 스토리",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2026-09-30T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 38
+  },
+  {
+   "id": "6469114836",
+   "bundleId": "cc.aladdinx.watermelon",
+   "name": "スイカゲーム-Aladdin X",
+   "developer": "XGIMI LIMITED",
+   "releaseDate": "2024-03-06T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 39
+  },
+  {
+   "id": "1596736236",
+   "bundleId": "com.rovio.abclassic22",
+   "name": "Rovio Classics: Angry Birds",
+   "developer": "Rovio Entertainment Oyj",
+   "releaseDate": "2022-03-31T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 40
+  },
+  {
+   "id": "1361526136",
+   "bundleId": "com.Level5.LT1RKR",
+   "name": "레이튼 교수와 이상한 마을 HD",
+   "developer": "Level-5 Inc.",
+   "releaseDate": "2018-09-25T15:38:45-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 41
+  },
+  {
+   "id": "1046714401",
+   "bundleId": "kr.co.lylstudio.unicorn",
+   "name": "유니콘:Safari 광고 차단",
+   "developer": "OH NAM KWON",
+   "releaseDate": "2015-10-16T17:53:05-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 42
+  },
+  {
+   "id": "6446826650",
+   "bundleId": "net.kairosoft.iOS.towns",
+   "name": "섬도시 스토리",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2023-06-02T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 43
+  },
+  {
+   "id": "6759664029",
+   "bundleId": "com.ironhidegames.kingdomrush6.genesis",
+   "name": "Kingdom Rush 6: Genesis TD",
+   "developer": "Ironhide S.A.",
+   "releaseDate": "2026-09-24T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 44
+  },
+  {
+   "id": "1642601792",
+   "bundleId": "com.RustyLake.ThePastWithin",
+   "name": "The Past Within",
+   "developer": "Rusty Lake",
+   "releaseDate": "2022-11-02T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 45
+  },
+  {
+   "id": "441683476",
+   "bundleId": "com.flybumblebee.weplemoney",
+   "name": "위플 가계부 Pro",
+   "developer": "bumblebee",
+   "releaseDate": "2011-06-08T17:15:27-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 46
+  },
+  {
+   "id": "6818057685",
+   "bundleId": "com.hyunnyapps.NamelessJianghu",
+   "name": "무명 - 강호회귀록",
+   "developer": "SEUNGHYUN LEE",
+   "releaseDate": "2026-10-26T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 47
+  },
+  {
+   "id": "6504206143",
+   "bundleId": "bei.wrh",
+   "name": "无锐化相机",
+   "developer": "北北 宋",
+   "releaseDate": "2024-08-09T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 48
+  },
+  {
+   "id": "6780263761",
+   "bundleId": "com.hkann.fantagytrooper",
+   "name": "Pocket Rumble: 몬스터 군단 RPG",
+   "developer": "HIROYUKI KANNARI",
+   "releaseDate": "2026-08-05T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 49
+  },
+  {
+   "id": "364876095",
+   "bundleId": "4GU63N96WE.com.p5sys.jumpdesktop",
+   "name": "Jump Desktop (RDP, VNC, Fluid)",
+   "developer": "Phase Five Systems",
+   "releaseDate": "2010-04-01T11:37:48-07:00",
+   "category": "비즈니스",
+   "category_id": "6000",
+   "rank": 50
+  },
+  {
+   "id": "6762279908",
+   "bundleId": "com.rois.daygrid",
+   "name": "DayGrid: 데일리스케줄, 하루 계획표",
+   "developer": "ho young moon",
+   "releaseDate": "2026-04-26T00:00:00-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 51
+  },
+  {
+   "id": "1093131935",
+   "bundleId": "com.sofarsogood.incredibox",
+   "name": "Incredibox",
+   "developer": "So Far So Good",
+   "releaseDate": "2016-03-27T11:02:38-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 52
+  },
+  {
+   "id": "304731501",
+   "bundleId": "com.frozenape.tempo",
+   "name": "Tempo - Metronome 메트로놈",
+   "developer": "Frozen Ape Pte. Ltd.",
+   "releaseDate": "2009-02-12T20:54:12-07:00",
+   "category": "음악",
+   "category_id": "6011",
+   "rank": 53
+  },
+  {
+   "id": "6547834967",
+   "bundleId": "com.nintendo.zasa",
+   "name": "동물의 숲 포켓 캠프 컴플리트",
+   "developer": "Nintendo Co., Ltd.",
+   "releaseDate": "2024-12-02T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 54
+  },
+  {
+   "id": "916366645",
+   "bundleId": "au.com.savageinteractive.procreate-pocket",
+   "name": "Procreate Pocket",
+   "developer": "Savage Interactive Pty Ltd",
+   "releaseDate": "2014-12-17T14:48:10-07:00",
+   "category": "그래픽 및 디자인",
+   "category_id": "6027",
+   "rank": 55
+  },
+  {
+   "id": "6813128632",
+   "bundleId": "com.snowgames.newtroboxing",
+   "name": "뉴트로 복싱",
+   "developer": "Su Min Kim",
+   "releaseDate": "2026-09-23T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 56
+  },
+  {
+   "id": "6754986970",
+   "bundleId": "com.han.Rpgplayer",
+   "name": "RPGPlayer - An RPGMaker Player",
+   "developer": "Emir Han Temur",
+   "releaseDate": "2025-12-10T00:00:00-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 57
+  },
+  {
+   "id": "6474541983",
+   "bundleId": "com.playdigious.childrenofmorta",
+   "name": "Children of Morta",
+   "developer": "Playdigious",
+   "releaseDate": "2024-10-07T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 58
+  },
+  {
+   "id": "6832173476",
+   "bundleId": "com.jyp.scrapfortress",
+   "name": "고철 요새 키우기: 걷는 성 탄막 로그라이트",
+   "developer": "JUYOUNG PARK",
+   "releaseDate": "2026-11-09T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 59
+  },
+  {
+   "id": "837860959",
+   "bundleId": "nz.co.codepoint.minimetro",
+   "name": "Mini Metro",
+   "developer": "Dinosaur Polo Club",
+   "releaseDate": "2015-12-25T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 60
+  },
+  {
+   "id": "6794754217",
+   "bundleId": "com.solkim.baseball.ios",
+   "name": "야구 못하면 또 환생함: 투수 키우기",
+   "developer": "SOLMATTER Co., Ltd.",
+   "releaseDate": "2026-07-31T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 61
+  },
+  {
+   "id": "6468845068",
+   "bundleId": "com.rockstargames.gtasa.de",
+   "name": "GTA: San Andreas - 데피니티브",
+   "developer": "Rockstar Games",
+   "releaseDate": "2024-01-30T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 62
+  },
+  {
+   "id": "6831094599",
+   "bundleId": "kr.youngstudio.biggamestove",
+   "name": "빅게임 히어로: 스토브",
+   "developer": "Young han Kang",
+   "releaseDate": "2026-11-06T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 63
+  },
+  {
+   "id": "6749560544",
+   "bundleId": "net.kairosoft.iOS.demoncastle",
+   "name": "마왕성 스토리",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2025-11-25T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 64
+  },
+  {
+   "id": "6741892043",
+   "bundleId": "com.n1studio.sstx",
+   "name": "성세천하: 여제의 탄생",
+   "developer": "Sixjoy Hong Kong Limited",
+   "releaseDate": "2025-09-09T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 65
+  },
+  {
+   "id": "1438091392",
+   "bundleId": "com.505games.humanfallflat",
+   "name": "Human Fall Flat",
+   "developer": "505 Games (US), Inc.",
+   "releaseDate": "2019-06-26T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 66
+  },
+  {
+   "id": "1621065119",
+   "bundleId": "jp.co.capcom.gyakusai123",
+   "name": "역전재판 123 나루호도 셀렉션",
+   "developer": "CAPCOM",
+   "releaseDate": "2022-06-09T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 67
+  },
+  {
+   "id": "6760458370",
+   "bundleId": "com.snowgames.darktapdice",
+   "name": "다크탭 다이스",
+   "developer": "Su Min Kim",
+   "releaseDate": "2026-03-18T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 68
+  },
+  {
+   "id": "1164801111",
+   "bundleId": "com.tantsissa.AutoSleep",
+   "name": "AutoSleep - Watch를 이용한 수면 분석",
+   "developer": "Tantsissa",
+   "releaseDate": "2016-12-19T20:18:30-07:00",
+   "category": "건강 및 피트니스",
+   "category_id": "6013",
+   "rank": 69
+  },
+  {
+   "id": "6738371720",
+   "bundleId": "net.kairosoft.iOS.skate",
+   "name": "눈꽃 스케이트장 스토리",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2025-02-19T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 70
+  },
+  {
+   "id": "1450144092",
+   "bundleId": "com.slggames.hgsg",
+   "name": "삼국지 천하포무-단기전략군기",
+   "developer": "Yanyue Games",
+   "releaseDate": "2020-11-03T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 71
+  },
+  {
+   "id": "1000884506",
+   "bundleId": "com.Jeminie.Hmmsim2",
+   "name": "Hmmsim Legacy",
+   "developer": "Jemin Hwang",
+   "releaseDate": "2015-06-11T18:59:53-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 72
+  },
+  {
+   "id": "6752607219",
+   "bundleId": "com.AurochDigital.WarhammerSurvivors",
+   "name": "Warhammer Survivors",
+   "developer": "Auroch Digital Ltd",
+   "releaseDate": "2026-11-10T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 73
+  },
+  {
+   "id": "6831056897",
+   "bundleId": "com.archive.wonwoojun.tomatolayer",
+   "name": "tomatolayer - 레퍼런스 구도 카메라",
+   "developer": "Wonwoo Jun",
+   "releaseDate": "2026-11-10T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 74
+  },
+  {
+   "id": "6458144503",
+   "bundleId": "com.playdigious.skulths",
+   "name": "Skul: The Hero Slayer",
+   "developer": "Playdigious",
+   "releaseDate": "2024-06-04T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 75
+  },
+  {
+   "id": "1116905928",
+   "bundleId": "com.newin.nplayer.basic",
+   "name": "nPlayer",
+   "developer": "Newin Inc.",
+   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 76
+  },
+  {
+   "id": "1465870866",
+   "bundleId": "net.kairosoft.iOS.depart2",
+   "name": "백화점 스토리2",
+   "developer": "Kairosoft Co.,Ltd",
+   "releaseDate": "2019-06-13T20:29:06-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 77
+  },
+  {
+   "id": "6830004679",
+   "bundleId": "com.trappist.brim",
+   "name": "Sidefill: Safari용 화면 끝까지 브라우징",
+   "developer": "Seokyong Kim",
+   "releaseDate": "2026-11-03T00:00:00-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 78
+  },
+  {
+   "id": "1489470545",
+   "bundleId": "emoto.iFacialMocap",
+   "name": "iFacialMocap",
+   "developer": "DevelopW LLC",
+   "releaseDate": "2020-01-13T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 79
+  },
+  {
+   "id": "1444761746",
+   "bundleId": "it.rortos.realflightsimulator",
+   "name": "RFS - Real Flight Simulator",
+   "developer": "RORTOS SRL",
+   "releaseDate": "2019-07-23T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 80
+  },
+  {
+   "id": "1459831585",
+   "bundleId": "com.Level5.LT2RKR",
+   "name": "레이튼 교수와 악마의 상자 모바일 HD 리마스터",
+   "developer": "Level-5 Inc.",
+   "releaseDate": "2019-06-20T12:53:19-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 81
+  },
+  {
+   "id": "6453697787",
+   "bundleId": "com.smallcamera.imnegative.I-m-Negative",
+   "name": "네거티브 - 필름 룩 필터.",
+   "developer": "스몰캐머러",
+   "releaseDate": "2023-07-29T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 82
+  },
+  {
+   "id": "6779939767",
+   "bundleId": "com.baokb.runa",
+   "name": "Runa: RPG Maker & VN Player",
+   "developer": "Pham Tran Thai Bao",
+   "releaseDate": "2026-07-02T00:00:00-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 83
+  },
+  {
+   "id": "963034692",
+   "bundleId": "com.streaksapp.streak",
+   "name": "Streaks",
+   "developer": "Crunchy Bagel",
+   "releaseDate": "2015-05-31T19:53:36-07:00",
+   "category": "건강 및 피트니스",
+   "category_id": "6013",
+   "rank": 84
+  },
+  {
+   "id": "6742472194",
+   "bundleId": "com.guigugame.guigubahuangoverseas",
+   "name": "귀곡팔황",
+   "developer": "WENXIN Games",
+   "releaseDate": "2025-07-15T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 85
+  },
+  {
+   "id": "1035219562",
+   "bundleId": "com.ordinaryfactory.analogparis",
+   "name": "Analog Paris",
+   "developer": "ordinaryfactory Inc.",
+   "releaseDate": "2016-03-17T00:22:56-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 86
+  },
+  {
+   "id": "6830704697",
+   "bundleId": "com.hkann.terrigearv2",
+   "name": "TERRIGEAR",
+   "developer": "HIROYUKI KANNARI",
+   "releaseDate": "2026-11-09T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 87
+  },
+  {
+   "id": "1059599823",
+   "bundleId": "com.kicc.EasyPOSMobile-Pro",
+   "name": "EasyPOS Mobile Pro",
+   "developer": "KICC",
+   "releaseDate": "2015-12-27T23:41:34-07:00",
+   "category": "비즈니스",
+   "category_id": "6000",
+   "rank": 88
+  },
+  {
+   "id": "6758360195",
+   "bundleId": "com.com2us.ootpbbgo27.ios.apple.global.normal",
+   "name": "OOTP Baseball 27 Go!",
+   "developer": "Out of the Park Developments",
+   "releaseDate": "2026-04-11T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 89
+  },
+  {
+   "id": "1491530147",
+   "bundleId": "com.humblebundle.slaythespire",
+   "name": "Slay the Spire",
+   "developer": "Balor Games",
+   "releaseDate": "2020-06-13T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 90
+  },
+  {
+   "id": "6474194438",
+   "bundleId": "com.playdigious.dst",
+   "name": "Don't Starve Together",
+   "developer": "Playdigious",
+   "releaseDate": "2026-07-21T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 91
+  },
+  {
+   "id": "1361473095",
+   "bundleId": "com.xd.musedash",
+   "name": "MuseDash",
+   "developer": "peropero",
+   "releaseDate": "2018-06-14T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 92
+  },
+  {
+   "id": "6758328352",
+   "bundleId": "com.fundayfactory.scritchyscratchy",
+   "name": "Scritchy Scratchy",
+   "developer": "Funday Games ApS",
+   "releaseDate": "2026-03-18T00:00:00-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 93
+  },
+  {
+   "id": "6832087760",
+   "bundleId": "dev.chordpocket.instrument",
+   "name": "Chord Lab",
+   "developer": "DANIEL TIMOTEO ALBANO PRODUCOES LTDA",
+   "releaseDate": "2026-11-08T00:00:00-07:00",
+   "category": "음악",
+   "category_id": "6011",
+   "rank": 94
+  },
+  {
+   "id": "6815752402",
+   "bundleId": "com.chaechaecode.marineptsd",
+   "name": "해병PTSD알람",
+   "developer": "Dong Chul Lee",
+   "releaseDate": "2026-09-25T00:00:00-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 95
+  },
+  {
+   "id": "1449232260",
+   "bundleId": "com.rys.callblock",
+   "name": "스팸패턴차단",
+   "developer": "YOUNG SUN ROH",
+   "releaseDate": "2019-01-14T20:00:45-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 96
+  },
+  {
+   "id": "1447640916",
+   "bundleId": "com.banjihagames.seoul2033-backer",
+   "name": "서울 2033 : 후원자",
+   "developer": "banjihagames Co.,Ltd.",
+   "releaseDate": "2019-01-05T06:01:16-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 97
+  },
+  {
+   "id": "1261834568",
+   "bundleId": "com.nekki.shadowfight.paid",
+   "name": "Shadow Fight 2 Special Edition",
+   "developer": "Nekki Limited",
+   "releaseDate": "2017-08-22T00:37:44-07:00",
+   "category": "게임",
+   "category_id": "6014",
+   "rank": 98
+  },
+  {
+   "id": "6817070335",
+   "bundleId": "com.squircle.duoman",
+   "name": "Deck-Man: Cassette Player",
+   "developer": "Squircle Apps LLP",
+   "releaseDate": "2026-10-14T00:00:00-07:00",
+   "category": "음악",
+   "category_id": "6011",
+   "rank": 99
+  },
+  {
+   "id": "6770772768",
+   "bundleId": "com.novalink.daypic",
+   "name": "DayPic(데이픽) - 하루 기록 사진 일기장",
+   "developer": "노바링크",
+   "releaseDate": "2026-05-26T00:00:00-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 100
+  }
+ ],
+ "free": [
+  {
+   "id": "6738063154",
+   "bundleId": "com.nhncorp.NaverShopping",
+   "name": "네이버플러스 스토어",
+   "developer": "NAVER Corp.",
+   "releaseDate": "2025-03-18T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 1
+  },
+  {
+   "id": "6739993593",
+   "bundleId": "com.mujikorea.app",
+   "name": "MUJI KR",
+   "developer": "MUJI KOREA CO.,LTD",
+   "releaseDate": "2025-02-17T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 2
+  },
+  {
+   "id": "6795790129",
+   "bundleId": "com.pickle.client",
+   "name": "피클: 나만의 AI 에이전트",
+   "developer": "Pickle Company",
+   "releaseDate": "2026-08-10T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 3
+  },
+  {
+   "id": "6473753684",
+   "bundleId": "com.anthropic.claude",
+   "name": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "releaseDate": "2024-05-01T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 4
+  },
+  {
+   "id": "1258016944",
+   "bundleId": "com.kakaobank.channel",
+   "name": "카카오뱅크",
+   "developer": "KakaoBank Corp.",
+   "releaseDate": "2017-07-26T08:24:27-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 5
+  },
+  {
+   "id": "6743190232",
+   "bundleId": "com.hanabank.oqf",
+   "name": "하나은행, 새로워진 하나원큐를 경험해 보세요",
+   "developer": "Hana Bank",
+   "releaseDate": "2026-02-18T00:00:00-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 6
+  },
+  {
+   "id": "6477489729",
+   "bundleId": "com.google.gemini",
+   "name": "Google Gemini",
+   "developer": "Google",
+   "releaseDate": "2024-11-13T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 7
+  },
+  {
+   "id": "6759487521",
+   "bundleId": "com.rele.Scheduler",
+   "name": "AnySchedule - 공유 캘린더·일정 관리 플래너",
+   "developer": "ReleCompany",
+   "releaseDate": "2026-02-22T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 8
+  },
+  {
+   "id": "6553966660",
+   "bundleId": "kr.or.silson.iOSKACR",
+   "name": "실손24",
+   "developer": "Korean Insurance Development Institute Inc.",
+   "releaseDate": "2024-09-30T00:00:00-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 9
+  },
+  {
+   "id": "6504849169",
+   "bundleId": "com.netshort.abroad",
+   "name": "NetShort - 인기 드라마 및 TV 프로그램",
+   "developer": "NETSTORY PTE. LTD.",
+   "releaseDate": "2024-07-13T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 10
+  },
+  {
+   "id": "1584600717",
+   "bundleId": "co.jobis.szs",
+   "name": "삼쩜삼 - 세금/병원비 환급, 정부 혜택, 앱테크",
+   "developer": "자비스앤빌런즈",
+   "releaseDate": "2022-02-24T00:00:00-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 11
+  },
+  {
+   "id": "789634744",
+   "bundleId": "kr.co.29cm.App29CM",
+   "name": "29CM",
+   "developer": "29CM",
+   "releaseDate": "2014-01-19T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 12
+  },
+  {
+   "id": "1470361790",
+   "bundleId": "com.tmoney.tmpay",
+   "name": "모바일티머니",
+   "developer": "Tmoney Co., Ltd",
+   "releaseDate": "2020-03-29T00:00:00-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 13
+  },
+  {
+   "id": "570060128",
+   "bundleId": "com.duolingo.DuolingoMobile",
+   "name": "듀오링고(Duolingo): 언어 학습",
+   "developer": "Duolingo",
+   "releaseDate": "2012-11-13T00:00:00-07:00",
+   "category": "교육",
+   "category_id": "6017",
+   "rank": 14
+  },
+  {
+   "id": "681752345",
+   "bundleId": "com.ctrip.EBooking",
+   "name": "Trip.com 트립닷컴 - 여행 할인 예약",
+   "developer": "Trip.com Travel Singapore Pte. Ltd.",
+   "releaseDate": "2013-08-05T09:28:36-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 15
+  },
+  {
+   "id": "6443837919",
+   "bundleId": "kr.airport.ios.smartpass",
+   "name": "ICN SMARTPASS (인천공항 스마트패스)",
+   "developer": "인천국제공항공사",
+   "releaseDate": "2023-07-05T00:00:00-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 16
+  },
+  {
+   "id": "1509453185",
+   "bundleId": "com.dubox.drive",
+   "name": "TeraBox: 1TB 클라우드 저장소 & AI 공간",
+   "developer": "FLEXTECH INC.",
+   "releaseDate": "2020-04-29T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 17
+  },
+  {
+   "id": "6448311069",
+   "bundleId": "com.openai.chat",
+   "name": "ChatGPT",
+   "developer": "OpenAI OpCo, LLC",
+   "releaseDate": "2023-05-24T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 18
+  },
+  {
+   "id": "1554807824",
+   "bundleId": "com.naverfin.payapp",
+   "name": "네이버페이",
+   "developer": "Naver Financial Corporation",
+   "releaseDate": "2021-08-06T00:00:00-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 19
+  },
+  {
+   "id": "1070715498",
+   "bundleId": "net.pointwell.wipoint",
+   "name": "다이소몰",
+   "developer": "ASUNGDAISO, Co.,Ltd.",
+   "releaseDate": "2016-02-02T17:35:28-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 20
+  },
+  {
+   "id": "6446901002",
+   "bundleId": "com.burbn.barcelona",
+   "name": "Threads",
+   "developer": "Instagram, Inc.",
+   "releaseDate": "2023-07-05T00:00:00-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 21
+  },
+  {
+   "id": "1500855883",
+   "bundleId": "com.lemon.lvoverseas",
+   "name": "CapCut: 사진 및 동영상 에디터",
+   "developer": "Bytedance Pte. Ltd",
+   "releaseDate": "2020-04-14T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 22
+  },
+  {
+   "id": "1599450372",
+   "bundleId": "kr.go.mobileid",
+   "name": "대한민국 모바일 신분증",
+   "developer": "행정안전부",
+   "releaseDate": "2022-01-18T00:00:00-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 23
+  },
+  {
+   "id": "357484932",
+   "bundleId": "com.shinhan.sbank",
+   "name": "신한 슈퍼SOL - 신한 유니버셜 금융 앱",
+   "developer": "SHINHAN BANK",
+   "releaseDate": "2010-03-09T15:53:31-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 24
+  },
+  {
+   "id": "6444602589",
+   "bundleId": "kr.or.nhiq",
+   "name": "모바일 건강보험증",
+   "developer": "국민건강보험공단",
+   "releaseDate": "2023-03-13T00:00:00-07:00",
+   "category": "의료",
+   "category_id": "6020",
+   "rank": 25
+  },
+  {
+   "id": "6753713932",
+   "bundleId": "io.whif",
+   "name": "위프 - 웹툰 웹소설 속 주인공이 되는 AI채팅",
+   "developer": "bunkerkids",
+   "releaseDate": "2025-10-29T00:00:00-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 26
+  },
+  {
+   "id": "6783366739",
+   "bundleId": "io.ironpig.lovemoment",
+   "name": "내가 당신을 사랑할 때 보이는 순간들: 빈티지 카메라앱",
+   "developer": "ironpig Inc.",
+   "releaseDate": "2026-06-29T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 27
+  },
+  {
+   "id": "730814188",
+   "bundleId": "com.uniqlo.main.kr",
+   "name": "유니클로 UNIQLO - 쇼핑",
+   "developer": "UNIQLO CO., LTD.",
+   "releaseDate": "2013-11-07T00:26:44-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 28
+  },
+  {
+   "id": "387682726",
+   "bundleId": "com.taobao.taobao4iphone",
+   "name": "淘宝-万能的淘宝！",
+   "developer": "浙江淘宝网络有限公司",
+   "releaseDate": "2010-09-03T20:48:51-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 29
+  },
+  {
+   "id": "1464496236",
+   "bundleId": "com.kakaopay.payapp.store",
+   "name": "카카오페이",
+   "developer": "kakaopay corp.",
+   "releaseDate": "2019-05-28T06:25:49-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 30
+  },
+  {
+   "id": "375279377",
+   "bundleId": "kr.or.nhic.www",
+   "name": "건강보험25시",
+   "developer": "국민건강보험공단",
+   "releaseDate": "2010-05-31T17:37:53-07:00",
+   "category": "의료",
+   "category_id": "6020",
+   "rank": 31
+  },
+  {
+   "id": "6670430706",
+   "bundleId": "com.dramabuzz.app",
+   "name": "DramaWave -일본 / 한국 / 인기 단편 드라마",
+   "developer": "SKYWORK AI PTE LTD",
+   "releaseDate": "2024-10-02T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 32
+  },
+  {
+   "id": "1525664178",
+   "bundleId": "com.uangel.rokebi-ESIM",
+   "name": "로밍도깨비 eSIM – 데이터가 필요한 순간",
+   "developer": "UANGEL Corp.",
+   "releaseDate": "2021-05-05T00:00:00-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 33
+  },
+  {
+   "id": "573144133",
+   "bundleId": "com.bgfcucard.cumembership",
+   "name": "포켓CU",
+   "developer": "BGFretail Co., Ltd.",
+   "releaseDate": "2012-11-01T18:39:58-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 34
+  },
+  {
+   "id": "6480136315",
+   "bundleId": "ai.suno.ios",
+   "name": "Suno - AI 노래·음악 만들기",
+   "developer": "Suno, Inc.",
+   "releaseDate": "2024-10-27T00:00:00-07:00",
+   "category": "음악",
+   "category_id": "6011",
+   "rank": 35
+  },
+  {
+   "id": "379577046",
+   "bundleId": "com.samsungCard.samsungCard",
+   "name": "모니모(삼성금융통합앱) 생명 화재 카드 증권",
+   "developer": "Samsungcard Co., Ltd.",
+   "releaseDate": "2010-07-23T11:51:53-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 36
+  },
+  {
+   "id": "6471519217",
+   "bundleId": "co.amo.ios.location",
+   "name": "범프 - 친구들의 지도",
+   "developer": "amo",
+   "releaseDate": "2023-12-19T00:00:00-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 37
+  },
+  {
+   "id": "436731843",
+   "bundleId": "com.yanolja.motel",
+   "name": "NOL : 야놀자와 인터파크의 새로운 이름",
+   "developer": "YANOLJA CO.,LTD",
+   "releaseDate": "2011-05-24T00:14:31-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 38
+  },
+  {
+   "id": "6752922875",
+   "bundleId": "com.kakaku.tabelog.tourists",
+   "name": "타베로그 Tabelog - 일본 현지 맛집 찾기",
+   "developer": "Kakaku.com, Inc.",
+   "releaseDate": "2025-11-09T00:00:00-07:00",
+   "category": "음식 및 음료",
+   "category_id": "6023",
+   "rank": 39
+  },
+  {
+   "id": "1445504255",
+   "bundleId": "com.coupang.coupang-eats",
+   "name": "쿠팡이츠 - 와우회원 배달비 0원",
+   "developer": "Coupang Corp.",
+   "releaseDate": "2019-04-25T00:00:00-07:00",
+   "category": "음식 및 음료",
+   "category_id": "6023",
+   "rank": 40
+  },
+  {
+   "id": "1485193566",
+   "bundleId": "co.catchtable.m",
+   "name": "캐치테이블",
+   "developer": "WADcorp",
+   "releaseDate": "2019-12-12T00:00:00-07:00",
+   "category": "음식 및 음료",
+   "category_id": "6023",
+   "rank": 41
+  },
+  {
+   "id": "388497605",
+   "bundleId": "com.google.Authenticator",
+   "name": "Google Authenticator",
+   "developer": "Google",
+   "releaseDate": "2010-09-20T00:29:36-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 42
+  },
+  {
+   "id": "1636235979",
+   "bundleId": "com.newleaf.app.ios.vic",
+   "name": "ReelShort - 드라마 & TV 실시간",
+   "developer": "NewLeaf Publishing",
+   "releaseDate": "2022-08-07T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 43
+  },
+  {
+   "id": "6809515966",
+   "bundleId": "com.studioapro.teslacamalert",
+   "name": "로드센트리 RoadSentry",
+   "developer": "jonghyun lee",
+   "releaseDate": "2026-10-04T00:00:00-07:00",
+   "category": "내비게이션",
+   "category_id": "6010",
+   "rank": 44
+  },
+  {
+   "id": "1641486558",
+   "bundleId": "com.einnovation.temu",
+   "name": "Temu: 억만장자처럼 쇼핑하기",
+   "developer": "Temu",
+   "releaseDate": "2022-08-31T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 45
+  },
+  {
+   "id": "333206289",
+   "bundleId": "com.alipay.iphoneclient",
+   "name": "Alipay - Simplify Your Life",
+   "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
+   "releaseDate": "2009-10-15T16:00:27-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 46
+  },
+  {
+   "id": "585027354",
+   "bundleId": "com.google.Maps",
+   "name": "Google Maps",
+   "developer": "Google",
+   "releaseDate": "2012-12-12T20:21:00-07:00",
+   "category": "내비게이션",
+   "category_id": "6010",
+   "rank": 47
+  },
+  {
+   "id": "1225957208",
+   "bundleId": "com.cj.twosome",
+   "name": "투썸하트",
+   "developer": "A TWOSOME PLACE CO., LTD",
+   "releaseDate": "2017-05-25T03:53:48-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 48
+  },
+  {
+   "id": "310633997",
+   "bundleId": "net.whatsapp.WhatsApp",
+   "name": "WhatsApp Messenger",
+   "developer": "WhatsApp Inc.",
+   "releaseDate": "2009-05-03T19:43:49-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 49
+  },
+  {
+   "id": "6744043800",
+   "bundleId": "com.lotteworld.ios.adventure",
+   "name": "롯데월드 어드벤처",
+   "developer": "Hotel Lotte Co., Ltd",
+   "releaseDate": "2025-09-24T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 50
+  },
+  {
+   "id": "6478366140",
+   "bundleId": "kr.or.keis.mo",
+   "name": "고용24(Work24)",
+   "developer": "한국고용정보원",
+   "releaseDate": "2024-04-01T00:00:00-07:00",
+   "category": "비즈니스",
+   "category_id": "6000",
+   "rank": 51
+  },
+  {
+   "id": "1527037287",
+   "bundleId": "com.cafe24.ec.plusspao",
+   "name": "스파오 SPAO - 온라인 공식몰",
+   "developer": "ELAND WORLD LIMITED CO., LTD",
+   "releaseDate": "2020-08-21T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 52
+  },
+  {
+   "id": "586454505",
+   "bundleId": "kr.go.dcsc.minwon24",
+   "name": "정부24(구 민원24)",
+   "developer": "행정안전부",
+   "releaseDate": "2013-01-06T22:21:41-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 53
+  },
+  {
+   "id": "6738967378",
+   "bundleId": "com.burbn.basel",
+   "name": "Edits: 비디오 편집기",
+   "developer": "Instagram, Inc.",
+   "releaseDate": "2025-04-22T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 54
+  },
+  {
+   "id": "1513718380",
+   "bundleId": "org.reactjs.native.example.baedalyakgook-user",
+   "name": "닥터나우 - 대한민국 1위 비대면진료 앱",
+   "developer": "Doctornow Co.,Ltd",
+   "releaseDate": "2020-06-26T00:00:00-07:00",
+   "category": "의료",
+   "category_id": "6020",
+   "rank": 55
+  },
+  {
+   "id": "324684580",
+   "bundleId": "com.spotify.client",
+   "name": "Spotify (스포티파이) : 뮤직 & 팟캐스트 앱",
+   "developer": "Spotify",
+   "releaseDate": "2021-02-01T00:00:00-07:00",
+   "category": "음악",
+   "category_id": "6011",
+   "rank": 56
+  },
+  {
+   "id": "426644449",
+   "bundleId": "com.gsretail.gscvs",
+   "name": "우리동네GS (GS25, GS더프레시, 와인25플러스)",
+   "developer": "GS Retail Co., Ltd.",
+   "releaseDate": "2011-03-23T18:04:41-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 57
+  },
+  {
+   "id": "1529046013",
+   "bundleId": "TeamALY.GiYoung",
+   "name": "오르조: 기출문제, 수능·내신·공무원·자격증CBT·토익",
+   "developer": "Sling Inc",
+   "releaseDate": "2020-11-09T00:00:00-07:00",
+   "category": "교육",
+   "category_id": "6017",
+   "rank": 58
+  },
+  {
+   "id": "1538531939",
+   "bundleId": "kr.or.kotsa.watc",
+   "name": "모두의카드",
+   "developer": "교통안전공단",
+   "releaseDate": "2020-11-11T00:00:00-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 59
+  },
+  {
+   "id": "422689480",
+   "bundleId": "com.google.Gmail",
+   "name": "Gmail: Google이 제공하는 이메일",
+   "developer": "Google",
+   "releaseDate": "2011-11-02T10:13:30-07:00",
+   "category": "생산성",
+   "category_id": "6007",
+   "rank": 60
+  },
+  {
+   "id": "6479704195",
+   "bundleId": "co.bigpi.worldclassuser",
+   "name": "월드클래스",
+   "developer": "Bigpicture Interactive Co.,Ltd.",
+   "releaseDate": "2024-04-15T00:00:00-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 61
+  },
+  {
+   "id": "686449807",
+   "bundleId": "ph.telegra.Telegraph",
+   "name": "Telegram Messenger",
+   "developer": "Telegram FZ-LLC",
+   "releaseDate": "2013-08-13T17:12:31-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 62
+  },
+  {
+   "id": "443904275",
+   "bundleId": "jp.naver.line",
+   "name": "라인 LINE",
+   "developer": "LINE Corporation",
+   "releaseDate": "2011-06-22T23:26:02-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 63
+  },
+  {
+   "id": "1141830073",
+   "bundleId": "com.kolon.kolonmall",
+   "name": "코오롱몰",
+   "developer": "Kolon Industries, Inc.",
+   "releaseDate": "2016-09-21T07:09:48-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 64
+  },
+  {
+   "id": "6445905219",
+   "bundleId": "com.storymatrix.drama",
+   "name": "DramaBox - 영화와 숏폼 드라마",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 65
+  },
+  {
+   "id": "382535825",
+   "bundleId": "kr.co.jobkorea.AlbamonMJ",
+   "name": "알바몬 - 대한민국 1위 아르바이트 플랫폼",
+   "developer": "WORXPHERE LLC.",
+   "releaseDate": "2010-07-25T13:21:17-07:00",
+   "category": "비즈니스",
+   "category_id": "6000",
+   "rank": 66
+  },
+  {
+   "id": "1217507712",
+   "bundleId": "com.mcdonalds.mobileapp",
+   "name": "맥도날드",
+   "developer": "McDonald's Global Markets LLC",
+   "releaseDate": "2019-06-28T01:38:07-07:00",
+   "category": "음식 및 음료",
+   "category_id": "6023",
+   "rank": 67
+  },
+  {
+   "id": "1003139529",
+   "bundleId": "com.grab.musinsa",
+   "name": "온라인 패션 스토어 무신사",
+   "developer": "MUSINSA Co.,Ltd",
+   "releaseDate": "2016-02-22T19:31:11-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 68
+  },
+  {
+   "id": "1638569789",
+   "bundleId": "com.deaguowl.fallcent",
+   "name": "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
+   "developer": "Fallcent, Inc",
+   "releaseDate": "2022-09-07T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 69
+  },
+  {
+   "id": "6740256361",
+   "bundleId": "kr.com.bhcApp",
+   "name": "bhc 치킨 - Tasty, Crispy, Juicy!",
+   "developer": "Dining Brands Group Co., Ltd.",
+   "releaseDate": "2025-02-17T00:00:00-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 70
+  },
+  {
+   "id": "1067693191",
+   "bundleId": "com.thehyundai.HdmallApp",
+   "name": "더현대Hi",
+   "developer": "Hyundai Department Store Co., Ltd.",
+   "releaseDate": "2016-01-13T21:31:07-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 71
+  },
+  {
+   "id": "440676901",
+   "bundleId": "com.agoda.consumer",
+   "name": "아고다: 모텔, 호텔, 항공권 특가",
+   "developer": "Agoda.com",
+   "releaseDate": "2011-06-06T19:10:07-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 72
+  },
+  {
+   "id": "333903271",
+   "bundleId": "com.atebits.Tweetie2",
+   "name": "X",
+   "developer": "X Corp.",
+   "releaseDate": "2009-10-09T12:50:00-07:00",
+   "category": "뉴스",
+   "category_id": "6009",
+   "rank": 73
+  },
+  {
+   "id": "414478124",
+   "bundleId": "com.tencent.xin",
+   "name": "WeChat",
+   "developer": "WeChat",
+   "releaseDate": "2011-01-20T17:32:15-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 74
+  },
+  {
+   "id": "1235601864",
+   "bundleId": "com.ss.iphone.ugc.Ame",
+   "name": "TikTok 틱톡",
+   "developer": "TikTok Ltd.",
+   "releaseDate": "2017-05-30T18:35:48-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 75
+  },
+  {
+   "id": "985746746",
+   "bundleId": "com.hammerandchisel.discord",
+   "name": "Discord - 대화, 플레이, 어울리기",
+   "developer": "Discord Inc.",
+   "releaseDate": "2015-05-21T00:08:40-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 76
+  },
+  {
+   "id": "1473428031",
+   "bundleId": "co.kr.waldlust.megacoffee",
+   "name": "메가MGC커피",
+   "developer": "Annhouse Co., Ltd",
+   "releaseDate": "2019-08-02T00:00:00-07:00",
+   "category": "음식 및 음료",
+   "category_id": "6023",
+   "rank": 77
+  },
+  {
+   "id": "1463753771",
+   "bundleId": "com.coupang.app.coupunch",
+   "name": "쿠펀치",
+   "developer": "Coupang Corp.",
+   "releaseDate": "2019-07-01T03:51:14-07:00",
+   "category": "비즈니스",
+   "category_id": "6000",
+   "rank": 78
+  },
+  {
+   "id": "1018769995",
+   "bundleId": "com.towneers.www",
+   "name": "당근",
+   "developer": "Danggeun Market Inc.",
+   "releaseDate": "2015-07-22T19:43:12-07:00",
+   "category": "소셜 네트워킹",
+   "category_id": "6005",
+   "rank": 79
+  },
+  {
+   "id": "6781998623",
+   "bundleId": "com.snowcorp.101cam",
+   "name": "101cam - 필름 & 디지털 카메라",
+   "developer": "SNOW Corporation",
+   "releaseDate": "2026-07-10T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 80
+  },
+  {
+   "id": "395672275",
+   "bundleId": "net.quicket.app",
+   "name": "번개장터",
+   "developer": "Pic&Go",
+   "releaseDate": "2010-10-07T17:04:41-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 81
+  },
+  {
+   "id": "1080244833",
+   "bundleId": "com.kurly.MarketKurly1",
+   "name": "컬리 - 마켓컬리, 뷰티컬리",
+   "developer": "Kurly Corp.",
+   "releaseDate": "2016-02-18T12:34:15-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 82
+  },
+  {
+   "id": "1490580239",
+   "bundleId": "com.fstudio.KREAM",
+   "name": "KREAM(크림)",
+   "developer": "KREAM Corporation",
+   "releaseDate": "2020-01-28T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 83
+  },
+  {
+   "id": "6449024239",
+   "bundleId": "com.ablycorp.aglo",
+   "name": "4910 : 사고 싶은 스타일의 발견",
+   "developer": "ABLY Corp., Inc.",
+   "releaseDate": "2023-06-20T00:00:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 84
+  },
+  {
+   "id": "1446075923",
+   "bundleId": "com.disney.disneyplus",
+   "name": "Disney+",
+   "developer": "Disney",
+   "releaseDate": "2021-11-11T00:00:00-07:00",
+   "category": "엔터테인먼트",
+   "category_id": "6016",
+   "rank": 85
+  },
+  {
+   "id": "401626263",
+   "bundleId": "com.airbnb.app",
+   "name": "에어비앤비",
+   "developer": "Airbnb, Inc.",
+   "releaseDate": "2010-11-10T12:28:11-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 86
+  },
+  {
+   "id": "6761522475",
+   "bundleId": "com.aerok.app.ios",
+   "name": "에어로케이항공",
+   "developer": "Aero K Airlines Co. Ltd.",
+   "releaseDate": "2026-04-26T00:00:00-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 87
+  },
+  {
+   "id": "1008236892",
+   "bundleId": "net.bucketplacet.ohouse",
+   "name": "오늘의집 - 라이프스타일 슈퍼앱",
+   "developer": "Bucketplace Inc.",
+   "releaseDate": "2015-06-30T01:57:09-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 88
+  },
+  {
+   "id": "1020223989",
+   "bundleId": "com.ssfshop.app.iphone",
+   "name": "SSF SHOP",
+   "developer": "Cheil Industries Incorporated",
+   "releaseDate": "2015-08-26T07:37:00-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 89
+  },
+  {
+   "id": "6747059622",
+   "bundleId": "com.seobuk.photoism",
+   "name": "PHOTOISM - 포토이즘",
+   "developer": "Seobuk",
+   "releaseDate": "2025-06-27T00:00:00-07:00",
+   "category": "사진 및 비디오",
+   "category_id": "6008",
+   "rank": 90
+  },
+  {
+   "id": "1000558562",
+   "bundleId": "com.korail.KorailTalk",
+   "name": "코레일+",
+   "developer": "한국철도공사",
+   "releaseDate": "2015-07-14T18:21:14-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 91
+  },
+  {
+   "id": "284815942",
+   "bundleId": "com.google.GoogleMobile",
+   "name": "Google",
+   "developer": "Google",
+   "releaseDate": "2019-02-12T00:00:00-07:00",
+   "category": "유틸리티",
+   "category_id": "6002",
+   "rank": 92
+  },
+  {
+   "id": "1512918989",
+   "bundleId": "com.koreanair.passenger",
+   "name": "대한항공 My",
+   "developer": "Korean Air Lines Co., Ltd",
+   "releaseDate": "2021-01-06T00:00:00-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 93
+  },
+  {
+   "id": "1641628055",
+   "bundleId": "com.nonghyup.nhallonebank",
+   "name": "NH올원뱅크(농협은행 대표 플랫폼)",
+   "developer": "NH농협은행",
+   "releaseDate": "2023-01-27T00:00:00-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 94
+  },
+  {
+   "id": "702653088",
+   "bundleId": "com.hyundaicard.hcappcard",
+   "name": "현대카드",
+   "developer": "HyundaiCard Co., Ltd.",
+   "releaseDate": "2013-09-17T14:36:13-07:00",
+   "category": "금융",
+   "category_id": "6015",
+   "rank": 95
+  },
+  {
+   "id": "397728319",
+   "bundleId": "com.emart.today",
+   "name": "이마트 - 매장쇼핑 전 필수!",
+   "developer": "SHINSEGAE EMART",
+   "releaseDate": "2010-10-20T17:50:27-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 96
+  },
+  {
+   "id": "368677368",
+   "bundleId": "com.ubercab.UberClient",
+   "name": "Uber(우버) - 택시 호출 플랫폼",
+   "developer": "Uber Technologies, Inc.",
+   "releaseDate": "2010-05-20T20:11:23-07:00",
+   "category": "여행",
+   "category_id": "6003",
+   "rank": 97
+  },
+  {
+   "id": "436672029",
+   "bundleId": "com.alibaba.iAliexpress",
+   "name": "AliExpress Shopping App",
+   "developer": "Alibaba",
+   "releaseDate": "2011-05-26T19:51:53-07:00",
+   "category": "쇼핑",
+   "category_id": "6024",
+   "rank": 98
+  },
+  {
+   "id": "1584940053",
+   "bundleId": "com.merakiplace.mydoctors",
+   "name": "나만의닥터 - 1위 비대면진료, 약국찾기, 병원예약 앱",
+   "developer": "merakiplace Inc.",
+   "releaseDate": "2021-11-01T00:00:00-07:00",
+   "category": "의료",
+   "category_id": "6020",
+   "rank": 99
+  },
+  {
+   "id": "980166975",
+   "bundleId": "kr.co.prnd.HeyDealer",
+   "name": "헤이딜러 – 인증중고차, 내차팔기, 시세",
+   "developer": "Heydealer Company Inc.",
+   "releaseDate": "2015-04-06T10:24:51-07:00",
+   "category": "라이프스타일",
+   "category_id": "6012",
+   "rank": 100
+  }
+ ]
+}

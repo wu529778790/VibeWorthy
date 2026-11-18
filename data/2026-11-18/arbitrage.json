@@ -1,0 +1,898 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal News",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6074,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal News"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6761713992",
+   "name": "Offline Survival Kit",
+   "developer": "Daan Koeman",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-04-08T07:00:00Z",
+   "age_days": 223,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #49（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Offline Survival Kit"
+    },
+    "jp": {
+     "available": true,
+     "name": "Offline Survival Kit"
+    },
+    "kr": {
+     "available": true,
+     "name": "Offline Survival Kit"
+    },
+    "tw": {
+     "available": true,
+     "name": "Offline Survival Kit"
+    },
+    "hk": {
+     "available": true,
+     "name": "Offline Survival Kit"
+    },
+    "gb": {
+     "available": true,
+     "name": "Offline Survival Kit"
+    },
+    "de": {
+     "available": true,
+     "name": "Offline Survival Kit"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5684,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1164801111",
+   "name": "AutoSleep: Watch Sleep Tracker",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-20T04:18:30Z",
+   "age_days": 3619,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSleep 睡眠の追跡をWatchで"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSleep - Watch를 이용한 수면 분석"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSleep: Watch Sleep Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSleep - Schlaftracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1491,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5606,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6546,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5450,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1642,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2213,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2964,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "500003565",
+   "name": "Ticketmaster－Buy, Sell Tickets",
+   "developer": "Ticketmaster",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-02-23T02:09:55Z",
+   "age_days": 5382,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Ticketmaster－Buy, Sell Tickets"
+    },
+    "de": {
+     "available": true,
+     "name": "Ticketmaster - Tickets kaufen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "932337449",
+     "name": "TicketSwap: Buy & Sell Tickets",
+     "developer": "TicketSwap B.V.",
+     "releaseDate": "2014-11-18T11:25:39Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/ticketswap-buy-sell-tickets/id932337449?uo=4",
+     "age_days": 4382,
+     "name_overlap": 3
+    },
+    {
+     "id": "582790430",
+     "name": "SeatGeek - Buy Event Tickets",
+     "developer": "SeatGeek, Inc.",
+     "releaseDate": "2012-12-10T20:44:33Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/seatgeek-buy-event-tickets/id582790430?uo=4",
+     "age_days": 5090,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：TicketSwap: Buy & Sell Tickets、SeatGeek - Buy Event Tickets",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 1016,
+     "name_overlap": 2
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5922,
+     "name_overlap": 2
+    },
+    {
+     "id": "1583776992",
+     "name": "XTREAM IPTV: TV Player IP Pro",
+     "developer": "Infisecurity",
+     "releaseDate": "2021-09-07T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/xtream-iptv-tv-player-ip-pro/id1583776992?uo=4",
+     "age_days": 1897,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Originals for Peacock TV、Plex: Find Movies and TV Shows、XTREAM IPTV: TV Player IP Pro",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1451754591",
+   "name": "DoorDash - Dasher",
+   "developer": "DoorDash, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-03-13T09:03:13-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "jp": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "kr": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "tw": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "hk": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "gb": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "de": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474233312",
+   "name": "Kimi",
+   "developer": "Moonshot AI",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-01-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kimi - Your Personal AI Agent"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #92（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kimi - あなた専用のAIエージェント"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kimi - Your Personal AI Agent"
+    },
+    "de": {
+     "available": true,
+     "name": "Kimi"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1503466530",
+   "name": "迅雷-高速传输,网盘,4K原画",
+   "developer": "深圳市迅雷网络技术有限公司",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2020-06-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #97（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738534883",
+   "name": "Console Remote",
+   "developer": "莼乾 沈",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-12-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Console Remote"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #85（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Console Remote"
+    },
+    "kr": {
+     "available": true,
+     "name": "Console Remote"
+    },
+    "tw": {
+     "available": true,
+     "name": "Console Remote"
+    },
+    "hk": {
+     "available": true,
+     "name": "Console Remote"
+    },
+    "gb": {
+     "available": true,
+     "name": "Console Remote"
+    },
+    "de": {
+     "available": true,
+     "name": "Console Remote"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1116905928",
+   "name": "nPlayer",
+   "developer": "Newin Inc.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-07-20T18:25:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "kr": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "tw": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "hk": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "gb": {
+     "available": true,
+     "name": "nPlayer"
+    },
+    "de": {
+     "available": true,
+     "name": "nPlayer"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,855 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6823045499",
+   "name": "IvyPod",
+   "developer": "Jeremy Siegel",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": true,
+   "score": 7,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-11-06T08:00:00Z",
+   "age_days": 12,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "hk": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "gb": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "de": {
+     "available": true,
+     "name": "IvyPod"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 455,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5923,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "327963391",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "age_days": 6290,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "de": {
+     "available": true,
+     "name": "Pedi STAT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2820,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-16T05:21:25Z",
+   "age_days": 4630,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2847,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3940,
+     "name_overlap": 1
+    },
+    {
+     "id": "1160481993",
+     "name": "Apple 钱包",
+     "developer": "Apple",
+     "releaseDate": "2019-03-26T04:22:47Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/apple-%E9%92%B1%E5%8C%85/id1160481993?uo=4",
+     "age_days": 2794,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、Apple 钱包",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6742024490",
+   "name": "Reco Social",
+   "developer": "Reco Social, Inc.",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-03-12T07:00:00Z",
+   "age_days": 616,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "jp": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "kr": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "tw": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "hk": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "gb": {
+     "available": true,
+     "name": "Reco Social"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6737987084",
+   "name": "小猫补光灯Pro - 官方出品，氛围感色卡补光自拍开创者",
+   "developer": "云飞 陈",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CatLight Pro: Selfie Light Cam"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "キャットライトPro: 自撮り照明スタジオ"
+    },
+    "kr": {
+     "available": true,
+     "name": "캣라이트 Pro: 셀카 조명 스튜디오"
+    },
+    "tw": {
+     "available": true,
+     "name": "小猫补光灯Pro - 官方出品，氛围感色卡补光自拍开创者"
+    },
+    "hk": {
+     "available": true,
+     "name": "小猫补光灯Pro - 官方出品，氛围感色卡补光自拍开创者"
+    },
+    "gb": {
+     "available": true,
+     "name": "CatLight Pro: Selfie Light Cam"
+    },
+    "de": {
+     "available": true,
+     "name": "小猫补光灯Pro - 官方出品，氛围感色卡补光自拍开创者"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6834148108",
+   "name": "指尖琴 - 手表钢琴敲桌弹琴",
+   "developer": "威 任",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-16T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Tap Piano: Wrist Instruments"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #87（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tap Piano - 指でたたくピアノ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tap Piano - 손목 피아노"
+    },
+    "tw": {
+     "available": true,
+     "name": "指尖琴 - 手錶鋼琴敲桌彈琴"
+    },
+    "hk": {
+     "available": true,
+     "name": "指尖琴 - 手錶鋼琴敲桌彈琴"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tap Piano: Wrist Instruments"
+    },
+    "de": {
+     "available": true,
+     "name": "Tap Piano: Klavier am Arm"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6770069878",
+   "name": "空气枪・BiuBiu趣味音效",
+   "developer": "Nanjing Langligoo Network Technology Co., Ltd",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-06-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Finger Airgun: BiuBiu Sounds"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "ウェーブエアガン"
+    },
+    "kr": {
+     "available": true,
+     "name": "핑거 에어건"
+    },
+    "tw": {
+     "available": true,
+     "name": "指尖空氣槍・BiuBiu 趣味音效"
+    },
+    "hk": {
+     "available": true,
+     "name": "指尖空氣槍・BiuBiu 趣味音效"
+    },
+    "gb": {
+     "available": true,
+     "name": "Finger・BiuBiu Fun"
+    },
+    "de": {
+     "available": true,
+     "name": "FingerLuftpistole"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474479684",
+   "name": "Spark - Ren'Py 小说们",
+   "developer": "Devon Lewis",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-12-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spark - Ren'Py ノベルズ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spark - Ren'Py 소설들"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "de": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6749500972",
+   "name": "哔咔漫岛-二次元日韩耽美漫画大全",
+   "developer": "wuhanmanciyuan",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "kr": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "tw": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "hk": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "gb": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    },
+    "de": {
+     "available": true,
+     "name": "哔咔漫岛-二次元日韩耽美漫画大全"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6444170965",
+   "name": "抖音精选-精挑细选独家好视频",
+   "developer": "Beijing Douyin Technology Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2023-07-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #98（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1286609883",
+   "name": "AI英会話スピーク - スピーキング練習で発音や英語を勉強",
+   "developer": "Speakeasy Labs",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2017-12-21T18:12:54-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Speak: Language Learning"
+    },
+    "cn": {
+     "available": true,
+     "name": "Speak - AI英语口语·外教陪练职场商务"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "grossing 榜 #98（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "스픽 (Speak) - 영어회화, 스피킹, 발음"
+    },
+    "tw": {
+     "available": true,
+     "name": "Speak - AI 英文口說・英文學習，讓你自信開口說英語"
+    },
+    "hk": {
+     "available": true,
+     "name": "Speak - AI 英文口說・英文學習，讓你自信開口說英語"
+    },
+    "gb": {
+     "available": true,
+     "name": "Speak: Language Learning"
+    },
+    "de": {
+     "available": true,
+     "name": "Speak: Englisch lernen"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6835037795",
+   "name": "RUB A DUB & CYPHER PLAYER",
+   "developer": "MASAHARU KOBAYASHI",
+   "category": "ミュージック",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2026-11-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "RUB A DUB & CYPHER PLAYER"
+    },
+    "cn": {
+     "available": true,
+     "name": "RUB A DUB & CYPHER PLAYER"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #44（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "RUB A DUB & CYPHER PLAYER"
+    },
+    "tw": {
+     "available": true,
+     "name": "RUB A DUB & CYPHER PLAYER"
+    },
+    "hk": {
+     "available": true,
+     "name": "RUB A DUB & CYPHER PLAYER"
+    },
+    "gb": {
+     "available": true,
+     "name": "RUB A DUB & CYPHER PLAYER"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "504102949",
+   "name": "パブロフ簿記２級工業簿記",
+   "developer": "Atsuko Yoseda",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2012-03-02T17:37:48-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "cn": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #72（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "tw": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "hk": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "gb": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    },
+    "de": {
+     "available": true,
+     "name": "パブロフ簿記２級工業簿記"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

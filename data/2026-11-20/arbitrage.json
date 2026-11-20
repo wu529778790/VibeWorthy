@@ -1,0 +1,892 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6758667154",
+   "name": "VibeShort: AI Short Dramas",
+   "developer": "AGILE QUADRANT MEDIA LIMITED",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-02-25T08:00:00Z",
+   "age_days": 267,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VibeShort: AI人気ショートドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "VibeShort: AI 숏드라마 & 시리즈"
+    },
+    "tw": {
+     "available": true,
+     "name": "VibeShort：AI 短劇 & 熱門漫劇"
+    },
+    "hk": {
+     "available": true,
+     "name": "VibeShort：AI 短劇 & 熱門漫劇"
+    },
+    "gb": {
+     "available": true,
+     "name": "VibeShort: AI Drama Series"
+    },
+    "de": {
+     "available": true,
+     "name": "VibeShort: AI Dramen & Serien"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "459313476",
+   "name": "Tenuto",
+   "developer": "musictheory.net",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-08-30T20:12:52Z",
+   "age_days": 5560,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "de": {
+     "available": true,
+     "name": "Tenuto"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1581140954",
+   "name": "Noir - Dark Mode for Safari",
+   "developer": "Jeffrey Kuiken",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-09-20T07:00:00Z",
+   "age_days": 1886,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Noir - 为Safari添加深色模式"
+    },
+    "jp": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "kr": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "tw": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "hk": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "gb": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "de": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "developer": "American Society for Colposcopy and Cervical Pathology Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-06-05T07:00:00Z",
+   "age_days": 2358,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "jp": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "kr": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "tw": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "hk": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "gb": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    },
+    "de": {
+     "available": true,
+     "name": "ASCCP Management Guidelines"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1150,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #22（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6781877642",
+     "name": "Playful Rewards - Earn Money",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2026-07-07T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/playful-rewards-earn-money/id6781877642?uo=4",
+     "age_days": 135,
+     "name_overlap": 3
+    },
+    {
+     "id": "6743372884",
+     "name": "Fast Cash Farkle: Earn Rewards",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2025-03-26T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fast-cash-farkle-earn-rewards/id6743372884?uo=4",
+     "age_days": 603,
+     "name_overlap": 2
+    },
+    {
+     "id": "6738025472",
+     "name": "BoostPlay: Real Money Games",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2024-11-11T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/boostplay-real-money-games/id6738025472?uo=4",
+     "age_days": 738,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Playful Rewards - Earn Money、Fast Cash Farkle: Earn Rewards、BoostPlay: Real Money Games",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1592397814",
+   "name": "Circle K",
+   "developer": "CircleK",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-08-01T07:00:00Z",
+   "age_days": 1571,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #41（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670251421",
+   "name": "Quince: Luxury Essentials",
+   "developer": "Lastbrand Inc",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-03-02T08:00:00Z",
+   "age_days": 627,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Quince: Luxury Essentials"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5182,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1056813463",
+   "name": "Dunkin'",
+   "developer": "Dunkin' Donuts",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-17T19:40:52Z",
+   "age_days": 4020,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738186341",
+     "name": "DUNKIN' UK",
+     "developer": "SPQ Limited (UK)",
+     "releaseDate": "2024-12-16T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uk/id6738186341?uo=4",
+     "age_days": 703,
+     "name_overlap": 1
+    },
+    {
+     "id": "1610153202",
+     "name": "Dunkin' UAE - Rewards & Deals",
+     "developer": "CONTINENTAL FOOD EST.",
+     "releaseDate": "2022-07-07T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uae-rewards-deals/id1610153202?uo=4",
+     "age_days": 1596,
+     "name_overlap": 1
+    },
+    {
+     "id": "1529364789",
+     "name": "Dunkin' App Chile",
+     "developer": "Orionsoft SpA",
+     "releaseDate": "2020-09-01T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-app-chile/id1529364789?uo=4",
+     "age_days": 2270,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DUNKIN' UK、Dunkin' UAE - Rewards & Deals、Dunkin' App Chile",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "967040652",
+   "name": "Affirm: Buy now, pay over time",
+   "developer": "Affirm, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-08-24T18:58:53Z",
+   "age_days": 4105,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Affirm: Pay over time"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6808677259",
+   "name": "腕温周期-睡觉测温看例假排卵月经体温曲线",
+   "developer": "福荣 贺",
+   "category": "健康健美",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CycleTemp: Period & BBT Chart"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #84（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "腕温周期 - 生理日予測と基礎体温・排卵妊活アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "사이클템프 - 기초체온·배란일·생리 주기 달력"
+    },
+    "tw": {
+     "available": true,
+     "name": "腕溫週期 - 生理期經期月曆與基礎體溫排卵備孕"
+    },
+    "hk": {
+     "available": true,
+     "name": "腕溫週期 - 生理期經期月曆與基礎體溫排卵備孕"
+    },
+    "gb": {
+     "available": true,
+     "name": "CycleTemp: Period & BBT Chart"
+    },
+    "de": {
+     "available": true,
+     "name": "腕温周期-睡觉测温看例假排卵月经体温曲线"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1217732174",
+   "name": "TA - 一对一聊天，遇见对的人",
+   "developer": "奕鑫 史",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2017-04-06T11:53:16-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6761360838",
+   "name": "江山北望",
+   "developer": "上海影游网络科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-06-11T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "kr": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "tw": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "hk": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "gb": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "de": {
+     "available": true,
+     "name": "江山北望"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6747717070",
+   "name": "VoidLink",
+   "developer": "伟敏 张",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2025-07-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "VoidLink"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "472208016",
+   "name": "酷狗音乐 - 就是歌多",
+   "developer": "Guangzhou KuGou Technology CO. , LTD",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2011-11-01T03:56:19-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #90（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "酷狗音乐 - 就是歌多"
+    },
+    "tw": {
+     "available": true,
+     "name": "酷狗音乐 - 就是歌多"
+    },
+    "hk": {
+     "available": true,
+     "name": "酷狗音乐 - 就是歌多"
+    },
+    "gb": {
+     "available": true,
+     "name": "酷狗音乐 - 就是歌多"
+    },
+    "de": {
+     "available": true,
+     "name": "酷狗音乐 - 就是歌多"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本",
+   "missing_regions": [
+    "us",
+    "jp"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "899247664",
+   "name": "TestFlight",
+   "developer": "Apple",
+   "category": "软件开发工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-09-09T15:23:57-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "TestFlight"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "TestFlight"
+    },
+    "kr": {
+     "available": true,
+     "name": "TestFlight"
+    },
+    "tw": {
+     "available": true,
+     "name": "TestFlight"
+    },
+    "hk": {
+     "available": true,
+     "name": "TestFlight"
+    },
+    "gb": {
+     "available": true,
+     "name": "TestFlight"
+    },
+    "de": {
+     "available": true,
+     "name": "TestFlight"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

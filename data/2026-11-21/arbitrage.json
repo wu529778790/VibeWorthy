@@ -1,0 +1,936 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "327963391",
+   "name": "Pedi STAT",
+   "developer": "James M Kempema MD PA",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-08-29T03:28:38Z",
+   "age_days": 6292,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #70（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pedi STAT"
+    },
+    "de": {
+     "available": true,
+     "name": "Pedi STAT"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2822,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1494,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760536822",
+   "name": "Health100",
+   "developer": "Health100 LLC",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-07-01T07:00:00Z",
+   "age_days": 142,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "593811445",
+     "name": "健康160-挂号问诊体检购药",
+     "developer": "深圳市维康致远科技有限公司",
+     "releaseDate": "2013-01-28T21:43:47Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/%E5%81%A5%E5%BA%B7160-%E6%8C%82%E5%8F%B7%E9%97%AE%E8%AF%8A%E4%BD%93%E6%A3%80%E8%B4%AD%E8%8D%AF/id593811445?uo=4",
+     "age_days": 5044,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：健康160-挂号问诊体检购药",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 872,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "878577184",
+   "name": "SHEIN - Shopping Online",
+   "developer": "ROADGET BUSINESS PTE. LTD.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-05-20T03:45:36Z",
+   "age_days": 4567,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "SHEIN - オンラインショッピング"
+    },
+    "kr": {
+     "available": true,
+     "name": "SHEIN - 온라인 쇼핑"
+    },
+    "tw": {
+     "available": true,
+     "name": "SHEIN購物：線上購物"
+    },
+    "hk": {
+     "available": true,
+     "name": "SHEIN購物：線上購物"
+    },
+    "gb": {
+     "available": true,
+     "name": "SHEIN-Shopping Online"
+    },
+    "de": {
+     "available": true,
+     "name": "SHEIN - Shopping Online"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1457958492",
+     "name": "Meesho: Online Shopping",
+     "developer": "Meesho Inc.",
+     "releaseDate": "2019-10-22T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/meesho-online-shopping/id1457958492?uo=4",
+     "age_days": 2586,
+     "name_overlap": 2
+    },
+    {
+     "id": "978058048",
+     "name": "Daraz Online Shopping App",
+     "developer": "Daraz DMCC",
+     "releaseDate": "2015-05-20T17:53:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/daraz-online-shopping-app/id978058048?uo=4",
+     "age_days": 4202,
+     "name_overlap": 2
+    },
+    {
+     "id": "624639017",
+     "name": "ZALORA-Online Fashion Shopping",
+     "developer": "Zalora South East Asia Pte Ltd.",
+     "releaseDate": "2014-08-27T09:51:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zalora-online-fashion-shopping/id624639017?uo=4",
+     "age_days": 4468,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Meesho: Online Shopping、Daraz Online Shopping App、ZALORA-Online Fashion Shopping",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6828383349",
+   "name": "DuoFridge",
+   "developer": "Bigear Company Co., Ltd.",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-08T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "kr": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "tw": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "hk": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "gb": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "de": {
+     "available": true,
+     "name": "DuoFridge"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6744356917",
+   "name": "开局五个亿-超现实模拟经营真人互动影游",
+   "developer": "TIANJIN KUNYU TECHNOLOGY CO LTD",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-08-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #92（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "kr": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "tw": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "hk": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "gb": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "de": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474479684",
+   "name": "Spark - Ren'Py 小说们",
+   "developer": "Devon Lewis",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-12-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spark - Ren'Py ノベルズ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spark - Ren'Py 소설들"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "de": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6473782436",
+   "name": "悟空浏览器-看短剧小说影视",
+   "developer": "Beijing Infinite Dimensions Technology Co.,Ltd",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-04-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #94（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "750823886",
+   "name": "出会い - ワクワク（わくわく）- マッチングアプリ",
+   "developer": "WAKUPL,Inc.",
+   "category": "ソーシャルネットワーキング",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2014-01-16T00:41:52-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "grossing 榜 #99（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1462856270",
+     "name": "PJ（ピージェイ）-マッチングアプリPJで恋活/婚活/出会い",
+     "developer": "ECLIPSE, INC. (Tokyo)",
+     "releaseDate": "2019-11-17T08:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/pj-%E3%83%94%E3%83%BC%E3%82%B8%E3%82%A7%E3%82%A4-%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%97%E3%83%AApj%E3%81%A7%E6%81%8B%E6%B4%BB-%E5%A9%9A%E6%B4%BB-%E5%87%BA%E4%BC%9A%E3%81%84/id1462856270?uo=4",
+     "age_days": 2560,
+     "name_overlap": 1
+    },
+    {
+     "id": "1401814368",
+     "name": "近場で出会い 恋アプリ",
+     "developer": "Eri Soneda",
+     "releaseDate": "2018-08-04T14:39:13Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/%E8%BF%91%E5%A0%B4%E3%81%A7%E5%87%BA%E4%BC%9A%E3%81%84-%E6%81%8B%E3%82%A2%E3%83%97%E3%83%AA/id1401814368?uo=4",
+     "age_days": 3030,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：PJ（ピージェイ）-マッチングアプリPJで恋活/婚活/出会い、近場で出会い 恋アプリ",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "365235835",
+   "name": "ツイキャス・ビュワー",
+   "developer": "MOI CORPORATION",
+   "category": "エンターテインメント",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "jp",
+   "releaseDate": "2010-05-10T20:18:17-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Twitcast Viewer (TwitCasting)"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "grossing 榜 #100（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "Twicast Viewer (TwitCasting)"
+    },
+    "tw": {
+     "available": true,
+     "name": "Twicast Viewer (TwitCasting)"
+    },
+    "hk": {
+     "available": true,
+     "name": "Twicast Viewer (TwitCasting)"
+    },
+    "gb": {
+     "available": true,
+     "name": "Twitcast Viewer (TwitCasting)"
+    },
+    "de": {
+     "available": true,
+     "name": "Twitcast Viewer (TwitCasting)"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1262988626",
+     "name": "Radiotalk(ラジオトーク) - 音声ライブ配信アプリ",
+     "developer": "Radiotalk Inc.",
+     "releaseDate": "2017-08-23T15:02:12Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/radiotalk-%E3%83%A9%E3%82%B8%E3%82%AA%E3%83%88%E3%83%BC%E3%82%AF-%E9%9F%B3%E5%A3%B0%E3%83%A9%E3%82%A4%E3%83%96%E9%85%8D%E4%BF%A1%E3%82%A2%E3%83%97%E3%83%AA/id1262988626?uo=4",
+     "age_days": 3376,
+     "name_overlap": 0
+    },
+    {
+     "id": "717956923",
+     "name": "kukuluLIVE Player",
+     "developer": "Aki Ueno",
+     "releaseDate": "2013-11-14T07:37:47Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/kukululive-player/id717956923?uo=4",
+     "age_days": 4754,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Radiotalk(ラジオトーク) - 音声ライブ配信アプリ、kukuluLIVE Player",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6755903573",
+   "name": "損保大学課程　試験対策",
+   "developer": "RUMAHSAKU CORP.",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2025-12-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #78（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6790034925",
+     "name": "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+     "developer": "株式会社キイロ乃カモ",
+     "releaseDate": "2026-07-13T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E6%90%8D%E4%BF%9D%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B-%E7%A8%8E%E5%8B%99%E5%8D%98%E4%BD%8D-%E5%95%8F%E9%A1%8C%E9%9B%86-%E6%90%8D%E5%AE%B3%E4%BF%9D%E9%99%BA%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B%E5%B0%82%E9%96%80%E3%82%B3%E3%83%BC%E3%82%B9/id6790034925?uo=4",
+     "age_days": 130,
+     "name_overlap": 1
+    },
+    {
+     "id": "6763822017",
+     "name": "損保大学課程 法律単位 問題集 損害保険大学課程専門コース",
+     "developer": "株式会社キイロ乃カモ",
+     "releaseDate": "2026-04-29T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E6%90%8D%E4%BF%9D%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B-%E6%B3%95%E5%BE%8B%E5%8D%98%E4%BD%8D-%E5%95%8F%E9%A1%8C%E9%9B%86-%E6%90%8D%E5%AE%B3%E4%BF%9D%E9%99%BA%E5%A4%A7%E5%AD%A6%E8%AA%B2%E7%A8%8B%E5%B0%82%E9%96%80%E3%82%B3%E3%83%BC%E3%82%B9/id6763822017?uo=4",
+     "age_days": 205,
+     "name_overlap": 1
+    },
+    {
+     "id": "6756300744",
+     "name": "損害保険募集人 一般試験 対策",
+     "developer": "TAKAYUKI OOTA",
+     "releaseDate": "2025-12-11T08:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E6%90%8D%E5%AE%B3%E4%BF%9D%E9%99%BA%E5%8B%9F%E9%9B%86%E4%BA%BA-%E4%B8%80%E8%88%AC%E8%A9%A6%E9%A8%93-%E5%AF%BE%E7%AD%96/id6756300744?uo=4",
+     "age_days": 344,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：損保大学課程 税務単位 問題集 損害保険大学課程専門コース、損保大学課程 法律単位 問題集 損害保険大学課程専門コース、損害保険募集人 一般試験 対策",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6822194774",
+   "name": "TypeDraw",
+   "developer": "Trautmann & Dorre GbR Shaped Agency",
+   "category": "仕事効率化",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2026-10-20T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "cn": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #89（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "tw": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "hk": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "gb": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "de": {
+     "available": true,
+     "name": "TypeDraw"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "634744681",
+   "name": "イオンお買物",
+   "developer": "AEON RETAIL Co.,Ltd",
+   "category": "ライフスタイル",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2013-05-06T21:41:50-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #32（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

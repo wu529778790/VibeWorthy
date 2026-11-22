@@ -1,0 +1,282 @@
+{
+ "window_hours": 24,
+ "min_points": 3,
+ "scanned": 110,
+ "items": [
+  {
+   "id": "50590279",
+   "name": "Show HN: Zero C# – C# without a runtime or GC",
+   "url": "https://onurgumus.github.io/zero-csharp/index.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50590279",
+   "author": "reverseblade2",
+   "points": 121,
+   "comments": 94,
+   "created_at": "2026-11-21T15:39:09Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50589184",
+   "name": "Show HN: I made a PS1 style racing game",
+   "url": "https://outpostracer.com",
+   "hn_url": "https://news.ycombinator.com/item?id=50589184",
+   "author": "shash7",
+   "points": 22,
+   "comments": 13,
+   "created_at": "2026-11-21T13:47:45Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50589235",
+   "name": "Show HN: agent-mcts – Monte Carlo tree search on top of Claude Code",
+   "url": "https://github.com/natsu0529/agent-mcts",
+   "hn_url": "https://news.ycombinator.com/item?id=50589235",
+   "author": "natsu529",
+   "points": 11,
+   "comments": 0,
+   "created_at": "2026-11-21T13:53:08Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50587571",
+   "name": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
+   "url": "https://clawvet.vercel.app/",
+   "hn_url": "https://news.ycombinator.com/item?id=50587571",
+   "author": "bazmou",
+   "points": 7,
+   "comments": 1,
+   "created_at": "2026-11-21T09:40:06Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50593848",
+   "name": "Show HN: Open-Source Vulnerability Scanner",
+   "url": "https://waffuru.ai/products/pantry",
+   "hn_url": "https://news.ycombinator.com/item?id=50593848",
+   "author": "ekryski",
+   "points": 5,
+   "comments": 0,
+   "created_at": "2026-11-21T21:32:50Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50588088",
+   "name": "Show HN: ILoveNotch 2.0 – an open-source Mac notch app with a teleprompter",
+   "url": "https://github.com/niyamvora/ILoveNotch",
+   "hn_url": "https://news.ycombinator.com/item?id=50588088",
+   "author": "niyamvora",
+   "points": 5,
+   "comments": 1,
+   "created_at": "2026-11-21T11:18:57Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50587783",
+   "name": "Show HN: Stop applying to jobs using AI-generated resume",
+   "url": "https://unmark.grandimam.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50587783",
+   "author": "grandimam",
+   "points": 5,
+   "comments": 3,
+   "created_at": "2026-11-21T10:21:01Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50586323",
+   "name": "Show HN: Musset, open-source Scrivener alternative with an AI that never writes",
+   "url": "https://github.com/Musset-App/musset",
+   "hn_url": "https://news.ycombinator.com/item?id=50586323",
+   "author": "julienmarie",
+   "points": 5,
+   "comments": 2,
+   "created_at": "2026-11-21T05:42:49Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50585601",
+   "name": "Show HN: Tab – a browser engine from scratch in Rust, with a demo to install",
+   "url": "https://gettab.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=50585601",
+   "author": "jakelami",
+   "points": 5,
+   "comments": 0,
+   "created_at": "2026-11-21T03:24:13Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50585222",
+   "name": "Show HN: Lightweight FUSE-based encrypted, compressed filesystem for Linux",
+   "url": "https://github.com/tgaloppo/obfusecate",
+   "hn_url": "https://news.ycombinator.com/item?id=50585222",
+   "author": "tgaloppo",
+   "points": 5,
+   "comments": 0,
+   "created_at": "2026-11-21T02:17:25Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50593862",
+   "name": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
+   "url": "https://github.com/android2linux/android2linux",
+   "hn_url": "https://news.ycombinator.com/item?id=50593862",
+   "author": "brazukadev",
+   "points": 4,
+   "comments": 2,
+   "created_at": "2026-11-21T21:34:54Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50590838",
+   "name": "Show HN: Direct weight edits turn a 0.5B model into an expert species classifier",
+   "url": "https://andrewxhill.com/frontier-model-weight-edits/",
+   "hn_url": "https://news.ycombinator.com/item?id=50590838",
+   "author": "andrewxhill",
+   "points": 4,
+   "comments": 1,
+   "created_at": "2026-11-21T16:31:08Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50588072",
+   "name": "Show HN: Open-source shared memory, rules and Git blame plugin for agents",
+   "url": "https://github.com/keepplain/keepplain-plugin",
+   "hn_url": "https://news.ycombinator.com/item?id=50588072",
+   "author": "crocone",
+   "points": 4,
+   "comments": 2,
+   "created_at": "2026-11-21T11:16:58Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50587486",
+   "name": "Show HN: PocketTransfer – iPhone to PC/Mac file transfer in the browser",
+   "url": "https://pockettransfer.app/",
+   "hn_url": "https://news.ycombinator.com/item?id=50587486",
+   "author": "wentalau",
+   "points": 4,
+   "comments": 1,
+   "created_at": "2026-11-21T09:22:51Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50587178",
+   "name": "Show HN: RMRFBench – How often AI agents wreck a server when asked to rm a file",
+   "url": "https://www.rmrfbench.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50587178",
+   "author": "eadz",
+   "points": 4,
+   "comments": 2,
+   "created_at": "2026-11-21T08:28:37Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50586748",
+   "name": "Show HN: Pantry an open source scanner that checks what your coding agents run",
+   "url": "https://waffuru.ai/products/pantry",
+   "hn_url": "https://news.ycombinator.com/item?id=50586748",
+   "author": "ekryski",
+   "points": 4,
+   "comments": 1,
+   "created_at": "2026-11-21T07:02:59Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50592137",
+   "name": "Show HN: Pencil – LLM writes whiteboard lessons as JSON, a browser draws them",
+   "url": "https://github.com/VBS2004/pencil",
+   "hn_url": "https://news.ycombinator.com/item?id=50592137",
+   "author": "VBS2004",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-21T18:33:22Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50591350",
+   "name": "Show HN: A modern reimagining of the Python progresssss bar",
+   "url": "https://github.com/minimaxir/psnek",
+   "hn_url": "https://news.ycombinator.com/item?id=50591350",
+   "author": "minimaxir",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-21T17:16:19Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50589127",
+   "name": "Show HN: NitroView",
+   "url": "https://github.com/gereoffy/jpeg-nitro",
+   "hn_url": "https://news.ycombinator.com/item?id=50589127",
+   "author": "spikewall",
+   "points": 3,
+   "comments": 2,
+   "created_at": "2026-11-21T13:42:15Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50589036",
+   "name": "Show HN: Atlas of Money",
+   "url": "https://atlasofmoney.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=50589036",
+   "author": "teleopbench",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-21T13:30:20Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50588726",
+   "name": "Show HN: Ember, a journal that keeps a page for each person you write about",
+   "url": "https://ember.mov/",
+   "hn_url": "https://news.ycombinator.com/item?id=50588726",
+   "author": "nandhak0318",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-11-21T12:52:47Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50585574",
+   "name": "Show HN: MuGlobe – Explore the world's music by place on a globe",
+   "url": "https://muglobe.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50585574",
+   "author": "MuGlobe",
+   "points": 3,
+   "comments": 4,
+   "created_at": "2026-11-21T03:19:34Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50585555",
+   "name": "Show HN: I made my visual resume after 10 years",
+   "url": "https://www.n10l.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50585555",
+   "author": "n10l",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-11-21T03:16:36Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50585000",
+   "name": "Show HN: AbcTab – Native Swift 6 macOS ⌘-Tab Switcher Without Screen Recording",
+   "url": "https://solocraft.app/abctab",
+   "hn_url": "https://news.ycombinator.com/item?id=50585000",
+   "author": "addozhang",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-21T01:46:31Z",
+   "source": "show_hn"
+  },
+  {
+   "id": "50584843",
+   "name": "Show HN: Pstview – read-only PST/OST viewer",
+   "url": "https://github.com/publicarray/pstview",
+   "hn_url": "https://news.ycombinator.com/item?id=50584843",
+   "author": "publicarray",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-21T01:26:00Z",
+   "source": "show_hn"
+  }
+ ]
+}

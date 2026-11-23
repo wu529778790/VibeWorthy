@@ -1,0 +1,994 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1438779037",
+   "name": "Skylight App",
+   "developer": "Skylight Frame",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-10-15T09:35:15Z",
+   "age_days": 2960,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "jp": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "kr": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "tw": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "hk": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "gb": {
+     "available": true,
+     "name": "Skylight App"
+    },
+    "de": {
+     "available": true,
+     "name": "Skylight App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "364387007",
+   "name": "The Wall Street Journal",
+   "developer": "Dow Jones & Company, Inc., publisher of The Wall Street Journal.",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-04-01T21:02:20Z",
+   "age_days": 6079,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "The Wall Street Journal"
+    },
+    "jp": {
+     "available": true,
+     "name": "The Wall Street Journal"
+    },
+    "kr": {
+     "available": true,
+     "name": "The Wall Street Journal"
+    },
+    "tw": {
+     "available": true,
+     "name": "The Wall Street Journal"
+    },
+    "hk": {
+     "available": true,
+     "name": "The Wall Street Journal"
+    },
+    "gb": {
+     "available": true,
+     "name": "The Wall Street Journal"
+    },
+    "de": {
+     "available": true,
+     "name": "The Wall Street Journal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2214,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #66（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "357421934",
+   "name": "PeakFinder",
+   "developer": "PeakFinder GmbH",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-03-12T08:00:00Z",
+   "age_days": 6099,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "jp": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "kr": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "tw": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "hk": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "gb": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "de": {
+     "available": true,
+     "name": "PeakFinder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662217862",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-11-12T08:00:00Z",
+   "age_days": 740,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "de": {
+     "available": true,
+     "name": "Wipr 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1631584032",
+   "name": "PLAYFUL REWARDS: Earn Rewards",
+   "developer": "Playful Rewards",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-26T07:00:00Z",
+   "age_days": 1153,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #47（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    },
+    "de": {
+     "available": true,
+     "name": "PLAYFUL REWARDS: Earn Rewards"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6781877642",
+     "name": "Playful Rewards - Earn Money",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2026-07-07T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/playful-rewards-earn-money/id6781877642?uo=4",
+     "age_days": 138,
+     "name_overlap": 3
+    },
+    {
+     "id": "6743372884",
+     "name": "Fast Cash Farkle: Earn Rewards",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2025-03-26T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fast-cash-farkle-earn-rewards/id6743372884?uo=4",
+     "age_days": 606,
+     "name_overlap": 2
+    },
+    {
+     "id": "6738025472",
+     "name": "BoostPlay: Real Money Games",
+     "developer": "Vanessa Calatayud Gomis",
+     "releaseDate": "2024-11-11T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/boostplay-real-money-games/id6738025472?uo=4",
+     "age_days": 741,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Playful Rewards - Earn Money、Fast Cash Farkle: Earn Rewards、BoostPlay: Real Money Games",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752552771",
+   "name": "GovAuctions.com - Shop Surplus",
+   "developer": "Auctions",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-09-26T07:00:00Z",
+   "age_days": 422,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #53（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "965782383",
+     "name": "DealDash - Bid & Save Auctions",
+     "developer": "DealDash Oyj",
+     "releaseDate": "2015-03-04T04:30:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dealdash-bid-save-auctions/id965782383?uo=4",
+     "age_days": 4281,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DealDash - Bid & Save Auctions",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6717610298",
+   "name": "Philadelphia Marathon Weekend",
+   "developer": "Dilltree Inc",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-10-06T07:00:00Z",
+   "age_days": 777,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #59（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Philadelphia Marathon Weekend"
+    },
+    "jp": {
+     "available": true,
+     "name": "Philadelphia Marathon Weekend"
+    },
+    "kr": {
+     "available": true,
+     "name": "Philadelphia Marathon Weekend"
+    },
+    "tw": {
+     "available": true,
+     "name": "Philadelphia Marathon Weekend"
+    },
+    "hk": {
+     "available": true,
+     "name": "Philadelphia Marathon Weekend"
+    },
+    "gb": {
+     "available": true,
+     "name": "Philadelphia Marathon Weekend"
+    },
+    "de": {
+     "available": true,
+     "name": "Philadelphia Marathon Weekend"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "457954781",
+   "name": "Lowe's Home Improvement",
+   "developer": "Lowe's Companies, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-08-29T07:00:00Z",
+   "age_days": 5564,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #76（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6475334189",
+     "name": "VEVOR Home Improvement Tools",
+     "developer": "VEVOR STORE INC",
+     "releaseDate": "2024-06-21T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/vevor-home-improvement-tools/id6475334189?uo=4",
+     "age_days": 884,
+     "name_overlap": 2
+    },
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5485,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：VEVOR Home Improvement Tools、Etsy: Shop from Real People",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1395696823",
+   "name": "Govee Home",
+   "developer": "Shenzhen Intellirocks Tech Co. Ltd.",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-07-26T18:58:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "kr": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "tw": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "hk": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "gb": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "de": {
+     "available": true,
+     "name": "Govee Home"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6727003641",
+     "name": "Giant Home",
+     "developer": "Shenzhen Giant Lighting Technology Co., Ltd",
+     "releaseDate": "2024-12-06T08:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/giant-home/id6727003641?uo=4",
+     "age_days": 716,
+     "name_overlap": 1
+    },
+    {
+     "id": "6473820842",
+     "name": "Smart Home Life Assistant App",
+     "developer": "KIBERVOLT, TOV",
+     "releaseDate": "2024-09-02T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/smart-home-life-assistant-app/id6473820842?uo=4",
+     "age_days": 811,
+     "name_overlap": 1
+    },
+    {
+     "id": "1605614816",
+     "name": "Gov.gr Wallet",
+     "developer": "Hellenic Republic",
+     "releaseDate": "2022-07-26T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/gov-gr-wallet/id1605614816?uo=4",
+     "age_days": 1580,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Giant Home、Smart Home Life Assistant App、Gov.gr Wallet",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836767708",
+   "name": "Wayfair – Shop All Things Home",
+   "developer": "Wayfair LLC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-29T23:54:08-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Wayfair – Shop All Things Home"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "474175190",
+     "name": "Zara Home",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2011-10-26T07:21:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara-home/id474175190?uo=4",
+     "age_days": 5506,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Zara Home",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6445905219",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaBox（ドラマボックス） -ショートドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaBox - 영화와 숏폼 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaBox - Stream Drama Shorts"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaBox - Filme und Dramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6776581028",
+     "name": "Klyp: AI Stream Drama & Shorts",
+     "developer": "Advanced Ai Applications, Inc.",
+     "releaseDate": "2026-08-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/klyp-ai-stream-drama-shorts/id6776581028?uo=4",
+     "age_days": 92,
+     "name_overlap": 3
+    },
+    {
+     "id": "6759185156",
+     "name": "DramTV – Stream Drama & Shorts",
+     "developer": "SKYINFO SOLUTION",
+     "releaseDate": "2026-02-23T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramtv-stream-drama-shorts/id6759185156?uo=4",
+     "age_days": 272,
+     "name_overlap": 3
+    },
+    {
+     "id": "6740913417",
+     "name": "Shortly: Drama Shorts & Series",
+     "developer": "Gamegears Limited",
+     "releaseDate": "2025-08-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortly-drama-shorts-series/id6740913417?uo=4",
+     "age_days": 470,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Klyp: AI Stream Drama & Shorts、DramTV – Stream Drama & Shorts、Shortly: Drama Shorts & Series",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "393328150",
+   "name": "Sephora US: Makeup & Skincare",
+   "developer": "Sephora USA, Inc",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-29T21:14:11-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6761335845",
+     "name": "DramaTok - Drama Reels",
+     "developer": "IgKnight Technologies Ltd",
+     "releaseDate": "2026-06-25T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramatok-drama-reels/id6761335845?uo=4",
+     "age_days": 150,
+     "name_overlap": 1
+    },
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 160,
+     "name_overlap": 1
+    },
+    {
+     "id": "6745260515",
+     "name": "Shortical - Stream Dramas & TV",
+     "developer": "Short Entertainment",
+     "releaseDate": "2025-07-03T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortical-stream-dramas-tv/id6745260515?uo=4",
+     "age_days": 507,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaTok - Drama Reels、Drama Reels - Short Wave Box、Shortical - Stream Dramas & TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

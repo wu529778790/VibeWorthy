@@ -1,0 +1,937 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1531467766",
+   "name": "ViX: TV, Sports and News",
+   "developer": "Univision Communications Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-02-28T08:00:00Z",
+   "age_days": 2095,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #61（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1511251409",
+     "name": "TV Mexicana - En Vivo",
+     "developer": "Emmanuel Martinez",
+     "releaseDate": "2020-05-05T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/tv-mexicana-en-vivo/id1511251409?uo=4",
+     "age_days": 2394,
+     "name_overlap": 1
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2752,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：TV Mexicana - En Vivo、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "426826309",
+   "name": "Strava: Run, Bike, Walk",
+   "developer": "Strava, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-03-24T06:41:32Z",
+   "age_days": 5724,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Strava: ランニング、ライド、ハイキング"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "hk": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "gb": {
+     "available": true,
+     "name": "Strava: Run, Bike, Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "Strava: Laufen & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6792856589",
+     "name": "Vayra: Run, Bike, Walk",
+     "developer": "Tanveer Dhaliwal",
+     "releaseDate": "2026-08-12T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/vayra-run-bike-walk/id6792856589?uo=4",
+     "age_days": 104,
+     "name_overlap": 3
+    },
+    {
+     "id": "6760733176",
+     "name": "RideMeter: Bike, Run & Walk",
+     "developer": "Tuan Hwing",
+     "releaseDate": "2026-03-22T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/ridemeter-bike-run-walk/id6760733176?uo=4",
+     "age_days": 247,
+     "name_overlap": 3
+    },
+    {
+     "id": "1490975634",
+     "name": "Bike & Run Tracker - Cadence",
+     "developer": "Seven Bold",
+     "releaseDate": "2020-05-20T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/bike-run-tracker-cadence/id1490975634?uo=4",
+     "age_days": 2379,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：Vayra: Run, Bike, Walk、RideMeter: Bike, Run & Walk、Bike & Run Tracker - Cadence",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1205990992",
+   "name": "TradingView: Track All Markets",
+   "developer": "TradingView",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-04-24T11:29:54Z",
+   "age_days": 3501,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "TradingView - 股市图表，外汇和比特币行情"
+    },
+    "jp": {
+     "available": true,
+     "name": "TradingView: FX、株価 チャート・ビットコイン"
+    },
+    "kr": {
+     "available": true,
+     "name": "TradingView - 주식, 증권 및 비트코인"
+    },
+    "tw": {
+     "available": true,
+     "name": "TradingView - 股票、外匯、和比特幣圖表"
+    },
+    "hk": {
+     "available": true,
+     "name": "TradingView - 股票、外匯、和比特幣圖表"
+    },
+    "gb": {
+     "available": true,
+     "name": "TradingView: Track All Markets"
+    },
+    "de": {
+     "available": true,
+     "name": "TradingView - Börse & Aktien"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1164801111",
+   "name": "AutoSleep: Watch Sleep Tracker",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-20T04:18:30Z",
+   "age_days": 3626,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSleep 睡眠の追跡をWatchで"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSleep - Watch를 이용한 수면 분석"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSleep: Watch Sleep Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSleep - Schlaftracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy",
+   "developer": "Mobile Jump Pte Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-05-15T11:50:11Z",
+   "age_days": 3115,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VPN Super Unlimited 無制限 高速 安全"
+    },
+    "kr": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "gb": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    },
+    "de": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6470965257",
+     "name": "绿叶加速器-VPN全球网络加速",
+     "developer": "NewMoDeng",
+     "releaseDate": "2023-12-19T08:00:00Z",
+     "genre": "Productivity",
+     "genre_id": "6007",
+     "url": "https://apps.apple.com/cn/app/%E7%BB%BF%E5%8F%B6%E5%8A%A0%E9%80%9F%E5%99%A8-vpn%E5%85%A8%E7%90%83%E7%BD%91%E7%BB%9C%E5%8A%A0%E9%80%9F/id6470965257?uo=4",
+     "age_days": 1071,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：绿叶加速器-VPN全球网络加速",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "967040652",
+   "name": "Affirm: Buy now, pay over time",
+   "developer": "Affirm, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-08-24T18:58:53Z",
+   "age_days": 4110,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Affirm: Pay over time"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T07:05:36Z",
+   "age_days": 4061,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478868302",
+     "name": "AI Video - AI 视频创作大师",
+     "developer": "HUBX",
+     "releaseDate": "2026-10-30T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai-video-ai-%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%A4%A7%E5%B8%88/id6478868302?uo=4",
+     "age_days": 25,
+     "name_overlap": 3
+    },
+    {
+     "id": "6755663968",
+     "name": "MaybeReal – AI Photo Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-video/id6755663968?uo=4",
+     "age_days": 339,
+     "name_overlap": 2
+    },
+    {
+     "id": "6775953856",
+     "name": "AI水果视频生成器",
+     "developer": "Maurice Dann",
+     "releaseDate": "2026-06-22T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai%E6%B0%B4%E6%9E%9C%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E5%99%A8/id6775953856?uo=4",
+     "age_days": 155,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：AI Video - AI 视频创作大师、MaybeReal – AI Photo Video、AI水果视频生成器",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "395545555",
+   "name": "CVS Health",
+   "developer": "CVS Pharmacy",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-10-06T22:01:39Z",
+   "age_days": 5893,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1596807781",
+     "name": "Project Health Portal",
+     "developer": "Quilez and Associates Inc.",
+     "releaseDate": "2022-01-08T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/project-health-portal/id1596807781?uo=4",
+     "age_days": 1781,
+     "name_overlap": 1
+    },
+    {
+     "id": "519076558",
+     "name": "Blood Pressure Monitor SmartBP",
+     "developer": "Evolve Medical Systems, LLC",
+     "releaseDate": "2012-06-28T17:07:02Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/blood-pressure-monitor-smartbp/id519076558?uo=4",
+     "age_days": 5262,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Project Health Portal、Blood Pressure Monitor SmartBP",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "534174796",
+   "name": "起点读书-看小说听书的阅读神器",
+   "developer": "起点中文网",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-08-22T10:19:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "kr": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "tw": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "hk": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "gb": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "de": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6822194774",
+   "name": "TypeDraw",
+   "developer": "Trautmann & Dorre GbR Shaped Agency",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-20T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #82（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "kr": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "tw": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "hk": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "gb": {
+     "available": true,
+     "name": "TypeDraw"
+    },
+    "de": {
+     "available": true,
+     "name": "TypeDraw"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "373493387",
+   "name": "AnkiMobile Flashcards",
+   "developer": "Anki Software, LLC",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2010-05-26T21:04:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #90（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "kr": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "tw": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "hk": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "gb": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "de": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6808677259",
+   "name": "腕温周期-睡觉测温看例假排卵月经体温曲线",
+   "developer": "福荣 贺",
+   "category": "健康健美",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CycleTemp: Period & BBT Chart"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "腕温周期 - 生理日予測と基礎体温・排卵妊活アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "사이클템프 - 기초체온·배란일·생리 주기 달력"
+    },
+    "tw": {
+     "available": true,
+     "name": "腕溫週期 - 生理期經期月曆與基礎體溫排卵備孕"
+    },
+    "hk": {
+     "available": true,
+     "name": "腕溫週期 - 生理期經期月曆與基礎體溫排卵備孕"
+    },
+    "gb": {
+     "available": true,
+     "name": "CycleTemp: Period & BBT Chart"
+    },
+    "de": {
+     "available": true,
+     "name": "CycleTemp: Zyklus & Temperatur"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "303191318",
+   "name": "同花顺-炒股、股票",
+   "developer": "Zhejiang Royalflush Cloud Software Co., Ltd.",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2009-04-20T16:34:33-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "同花顺-炒股、股票"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #76（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "同花顺-炒股、股票"
+    },
+    "kr": {
+     "available": true,
+     "name": "同花顺-炒股、股票"
+    },
+    "tw": {
+     "available": true,
+     "name": "同花顺-炒股、股票"
+    },
+    "hk": {
+     "available": true,
+     "name": "同花顺-炒股、股票"
+    },
+    "gb": {
+     "available": true,
+     "name": "同花顺-炒股、股票"
+    },
+    "de": {
+     "available": true,
+     "name": "同花顺-炒股、股票"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6815582077",
+   "name": "小豆 - 豆包旗下 AI 个人助理",
+   "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-11-23T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #79（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6775764827",
+   "name": "Today: 个人 AI 助理",
+   "developer": "Huihe Intelligent Technology (shanghai) Co., Ltd",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-10-04T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #87（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

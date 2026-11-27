@@ -1,0 +1,1100 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "432791399",
+   "name": "Cloud Baby Monitor",
+   "developer": "VIGI Limited",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-06-27T21:33:49Z",
+   "age_days": 5631,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #62（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cloud Baby Monitor"
+    },
+    "jp": {
+     "available": true,
+     "name": "Cloud Baby Monitor"
+    },
+    "kr": {
+     "available": true,
+     "name": "Cloud Baby Monitor"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cloud Baby Monitor"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Cloud Baby Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "Cloud Baby Monitor"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：香港",
+   "missing_regions": [
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6498623389",
+   "name": "Folium",
+   "developer": "Jarrod Norwell",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-05-31T07:00:00Z",
+   "age_days": 909,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Folium"
+    },
+    "kr": {
+     "available": true,
+     "name": "Folium"
+    },
+    "tw": {
+     "available": true,
+     "name": "Folium"
+    },
+    "hk": {
+     "available": true,
+     "name": "Folium"
+    },
+    "gb": {
+     "available": true,
+     "name": "Folium"
+    },
+    "de": {
+     "available": true,
+     "name": "Folium"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6795471961",
+     "name": "POK PS2 3DS模拟器：支持delta 悟饭游戏厅皮肤",
+     "developer": "Arat Apa",
+     "releaseDate": "2026-10-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/pok-ps2-3ds%E6%A8%A1%E6%8B%9F%E5%99%A8-%E6%94%AF%E6%8C%81delta-%E6%82%9F%E9%A5%AD%E6%B8%B8%E6%88%8F%E5%8E%85%E7%9A%AE%E8%82%A4/id6795471961?uo=4",
+     "age_days": 42,
+     "name_overlap": 0
+    },
+    {
+     "id": "6762959682",
+     "name": "ZETA 游戏模拟器 3DS PS2 PSP GBA NDS",
+     "developer": "retro emu",
+     "releaseDate": "2026-07-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/zeta-%E6%B8%B8%E6%88%8F%E6%A8%A1%E6%8B%9F%E5%99%A8-3ds-ps2-psp-gba-nds/id6762959682?uo=4",
+     "age_days": 130,
+     "name_overlap": 0
+    },
+    {
+     "id": "6775719328",
+     "name": "OhMyBoy - GBA Emulator",
+     "developer": "Vietstar Technology Company Limited",
+     "releaseDate": "2026-07-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/ohmyboy-gba-emulator/id6775719328?uo=4",
+     "age_days": 140,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：POK PS2 3DS模拟器：支持delta 悟饭游戏厅皮肤、ZETA 游戏模拟器 3DS PS2 PSP GBA NDS、OhMyBoy - GBA Emulator",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6767364919",
+   "name": "Trump Accounts: Official App",
+   "developer": "U.S. Department of the Treasury",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-27T07:00:00Z",
+   "age_days": 183,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #6（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "414113282",
+     "name": "IRS",
+     "developer": "Internal Revenue Service",
+     "releaseDate": "2016-12-05T23:32:34Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/irs/id414113282?uo=4",
+     "age_days": 3643,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：IRS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "932002377",
+   "name": "Drawnames | Secret Santa app",
+   "developer": "Meetrix Online",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-10-04T07:00:00Z",
+   "age_days": 1879,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #62（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Drawnames | Secret Santa app"
+    },
+    "de": {
+     "available": true,
+     "name": "Drawnames | Online Wichteln"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6827447523",
+     "name": "Santa Draw: Secret Santa App",
+     "developer": "Nursultan Ashirali",
+     "releaseDate": "2026-11-05T08:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/santa-draw-secret-santa-app/id6827447523?uo=4",
+     "age_days": 21,
+     "name_overlap": 3
+    },
+    {
+     "id": "6754603939",
+     "name": "Secret Santa - Name Draw",
+     "developer": "Marius Caciulescu",
+     "releaseDate": "2025-11-10T08:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/secret-santa-name-draw/id6754603939?uo=4",
+     "age_days": 381,
+     "name_overlap": 2
+    },
+    {
+     "id": "6738795018",
+     "name": "Secret Santa Draw",
+     "developer": "Edward Mann",
+     "releaseDate": "2024-12-10T08:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/secret-santa-draw/id6738795018?uo=4",
+     "age_days": 716,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Santa Draw: Secret Santa App、Secret Santa - Name Draw、Secret Santa Draw",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6817187484",
+   "name": "Untraced: Find the Suspect",
+   "developer": "XUAN TUNG NGO",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-10-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #70（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Untraced: Find the Suspect"
+    },
+    "kr": {
+     "available": true,
+     "name": "Untraced: Find the Suspect"
+    },
+    "tw": {
+     "available": true,
+     "name": "Untraced: Find the Suspect"
+    },
+    "hk": {
+     "available": true,
+     "name": "Untraced: Find the Suspect"
+    },
+    "gb": {
+     "available": true,
+     "name": "Untraced: Find the Suspect"
+    },
+    "de": {
+     "available": true,
+     "name": "Untraced: Halla al sospechoso"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6779230415",
+     "name": "Leaked · 手机侦探游戏",
+     "developer": "KOJIMAI STUDIO LIMITED",
+     "releaseDate": "2026-08-18T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/leaked-%E6%89%8B%E6%9C%BA%E4%BE%A6%E6%8E%A2%E6%B8%B8%E6%88%8F/id6779230415?uo=4",
+     "age_days": 100,
+     "name_overlap": 0
+    },
+    {
+     "id": "6788852743",
+     "name": "Cold Case Trace: Redstring",
+     "developer": "Oguzhan Yildirim",
+     "releaseDate": "2026-07-21T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cold-case-trace-redstring/id6788852743?uo=4",
+     "age_days": 128,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Leaked · 手机侦探游戏、Cold Case Trace: Redstring",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #71（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1437843273",
+   "name": "PrizePicks: Sports and Packs",
+   "developer": "SidePrize, LLC",
+   "category": "Sports",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-10-15T19:42:22-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #76（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6802088931",
+     "name": "Xaslarbet: AI Sports Picks",
+     "developer": "Milos Pejovic",
+     "releaseDate": "2026-08-28T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/xaslarbet-ai-sports-picks/id6802088931?uo=4",
+     "age_days": 90,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758273718",
+     "name": "Edge - AI Sports Value Betting",
+     "developer": "Cool Guys Anonymous, LLC",
+     "releaseDate": "2026-02-06T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/edge-ai-sports-value-betting/id6758273718?uo=4",
+     "age_days": 293,
+     "name_overlap": 1
+    },
+    {
+     "id": "6476068704",
+     "name": "Locks | AI Sports Research",
+     "developer": "Velocity Labs Limited Liability Company",
+     "releaseDate": "2024-01-31T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/locks-ai-sports-research/id6476068704?uo=4",
+     "age_days": 1030,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Xaslarbet: AI Sports Picks、Edge - AI Sports Value Betting、Locks | AI Sports Research",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "341036067",
+   "name": "Macy's: Shop, Save, and Earn",
+   "developer": "Macys Inc",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-12-13T21:51:08-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #77（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5489,
+     "name_overlap": 1
+    },
+    {
+     "id": "1367363988",
+     "name": "Fashion Nova: Trendy Shopping",
+     "developer": "Fashion Nova Inc.",
+     "releaseDate": "2018-05-11T22:18:40Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/fashion-nova-trendy-shopping/id1367363988?uo=4",
+     "age_days": 3121,
+     "name_overlap": 0
+    },
+    {
+     "id": "975416124",
+     "name": "GoCashBack – Cash Back & Deals",
+     "developer": "Deal Savings LLC",
+     "releaseDate": "2015-03-18T01:30:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/gocashback-cash-back-deals/id975416124?uo=4",
+     "age_days": 4272,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Etsy: Shop from Real People、Fashion Nova: Trendy Shopping、GoCashBack – Cash Back & Deals",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs, Music, Lyrics",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs, Music, Lyrics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1395696823",
+   "name": "Govee Home",
+   "developer": "Shenzhen Intellirocks Tech Co. Ltd.",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-07-26T18:58:32-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "kr": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "tw": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "hk": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "gb": {
+     "available": true,
+     "name": "Govee Home"
+    },
+    "de": {
+     "available": true,
+     "name": "Govee Home"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6727003641",
+     "name": "Giant Home",
+     "developer": "Shenzhen Giant Lighting Technology Co., Ltd",
+     "releaseDate": "2024-12-06T08:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/giant-home/id6727003641?uo=4",
+     "age_days": 720,
+     "name_overlap": 1
+    },
+    {
+     "id": "6473820842",
+     "name": "Smart Home Life Assistant App",
+     "developer": "KIBERVOLT, TOV",
+     "releaseDate": "2024-09-02T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/smart-home-life-assistant-app/id6473820842?uo=4",
+     "age_days": 815,
+     "name_overlap": 1
+    },
+    {
+     "id": "1437360761",
+     "name": "Dairu Smart Lighting",
+     "developer": "Leedarson Lighting Co., Ltd",
+     "releaseDate": "2020-07-28T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/dairu-smart-lighting/id1437360761?uo=4",
+     "age_days": 2312,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Giant Home、Smart Home Life Assistant App、Dairu Smart Lighting",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6797929333",
+     "name": "Paxi - Compare and book rides",
+     "developer": "Passenger Labs LLC",
+     "releaseDate": "2026-08-12T07:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/paxi-compare-and-book-rides/id6797929333?uo=4",
+     "age_days": 106,
+     "name_overlap": 0
+    },
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 271,
+     "name_overlap": 0
+    },
+    {
+     "id": "1150570978",
+     "name": "GetTransfer：境外接送机·包车",
+     "developer": "KG GLOBAL LIMITED",
+     "releaseDate": "2016-09-15T08:02:23Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/gettransfer-%E5%A2%83%E5%A4%96%E6%8E%A5%E9%80%81%E6%9C%BA-%E5%8C%85%E8%BD%A6/id1150570978?uo=4",
+     "age_days": 3724,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Paxi - Compare and book rides、Hackney: Compare Rideshares、GetTransfer：境外接送机·包车",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752552771",
+   "name": "GovAuctions.com - Shop Surplus",
+   "developer": "Auctions",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-09-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "965782383",
+     "name": "DealDash - Bid & Save Auctions",
+     "developer": "DealDash Oyj",
+     "releaseDate": "2015-03-04T04:30:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dealdash-bid-save-auctions/id965782383?uo=4",
+     "age_days": 4285,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DealDash - Bid & Save Auctions",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T00:05:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478868302",
+     "name": "AI Video - AI 视频创作大师",
+     "developer": "HUBX",
+     "releaseDate": "2026-10-30T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai-video-ai-%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%A4%A7%E5%B8%88/id6478868302?uo=4",
+     "age_days": 27,
+     "name_overlap": 3
+    },
+    {
+     "id": "6755663968",
+     "name": "MaybeReal – AI Photo Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-video/id6755663968?uo=4",
+     "age_days": 341,
+     "name_overlap": 2
+    },
+    {
+     "id": "1468834161",
+     "name": "InfiniteArt HDR Video Studio",
+     "developer": "James Grote",
+     "releaseDate": "2022-12-09T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/infiniteart-hdr-video-studio/id1468834161?uo=4",
+     "age_days": 1448,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：AI Video - AI 视频创作大师、MaybeReal – AI Photo Video、InfiniteArt HDR Video Studio",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474479684",
+   "name": "Spark - Ren'Py 小说们",
+   "developer": "Devon Lewis",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-12-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #68（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spark - Ren'Py ノベルズ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spark - Ren'Py 소설들"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spark - Ren'Py 小說們"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    },
+    "de": {
+     "available": true,
+     "name": "Spark - Ren'Py Novels"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6833608280",
+   "name": "FarView 远迹",
+   "developer": "Haoran Song",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-11-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #83（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

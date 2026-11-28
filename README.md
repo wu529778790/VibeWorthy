@@ -50,7 +50,7 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 - `data/<日期>/health.json` — 当日管道自检记录（各源 ok / 条目数 / 错误信息，缺 key 记为"未启用"而非故障）
 - `data/douyin-month.json` — 抖音小游戏月榜最新快照（月更源只落在某一天，管道每日镜像到根目录供前端稳定读取，避免按日目录 404）
 - `data/index.json` — 日期清单 + 区域列表 + `sources`（各可选源的首现日期，如 `wxyx: 2026-09-08`）+ `health`（最新一天的源健康度）；前端据此跳过"该日期尚无此文件"的请求（避免 404 噪音），并在某源当日未抓到时展示提示条——"源故障"和"今日无信号"必须可区分
-- `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随数据卷持久化，每日随流水线重建）
+- `data/new.xml`、`data/signals.xml`、`data/arbitrage.xml`、`data/web.xml` — 四条 RSS（站点 `/data/*.xml`，随 `data/` 提交持久化，每日随流水线重建）
 - `data/weekly-digest.md` — 每周精选草稿（跨 7 天快照聚合去重：在榜天数、最高分搬运机会含疑似同类）。**发送前需人工精选**，粘贴到邮件工具手动发出；这是未来付费单元（每周 3–5 条可执行机会 + 证据链）的原型
 - `data/pages/` — 管道生成的 SEO 静态页（文章 / 周报页 / 每日归档页 / 榜单页 / 首页文字版片段，见「SEO」一节）
 - `data/sitemap.xml` — sitemap，每日重生成（首页 + 周报 + 全部每日归档页 + 24 个榜单页）
@@ -78,22 +78,22 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 | `/chart/` | `data/pages/chart/index.html` | 榜单总目录 |
 | `/sitemap.xml` | `data/sitemap.xml` | 每日重生成（含 `lastmod`） |
 | 首页底部「今日情报 · 文字版」 | `index.html` 的 `<!--SEO:DAILY:START-->…<!--SEO:DAILY:END-->` 区间 | 管道每天重写该区间：让主页有可爬正文，并提供通往周报 / 归档页 / 榜单页的内链 |
-| `/<32位十六进制>.txt` | `data/<key>.txt` | IndexNow 归属密钥文件（内容即密钥），由 nginx 的 regex location 从数据卷暴露，带 `X-Robots-Tag: noindex` |
+| `/<32位十六进制>.txt` | `data/<key>.txt` | IndexNow 归属密钥文件（内容即密钥），部署组装时拷到站点根路径暴露 |
 
 **收录提交**（`pipeline/lib/submit.mjs`，管道末尾执行，失败不影响数据产出）：
 
-- **IndexNow**：免费即时收录协议，Bing / Yandex / DuckDuckGo 共用。密钥由管道首次运行随机生成并写进数据卷（随 `data/` 提交与同步），**不需要配任何 Secret**；要固定密钥可设 `INDEXNOW_KEY`。数据卷里没有密钥文件时站点根路径会 404，IndexNow 校验失败属正常降级，下次运行即恢复。
+- **IndexNow**：免费即时收录协议，Bing / Yandex / DuckDuckGo 共用。密钥由管道首次运行随机生成并写进 `data/`（随提交存档、部署时拷到站点根），**不需要配任何 Secret**；要固定密钥可设 `INDEXNOW_KEY`。数据目录里没有密钥文件时站点根路径会 404，IndexNow 校验失败属正常降级，下次运行即恢复。
 - **百度主动推送**：需要 `BAIDU_PUSH_TOKEN`（站长平台「普通收录 → 主动推送」的 token）；未配置则自动跳过。百度对新站有每日配额，这里只推最值得收录的前 20 个 URL。
 - **Google** 没有推送接口，靠 sitemap + Search Console（手动提交一次即可）。
 - **安全阀**：只有 CI（或显式 `SEO_SUBMIT=1`）才真正发起提交，本地跑管道不会去骚扰搜索引擎。
 
-- **nginx 映射**（`docker/nginx.conf`）：`/daily/`、`/chart/` 用 `root /usr/share/nginx/html/data/pages` 指向数据卷——页面随每日管道立即生效，**不需要重建镜像**（页面样式例外，见下条）；`/sitemap.xml` 先取数据卷、再回退镜像内的静态副本。
-- **改样式要重新部署**：生成页的 CSS 是 `assets/seo.css`（打进镜像），改了必须 push 触发重建；页面内容则走数据卷。
+- **URL 路径映射**（`.github/workflows/pages.yml` 组装时补偿）：GitHub Pages 不支持 rewrite，组装时把 `data/pages/` 下的 SEO 页拷到 `/daily/`、`/weekly/`、`/articles/`、`/chart/` 真实路径，把 `data/` 根的 `sitemap.xml`、RSS（`/new.xml` 等）与验证散文件拷到站点根——管道与 URL 都不用变。
+- **改样式即改即发**：`assets/` 随仓库进部署 artifact，push 到 main 触发 `deploy-pages` 即上线；生成页内容走 `data/pages/`，随每日管道自动重新部署。
 - **写入规则（避免 git 噪音）**：今天必重生成（同日可能重跑）；历史日期只在「页面文件缺失」或「生成器 `GEN` 版本号变化」时补生成。周报页同理：含今天的周每次重生成，已过去的周内容冻结（窗口末日变化才重写），旧页面不会被无意义改写。
 - **首页不会被整文件重写**：只替换两个标记之间的内容；标记缺失或重复时跳过并打日志，绝不动 `index.html` 其他部分。
 - **合规**：TrustMRR 的 AUP 禁止批量转载与「为 SEO 而生的公开数据页」，因此生成页里 TrustMRR 条目只保留项目名 / 分类 / 链回原站，**不落具体收入数值**（数值仍留在站内交互页）。
 - **robots**：`/data/` 整体 Disallow（原始 JSON 没有页面价值），用更长的 `Allow: /data/*.xml` 保住 RSS 可抓；站点根路径的散装文件（IndexNow 密钥、各站长平台验证文件）走单独的 regex location，不受影响。
-- **站长平台验证文件**：nginx 有一条「根路径单段文件」规则（`^/[A-Za-z0-9_.-]+[.](txt|html|xml)$`），会**优先从数据卷取同名文件**。所以 Google / 百度给的验证文件直接丢进 `data/` 并跑一次管道就生效，不必改 Dockerfile、也不必重建镜像；镜像内的同名文件仍作兜底。
+- **站长平台验证文件**：`data/` 根下的单段 `.txt` / `.html` / `.xml` 文件会在组装时拷到站点根路径。所以 Google / 百度给的验证文件直接丢进 `data/` 并跑一次管道就生效。
 - **追加文章**：在 `content/` 新建 `<slug>.md`，写 front matter（`title` / `date` / `description` / `tags`），提交后手动触发一次 `daily-intel` 工作流即可生成 `/articles/<slug>/`（或等次日自动跑）。带 `draft: true` 的文件不发布——社交平台短文草稿放在 `content/drafts/`。
 - **第二期待办**：单品详情页 `/app/<地区>/<id>/`（吃「搜具体 App 名」的长尾，但页面数量增长快、内容偏薄，需要先想清楚如何控制）、把文章同步发到即刻 / 小红书 / 公众号并带链接（这是真正的外链来源）、Google Search Console 与百度站长平台各提交一次并观察收录曲线。
 
@@ -134,20 +134,16 @@ TRUSTMRR_API_KEY=tmrr_xxx node pipeline/run-all.mjs   # 带 TrustMRR（无 key �
 
 **但以上全部排在“先建立触达和测量”之后——没有邮件渠道和 analytics，一切验证都是空谈。**
 
-## 部署与每日运行（全私有 · Actions 跑管道 + 服务器静态服务）
+## 部署与每日运行（GitHub Pages 托管 · 无服务器）
 
-仓库保持私有（免费套餐的私有仓库不能用 GitHub Pages），**数据也不出私有仓库**：
-
-- **每天 04:00（北京时间）**：`.github/workflows/daily.yml` 跑 `pipeline/run-all.mjs` → `data/` 提交回本仓库存档 → scp 同步到服务器站点目录下的 `data/`。TrustMRR key 只放仓库 Secrets（`TRUSTMRR_API_KEY`），服务器上不需要任何凭据。
-- **无人值守 ≠ 无人知晓**：每日任务带两层告警。① 运行尾部自检（run-all 给每个源记 ok/条目数/错误 → `health.json` + `index.json` 的 `health` 字段）；② 数据同步之后跑 `pipeline/check-health.mjs` 门禁——核心源（榜单/搬运/结论层）失败或 health 缺失（管道中途崩溃）时 exit 1，workflow 自动开/评论标题为「daily-intel 异常」的 issue；某次运行恢复正常会自动关闭它。缺 key 的"未启用"源不算失败。前端在最新数据有源失败时于统计条上方展示提示条，日报头部有对应的健康度行。
-- **代码更新**：push 到 main → `.github/workflows/docker.yml` 构建纯 nginx 镜像推 GHCR → SSH 到服务器 `docker pull` + `docker run`（照 `shenzjd.com` 的模式）。
-- 容器只做静态服务：nginx 读镜像内的页面 + 只读挂载的 `data/` 数据卷，宿主机端口 **6712**，容器内没有定时任务和引导逻辑（数据未就位时页面正常打开、暂无当日数据）。
-- 服务器侧约定：站点目录 `/opt/1panel/apps/openresty/openresty/www/sites/vibeworthy.shenzjd.com/index/`，其下 `data/` 为数据卷；1Panel 建 `vibeworthy.shenzjd.com` 站点反代到 `127.0.0.1:6712`，DNS 加 A 记录。若 GHCR 镜像设为私有，服务器需 `docker login ghcr.io` 一次（PAT 带 read:packages）。
-- 仓库 Secrets（与 shenzjd.com 仓库同值）：`DEPLOY_HOST` / `DEPLOY_USER` / `DEPLOY_PASSWORD` / `TRUSTMRR_API_KEY`，另有 `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`（Turso 控制台建库获取）；`BAIDU_PUSH_TOKEN` 可选（不配则只走 IndexNow）。
+- **每天 04:00（北京时间）**：`.github/workflows/daily.yml` 跑 `pipeline/run-all.mjs` → `data/` 提交回仓库存档 → push 事件自动触发 `.github/workflows/pages.yml` 组装站点并部署 GitHub Pages。TrustMRR key 只放仓库 Secrets（`TRUSTMRR_API_KEY`）。
+- **无人值守 ≠ 无人知晓**：每日任务带两层告警。① 运行尾部自检（run-all 给每个源记 ok/条目数/错误 → `health.json` + `index.json` 的 `health` 字段）；② 数据提交之后跑 `pipeline/check-health.mjs` 门禁——核心源（榜单/搬运/结论层）失败或 health 缺失（管道中途崩溃）时 exit 1，workflow 自动开/评论标题为「daily-intel 异常」的 issue；某次运行恢复正常会自动关闭它。缺 key 的"未启用"源不算失败。源故障不打扰访客：前端只写控制台日志，日报不再写健康度行，告警集中在 issue。
+- **托管**：GitHub Pages + 自定义域名 `vibeworthy.shenzjd.com`（2026-11-28 迁入，服务器与 Docker 链路同日退役）。Pages 缓存统一 max-age=600，对日更站点无感。
+- 仓库 Secrets：`TRUSTMRR_API_KEY`，另有 `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`（Turso 控制台建库获取；留空则跳过入库，站点无感）；`BAIDU_PUSH_TOKEN` 可选（不配则只走 IndexNow）。
 - 访问统计：直接看 Cloudflare 后台该域名的流量分析（域名托管在 CF，无需页面埋点/统计脚本）。
-- 手动补跑某天：Actions 手动触发 `daily-intel`（跑完自动同步服务器）；或本地 `node pipeline/run-all.mjs 2026-09-04`。
-- 备份：数据同时存在于 GitHub 仓库与服务器 `data/` 目录，天然两份。
-- 本地调试：`docker compose up -d --build`（挂 `./data`，端口 127.0.0.1:8088）。
+- 手动补跑某天：Actions 手动触发 `daily-intel`（跑完自动部署）；或本地 `node pipeline/run-all.mjs 2026-09-04`。
+- 备份：数据 source of truth 就是 GitHub 仓库本身；本地 clone 即第二份。
+- 本地预览：任意静态服务器指向仓库根（如 `npx serve .`）；管道本地调试 `node pipeline/run-all.mjs`（Node 24）。
 
 ## 可信度分档（brief 2c，不可妥协）
 

@@ -4,4 +4,6 @@
 
 node_modules/
 .DS_Store
-EOF
+
+# 本地运行日志（体积大、含访客 IP，仅供人工排查）
+logs/

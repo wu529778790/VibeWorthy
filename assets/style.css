@@ -130,7 +130,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
   -webkit-mask-image: linear-gradient(to bottom, black, transparent 78%);
   mask-image: linear-gradient(to bottom, black, transparent 78%);
 }
-.top-inner, .featured, .deep-links, .stats, .health-note { position: relative; }
+.top-inner, .featured, .deep-links, .stats { position: relative; }
 .top-inner { max-width: 1160px; margin: 0 auto; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .slogan {
   font-size: clamp(24px, 2.6vw, 31px);
@@ -226,15 +226,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .stat + .stat { border-left: 1px solid var(--line); }
 .stat b { display: block; font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; font-weight: 750; }
 .stat span { color: var(--muted); font-size: 12px; }
-
-/* 源健康度提示条（某数据源当日未抓到时插在统计条上方） */
-.health-note {
-  margin-top: 24px; padding: 10px 14px;
-  border: 1px solid color-mix(in srgb, var(--fresh) 35%, var(--line));
-  border-radius: var(--radius-card);
-  background: color-mix(in srgb, var(--fresh) 6%, var(--panel));
-  color: var(--text); font-size: 13px;
-}
 
 /* 区块通用 */
 section { max-width: 1160px; margin: 0 auto; padding: 48px 24px 0; }

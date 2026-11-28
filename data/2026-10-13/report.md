@@ -1,7 +1,6 @@
 # VibeWorthy 每日情报 · 2026-10-13
 
 > 数据来源：Apple 官方榜单 RSS / Search API、Hacker News（Show HN）、TrustMRR API、Indie Hackers、Product Hunt、微信小游戏官方榜（应用宝）、抖音热榜。赚钱证据与可信度分档见 brief。
-> 运行健康度：⚠️ 未抓到：Indie Hackers（对应板块为空是源故障，不是没有信号）。
 > 与 2026-10-12 比对。同一 App 多区在榜只算一款；知名公司产品（tier=brand）默认不列。
 
 ## 🆕 管道 A · 新 App 冲榜（在榜且上架 ≤30 天，47 款，已隐藏知名公司产品 24 款）

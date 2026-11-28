@@ -41,8 +41,9 @@ function evidenceHtml(a) {
   return `<div class="c-evi ${esc(v.v)}">${esc(v.why)}</div>`;
 }
 
-// 源健康度（index.json 的 health 字段，管道自检落盘）：某源当天没抓到时，
-// 前端必须说"是源故障"而不是让用户把空板块读成"今天没有信号"。
+// 源健康度（index.json 的 health 字段，管道自检落盘）：某源当天没抓到时只写控制台，
+// 不再上页面——单源缺一天对访客不是需要打断的信息，源故障由 CI 门禁
+// （pipeline/check-health.mjs）开告警 issue 通知人工。
 // 展示名与 pipeline/run-all.mjs 的 HEALTH_NAMES 同一份语义，改动需两边同步。
 const HEALTH_NAMES = {
   charts: "App 榜单", arbitrage: "搬运机会", show_hn: "Show HN", trustmrr: "TrustMRR",
@@ -50,19 +51,13 @@ const HEALTH_NAMES = {
   wxyx: "微信小游戏", hotwords: "抖音热词", wxyx_douyin: "抖音月榜",
   db: "历史入库", insights: "结论层", seo: "SEO 页面",
 };
-function showHealthBanner(health, latestDate) {
+function logHealthIssues(health, latestDate) {
   if (!health || health.date !== latestDate) return;
   const bad = Object.entries(health.sources ?? {})
     .filter(([, s]) => s.ok === false && !/未启用/.test(s.error ?? ""))
-    .map(([k]) => HEALTH_NAMES[k] ?? k);
+    .map(([k, s]) => `${HEALTH_NAMES[k] ?? k}（${s.error ?? "无错误信息"}）`);
   if (!bad.length) return;
-  const host = document.getElementById("stats");
-  if (!host) return;
-  const div = document.createElement("div");
-  div.className = "health-note";
-  div.setAttribute("role", "status");
-  div.textContent = `⚠️ ${health.date} 有数据源未抓到：${bad.join("、")}。当天对应板块为空是源故障，不代表没有信号。`;
-  host.insertAdjacentElement("beforebegin", div);
+  console.warn(`[VibeWorthy] ${health.date} 有数据源未抓到：${bad.join("、")}。当天对应板块为空是源故障，不代表没有信号。`);
 }
 
 let dates = [];
@@ -702,7 +697,7 @@ async function init() {
   ]);
   VERDICTS = verdicts;
   if (Array.isArray(cfg)) { dates = cfg; } else { dates = cfg.dates; regions = cfg.regions ?? []; SOURCES = cfg.sources ?? {}; }
-  showHealthBanner(cfg.health, dates.at(-1));
+  logHealthIssues(cfg.health, dates.at(-1));
   // 数据新鲜度：回访用户第一眼要知道"这是哪天的数据"
   const fn = $("#freshNote");
   if (fn) fn.textContent = `最新数据 ${dates.at(-1)} · 每天北京时间 04:00 更新 · 结论标签含义见右上「口径」`;

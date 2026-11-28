@@ -63,24 +63,14 @@ function pickBrandNewAndFresh(b) {
   };
 }
 
-// 源健康度的展示名（与前端 app.js 的 HEALTH_NAMES 同一份语义，改动需两边同步）
-const HEALTH_NAMES = {
-  charts: "App 榜单", arbitrage: "搬运机会", show_hn: "Show HN", trustmrr: "TrustMRR",
-  indiehackers: "Indie Hackers", producthunt: "Product Hunt", tips: "打赏扫描",
-  wxyx: "微信小游戏", hotwords: "抖音热词", wxyx_douyin: "抖音月榜",
-  db: "历史入库", insights: "结论层", seo: "SEO 页面",
-};
-
+// 报告面向访客：只在全部正常时写一行安心话；有源故障/未启用时不写任何提示，
+// 避免把内部运行状态暴露出去。故障告警由 CI 门禁（pipeline/check-health.mjs）负责。
 function healthLine(health) {
   const entries = Object.entries(health?.sources ?? {});
   if (!entries.length) return "";
-  const failed = entries.filter(([, s]) => !s.ok && !/未启用/.test(s.error ?? "")).map(([k]) => HEALTH_NAMES[k] ?? k);
-  const skipped = entries.filter(([, s]) => !s.ok && /未启用/.test(s.error ?? "")).map(([k]) => HEALTH_NAMES[k] ?? k);
-  if (!failed.length && !skipped.length) return `> 运行健康度：全部数据源正常（${entries.length} 项）。`;
-  const parts = [];
-  if (failed.length) parts.push(`⚠️ 未抓到：${failed.join("、")}（对应板块为空是源故障，不是没有信号）`);
-  if (skipped.length) parts.push(`未启用：${skipped.join("、")}`);
-  return `> 运行健康度：${parts.join("；")}。`;
+  const bad = entries.filter(([, s]) => !s.ok);
+  if (bad.length) return "";
+  return `> 运行健康度：全部数据源正常（${entries.length} 项）。`;
 }
 
 async function writeReport(today, b, c, w = {}, insights = null, health = null, retro = null) {

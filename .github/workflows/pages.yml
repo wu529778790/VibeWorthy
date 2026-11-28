@@ -1,0 +1,64 @@
+# GitHub Pages 托管（2026-11-28 起，替代 docker.yml 的服务器链路）
+# 仓库本身就是站点全部内容（index/assets/data），唯一要补偿的是 nginx.conf
+# 里 Pages 做不到的 URL 重写：
+#   /daily|weekly|articles|chart/  ← data/pages/<同名>/   （SEO 静态页，URL 不能变）
+#   /sitemap.xml、/new.xml 等 RSS、/<hash>.txt      ← data/ 下的同名散文件
+# 组装时把它们拷到真实路径即可，管道、URL、搜索引擎收录都不用动。
+# daily.yml 的 bot 提交推到 main 后，本 workflow 由 push 事件自动触发，日更即部署。
+name: deploy-pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # enablement: true 会自动开启仓库 Pages（私有仓库需 Pro 及以上计划）
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Assemble site
+        run: |
+          set -e
+          mkdir site
+          # 站点静态面：入口、404、robots、brief、前端资源、文章源、全部数据
+          cp -R index.html 404.html robots.txt indie-intel-brief.md assets content data site/
+          # nginx 重写补偿 ①：根路径散文件（sitemap/RSS/IndexNow 密钥/站长验证文件）
+          cp data/*.xml site/ 2>/dev/null || true
+          cp data/*.txt site/ 2>/dev/null || true
+          cp data/*.html site/ 2>/dev/null || true
+          # nginx 重写补偿 ②：SEO 页挂到真实 URL 路径
+          cp -R data/pages/daily    site/daily
+          cp -R data/pages/weekly   site/weekly
+          cp -R data/pages/articles site/articles
+          cp -R data/pages/chart    site/chart
+          # 自定义域名（与仓库 Settings → Pages 里填的一致）
+          echo "vibeworthy.shenzjd.com" > site/CNAME
+          du -sh site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

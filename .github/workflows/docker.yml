@@ -1,11 +1,11 @@
 # Docker build, push, and deploy workflow（参照 shenzjd.com 的 docker.yml）
-# push 到 main：构建镜像 → 推 GHCR → SSH 到服务器 docker pull + docker run
+# ⛔ 2026-11-28 起 GitHub Pages 接管托管（见 pages.yml），本链路停用：
+# 只保留 workflow_dispatch 手动触发，push 到 main 不再构建/部署服务器。
+# 服务器上的旧容器仍由 daily.yml 的 scp 持续喂数据，等 Pages + 域名切换验证通过后，
+# 再停容器并删除本文件、Dockerfile、docker/、docker-compose.yml。
 name: Create and publish a Docker image
 
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 env:

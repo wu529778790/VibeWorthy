@@ -4,13 +4,23 @@
 #   /daily|weekly|articles|chart/  ← data/pages/<同名>/   （SEO 静态页，URL 不能变）
 #   /sitemap.xml、/new.xml 等 RSS、/<hash>.txt      ← data/ 下的同名散文件
 # 组装时把它们拷到真实路径即可，管道、URL、搜索引擎收录都不用动。
-# daily.yml 的 bot 提交推到 main 后，本 workflow 由 push 事件自动触发，日更即部署。
+# 触发有两条路径：
+#   · 人工提交 → push 事件；
+#   · daily.yml 的 bot 提交 → push 事件不生效（GITHUB_TOKEN 提交受防递归机制
+#     屏蔽，不会触发其他 workflow 的 on: push），改由 workflow_run 在
+#     daily-intel 每次跑完后联动部署。health 门禁失败也照常部署：数据提交
+#     在门禁之前，只要 main 有新数据就该上线。
 name: deploy-pages
 
 on:
   push:
     branches:
       - main
+  workflow_run:
+    workflows:
+      - daily-intel
+    types:
+      - completed
   workflow_dispatch:
 
 permissions:

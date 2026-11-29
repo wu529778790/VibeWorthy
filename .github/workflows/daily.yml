@@ -1,6 +1,7 @@
 name: daily-intel
 
-# 管道在 Actions 里跑：data/ 提交回仓库存档，push 事件自动触发 pages.yml 部署 GitHub Pages。
+# 管道在 Actions 里跑：data/ 提交回仓库存档，跑完后由 pages.yml 的 workflow_run
+# 触发器联动部署 GitHub Pages（GITHUB_TOKEN 提交不触发 push 事件）。
 # 全程无服务器：TrustMRR key 只在仓库 Secrets 里；Turso 历史库可选（留空则回退本地文件聚合）。
 on:
   schedule:

@@ -1,0 +1,890 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "887914690",
+   "name": "Feeld: Open & Curious Dating",
+   "developer": "Feeld Ltd",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-06-29T05:07:31Z",
+   "age_days": 4535,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "jp": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "kr": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "tw": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Feeld: Open & Curious Dating"
+    },
+    "de": {
+     "available": true,
+     "name": "Feeld: Partnersuche & Chatten"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：香港",
+   "missing_regions": [
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "975770717",
+   "name": "My Earthquake Alerts Pro",
+   "developer": "JRustonApps B.V.",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-04-04T07:02:44Z",
+   "age_days": 4256,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "My Earthquake Alerts Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "My Earthquake Alerts Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "My Earthquake Alerts Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "My Earthquake Alerts Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "My Earthquake Alerts Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "My Earthquake Alerts Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "My Earthquake Alerts Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662217862",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-11-12T08:00:00Z",
+   "age_days": 746,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #66（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "de": {
+     "available": true,
+     "name": "Wipr 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1371288324",
+   "name": "HamStudy.org",
+   "developer": "Signal Stuff",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-05-10T11:27:08Z",
+   "age_days": 3124,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "jp": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "kr": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "tw": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "hk": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "gb": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "de": {
+     "available": true,
+     "name": "HamStudy.org"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1164801111",
+   "name": "AutoSleep: Watch Sleep Tracker",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-20T04:18:30Z",
+   "age_days": 3630,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSleep 睡眠の追跡をWatchで"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSleep - Watch를 이용한 수면 분석"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSleep: Watch Sleep Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSleep - Schlaftracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2220,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "926252661",
+   "name": "Ring - Always Home",
+   "developer": "Ring.com",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-11-19T07:46:25Z",
+   "age_days": 4392,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "de": {
+     "available": true,
+     "name": "Ring - Always Home"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1459289784",
+     "name": "Arlo Secure: Home Security",
+     "developer": "Arlo Technologies Inc.",
+     "releaseDate": "2019-09-04T07:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/arlo-secure-home-security/id1459289784?uo=4",
+     "age_days": 2642,
+     "name_overlap": 1
+    },
+    {
+     "id": "1193156184",
+     "name": "叮叮智能",
+     "developer": "LANCENS TECHNOLOGY INC.",
+     "releaseDate": "2017-08-28T18:31:53Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/%E5%8F%AE%E5%8F%AE%E6%99%BA%E8%83%BD/id1193156184?uo=4",
+     "age_days": 3379,
+     "name_overlap": 0
+    },
+    {
+     "id": "1110145103",
+     "name": "家庭",
+     "developer": "Apple",
+     "releaseDate": "2016-06-13T18:55:15Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/%E5%AE%B6%E5%BA%AD/id1110145103?uo=4",
+     "age_days": 3820,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Arlo Secure: Home Security、叮叮智能、家庭",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1673567402",
+   "name": "Freecash - Get Rewarded",
+   "developer": "Freecash - Get Paid Real Money",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-04-01T07:00:00Z",
+   "age_days": 971,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Freecash 遊びながらポイント獲得"
+    },
+    "kr": {
+     "available": true,
+     "name": "Freecash - 리워드 받기"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Freecash - Get Rewarded"
+    },
+    "de": {
+     "available": true,
+     "name": "Freecash - Werde belohnt"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T08:00:00Z",
+   "age_days": 2550,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6797929333",
+     "name": "Paxi - Compare and book rides",
+     "developer": "Passenger Labs LLC",
+     "releaseDate": "2026-08-12T07:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/paxi-compare-and-book-rides/id6797929333?uo=4",
+     "age_days": 108,
+     "name_overlap": 0
+    },
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 273,
+     "name_overlap": 0
+    },
+    {
+     "id": "1150570978",
+     "name": "GetTransfer：境外接送机·包车",
+     "developer": "KG GLOBAL LIMITED",
+     "releaseDate": "2016-09-15T08:02:23Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/gettransfer-%E5%A2%83%E5%A4%96%E6%8E%A5%E9%80%81%E6%9C%BA-%E5%8C%85%E8%BD%A6/id1150570978?uo=4",
+     "age_days": 3726,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Paxi - Compare and book rides、Hackney: Compare Rideshares、GetTransfer：境外接送机·包车",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "723134859",
+   "name": "Rakuten: Cash Back & Deals",
+   "developer": "Rakuten Ebates",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-10-23T23:41:45Z",
+   "age_days": 4784,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Rakuten: Cash Back & Deals"
+    },
+    "kr": {
+     "available": true,
+     "name": "Rakuten: Cash Back & Deals"
+    },
+    "tw": {
+     "available": true,
+     "name": "Rakuten: Cash Back & Deals"
+    },
+    "hk": {
+     "available": true,
+     "name": "Rakuten: Cash Back & Deals"
+    },
+    "gb": {
+     "available": true,
+     "name": "Rakuten: Cashback & Deals"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1179161327",
+     "name": "Smarty.Sale - Cash Back",
+     "developer": "Smarty.Sale LP",
+     "releaseDate": "2017-01-07T23:31:53Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/smarty-sale-cash-back/id1179161327?uo=4",
+     "age_days": 3612,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/德国；国区疑似同类：Smarty.Sale - Cash Back",
+   "missing_regions": [
+    "cn",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1126393139",
+   "name": "狼人杀",
+   "developer": "Langren World Network Co., Ltd",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-12-08T03:46:46Z",
+   "age_days": 3642,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #29（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "tw": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "hk": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "gb": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "de": {
+     "available": true,
+     "name": "狼人杀"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本",
+   "missing_regions": [
+    "jp"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看NBA",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看NBA"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "373493387",
+   "name": "AnkiMobile Flashcards",
+   "developer": "Anki Software, LLC",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2010-05-26T21:04:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #91（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "kr": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "tw": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "hk": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "gb": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "de": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6744356917",
+   "name": "开局五个亿-超现实模拟经营真人互动影游",
+   "developer": "TIANJIN KUNYU TECHNOLOGY CO LTD",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-08-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #92（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "kr": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "tw": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "hk": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "gb": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "de": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6747717070",
+   "name": "VoidLink",
+   "developer": "伟敏 张",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2025-07-31T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "VoidLink"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

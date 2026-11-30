@@ -1,0 +1,852 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6478287397",
+   "name": "Learna: Speak & Learn English",
+   "developer": "CODEWAY TECHNOLOGIES - FZCO",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-09-25T07:00:00Z",
+   "age_days": 795,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Learna AI 家教：学习英语、法语和西班牙语"
+    },
+    "jp": {
+     "available": true,
+     "name": "Learna AI: 英語言語学習アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "AI 튜터 (Learna AI): 언어 학습"
+    },
+    "tw": {
+     "available": true,
+     "name": "Learna AI：學習英語、法語和西班牙語"
+    },
+    "hk": {
+     "available": true,
+     "name": "Learna AI：學習英語、法語和西班牙語"
+    },
+    "gb": {
+     "available": true,
+     "name": "Speak & Learn English: Learna"
+    },
+    "de": {
+     "available": true,
+     "name": "Learna: Englisch sprechen"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449893235",
+   "name": "Earthquake Network",
+   "developer": "Futura Innovation SRL",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-06-05T12:39:10Z",
+   "age_days": 2734,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #69（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "jp": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "kr": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "tw": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "hk": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "gb": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "de": {
+     "available": true,
+     "name": "Earthquake Network"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4410,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 4010,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "317809458",
+   "name": "LiveATC Air Radio",
+   "developer": "Dave Pascoe",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-06-09T21:22:59Z",
+   "age_days": 6382,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "jp": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "kr": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "tw": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "hk": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "gb": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "de": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6754315964",
+   "name": "Plezy: Media Server Client",
+   "developer": "Edvard Wikhall",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-10-30T07:00:00Z",
+   "age_days": 395,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "jp": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "kr": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "tw": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "hk": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "gb": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    },
+    "de": {
+     "available": true,
+     "name": "Plezy: Media Server Client"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1467058529",
+   "name": "MyShake Earthquake Alerts",
+   "developer": "University of California, Berkeley",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-07-17T07:00:00Z",
+   "age_days": 2692,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #60（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "MyShake Earthquake Alerts"
+    },
+    "jp": {
+     "available": true,
+     "name": "MyShake Earthquake Alerts"
+    },
+    "kr": {
+     "available": true,
+     "name": "MyShake Earthquake Alerts"
+    },
+    "tw": {
+     "available": true,
+     "name": "MyShake Earthquake Alerts"
+    },
+    "hk": {
+     "available": true,
+     "name": "MyShake Earthquake Alerts"
+    },
+    "gb": {
+     "available": true,
+     "name": "MyShake Earthquake Alerts"
+    },
+    "de": {
+     "available": true,
+     "name": "MyShake Earthquake Alerts"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 466,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5934,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy",
+   "developer": "Mobile Jump Pte Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-05-15T11:50:11Z",
+   "age_days": 3120,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VPN Super Unlimited 無制限 高速 安全"
+    },
+    "kr": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "gb": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    },
+    "de": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "477128284",
+   "name": "Etsy: Shop from Real People",
+   "developer": "Etsy, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-11-16T16:40:25Z",
+   "age_days": 5492,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "jp": {
+     "available": true,
+     "name": "手作りアイテムはEtsyで"
+    },
+    "kr": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "tw": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "hk": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "gb": {
+     "available": true,
+     "name": "Etsy: Shop Home, Style & More"
+    },
+    "de": {
+     "available": true,
+     "name": "Etsy: Ein Shop für Inspiration"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662982304",
+   "name": "Partiful: Party Invite Maker",
+   "developer": "Partiful",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-08-21T07:00:00Z",
+   "age_days": 1196,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Partiful: Party Invite Maker"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "431685286",
+     "name": "Evite: Party Invitation Maker",
+     "developer": "Evite, Inc",
+     "releaseDate": "2016-04-09T01:03:06Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/evite-party-invitation-maker/id431685286?uo=4",
+     "age_days": 3887,
+     "name_overlap": 2
+    },
+    {
+     "id": "6743070086",
+     "name": "Hobnob: Invitations Maker",
+     "developer": "AAB Creative Studio",
+     "releaseDate": "2025-03-15T07:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/hobnob-invitations-maker/id6743070086?uo=4",
+     "age_days": 624,
+     "name_overlap": 1
+    },
+    {
+     "id": "947574948",
+     "name": "Make Invitations, Track RSVPs",
+     "developer": "Zazzle Inc.",
+     "releaseDate": "2024-03-16T07:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/make-invitations-track-rsvps/id947574948?uo=4",
+     "age_days": 988,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/香港；国区疑似同类：Evite: Party Invitation Maker、Hobnob: Invitations Maker、Make Invitations, Track RSVPs",
+   "missing_regions": [
+    "cn",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1152396902",
+   "name": "凤凰新闻专业版",
+   "developer": "Beijing TianyingJiuzhou Network Technology Co. Ltd",
+   "category": "新闻",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-10-07T19:08:40-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #72（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "kr": {
+     "available": true,
+     "name": "凤凰新闻专业版"
+    },
+    "tw": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "hk": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "gb": {
+     "available": true,
+     "name": "凤凰新闻(专业版)-头条新闻阅读平台"
+    },
+    "de": {
+     "available": true,
+     "name": "凤凰新闻专业版"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752319887",
+   "name": "海撩 - 同城交友漂流瓶,害羞勿入",
+   "developer": "莉 李",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "海撩 - 同城交友漂流瓶,害羞勿入"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "海撩 - 同城交友漂流瓶,害羞勿入"
+    },
+    "kr": {
+     "available": true,
+     "name": "海撩 - 同城交友漂流瓶,害羞勿入"
+    },
+    "tw": {
+     "available": true,
+     "name": "海撩 - 同城交友漂流瓶,害羞勿入"
+    },
+    "hk": {
+     "available": true,
+     "name": "海撩 - 同城交友漂流瓶,害羞勿入"
+    },
+    "gb": {
+     "available": true,
+     "name": "海撩 - 同城交友漂流瓶,害羞勿入"
+    },
+    "de": {
+     "available": true,
+     "name": "海撩 - 同城交友漂流瓶,害羞勿入"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "904237743",
+   "name": "Things 3",
+   "developer": "Cultured Code GmbH & Co. KG",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2017-05-18T08:10:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "kr": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "tw": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "hk": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "gb": {
+     "available": true,
+     "name": "Things 3"
+    },
+    "de": {
+     "available": true,
+     "name": "Things 3"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "507161324",
+   "name": "淘宝闪购-点外卖更优惠",
+   "developer": "Shanghai Rajax Information Technology Co., Ltd.",
+   "category": "美食佳饮",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-03-29T15:23:10-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "淘宝闪购-点外卖更优惠"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #89（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "淘宝闪购-点外卖更优惠"
+    },
+    "kr": {
+     "available": true,
+     "name": "淘宝闪购-点外卖更优惠"
+    },
+    "tw": {
+     "available": true,
+     "name": "淘宝闪购-点外卖更优惠"
+    },
+    "hk": {
+     "available": true,
+     "name": "淘宝闪购-点外卖更优惠"
+    },
+    "gb": {
+     "available": true,
+     "name": "淘宝闪购-点外卖更优惠"
+    },
+    "de": {
+     "available": true,
+     "name": "淘宝闪购-点外卖更优惠"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

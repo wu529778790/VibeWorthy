@@ -1,0 +1,1062 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "791467318",
+   "name": "Vargo Anesthesia Mega App",
+   "developer": "Vargo Anesthesia Inc",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-01-09T00:00:51Z",
+   "age_days": 4709,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #57（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Vargo Anesthesia Mega App"
+    },
+    "jp": {
+     "available": true,
+     "name": "Vargo Anesthesia Mega App"
+    },
+    "kr": {
+     "available": true,
+     "name": "Vargo Anesthesia Mega App"
+    },
+    "tw": {
+     "available": true,
+     "name": "Vargo Anesthesia Mega App"
+    },
+    "hk": {
+     "available": true,
+     "name": "Vargo Anesthesia Mega App"
+    },
+    "gb": {
+     "available": true,
+     "name": "Vargo Anesthesia Mega App"
+    },
+    "de": {
+     "available": true,
+     "name": "Vargo Anesthesia Mega App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1010311475",
+   "name": "QuickBend: Conduit Bending",
+   "developer": "Bret Hardman",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-07-28T16:04:32Z",
+   "age_days": 4143,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #77（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "jp": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "kr": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "tw": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "hk": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "gb": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    },
+    "de": {
+     "available": true,
+     "name": "QuickBend: Conduit Bending"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1505,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #78（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2849,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739154126",
+     "name": "WeatherFront - Radar & Models",
+     "developer": "WeatherFront LLC",
+     "releaseDate": "2025-05-03T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherfront-radar-models/id6739154126?uo=4",
+     "age_days": 577,
+     "name_overlap": 0
+    },
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 690,
+     "name_overlap": 0
+    },
+    {
+     "id": "1644911162",
+     "name": "天气雷达 · Weather Radar",
+     "developer": "Aviator Assistant LLC",
+     "releaseDate": "2023-05-23T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E6%B0%94%E9%9B%B7%E8%BE%BE-weather-radar/id1644911162?uo=4",
+     "age_days": 1288,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WeatherFront - Radar & Models、MyRadar Live NWS Weather Radar、天气雷达 · Weather Radar",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "335709058",
+   "name": "Stylebook",
+   "developer": "left brain / right brain, LLC",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T05:13:08Z",
+   "age_days": 6242,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "jp": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stylebook"
+    },
+    "de": {
+     "available": true,
+     "name": "Stylebook"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062022008",
+   "name": "LumaFusion",
+   "developer": "Luma Touch LLC",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-22T17:46:08Z",
+   "age_days": 3630,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "LumaFusion"
+    },
+    "jp": {
+     "available": true,
+     "name": "LumaFusion"
+    },
+    "kr": {
+     "available": true,
+     "name": "LumaFusion"
+    },
+    "tw": {
+     "available": true,
+     "name": "LumaFusion"
+    },
+    "hk": {
+     "available": true,
+     "name": "LumaFusion"
+    },
+    "gb": {
+     "available": true,
+     "name": "LumaFusion"
+    },
+    "de": {
+     "available": true,
+     "name": "LumaFusion"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1817,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "556653197",
+   "name": "DICK’S Sporting Goods",
+   "developer": "Dick's Sporting Goods",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-09-13T07:00:00Z",
+   "age_days": 5192,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #10（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1139155460",
+     "name": "Gymshark: Shop Black Friday",
+     "developer": "Gymshark Ltd",
+     "releaseDate": "2022-05-18T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/gymshark-shop-black-friday/id1139155460?uo=4",
+     "age_days": 1658,
+     "name_overlap": 0
+    },
+    {
+     "id": "966758561",
+     "name": "GOAT – 全球正品风尚平台",
+     "developer": "1661, Inc.",
+     "releaseDate": "2015-05-30T04:53:33Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/goat-%E5%85%A8%E7%90%83%E6%AD%A3%E5%93%81%E9%A3%8E%E5%B0%9A%E5%B9%B3%E5%8F%B0/id966758561?uo=4",
+     "age_days": 4203,
+     "name_overlap": 0
+    },
+    {
+     "id": "881599819",
+     "name": "StockX：运动鞋和服饰",
+     "developer": "StockX LLC",
+     "releaseDate": "2014-06-06T02:57:27Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/stockx-%E8%BF%90%E5%8A%A8%E9%9E%8B%E5%92%8C%E6%9C%8D%E9%A5%B0/id881599819?uo=4",
+     "age_days": 4561,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Gymshark: Shop Black Friday、GOAT – 全球正品风尚平台、StockX：运动鞋和服饰",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1437843273",
+   "name": "PrizePicks: Sports and Packs",
+   "developer": "SidePrize, LLC",
+   "category": "Sports",
+   "is_game": null,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-10-15T19:42:22-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #17（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6802088931",
+     "name": "Xaslarbet: AI Sports Picks",
+     "developer": "Milos Pejovic",
+     "releaseDate": "2026-08-28T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/xaslarbet-ai-sports-picks/id6802088931?uo=4",
+     "age_days": 95,
+     "name_overlap": 1
+    },
+    {
+     "id": "6758273718",
+     "name": "Edge - AI Sports Value Betting",
+     "developer": "Cool Guys Anonymous, LLC",
+     "releaseDate": "2026-02-06T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/edge-ai-sports-value-betting/id6758273718?uo=4",
+     "age_days": 298,
+     "name_overlap": 1
+    },
+    {
+     "id": "6476068704",
+     "name": "Locks | AI Sports Research",
+     "developer": "Velocity Labs Limited Liability Company",
+     "releaseDate": "2024-01-31T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/locks-ai-sports-research/id6476068704?uo=4",
+     "age_days": 1035,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Xaslarbet: AI Sports Picks、Edge - AI Sports Value Betting、Locks | AI Sports Research",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1405323394",
+   "name": "Hallow: Prayer & Meditation",
+   "developer": "Hallow, Inc.",
+   "category": "Reference",
+   "is_game": null,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-12-06T03:07:12-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #21（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Hallow: Prayer & Meditation"
+    },
+    "kr": {
+     "available": true,
+     "name": "Hallow: Prayer & Meditation"
+    },
+    "tw": {
+     "available": true,
+     "name": "Hallow: Prayer & Meditation"
+    },
+    "hk": {
+     "available": true,
+     "name": "Hallow: Prayer & Meditation"
+    },
+    "gb": {
+     "available": true,
+     "name": "Hallow: Prayer & Meditation"
+    },
+    "de": {
+     "available": true,
+     "name": "Hallow: Gebet & Meditation"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6755051677",
+     "name": "圣经: 诗歌本, 中文圣经, 微读圣经",
+     "developer": "Oguzhan Akin",
+     "releaseDate": "2025-11-11T08:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/%E5%9C%A3%E7%BB%8F-%E8%AF%97%E6%AD%8C%E6%9C%AC-%E4%B8%AD%E6%96%87%E5%9C%A3%E7%BB%8F-%E5%BE%AE%E8%AF%BB%E5%9C%A3%E7%BB%8F/id6755051677?uo=4",
+     "age_days": 385,
+     "name_overlap": 0
+    },
+    {
+     "id": "1573298413",
+     "name": "Amen: Catholic Bible & Prayers",
+     "developer": "Augustine Institute, Inc.",
+     "releaseDate": "2021-10-06T07:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/amen-catholic-bible-prayers/id1573298413?uo=4",
+     "age_days": 1882,
+     "name_overlap": 0
+    },
+    {
+     "id": "1497906160",
+     "name": "Amplified Bible -  Holy Bible",
+     "developer": "Axeraan Technologies",
+     "releaseDate": "2020-02-08T08:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/amplified-bible-holy-bible/id1497906160?uo=4",
+     "age_days": 2488,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：圣经: 诗歌本, 中文圣经, 微读圣经、Amen: Catholic Bible & Prayers、Amplified Bible -  Holy Bible",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1454725763",
+   "name": "Amazon Flex",
+   "developer": "AMZN Mobile LLC",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-06-14T10:13:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #57（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Amazon Flex"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Amazon Flex"
+    },
+    "de": {
+     "available": true,
+     "name": "Amazon Flex"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1413909063",
+     "name": "Amazon A to Z",
+     "developer": "AMZN Mobile LLC",
+     "releaseDate": "2020-05-27T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/amazon-a-to-z/id1413909063?uo=4",
+     "age_days": 2379,
+     "name_overlap": 1
+    },
+    {
+     "id": "1265170914",
+     "name": "Amazon Live Creator",
+     "developer": "AMZN Mobile LLC",
+     "releaseDate": "2019-04-02T07:35:29Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/amazon-live-creator/id1265170914?uo=4",
+     "age_days": 2800,
+     "name_overlap": 1
+    },
+    {
+     "id": "878419553",
+     "name": "Amazon WorkDocs",
+     "developer": "AMZN Mobile LLC",
+     "releaseDate": "2014-07-11T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/amazon-workdocs/id878419553?uo=4",
+     "age_days": 4526,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Amazon A to Z、Amazon Live Creator、Amazon WorkDocs",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "309735670",
+   "name": "Indeed Job Search",
+   "developer": "Indeed Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-06-07T21:59:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #58（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Indeed 工作搜索"
+    },
+    "jp": {
+     "available": true,
+     "name": "転職・バイトはIndeed（インディード）"
+    },
+    "kr": {
+     "available": true,
+     "name": "Indeed 취업 검색"
+    },
+    "tw": {
+     "available": true,
+     "name": "Indeed 工作搜尋"
+    },
+    "hk": {
+     "available": true,
+     "name": "Indeed 工作搜尋"
+    },
+    "gb": {
+     "available": true,
+     "name": "Indeed Job Search"
+    },
+    "de": {
+     "available": true,
+     "name": "Indeed Jobs"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1056813463",
+   "name": "Dunkin'",
+   "developer": "Dunkin' Donuts",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-17T11:40:52-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #71（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6738186341",
+     "name": "DUNKIN' UK",
+     "developer": "SPQ Limited (UK)",
+     "releaseDate": "2024-12-16T08:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uk/id6738186341?uo=4",
+     "age_days": 715,
+     "name_overlap": 1
+    },
+    {
+     "id": "1610153202",
+     "name": "Dunkin' UAE - Rewards & Deals",
+     "developer": "CONTINENTAL FOOD EST.",
+     "releaseDate": "2022-07-07T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dunkin-uae-rewards-deals/id1610153202?uo=4",
+     "age_days": 1608,
+     "name_overlap": 1
+    },
+    {
+     "id": "1584955566",
+     "name": "Wendy’s, DUNKIN’ & SUBWAY GEO",
+     "developer": "W-Geo Restaurantes LTD",
+     "releaseDate": "2022-04-04T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/wendys-dunkin-subway-geo/id1584955566?uo=4",
+     "age_days": 1702,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DUNKIN' UK、Dunkin' UAE - Rewards & Deals、Wendy’s, DUNKIN’ & SUBWAY GEO",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1545013661",
+   "name": "Madewell",
+   "developer": "JCrew Group INC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-04-14T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #77（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "922496703",
+     "name": "Anthropologie",
+     "developer": "Anthropologie",
+     "releaseDate": "2022-05-09T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/anthropologie/id922496703?uo=4",
+     "age_days": 1667,
+     "name_overlap": 0
+    },
+    {
+     "id": "1587662715",
+     "name": "中免日上",
+     "developer": "中免日上互联科技有限公司",
+     "releaseDate": "2022-03-30T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%85%8D%E6%97%A5%E4%B8%8A/id1587662715?uo=4",
+     "age_days": 1707,
+     "name_overlap": 0
+    },
+    {
+     "id": "1549867451",
+     "name": "识季SENSER-全球奢品专柜直达",
+     "developer": "inmirror limited",
+     "releaseDate": "2021-01-28T08:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/%E8%AF%86%E5%AD%A3senser-%E5%85%A8%E7%90%83%E5%A5%A2%E5%93%81%E4%B8%93%E6%9F%9C%E7%9B%B4%E8%BE%BE/id1549867451?uo=4",
+     "age_days": 2133,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Anthropologie、中免日上、识季SENSER-全球奢品专柜直达",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670251421",
+   "name": "Quince: Luxury Essentials",
+   "developer": "Lastbrand Inc",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-03-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #81（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Quince: Luxury Essentials"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5193,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,936 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1494157233",
+   "name": "Cowboy+",
+   "developer": "The Cowboy Channel LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-04-30T07:00:00Z",
+   "age_days": 2408,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #71（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cowboy+"
+    },
+    "jp": {
+     "available": true,
+     "name": "Cowboy+"
+    },
+    "kr": {
+     "available": true,
+     "name": "Cowboy+"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cowboy+"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cowboy+"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cowboy+"
+    },
+    "de": {
+     "available": true,
+     "name": "Cowboy+"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1636235979",
+   "name": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-08-24T07:00:00Z",
+   "age_days": 1562,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #68（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ReelShort - オリジナル短尺ドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "ReelShort - 드라마 & TV 실시간"
+    },
+    "tw": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6751029554",
+     "name": "PopReel - Stream Drama",
+     "developer": "MetDaan Limited",
+     "releaseDate": "2025-10-16T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/popreel-stream-drama/id6751029554?uo=4",
+     "age_days": 413,
+     "name_overlap": 2
+    },
+    {
+     "id": "6745260515",
+     "name": "Shortical - Stream Dramas & TV",
+     "developer": "Short Entertainment",
+     "releaseDate": "2025-07-03T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortical-stream-dramas-tv/id6745260515?uo=4",
+     "age_days": 518,
+     "name_overlap": 2
+    },
+    {
+     "id": "6503891345",
+     "name": "Drama Pops - Reel Shorts TV",
+     "developer": "CODEWAY TECHNOLOGIES - FZCO",
+     "releaseDate": "2024-08-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-pops-reel-shorts-tv/id6503891345?uo=4",
+     "age_days": 833,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：PopReel - Stream Drama、Shortical - Stream Dramas & TV、Drama Pops - Reel Shorts TV",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "477128284",
+   "name": "Etsy: Shop from Real People",
+   "developer": "Etsy, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-11-16T16:40:25Z",
+   "age_days": 5496,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "jp": {
+     "available": true,
+     "name": "手作りアイテムはEtsyで"
+    },
+    "kr": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "tw": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "hk": {
+     "available": true,
+     "name": "Etsy: Shop from Real People"
+    },
+    "gb": {
+     "available": true,
+     "name": "Etsy: Shop Home, Style & More"
+    },
+    "de": {
+     "available": true,
+     "name": "Etsy: Ein Shop für Inspiration"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6448634850",
+   "name": "Split Pay: Split Bills in Two",
+   "developer": "Visible Ideas",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-09-19T07:00:00Z",
+   "age_days": 1171,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6753594526",
+     "name": "Split – Pay Together",
+     "developer": "Split Mobile Inc.",
+     "releaseDate": "2026-07-22T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/split-pay-together/id6753594526?uo=4",
+     "age_days": 134,
+     "name_overlap": 2
+    },
+    {
+     "id": "980721591",
+     "name": "Split - Pay Equally",
+     "developer": "Luke Irvin",
+     "releaseDate": "2015-04-11T00:55:02Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/split-pay-equally/id980721591?uo=4",
+     "age_days": 4254,
+     "name_overlap": 2
+    },
+    {
+     "id": "6801023770",
+     "name": "SplitPay – Split Expenses",
+     "developer": "AppStoneLab Technologies LLP",
+     "releaseDate": "2026-08-26T07:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/splitpay-split-expenses/id6801023770?uo=4",
+     "age_days": 99,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Split – Pay Together、Split - Pay Equally、SplitPay – Split Expenses",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-16T05:21:25Z",
+   "age_days": 4645,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2862,
+     "name_overlap": 1
+    },
+    {
+     "id": "1133974972",
+     "name": "BCU Mobile Banking",
+     "developer": "BCU",
+     "releaseDate": "2016-09-03T18:01:34Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bcu-mobile-banking/id1133974972?uo=4",
+     "age_days": 3743,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3955,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、BCU Mobile Banking、Monzo Bank - Mobile Banking",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "336377331",
+   "name": "UPS",
+   "developer": "UPS",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T03:14:23Z",
+   "age_days": 6244,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "UPS"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "UPS"
+    },
+    "gb": {
+     "available": true,
+     "name": "UPS"
+    },
+    "de": {
+     "available": true,
+     "name": "UPS"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1010729050",
+     "name": "FedEx Mobile",
+     "developer": "FedEx",
+     "releaseDate": "2016-07-29T11:50:27Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/fedex-mobile/id1010729050?uo=4",
+     "age_days": 3779,
+     "name_overlap": 0
+    },
+    {
+     "id": "339597578",
+     "name": "USPS Mobile®",
+     "developer": "United States Postal Service",
+     "releaseDate": "2009-12-03T04:50:12Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/usps-mobile/id339597578?uo=4",
+     "age_days": 6209,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/台湾；国区疑似同类：FedEx Mobile、USPS Mobile®",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6822574853",
+   "name": "饭耳 - Watch全天录音智能体",
+   "developer": "佳文 石",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "FanEar - All-Day Watch Agent"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #9（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "FanEar - Watch終日録音・AIアシスタント"
+    },
+    "kr": {
+     "available": true,
+     "name": "饭耳 - Watch全天录音智能体"
+    },
+    "tw": {
+     "available": true,
+     "name": "饭耳 - Watch全天录音智能体"
+    },
+    "hk": {
+     "available": true,
+     "name": "饭耳 - Watch全天录音智能体"
+    },
+    "gb": {
+     "available": true,
+     "name": "FanEar - All-Day Watch Agent"
+    },
+    "de": {
+     "available": true,
+     "name": "饭耳 - Watch全天录音智能体"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6825181273",
+   "name": "AltoPaint: Oil & Watercolor",
+   "developer": "High Line Labs LLC",
+   "category": "图形与设计",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-23T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AltoPaint: Oil & Watercolor"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #48（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AltoPaint: Oil & Watercolor"
+    },
+    "kr": {
+     "available": true,
+     "name": "AltoPaint: Oil & Watercolor"
+    },
+    "tw": {
+     "available": true,
+     "name": "AltoPaint: Oil & Watercolor"
+    },
+    "hk": {
+     "available": true,
+     "name": "AltoPaint: Oil & Watercolor"
+    },
+    "gb": {
+     "available": true,
+     "name": "AltoPaint: Oil & Watercolor"
+    },
+    "de": {
+     "available": true,
+     "name": "AltoPaint: Oil & Watercolor"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6772103820",
+   "name": "情感反诈模拟器",
+   "developer": "广州云莺科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-07-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "504274740",
+   "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐",
+   "developer": "Beijing Maoyan Culture Media Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-02-28T01:02:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #78（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐"
+    },
+    "kr": {
+     "available": true,
+     "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐"
+    },
+    "tw": {
+     "available": true,
+     "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐"
+    },
+    "hk": {
+     "available": true,
+     "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐"
+    },
+    "gb": {
+     "available": true,
+     "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746705608",
+   "name": "AutoSnore: いびきレコーダー",
+   "developer": "Tantsissa",
+   "category": "メディカル",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2025-11-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSnore: 鼾声记录器"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #58（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSnore: 코골이 녹음기"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSnore: 鼾聲記錄工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSnore: Snoring Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSnore: Schnarch-Rekorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "432850619",
+   "name": "FL Studio Mobile",
+   "developer": "Image Line Software",
+   "category": "ミュージック",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2011-06-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "cn": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #79（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "tw": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "hk": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "gb": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "de": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "500676238",
+   "name": "ブラックビデオ (BlackVideo)",
+   "developer": "AppMadang",
+   "category": "写真／ビデオ",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2012-02-17T16:22:15-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "BlackVideo (One-Touch Rec!)"
+    },
+    "cn": {
+     "available": true,
+     "name": "BlackVideo (One-Touch Rec!)"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #80（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "현장포착 블랙비디오 (BlackVideo)"
+    },
+    "tw": {
+     "available": true,
+     "name": "BlackVideo (One-Touch Rec!)"
+    },
+    "hk": {
+     "available": true,
+     "name": "BlackVideo (One-Touch Rec!)"
+    },
+    "gb": {
+     "available": true,
+     "name": "BlackVideo (One-Touch Rec!)"
+    },
+    "de": {
+     "available": true,
+     "name": "BlackVideo (One-Touch Rec!)"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6758579274",
+   "name": "さんぽ神｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
+   "developer": "Qdan Inc.",
+   "category": "エンターテインメント",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "jp",
+   "releaseDate": "2026-03-30T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "God of Walk | Fun Walking Game"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #91（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "God of Walk | Fun Walking Game"
+    },
+    "tw": {
+     "available": true,
+     "name": "God of Walk | Fun Walking Game"
+    },
+    "hk": {
+     "available": true,
+     "name": "God of Walk | Fun Walking Game"
+    },
+    "gb": {
+     "available": true,
+     "name": "God of Walk | Fun Walking Game"
+    },
+    "de": {
+     "available": true,
+     "name": "God of Walk | Fun Walking Game"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6754866780",
+   "name": "Linkex - 写真・動画バックアップ",
+   "developer": "LINKINFLU",
+   "category": "ユーティリティ",
+   "is_game": null,
+   "is_indie": null,
+   "score": 6,
+   "direction": "in",
+   "source_region": "jp",
+   "releaseDate": "2025-11-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Linkex - Photo & Video Backup"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "free 榜 #13（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "Linkex - 사진·동영상 백업"
+    },
+    "tw": {
+     "available": true,
+     "name": "Linkex - Photo & Video Backup"
+    },
+    "hk": {
+     "available": true,
+     "name": "Linkex - Photo & Video Backup"
+    },
+    "gb": {
+     "available": true,
+     "name": "Linkex - Photo & Video Backup"
+    },
+    "de": {
+     "available": true,
+     "name": "Linkex - Foto- & Video-Backup"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

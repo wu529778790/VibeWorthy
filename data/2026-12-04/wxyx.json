@@ -1,0 +1,634 @@
+{
+ "fetched_at": "2026-12-03T20:40:20.034Z",
+ "compared_against": "2026-12-02T16:13:25.199Z",
+ "source": "tencent-yyb-official",
+ "caliber": "revenue-rank-proxy",
+ "rise_delta_threshold": 5,
+ "bestsell": [
+  {
+   "rank": 1,
+   "pkg_name": "wx209b8a6bc1c08b85",
+   "name": "三国：冰河时代",
+   "developer": "欢游互动(北京)科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/8266f46649fb00772ba1363069d1ab3e",
+   "url": "https://sj.qq.com/appdetail/wx209b8a6bc1c08b85",
+   "is_new": false,
+   "prev_rank": 1,
+   "rank_delta": 0
+  },
+  {
+   "rank": 2,
+   "pkg_name": "wx31a9c726536cdacc",
+   "name": "向僵尸开炮",
+   "developer": "海南盛昌网络科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/2ff6b3e53aa84522c310ef0ab9765ae4",
+   "url": "https://sj.qq.com/appdetail/wx31a9c726536cdacc",
+   "is_new": false,
+   "prev_rank": 2,
+   "rank_delta": 0
+  },
+  {
+   "rank": 3,
+   "pkg_name": "wxcbc1fc07fb13d667",
+   "name": "灵画师",
+   "developer": "广州光游网络科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/af04c4d0bf59cf9d7b30a429fc053532",
+   "url": "https://sj.qq.com/appdetail/wxcbc1fc07fb13d667",
+   "is_new": false,
+   "prev_rank": 15,
+   "rank_delta": 12
+  },
+  {
+   "rank": 4,
+   "pkg_name": "wx6d939b5e0a7dd630",
+   "name": "向末日开炮",
+   "developer": "海南易多量科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/07f3346ce3cd03764e6cbbbf1a9d7b52",
+   "url": "https://sj.qq.com/appdetail/wx6d939b5e0a7dd630",
+   "is_new": false,
+   "prev_rank": 4,
+   "rank_delta": 0
+  },
+  {
+   "rank": 5,
+   "pkg_name": "wxccc0521829fdcecb",
+   "name": "镇魂街：破晓",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/7bb47adbb72a3dc000690752820dc91a",
+   "url": "https://sj.qq.com/appdetail/wxccc0521829fdcecb",
+   "is_new": true,
+   "prev_rank": null,
+   "rank_delta": null
+  },
+  {
+   "rank": 6,
+   "pkg_name": "wx96d5cd65b58b13b2",
+   "name": "我叫MT：崛起",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/3f68a039ffc214c8058af09c9a750116",
+   "url": "https://sj.qq.com/appdetail/wx96d5cd65b58b13b2",
+   "is_new": false,
+   "prev_rank": 5,
+   "rank_delta": -1
+  },
+  {
+   "rank": 7,
+   "pkg_name": "wxcdcbec6bf40d053a",
+   "name": "青云诀之伏魔",
+   "developer": "海南青时信息技术有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/ca986d9b655de9845ffe6bc210982c49",
+   "url": "https://sj.qq.com/appdetail/wxcdcbec6bf40d053a",
+   "is_new": false,
+   "prev_rank": 3,
+   "rank_delta": -4
+  },
+  {
+   "rank": 8,
+   "pkg_name": "wxc721a6dc3366ec1f",
+   "name": "梦幻消除战",
+   "developer": "广州喜势网络科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/cccc2dbc474523aae89612ebe5866b24",
+   "url": "https://sj.qq.com/appdetail/wxc721a6dc3366ec1f",
+   "is_new": false,
+   "prev_rank": 6,
+   "rank_delta": -2
+  },
+  {
+   "rank": 9,
+   "pkg_name": "wx087d98a0884bbe3b",
+   "name": "浪漫餐厅",
+   "developer": "北京柠檬曲奇科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/4e6117ad571bb3900200f3927f1b5592",
+   "url": "https://sj.qq.com/appdetail/wx087d98a0884bbe3b",
+   "is_new": false,
+   "prev_rank": 9,
+   "rank_delta": 0
+  },
+  {
+   "rank": 10,
+   "pkg_name": "wxaeb2dc12ad2bc1b0",
+   "name": "我在古代有座城",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/d21c22bf3d9101fcb134e6afc02d218b",
+   "url": "https://sj.qq.com/appdetail/wxaeb2dc12ad2bc1b0",
+   "is_new": false,
+   "prev_rank": 8,
+   "rank_delta": -2
+  },
+  {
+   "rank": 11,
+   "pkg_name": "wx643f638c904e3ab0",
+   "name": "甄嬛传：归来",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/f46ec606ee313d68c0c7d1b3a1b95697",
+   "url": "https://sj.qq.com/appdetail/wx643f638c904e3ab0",
+   "is_new": false,
+   "prev_rank": 19,
+   "rank_delta": 8
+  },
+  {
+   "rank": 12,
+   "pkg_name": "wxada4175c8b2a9864",
+   "name": "无尽冬日",
+   "developer": "上海青笛科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/23581fa35013fd5ff1c3319332df3482",
+   "url": "https://sj.qq.com/appdetail/wxada4175c8b2a9864",
+   "is_new": false,
+   "prev_rank": 7,
+   "rank_delta": -5
+  },
+  {
+   "rank": 13,
+   "pkg_name": "wx2ea52a972ea18e5e",
+   "name": "疯狂水世界",
+   "developer": "广州益玩网络科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/f96d902ca11e623ed393c5dc6f92c410",
+   "url": "https://sj.qq.com/appdetail/wx2ea52a972ea18e5e",
+   "is_new": false,
+   "prev_rank": 12,
+   "rank_delta": -1
+  },
+  {
+   "rank": 14,
+   "pkg_name": "wx47e577dc5b3fde6f",
+   "name": "我的花园世界",
+   "developer": "厦门麟贝互娱科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/56bdf38b0e0dc79934938bd4f73b9850",
+   "url": "https://sj.qq.com/appdetail/wx47e577dc5b3fde6f",
+   "is_new": false,
+   "prev_rank": 11,
+   "rank_delta": -3
+  },
+  {
+   "rank": 15,
+   "pkg_name": "wxd5a7455f2d66f698",
+   "name": "奔奔王国",
+   "developer": "福州点点松云网络有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/4fd1672124806da7d544d6190b07faa6",
+   "url": "https://sj.qq.com/appdetail/wxd5a7455f2d66f698",
+   "is_new": false,
+   "prev_rank": 13,
+   "rank_delta": -2
+  },
+  {
+   "rank": 16,
+   "pkg_name": "wxd0e404d795ea6f80",
+   "name": "腾讯欢乐斗地主",
+   "developer": "深圳市腾讯计算机系统有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/3346274bed9aabffae3b4fb958caa380",
+   "url": "https://sj.qq.com/appdetail/wxd0e404d795ea6f80",
+   "is_new": false,
+   "prev_rank": 18,
+   "rank_delta": 2
+  },
+  {
+   "rank": 17,
+   "pkg_name": "wxefc691ce43c6df7b",
+   "name": "工匠小能手",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/fc59c61916efd8fd9e3a58612bcd7a0f",
+   "url": "https://sj.qq.com/appdetail/wxefc691ce43c6df7b",
+   "is_new": false,
+   "prev_rank": 16,
+   "rank_delta": -1
+  },
+  {
+   "rank": 18,
+   "pkg_name": "wxd704b6fcc8ba8e9e",
+   "name": "永远的蔚蓝星球",
+   "developer": "广州颂悦信息技术有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/09ac23a2094642b7a2520b5850d89dca",
+   "url": "https://sj.qq.com/appdetail/wxd704b6fcc8ba8e9e",
+   "is_new": false,
+   "prev_rank": 14,
+   "rank_delta": -4
+  },
+  {
+   "rank": 19,
+   "pkg_name": "wx9c4c2f5f1909e182",
+   "name": "武侠大明星",
+   "developer": "海南临游科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/5754fd66f67fcd4b3101600b4d7e0b45",
+   "url": "https://sj.qq.com/appdetail/wx9c4c2f5f1909e182",
+   "is_new": true,
+   "prev_rank": null,
+   "rank_delta": null
+  },
+  {
+   "rank": 20,
+   "pkg_name": "wx6cce8ac2ea74103e",
+   "name": "跃动小子",
+   "developer": "上海堃冠网络科技有限公司",
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/9b55ac030b0c695137f8079c6524cae2",
+   "url": "https://sj.qq.com/appdetail/wx6cce8ac2ea74103e",
+   "is_new": false,
+   "prev_rank": 17,
+   "rank_delta": -3
+  }
+ ],
+ "new_games": [
+  {
+   "rank": 1,
+   "pkg_name": "wx15860f073137fe44",
+   "name": "刺激冒险闯关",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/91a0ec57127d2e7c3a818221d0adfb2d",
+   "url": "https://sj.qq.com/appdetail/wx15860f073137fe44",
+   "is_new": true
+  },
+  {
+   "rank": 2,
+   "pkg_name": "wxcca102b16f060dad",
+   "name": "原始争斗",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/a06afa7b1e11858d28af451209475355",
+   "url": "https://sj.qq.com/appdetail/wxcca102b16f060dad",
+   "is_new": true
+  },
+  {
+   "rank": 3,
+   "pkg_name": "wx9379e54cdce23b2f",
+   "name": "彩沙满盒",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/d196c1d1886b7ce6b3cd1429b9867c5f",
+   "url": "https://sj.qq.com/appdetail/wx9379e54cdce23b2f",
+   "is_new": true
+  },
+  {
+   "rank": 4,
+   "pkg_name": "wx550cbc37595ab823",
+   "name": "歌词梗",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/421ee4cab3b96695397d2a45ae55bea6",
+   "url": "https://sj.qq.com/appdetail/wx550cbc37595ab823",
+   "is_new": true
+  },
+  {
+   "rank": 5,
+   "pkg_name": "wx7467e53fd75faa2b",
+   "name": "开心消消二",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/0f7b7bc5b4912845e0a49b5bcc5b4fec",
+   "url": "https://sj.qq.com/appdetail/wx7467e53fd75faa2b",
+   "is_new": true
+  },
+  {
+   "rank": 6,
+   "pkg_name": "wxe86d8258145402a9",
+   "name": "魔法倒水挑战",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/517e842c7178b3ad7401c18ed2c83d84",
+   "url": "https://sj.qq.com/appdetail/wxe86d8258145402a9",
+   "is_new": true
+  },
+  {
+   "rank": 7,
+   "pkg_name": "wx8ae307173869d071",
+   "name": "别堵我箭",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/f30e8a7ca33ce9cec5cdf0dd8b7c9dad",
+   "url": "https://sj.qq.com/appdetail/wx8ae307173869d071",
+   "is_new": true
+  },
+  {
+   "rank": 8,
+   "pkg_name": "wxab21ad626bee7bbc",
+   "name": "抢地盘游戏",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/73acaa2295e1d2bca3d3e6e555fdde8c",
+   "url": "https://sj.qq.com/appdetail/wxab21ad626bee7bbc",
+   "is_new": true
+  },
+  {
+   "rank": 9,
+   "pkg_name": "wx612d26a9d6994d3e",
+   "name": "疯狂的蚊子游戏",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/54d4e7f83a2db5043d2ea596238ed032",
+   "url": "https://sj.qq.com/appdetail/wx612d26a9d6994d3e",
+   "is_new": true
+  },
+  {
+   "rank": 10,
+   "pkg_name": "wx9d7af5ece675095d",
+   "name": "三族战争",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/f6014dcacd9b84f99eedd8f9e31bed7a",
+   "url": "https://sj.qq.com/appdetail/wx9d7af5ece675095d",
+   "is_new": true
+  },
+  {
+   "rank": 11,
+   "pkg_name": "wxe54c254bc23f6a5f",
+   "name": "外了个卖休闲模拟",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/f7d1919ef040a10e1d7088c2c2586c2b",
+   "url": "https://sj.qq.com/appdetail/wxe54c254bc23f6a5f",
+   "is_new": true
+  },
+  {
+   "rank": 12,
+   "pkg_name": "wx8378029666c45473",
+   "name": "根本拆不完",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/d71d61aea1a6d055d5207e37f7aa310d",
+   "url": "https://sj.qq.com/appdetail/wx8378029666c45473",
+   "is_new": true
+  },
+  {
+   "rank": 13,
+   "pkg_name": "wxe109ebc0e6f8d99f",
+   "name": "拍画片1998",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/20669ed8fea58ffc2446808c53626c48",
+   "url": "https://sj.qq.com/appdetail/wxe109ebc0e6f8d99f",
+   "is_new": true
+  },
+  {
+   "rank": 14,
+   "pkg_name": "wx9e6cff26391ba4dd",
+   "name": "看我消不停",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/5e31528ea11bc9c70d7016ab2ead7a16",
+   "url": "https://sj.qq.com/appdetail/wx9e6cff26391ba4dd",
+   "is_new": true
+  },
+  {
+   "rank": 15,
+   "pkg_name": "wxb0222eefb14669b7",
+   "name": "光头闯关快跑大作战",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/80ce0a056781ac3744a1e7a70e50f4a3",
+   "url": "https://sj.qq.com/appdetail/wxb0222eefb14669b7",
+   "is_new": true
+  },
+  {
+   "rank": 16,
+   "pkg_name": "wxf6f77aa36cbf4886",
+   "name": "消了个鸟",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/00092d9b0f635b50ab10c0fc366000d9",
+   "url": "https://sj.qq.com/appdetail/wxf6f77aa36cbf4886",
+   "is_new": true
+  },
+  {
+   "rank": 17,
+   "pkg_name": "wx2c9277bee61b0a55",
+   "name": "我是土地神",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/92b5735406dc89333423ece4c2129b77",
+   "url": "https://sj.qq.com/appdetail/wx2c9277bee61b0a55",
+   "is_new": true
+  },
+  {
+   "rank": 18,
+   "pkg_name": "wx3ed5fb47334600c3",
+   "name": "一念道长生",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/7e0e1c18d097d3a95b31a750b3817acc",
+   "url": "https://sj.qq.com/appdetail/wx3ed5fb47334600c3",
+   "is_new": true
+  },
+  {
+   "rank": 19,
+   "pkg_name": "wxb21f9cda791ef527",
+   "name": "桌面要有序",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/fe63783b83560f3ed0ea975261839a96",
+   "url": "https://sj.qq.com/appdetail/wxb21f9cda791ef527",
+   "is_new": true
+  },
+  {
+   "rank": 20,
+   "pkg_name": "wx643f638c904e3ab0",
+   "name": "甄嬛传：归来",
+   "developer": null,
+   "icon": "https://yyb-minigame-cdn.myapp.com/logo/f46ec606ee313d68c0c7d1b3a1b95697",
+   "url": "https://sj.qq.com/appdetail/wx643f638c904e3ab0",
+   "is_new": false
+  }
+ ],
+ "signals": {
+  "new_in_bestsell": [
+   {
+    "rank": 5,
+    "pkg_name": "wxccc0521829fdcecb",
+    "name": "镇魂街：破晓",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/7bb47adbb72a3dc000690752820dc91a",
+    "url": "https://sj.qq.com/appdetail/wxccc0521829fdcecb",
+    "is_new": true,
+    "prev_rank": null,
+    "rank_delta": null
+   },
+   {
+    "rank": 19,
+    "pkg_name": "wx9c4c2f5f1909e182",
+    "name": "武侠大明星",
+    "developer": "海南临游科技有限公司",
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/5754fd66f67fcd4b3101600b4d7e0b45",
+    "url": "https://sj.qq.com/appdetail/wx9c4c2f5f1909e182",
+    "is_new": true,
+    "prev_rank": null,
+    "rank_delta": null
+   }
+  ],
+  "risers": [
+   {
+    "rank": 3,
+    "pkg_name": "wxcbc1fc07fb13d667",
+    "name": "灵画师",
+    "developer": "广州光游网络科技有限公司",
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/af04c4d0bf59cf9d7b30a429fc053532",
+    "url": "https://sj.qq.com/appdetail/wxcbc1fc07fb13d667",
+    "is_new": false,
+    "prev_rank": 15,
+    "rank_delta": 12
+   },
+   {
+    "rank": 11,
+    "pkg_name": "wx643f638c904e3ab0",
+    "name": "甄嬛传：归来",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/f46ec606ee313d68c0c7d1b3a1b95697",
+    "url": "https://sj.qq.com/appdetail/wx643f638c904e3ab0",
+    "is_new": false,
+    "prev_rank": 19,
+    "rank_delta": 8
+   }
+  ],
+  "new_games_faces": [
+   {
+    "rank": 1,
+    "pkg_name": "wx15860f073137fe44",
+    "name": "刺激冒险闯关",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/91a0ec57127d2e7c3a818221d0adfb2d",
+    "url": "https://sj.qq.com/appdetail/wx15860f073137fe44",
+    "is_new": true
+   },
+   {
+    "rank": 2,
+    "pkg_name": "wxcca102b16f060dad",
+    "name": "原始争斗",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/a06afa7b1e11858d28af451209475355",
+    "url": "https://sj.qq.com/appdetail/wxcca102b16f060dad",
+    "is_new": true
+   },
+   {
+    "rank": 3,
+    "pkg_name": "wx9379e54cdce23b2f",
+    "name": "彩沙满盒",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/d196c1d1886b7ce6b3cd1429b9867c5f",
+    "url": "https://sj.qq.com/appdetail/wx9379e54cdce23b2f",
+    "is_new": true
+   },
+   {
+    "rank": 4,
+    "pkg_name": "wx550cbc37595ab823",
+    "name": "歌词梗",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/421ee4cab3b96695397d2a45ae55bea6",
+    "url": "https://sj.qq.com/appdetail/wx550cbc37595ab823",
+    "is_new": true
+   },
+   {
+    "rank": 5,
+    "pkg_name": "wx7467e53fd75faa2b",
+    "name": "开心消消二",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/0f7b7bc5b4912845e0a49b5bcc5b4fec",
+    "url": "https://sj.qq.com/appdetail/wx7467e53fd75faa2b",
+    "is_new": true
+   },
+   {
+    "rank": 6,
+    "pkg_name": "wxe86d8258145402a9",
+    "name": "魔法倒水挑战",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/517e842c7178b3ad7401c18ed2c83d84",
+    "url": "https://sj.qq.com/appdetail/wxe86d8258145402a9",
+    "is_new": true
+   },
+   {
+    "rank": 7,
+    "pkg_name": "wx8ae307173869d071",
+    "name": "别堵我箭",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/f30e8a7ca33ce9cec5cdf0dd8b7c9dad",
+    "url": "https://sj.qq.com/appdetail/wx8ae307173869d071",
+    "is_new": true
+   },
+   {
+    "rank": 8,
+    "pkg_name": "wxab21ad626bee7bbc",
+    "name": "抢地盘游戏",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/73acaa2295e1d2bca3d3e6e555fdde8c",
+    "url": "https://sj.qq.com/appdetail/wxab21ad626bee7bbc",
+    "is_new": true
+   },
+   {
+    "rank": 9,
+    "pkg_name": "wx612d26a9d6994d3e",
+    "name": "疯狂的蚊子游戏",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/54d4e7f83a2db5043d2ea596238ed032",
+    "url": "https://sj.qq.com/appdetail/wx612d26a9d6994d3e",
+    "is_new": true
+   },
+   {
+    "rank": 10,
+    "pkg_name": "wx9d7af5ece675095d",
+    "name": "三族战争",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/f6014dcacd9b84f99eedd8f9e31bed7a",
+    "url": "https://sj.qq.com/appdetail/wx9d7af5ece675095d",
+    "is_new": true
+   },
+   {
+    "rank": 11,
+    "pkg_name": "wxe54c254bc23f6a5f",
+    "name": "外了个卖休闲模拟",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/f7d1919ef040a10e1d7088c2c2586c2b",
+    "url": "https://sj.qq.com/appdetail/wxe54c254bc23f6a5f",
+    "is_new": true
+   },
+   {
+    "rank": 12,
+    "pkg_name": "wx8378029666c45473",
+    "name": "根本拆不完",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/d71d61aea1a6d055d5207e37f7aa310d",
+    "url": "https://sj.qq.com/appdetail/wx8378029666c45473",
+    "is_new": true
+   },
+   {
+    "rank": 13,
+    "pkg_name": "wxe109ebc0e6f8d99f",
+    "name": "拍画片1998",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/20669ed8fea58ffc2446808c53626c48",
+    "url": "https://sj.qq.com/appdetail/wxe109ebc0e6f8d99f",
+    "is_new": true
+   },
+   {
+    "rank": 14,
+    "pkg_name": "wx9e6cff26391ba4dd",
+    "name": "看我消不停",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/5e31528ea11bc9c70d7016ab2ead7a16",
+    "url": "https://sj.qq.com/appdetail/wx9e6cff26391ba4dd",
+    "is_new": true
+   },
+   {
+    "rank": 15,
+    "pkg_name": "wxb0222eefb14669b7",
+    "name": "光头闯关快跑大作战",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/80ce0a056781ac3744a1e7a70e50f4a3",
+    "url": "https://sj.qq.com/appdetail/wxb0222eefb14669b7",
+    "is_new": true
+   },
+   {
+    "rank": 16,
+    "pkg_name": "wxf6f77aa36cbf4886",
+    "name": "消了个鸟",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/00092d9b0f635b50ab10c0fc366000d9",
+    "url": "https://sj.qq.com/appdetail/wxf6f77aa36cbf4886",
+    "is_new": true
+   },
+   {
+    "rank": 17,
+    "pkg_name": "wx2c9277bee61b0a55",
+    "name": "我是土地神",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/92b5735406dc89333423ece4c2129b77",
+    "url": "https://sj.qq.com/appdetail/wx2c9277bee61b0a55",
+    "is_new": true
+   },
+   {
+    "rank": 18,
+    "pkg_name": "wx3ed5fb47334600c3",
+    "name": "一念道长生",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/7e0e1c18d097d3a95b31a750b3817acc",
+    "url": "https://sj.qq.com/appdetail/wx3ed5fb47334600c3",
+    "is_new": true
+   },
+   {
+    "rank": 19,
+    "pkg_name": "wxb21f9cda791ef527",
+    "name": "桌面要有序",
+    "developer": null,
+    "icon": "https://yyb-minigame-cdn.myapp.com/logo/fe63783b83560f3ed0ea975261839a96",
+    "url": "https://sj.qq.com/appdetail/wxb21f9cda791ef527",
+    "is_new": true
+   }
+  ]
+ }
+}

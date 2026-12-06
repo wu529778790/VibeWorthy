@@ -93,7 +93,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "regions": [
   {
@@ -140,15 +141,15 @@
   "wxyx-douyin": "2026-09-08"
  },
  "health": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sources": {
    "charts": {
     "ok": true,
-    "items": 277
+    "items": 258
    },
    "arbitrage": {
     "ok": true,
-    "items": 8
+    "items": 9
    },
    "show_hn": {
     "ok": true,
@@ -156,7 +157,7 @@
    },
    "trustmrr": {
     "ok": true,
-    "items": 10
+    "items": 9
    },
    "indiehackers": {
     "ok": false,
@@ -164,7 +165,7 @@
    },
    "producthunt": {
     "ok": true,
-    "items": 4
+    "items": 0
    },
    "tips": {
     "ok": true
@@ -183,11 +184,11 @@
    },
    "db": {
     "ok": true,
-    "items": 2890
+    "items": 2870
    },
    "insights": {
     "ok": true,
-    "items": 1541
+    "items": 1543
    },
    "seo": {
     "ok": true,

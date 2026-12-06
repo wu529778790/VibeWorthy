@@ -1,0 +1,938 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1234266367",
+   "name": "iDrumTune Precision Drum Tuner",
+   "developer": "RT Sixty Ltd",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-05-31T19:20:02Z",
+   "age_days": 3475,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #78（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "鼓调音器 - iDrumTune Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iDrumTune Precision Drum Tuner"
+    },
+    "kr": {
+     "available": true,
+     "name": "iDrumTune Precision Drum Tuner"
+    },
+    "tw": {
+     "available": true,
+     "name": "iDrumTune Precision Drum Tuner"
+    },
+    "hk": {
+     "available": true,
+     "name": "iDrumTune Precision Drum Tuner"
+    },
+    "gb": {
+     "available": true,
+     "name": "iDrumTune Precision Drum Tuner"
+    },
+    "de": {
+     "available": true,
+     "name": "iDrumTune Precision Drum Tuner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "443321291",
+   "name": "CCW – Concealed Carry 50 State",
+   "developer": "Workman Consulting LLC",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-06-16T18:42:53Z",
+   "age_days": 5651,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "CCW – Concealed Carry 50 State"
+    },
+    "jp": {
+     "available": true,
+     "name": "CCW – Concealed Carry 50 State"
+    },
+    "kr": {
+     "available": true,
+     "name": "CCW – Concealed Carry 50 State"
+    },
+    "tw": {
+     "available": true,
+     "name": "CCW – Concealed Carry 50 State"
+    },
+    "hk": {
+     "available": true,
+     "name": "CCW – Concealed Carry 50 State"
+    },
+    "gb": {
+     "available": true,
+     "name": "CCW – Concealed Carry 50 State"
+    },
+    "de": {
+     "available": true,
+     "name": "CCW – Concealed Carry 50 State"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1343524838",
+   "name": "Waymo",
+   "developer": "Waymo LLC",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-12-05T08:00:00Z",
+   "age_days": 2557,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #69（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Waymo"
+    },
+    "de": {
+     "available": true,
+     "name": "Waymo"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6797929333",
+     "name": "Paxi - Compare and book rides",
+     "developer": "Passenger Labs LLC",
+     "releaseDate": "2026-08-12T07:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/paxi-compare-and-book-rides/id6797929333?uo=4",
+     "age_days": 115,
+     "name_overlap": 0
+    },
+    {
+     "id": "6754620049",
+     "name": "Hackney: Compare Rideshares",
+     "developer": "Hackney Carriage, LLC",
+     "releaseDate": "2026-02-28T08:00:00Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/hackney-compare-rideshares/id6754620049?uo=4",
+     "age_days": 280,
+     "name_overlap": 0
+    },
+    {
+     "id": "1150570978",
+     "name": "GetTransfer：境外接送机·包车",
+     "developer": "KG GLOBAL LIMITED",
+     "releaseDate": "2016-09-15T08:02:23Z",
+     "genre": "Travel",
+     "genre_id": "6003",
+     "url": "https://apps.apple.com/cn/app/gettransfer-%E5%A2%83%E5%A4%96%E6%8E%A5%E9%80%81%E6%9C%BA-%E5%8C%85%E8%BD%A6/id1150570978?uo=4",
+     "age_days": 3733,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Paxi - Compare and book rides、Hackney: Compare Rideshares、GetTransfer：境外接送机·包车",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6472232952",
+   "name": "Koupon: Promo Codes & Deals",
+   "developer": "Koupon Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-11-29T08:00:00Z",
+   "age_days": 1102,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Koupon: Vouchers & Discounts"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6751128151",
+     "name": "Cash Cart AI Coupon Finder",
+     "developer": "Superfime LLC",
+     "releaseDate": "2025-09-05T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/cash-cart-ai-coupon-finder/id6751128151?uo=4",
+     "age_days": 456,
+     "name_overlap": 0
+    },
+    {
+     "id": "962133447",
+     "name": "KCL: Shop Smarter, Save Money",
+     "developer": "Krazy Coupon Lady LLC",
+     "releaseDate": "2015-08-20T04:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/kcl-shop-smarter-save-money/id962133447?uo=4",
+     "age_days": 4125,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：Cash Cart AI Coupon Finder、KCL: Shop Smarter, Save Money",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "457954781",
+   "name": "Lowe's Home Improvement",
+   "developer": "Lowe's Companies, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-08-29T07:00:00Z",
+   "age_days": 5577,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #74（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6475334189",
+     "name": "VEVOR Home Improvement Tools",
+     "developer": "VEVOR STORE INC",
+     "releaseDate": "2024-06-21T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/vevor-home-improvement-tools/id6475334189?uo=4",
+     "age_days": 897,
+     "name_overlap": 2
+    },
+    {
+     "id": "477128284",
+     "name": "Etsy: Shop from Real People",
+     "developer": "Etsy, Inc.",
+     "releaseDate": "2011-11-16T16:40:25Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/etsy-shop-from-real-people/id477128284?uo=4",
+     "age_days": 5498,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：VEVOR Home Improvement Tools、Etsy: Shop from Real People",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T08:00:00Z",
+   "age_days": 5469,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #78（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Roku Remote (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6479988924",
+     "name": "Roku电视遥控器",
+     "developer": "Roqo LLC",
+     "releaseDate": "2024-07-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/roku%E7%94%B5%E8%A7%86%E9%81%A5%E6%8E%A7%E5%99%A8/id6479988924?uo=4",
+     "age_days": 858,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Roku电视遥控器",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "926252661",
+   "name": "Ring - Always Home",
+   "developer": "Ring.com",
+   "category": "Lifestyle",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-11-18T23:46:25-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ring - Always Home"
+    },
+    "de": {
+     "available": true,
+     "name": "Ring - Always Home"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1459289784",
+     "name": "Arlo Secure: Home Security",
+     "developer": "Arlo Technologies Inc.",
+     "releaseDate": "2019-09-04T07:00:00Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/arlo-secure-home-security/id1459289784?uo=4",
+     "age_days": 2649,
+     "name_overlap": 1
+    },
+    {
+     "id": "1193156184",
+     "name": "叮叮智能",
+     "developer": "LANCENS TECHNOLOGY INC.",
+     "releaseDate": "2017-08-28T18:31:53Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/%E5%8F%AE%E5%8F%AE%E6%99%BA%E8%83%BD/id1193156184?uo=4",
+     "age_days": 3386,
+     "name_overlap": 0
+    },
+    {
+     "id": "1110145103",
+     "name": "家庭",
+     "developer": "Apple",
+     "releaseDate": "2016-06-13T18:55:15Z",
+     "genre": "Lifestyle",
+     "genre_id": "6012",
+     "url": "https://apps.apple.com/cn/app/%E5%AE%B6%E5%BA%AD/id1110145103?uo=4",
+     "age_days": 3827,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Arlo Secure: Home Security、叮叮智能、家庭",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6776180188",
+   "name": "MultiShorts",
+   "developer": "Mu Shahil A Rashid",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-06-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "MultiShorts"
+    },
+    "jp": {
+     "available": true,
+     "name": "MultiShorts"
+    },
+    "kr": {
+     "available": true,
+     "name": "MultiShorts"
+    },
+    "tw": {
+     "available": true,
+     "name": "MultiShorts"
+    },
+    "hk": {
+     "available": true,
+     "name": "MultiShorts"
+    },
+    "gb": {
+     "available": true,
+     "name": "MultiShorts"
+    },
+    "de": {
+     "available": true,
+     "name": "MultiShorts"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6449206831",
+   "name": "Scoopz: Your People Your Video",
+   "developer": "Local AI, Inc.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-05-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1182474649",
+   "name": "Fetch: Earn Rewards Every Day",
+   "developer": "Fetch Rewards, LLC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-12-07T14:45:08-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "570060128",
+   "name": "Duolingo: Learn Languages",
+   "developer": "Duolingo",
+   "category": "Education",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-11-13T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #100（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "多邻国Duolingo英语日语法语"
+    },
+    "jp": {
+     "available": true,
+     "name": "Duolingo：英語、韓国語、中国語を学ぼう"
+    },
+    "kr": {
+     "available": true,
+     "name": "듀오링고(Duolingo): 언어 학습"
+    },
+    "tw": {
+     "available": true,
+     "name": "多鄰國 - 極速學外語"
+    },
+    "hk": {
+     "available": true,
+     "name": "多鄰國 - 極速學外語"
+    },
+    "gb": {
+     "available": true,
+     "name": "Duolingo: Language & Chess"
+    },
+    "de": {
+     "available": true,
+     "name": "Duolingo: Sprachen und Schach"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看NBA",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #75（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看NBA"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1468454200",
+   "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+   "developer": "Beijing Zhending Technology Co., Ltd.",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2019-07-03T21:25:53-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+    },
+    "kr": {
+     "available": true,
+     "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+    },
+    "tw": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "hk": {
+     "available": true,
+     "name": "番茄小说 - 热门短剧全本小说电子书阅读器"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/英国/德国",
+   "missing_regions": [
+    "us",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1659211813",
+   "name": "动森圈圈",
+   "developer": "Beijing Stardust Universal Technology Co., Ltd.",
+   "category": "参考资料",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2023-03-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Nook Circle - ACNH Guide"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Nook Circle - あつ森図鑑"
+    },
+    "kr": {
+     "available": true,
+     "name": "动森圈圈"
+    },
+    "tw": {
+     "available": true,
+     "name": "動森圈圈"
+    },
+    "hk": {
+     "available": true,
+     "name": "動森圈圈"
+    },
+    "gb": {
+     "available": true,
+     "name": "Nook Circle - ACNH Guide"
+    },
+    "de": {
+     "available": true,
+     "name": "动森圈圈"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752884601",
+   "name": "无限谷",
+   "developer": "路米尔",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #52（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

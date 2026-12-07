@@ -1,0 +1,970 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1447069492",
+   "name": "Dog Optics",
+   "developer": "Risbeck LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-12-20T14:44:04Z",
+   "age_days": 2908,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #16（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Dog Optics"
+    },
+    "jp": {
+     "available": true,
+     "name": "Dog Optics"
+    },
+    "kr": {
+     "available": true,
+     "name": "Dog Optics"
+    },
+    "tw": {
+     "available": true,
+     "name": "Dog Optics"
+    },
+    "hk": {
+     "available": true,
+     "name": "Dog Optics"
+    },
+    "gb": {
+     "available": true,
+     "name": "Dog Optics"
+    },
+    "de": {
+     "available": true,
+     "name": "Dog Optics"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1439881811",
+   "name": "RadarOmega: Doppler Radar App",
+   "developer": "SDS Weather LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-03-14T14:36:12Z",
+   "age_days": 2824,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #70（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "RadarOmega: Doppler Radar App"
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarOmega: Doppler Radar App"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarOmega: Doppler Radar App"
+    },
+    "tw": {
+     "available": true,
+     "name": "RadarOmega: Doppler Radar App"
+    },
+    "hk": {
+     "available": true,
+     "name": "RadarOmega: Doppler Radar App"
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarOmega: Doppler Radar App"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarOmega: Doppler Radar App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1581140954",
+   "name": "Noir - Dark Mode for Safari",
+   "developer": "Jeffrey Kuiken",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-09-20T07:00:00Z",
+   "age_days": 1903,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Noir - 为Safari添加深色模式"
+    },
+    "jp": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "kr": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "tw": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "hk": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "gb": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    },
+    "de": {
+     "available": true,
+     "name": "Noir - Dark Mode for Safari"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1536762482",
+   "name": "Spirit Talker ®",
+   "developer": "Spotted Ghosts",
+   "category": "Lifestyle",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-10-30T07:00:00Z",
+   "age_days": 2228,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "jp": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "kr": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "tw": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "hk": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "gb": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    },
+    "de": {
+     "available": true,
+     "name": "Spirit Talker ®"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "357421934",
+   "name": "PeakFinder",
+   "developer": "PeakFinder GmbH",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2010-03-12T08:00:00Z",
+   "age_days": 6113,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "jp": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "kr": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "tw": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "hk": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "gb": {
+     "available": true,
+     "name": "PeakFinder"
+    },
+    "de": {
+     "available": true,
+     "name": "PeakFinder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 473,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #56（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5941,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "556653197",
+   "name": "DICK’S Sporting Goods",
+   "developer": "Dick's Sporting Goods",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-09-13T07:00:00Z",
+   "age_days": 5197,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #63（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1139155460",
+     "name": "Gymshark: Shop Black Friday",
+     "developer": "Gymshark Ltd",
+     "releaseDate": "2022-05-18T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/gymshark-shop-black-friday/id1139155460?uo=4",
+     "age_days": 1663,
+     "name_overlap": 0
+    },
+    {
+     "id": "966758561",
+     "name": "GOAT – 全球正品风尚平台",
+     "developer": "1661, Inc.",
+     "releaseDate": "2015-05-30T04:53:33Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/goat-%E5%85%A8%E7%90%83%E6%AD%A3%E5%93%81%E9%A3%8E%E5%B0%9A%E5%B9%B3%E5%8F%B0/id966758561?uo=4",
+     "age_days": 4208,
+     "name_overlap": 0
+    },
+    {
+     "id": "881599819",
+     "name": "StockX：运动鞋和服饰",
+     "developer": "StockX LLC",
+     "releaseDate": "2014-06-06T02:57:27Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/stockx-%E8%BF%90%E5%8A%A8%E9%9E%8B%E5%92%8C%E6%9C%8D%E9%A5%B0/id881599819?uo=4",
+     "age_days": 4566,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Gymshark: Shop Black Friday、GOAT – 全球正品风尚平台、StockX：运动鞋和服饰",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760536822",
+   "name": "Health100",
+   "developer": "Health100 LLC",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-07-01T07:00:00Z",
+   "age_days": 158,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #71（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T00:41:45-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6789536856",
+     "name": "Showtime：剧集与电影追踪",
+     "developer": "SAN JUNIPERO",
+     "releaseDate": "2026-07-22T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/showtime-%E5%89%A7%E9%9B%86%E4%B8%8E%E7%94%B5%E5%BD%B1%E8%BF%BD%E8%B8%AA/id6789536856?uo=4",
+     "age_days": 137,
+     "name_overlap": 0
+    },
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1174,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2104,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Showtime：剧集与电影追踪、Discover Streaming Originals、CBS",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670251421",
+   "name": "Quince: Luxury Essentials",
+   "developer": "Lastbrand Inc",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-03-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Quince: Luxury Essentials"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5199,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "436491861",
+   "name": "Domino's Pizza USA",
+   "developer": "Domino's Pizza LLC",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-06-07T17:37:24-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1117081050",
+     "name": "Domino's Pizza Caribbean",
+     "developer": "Domino's Pizza, Inc.",
+     "releaseDate": "2026-10-13T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-caribbean/id1117081050?uo=4",
+     "age_days": 54,
+     "name_overlap": 3
+    },
+    {
+     "id": "1117102350",
+     "name": "Domino's Pizza Guam",
+     "developer": "Domino's Pizza, Inc.",
+     "releaseDate": "2026-10-13T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-guam/id1117102350?uo=4",
+     "age_days": 54,
+     "name_overlap": 3
+    },
+    {
+     "id": "1609304973",
+     "name": "Domino's Pizza Mauritius",
+     "developer": "Domino's Pizza, Inc.",
+     "releaseDate": "2026-10-13T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-mauritius/id1609304973?uo=4",
+     "age_days": 54,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Domino's Pizza Caribbean、Domino's Pizza Guam、Domino's Pizza Mauritius",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 174,
+     "name_overlap": 1
+    },
+    {
+     "id": "6761990656",
+     "name": "FastDrama: Stream Short Dramas",
+     "developer": "NSI INTERNET SERVIS HIZMETLERI BILGISAYAR ELEKTRONIK ITHALAT IHRACAT TICARET LTD STI",
+     "releaseDate": "2026-05-11T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/fastdrama-stream-short-dramas/id6761990656?uo=4",
+     "age_days": 209,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503421271",
+     "name": "Vigloo - Premier Short Dramas",
+     "developer": "Spoonlabs, Inc.",
+     "releaseDate": "2024-06-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
+     "age_days": 889,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box、FastDrama: Stream Short Dramas、Vigloo - Premier Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "534174796",
+   "name": "起点读书-看小说听书的阅读神器",
+   "developer": "起点中文网",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-08-22T10:19:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "kr": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "tw": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "hk": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "gb": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "de": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6828383349",
+   "name": "DuoFridge",
+   "developer": "Bigear Company Co., Ltd.",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-08T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #77（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "kr": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "tw": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "hk": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "gb": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "de": {
+     "available": true,
+     "name": "DuoFridge"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "519411018",
+   "name": "iGuzheng - 爱古筝",
+   "developer": "Supertintin Co., Ltd",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-04-23T08:27:29-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #79（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "kr": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "tw": {
+     "available": true,
+     "name": "iGuzheng - 愛古箏"
+    },
+    "hk": {
+     "available": true,
+     "name": "iGuzheng - 愛古箏"
+    },
+    "gb": {
+     "available": true,
+     "name": "iGuzheng"
+    },
+    "de": {
+     "available": true,
+     "name": "iGuzheng"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,873 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6579,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #64（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "317809458",
+   "name": "LiveATC Air Radio",
+   "developer": "Dave Pascoe",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-06-09T21:22:59Z",
+   "age_days": 6390,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #68（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "jp": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "kr": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "tw": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "hk": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "gb": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "de": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752807769",
+   "name": "DJ Rehab Mashups & Remixes",
+   "developer": "Brian McCoy",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2025-09-20T07:00:00Z",
+   "age_days": 443,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "DJ Rehab Mashups & Remixes"
+    },
+    "jp": {
+     "available": true,
+     "name": "DJ Rehab Mashups & Remixes"
+    },
+    "kr": {
+     "available": true,
+     "name": "DJ Rehab Mashups & Remixes"
+    },
+    "tw": {
+     "available": true,
+     "name": "DJ Rehab Mashups & Remixes"
+    },
+    "hk": {
+     "available": true,
+     "name": "DJ Rehab Mashups & Remixes"
+    },
+    "gb": {
+     "available": true,
+     "name": "DJ Rehab Mashups & Remixes"
+    },
+    "de": {
+     "available": true,
+     "name": "DJ Rehab Mashups & Remixes"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6777792345",
+   "name": "Blueprint 4-Track",
+   "developer": "MAX B HELGEMO",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-07-17T07:00:00Z",
+   "age_days": 143,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "jp": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "de": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 4018,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心脏和活动监测器"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "289894882",
+   "name": "White Noise",
+   "developer": "TMSOFT",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-01-31T08:00:00Z",
+   "age_days": 2867,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "jp": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "kr": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "tw": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "hk": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "gb": {
+     "available": true,
+     "name": "White Noise"
+    },
+    "de": {
+     "available": true,
+     "name": "White Noise"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6447090616",
+   "name": "Whisper Notes - Speech to Text",
+   "developer": "SmashMelon LLC",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-04-04T07:00:00Z",
+   "age_days": 1343,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Whisper Notes - 离线AI语音识别转录成文字"
+    },
+    "jp": {
+     "available": true,
+     "name": "Whisper Notes - オフライン音声文字起こし"
+    },
+    "kr": {
+     "available": true,
+     "name": "Whisper Notes - 오프라인 AI 음성 인식"
+    },
+    "tw": {
+     "available": true,
+     "name": "Whisper Notes: 逐字稿語音筆記、AI錄音轉文字"
+    },
+    "hk": {
+     "available": true,
+     "name": "Whisper Notes: 逐字稿語音筆記、AI錄音轉文字"
+    },
+    "gb": {
+     "available": true,
+     "name": "Whisper Notes - Speech to Text"
+    },
+    "de": {
+     "available": true,
+     "name": "Whisper Notes: Sprache zu Text"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "601159497",
+   "name": "ecMobile",
+   "developer": "e-Courier, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-02-16T00:22:27Z",
+   "age_days": 5043,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6468574606",
+     "name": "EC Mobile as a Service",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2023-10-13T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile-as-a-service/id6468574606?uo=4",
+     "age_days": 1151,
+     "name_overlap": 0
+    },
+    {
+     "id": "1589220941",
+     "name": "EC Mobile",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2021-10-08T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile/id1589220941?uo=4",
+     "age_days": 1886,
+     "name_overlap": 0
+    },
+    {
+     "id": "1125311603",
+     "name": "Bizpower多用户商城系统",
+     "developer": "Tianjin Netcity Networking Limited",
+     "releaseDate": "2016-06-22T21:47:13Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/bizpower%E5%A4%9A%E7%94%A8%E6%88%B7%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F/id1125311603?uo=4",
+     "age_days": 3820,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：EC Mobile as a Service、EC Mobile、Bizpower多用户商城系统",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1043837948",
+   "name": "Oura",
+   "developer": "Oura Health Oy",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-01-14T09:49:12Z",
+   "age_days": 3980,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #60（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Oura"
+    },
+    "jp": {
+     "available": true,
+     "name": "Oura"
+    },
+    "kr": {
+     "available": true,
+     "name": "Oura"
+    },
+    "tw": {
+     "available": true,
+     "name": "Oura"
+    },
+    "hk": {
+     "available": true,
+     "name": "Oura"
+    },
+    "gb": {
+     "available": true,
+     "name": "Oura"
+    },
+    "de": {
+     "available": true,
+     "name": "Oura"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T01:14:14-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #67（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2448,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2524,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3654,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6479529917",
+   "name": "BitePal: Food Calorie Tracker",
+   "developer": "Reface Lithuania UAB",
+   "category": "Health & Fitness",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-06-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #72（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Fasting Tracker App: BitePal"
+    },
+    "jp": {
+     "available": true,
+     "name": "BitePal: ダイエット・AIカロリー計算・食事記録"
+    },
+    "kr": {
+     "available": true,
+     "name": "BitePal: AI Food Macro Tracker"
+    },
+    "tw": {
+     "available": true,
+     "name": "BitePal: Nutrition Tracker App"
+    },
+    "hk": {
+     "available": true,
+     "name": "BitePal: Nutrition Tracker App"
+    },
+    "gb": {
+     "available": true,
+     "name": "BitePal: AI Calorie Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "BitePal: KI-Kalorienzähler App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "417356701",
+   "name": "Talking John Dog",
+   "developer": "Kaufcom GmbH",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-02-07T15:38:10-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "会说话的约翰狗"
+    },
+    "jp": {
+     "available": true,
+     "name": "トーキング・ジョン・ドッグ"
+    },
+    "kr": {
+     "available": true,
+     "name": "말하는 존 도그"
+    },
+    "tw": {
+     "available": true,
+     "name": "會說話的約翰狗"
+    },
+    "hk": {
+     "available": true,
+     "name": "會說話的約翰狗"
+    },
+    "gb": {
+     "available": true,
+     "name": "Talking John Dog"
+    },
+    "de": {
+     "available": true,
+     "name": "Sprechender John Dog"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "897446215",
+   "name": "Canva: AI Video & Photo Editor",
+   "developer": "Canva",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-10-15T03:23:37-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Canva可画-AI辅助社媒图片海报一键制作设计工具"
+    },
+    "jp": {
+     "available": true,
+     "name": "Canva(キャンバ): 画像・動画編集 & AIデザイン"
+    },
+    "kr": {
+     "available": true,
+     "name": "Canva(캔바): 디자인, 사진편집, 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Canva: AI設計與創作、照片 編輯、影片 編輯"
+    },
+    "hk": {
+     "available": true,
+     "name": "Canva: AI設計與創作、照片 編輯、影片 編輯"
+    },
+    "gb": {
+     "available": true,
+     "name": "Canva: AI Video & Photo Editor"
+    },
+    "de": {
+     "available": true,
+     "name": "Canva: KI-Foto- & Video-Editor"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "developer": "ReciMe Pty Ltd",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2021-11-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cookbook Plan Recipe Organizer"
+    },
+    "jp": {
+     "available": true,
+     "name": "料理レシピ記録・献立カレンダー・買い物リスト: ReciMe"
+    },
+    "kr": {
+     "available": true,
+     "name": "레시피 저장 & Meal Planner: ReciMe"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cook Book Organizer. Meal Plan"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReciMe: Recipes & Meal Planner"
+    },
+    "de": {
+     "available": true,
+     "name": "ReciMe: Rezepte & Essensplaner"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-08-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "de": {
+     "available": true,
+     "name": "Zoom Workplace"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

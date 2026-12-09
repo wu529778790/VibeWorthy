@@ -1,0 +1,971 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6823045499",
+   "name": "IvyPod",
+   "developer": "Jeremy Siegel",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": true,
+   "score": 8,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-11-06T08:00:00Z",
+   "age_days": 32,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #15（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "hk": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "gb": {
+     "available": true,
+     "name": "IvyPod"
+    },
+    "de": {
+     "available": true,
+     "name": "IvyPod"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6764757127",
+     "name": "SepiaPod - 复古音乐播放器",
+     "developer": "Kazuki Awasawa",
+     "releaseDate": "2026-05-05T07:00:00Z",
+     "genre": "Music",
+     "genre_id": "6011",
+     "url": "https://apps.apple.com/cn/app/sepiapod-%E5%A4%8D%E5%8F%A4%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8/id6764757127?uo=4",
+     "age_days": 217,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：SepiaPod - 复古音乐播放器",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1660909501",
+   "name": "Ascension: Catholic Bible",
+   "developer": "Ascension Publishing Group, LLC",
+   "category": "Reference",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-06-25T07:00:00Z",
+   "age_days": 1262,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Ascension: Catholic Bible"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ascension: Catholic Bible"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ascension: Catholic Bible"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ascension: Catholic Bible"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ascension: Catholic Bible"
+    },
+    "de": {
+     "available": true,
+     "name": "Ascension: Catholic Bible"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1573298413",
+     "name": "Amen: Catholic Bible & Prayers",
+     "developer": "Augustine Institute, Inc.",
+     "releaseDate": "2021-10-06T07:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/amen-catholic-bible-prayers/id1573298413?uo=4",
+     "age_days": 1889,
+     "name_overlap": 2
+    },
+    {
+     "id": "1538354888",
+     "name": "Filament Bible | Chosen Verse",
+     "developer": "Michal Cilindz",
+     "releaseDate": "2020-11-24T08:00:00Z",
+     "genre": "Reference",
+     "genre_id": "6006",
+     "url": "https://apps.apple.com/cn/app/filament-bible-chosen-verse/id1538354888?uo=4",
+     "age_days": 2205,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Amen: Catholic Bible & Prayers、Filament Bible | Chosen Verse",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "459313476",
+   "name": "Tenuto",
+   "developer": "musictheory.net",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-08-30T20:12:52Z",
+   "age_days": 5579,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #68（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tenuto"
+    },
+    "de": {
+     "available": true,
+     "name": "Tenuto"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482303584",
+   "name": "PDG PROmote 2027+",
+   "developer": "ForceReadiness.com",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-11-23T03:09:45Z",
+   "age_days": 5495,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    },
+    "kr": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    },
+    "de": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762496327",
+     "name": "WAPS PDG AFH1 2027 - SSgt TSgt",
+     "developer": "Raymond Rothwell",
+     "releaseDate": "2026-04-22T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/waps-pdg-afh1-2027-ssgt-tsgt/id6762496327?uo=4",
+     "age_days": 230,
+     "name_overlap": 2
+    },
+    {
+     "id": "6451348343",
+     "name": "Promotion Ready - Air Force",
+     "developer": "Momentum Apps, LLC",
+     "releaseDate": "2023-08-11T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/promotion-ready-air-force/id6451348343?uo=4",
+     "age_days": 1215,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WAPS PDG AFH1 2027 - SSgt TSgt、Promotion Ready - Air Force",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1371288324",
+   "name": "HamStudy.org",
+   "developer": "Signal Stuff",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-05-10T11:27:08Z",
+   "age_days": 3134,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "jp": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "kr": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "tw": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "hk": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "gb": {
+     "available": true,
+     "name": "HamStudy.org"
+    },
+    "de": {
+     "available": true,
+     "name": "HamStudy.org"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1824,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5705,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "932493382",
+   "name": "Revolut: send, spend, and save",
+   "developer": "Revolut Ltd",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 7,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-03-01T14:54:14Z",
+   "age_days": 4300,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #12（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Revolut"
+    },
+    "kr": {
+     "available": true,
+     "name": "Revolut: send, spend, and save"
+    },
+    "tw": {
+     "available": true,
+     "name": "Revolut: send, spend, and save"
+    },
+    "hk": {
+     "available": true,
+     "name": "Revolut: send, spend, and save"
+    },
+    "gb": {
+     "available": true,
+     "name": "Revolut — Mobile Finance"
+    },
+    "de": {
+     "available": true,
+     "name": "Revolut — Mehr als eine Bank"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5430,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #79（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4134,
+     "name_overlap": 2
+    },
+    {
+     "id": "808796222",
+     "name": "EatSure Food Delivery",
+     "developer": "Rebel Marketplace India Private Limited",
+     "releaseDate": "2014-02-15T00:11:09Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/eatsure-food-delivery/id808796222?uo=4",
+     "age_days": 4680,
+     "name_overlap": 2
+    },
+    {
+     "id": "302920553",
+     "name": "Grubhub: Food Delivery",
+     "developer": "GrubHub.com",
+     "releaseDate": "2009-02-04T03:37:30Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/grubhub-food-delivery/id302920553?uo=4",
+     "age_days": 6517,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、EatSure Food Delivery、Grubhub: Food Delivery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "836215269",
+   "name": "Chime® – Mobile Banking",
+   "developer": "Chime Financial, Inc.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2014-03-16T05:21:25Z",
+   "age_days": 4650,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "284847138",
+     "name": "Bank of America Mobile Banking",
+     "developer": "Bank of America",
+     "releaseDate": "2019-02-01T08:00:00Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/bank-of-america-mobile-banking/id284847138?uo=4",
+     "age_days": 2867,
+     "name_overlap": 1
+    },
+    {
+     "id": "1052238659",
+     "name": "Monzo Bank - Mobile Banking",
+     "developer": "Monzo Bank Limited",
+     "releaseDate": "2016-02-04T15:43:22Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/monzo-bank-mobile-banking/id1052238659?uo=4",
+     "age_days": 3960,
+     "name_overlap": 1
+    },
+    {
+     "id": "1160481993",
+     "name": "Apple 钱包",
+     "developer": "Apple",
+     "releaseDate": "2019-03-26T04:22:47Z",
+     "genre": "Finance",
+     "genre_id": "6015",
+     "url": "https://apps.apple.com/cn/app/apple-%E9%92%B1%E5%8C%85/id1160481993?uo=4",
+     "age_days": 2815,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Bank of America Mobile Banking、Monzo Bank - Mobile Banking、Apple 钱包",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T21:48:58Z",
+   "age_days": 5471,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1663,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2234,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2985,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6567,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6474233312",
+   "name": "Kimi",
+   "developer": "Moonshot AI",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-01-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kimi - Your Personal AI Agent"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kimi - あなた専用のAIエージェント"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kimi"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kimi - Your Personal AI Agent"
+    },
+    "de": {
+     "available": true,
+     "name": "Kimi"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752319887",
+   "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊",
+   "developer": "莉 李",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "kr": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "tw": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "hk": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "gb": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "de": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6738342400",
+   "name": "Tampermonkey",
+   "developer": "Jan Biniok",
+   "category": "效率",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-11-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "kr": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "tw": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "hk": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "gb": {
+     "available": true,
+     "name": "Tampermonkey"
+    },
+    "de": {
+     "available": true,
+     "name": "Tampermonkey"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

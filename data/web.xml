@@ -1,22 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>VibeWorthy · Web 动态（2026-12-09）</title>
+    <title>VibeWorthy · Web 动态（2026-12-10）</title>
     <link>https://vibeworthy.shenzjd.com/</link>
     <description>Indie Hackers 自报收入新面孔、Product Hunt 新发布（非验证信号）与抖音小游戏月榜</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:46:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:58:25 GMT</lastBuildDate>
     <item>
-      <title>🚀 Exaflop by Luminal（Product Hunt）</title>
-      <link>https://www.producthunt.com/products/exaflop-by-luminal</link>
-      <guid isPermaLink="false">producthunt:1349157:2026-12-09</guid>
-      <pubDate>Tue, 08 Dec 2026 04:56:14 GMT</pubDate>
-      <description>Launch a swarm of coding agents that check their work.</description>
+      <title>🚀 AI Search Console by Writesonic（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/writesonic-2</link>
+      <guid isPermaLink="false">producthunt:1353406:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:01:27 GMT</pubDate>
+      <description>Search Console for ChatGPT: from mention to conversion</description>
+    </item>
+    <item>
+      <title>🚀 Programmable Tooltip for Mac（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/programmable-tooltip-for-mac</link>
+      <guid isPermaLink="false">producthunt:1353201:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 02:41:47 GMT</pubDate>
+      <description>Select text and instantly run any custom action you created</description>
+    </item>
+    <item>
+      <title>🚀 Dicta（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/dicta-2</link>
+      <guid isPermaLink="false">producthunt:1353028:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 22:36:49 GMT</pubDate>
+      <description>Local dictation with voice triggers for custom actions</description>
+    </item>
+    <item>
+      <title>🚀 camelRun by camelAI（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/camelai</link>
+      <guid isPermaLink="false">producthunt:1352983:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 21:47:37 GMT</pubDate>
+      <description>Spin up reliable AI agents fast. Any model. $0 when idle.</description>
+    </item>
+    <item>
+      <title>🚀 Tavus PAL Portal（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/tavus</link>
+      <guid isPermaLink="false">producthunt:1352678:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 17:58:32 GMT</pubDate>
+      <description>In-person AI kiosk that talks, listens and takes orders</description>
+    </item>
+    <item>
+      <title>🚀 Gemini Minis（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/g-suite-2</link>
+      <guid isPermaLink="false">producthunt:1352652:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 17:41:08 GMT</pubDate>
+      <description>An agent model built for privacy and teamwork</description>
+    </item>
+    <item>
+      <title>🚀 Paranormal Activity Monitor（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/paranormal-activity-monitor</link>
+      <guid isPermaLink="false">producthunt:1352607:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 17:08:37 GMT</pubDate>
+      <description>Kill what your agent left running on your Mac.</description>
+    </item>
+    <item>
+      <title>🚀 Ideogram 4.6 Dev（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/ideogram</link>
+      <guid isPermaLink="false">producthunt:1352597:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 17:01:27 GMT</pubDate>
+      <description>Open-weights image editing model you can run on 24 GB</description>
+    </item>
+    <item>
+      <title>🚀 Encore（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/encore-3</link>
+      <guid isPermaLink="false">producthunt:1352551:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 16:35:46 GMT</pubDate>
+      <description>Let your agent ship to production in your own cloud</description>
+    </item>
+    <item>
+      <title>🚀 SendMQ（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/sendmq</link>
+      <guid isPermaLink="false">producthunt:1352505:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 16:10:05 GMT</pubDate>
+      <description>One API for background jobs and webhooks</description>
+    </item>
+    <item>
+      <title>🚀 baton（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/baton-10</link>
+      <guid isPermaLink="false">producthunt:1352336:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 14:33:37 GMT</pubDate>
+      <description>Keep coding when one Claude subscription runs out</description>
+    </item>
+    <item>
+      <title>🚀 Recap（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/recap-10</link>
+      <guid isPermaLink="false">producthunt:1352288:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 14:12:01 GMT</pubDate>
+      <description>Open-source session replay that runs in your own Supabase</description>
+    </item>
+    <item>
+      <title>🚀 Laminary（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/laminary</link>
+      <guid isPermaLink="false">producthunt:1352275:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 14:08:48 GMT</pubDate>
+      <description>Each team's AI sees pending, in progress, and complete code</description>
+    </item>
+    <item>
+      <title>🚀 Dotmail by OpenAI（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/openai</link>
+      <guid isPermaLink="false">producthunt:1351922:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 10:31:35 GMT</pubDate>
+      <description>Give your ChatGPT agent its own email address</description>
+    </item>
+    <item>
+      <title>🚀 MiniMax Code（Product Hunt）</title>
+      <link>https://www.producthunt.com/products/minimax</link>
+      <guid isPermaLink="false">producthunt:1351803:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 09:31:03 GMT</pubDate>
+      <description>Coding harness and desktop agent built for token efficiency</description>
     </item>
     <item>
       <title>🔍 抖音热词上榜 1 条游戏相关</title>
       <link>https://www.iesdouyin.com/</link>
-      <guid isPermaLink="false">hotwords:2026-12-09</guid>
+      <guid isPermaLink="false">hotwords:2026-12-10</guid>
       <description>游戏/小游戏相关：虞书欣通关破局云初令（选题风向参考）</description>
     </item>
   </channel>

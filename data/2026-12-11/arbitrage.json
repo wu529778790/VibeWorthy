@@ -1,0 +1,945 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6763737180",
+   "name": "YoungPhoto - Aesthetic Camera",
+   "developer": "Seungyun Kim",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-06-26T07:00:00Z",
+   "age_days": 168,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #51（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "YoungPhoto - 氛围感构图相机"
+    },
+    "jp": {
+     "available": true,
+     "name": "YoungPhoto - エモい構図カメラ"
+    },
+    "kr": {
+     "available": true,
+     "name": "영뽀또 - 감성 구도 카메라"
+    },
+    "tw": {
+     "available": true,
+     "name": "YoungPhoto - 質感構圖相機"
+    },
+    "hk": {
+     "available": true,
+     "name": "YoungPhoto - 質感構圖相機"
+    },
+    "gb": {
+     "available": true,
+     "name": "YoungPhoto - Aesthetic Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "YoungPhoto - Aesthetic Camera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4421,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #75（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "650684932",
+   "name": "OBD Fusion",
+   "developer": "OCTech, LLC",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2013-06-02T02:31:24Z",
+   "age_days": 4940,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #76（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "jp": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "kr": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "tw": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "hk": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "gb": {
+     "available": true,
+     "name": "OBD Fusion"
+    },
+    "de": {
+     "available": true,
+     "name": "OBD Fusion"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6447090616",
+   "name": "Whisper Notes - Speech to Text",
+   "developer": "SmashMelon LLC",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-04-04T07:00:00Z",
+   "age_days": 1347,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #78（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Whisper Notes - 离线AI语音识别转录成文字"
+    },
+    "jp": {
+     "available": true,
+     "name": "Whisper Notes - オフライン音声文字起こし"
+    },
+    "kr": {
+     "available": true,
+     "name": "Whisper Notes - 오프라인 AI 음성 인식"
+    },
+    "tw": {
+     "available": true,
+     "name": "Whisper Notes: 逐字稿語音筆記、AI錄音轉文字"
+    },
+    "hk": {
+     "available": true,
+     "name": "Whisper Notes: 逐字稿語音筆記、AI錄音轉文字"
+    },
+    "gb": {
+     "available": true,
+     "name": "Whisper Notes - Speech to Text"
+    },
+    "de": {
+     "available": true,
+     "name": "Whisper Notes: Sprache zu Text"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1449893235",
+   "name": "Earthquake Network",
+   "developer": "Futura Innovation SRL",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-06-05T12:39:10Z",
+   "age_days": 2745,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #92（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "jp": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "kr": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "tw": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "hk": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "gb": {
+     "available": true,
+     "name": "Earthquake Network"
+    },
+    "de": {
+     "available": true,
+     "name": "Earthquake Network"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1633243177",
+   "name": "Ableton Note",
+   "developer": "Ableton AG",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2022-10-18T07:00:00Z",
+   "age_days": 1515,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "jp": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "kr": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "tw": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "hk": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "gb": {
+     "available": true,
+     "name": "Ableton Note"
+    },
+    "de": {
+     "available": true,
+     "name": "Ableton Note"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2859,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739154126",
+     "name": "WeatherFront - Radar & Models",
+     "developer": "WeatherFront LLC",
+     "releaseDate": "2025-05-03T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherfront-radar-models/id6739154126?uo=4",
+     "age_days": 587,
+     "name_overlap": 0
+    },
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 700,
+     "name_overlap": 0
+    },
+    {
+     "id": "1644911162",
+     "name": "天气雷达 · Weather Radar",
+     "developer": "Aviator Assistant LLC",
+     "releaseDate": "2023-05-23T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E6%B0%94%E9%9B%B7%E8%BE%BE-weather-radar/id1644911162?uo=4",
+     "age_days": 1298,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WeatherFront - Radar & Models、MyRadar Live NWS Weather Radar、天气雷达 · Weather Radar",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6803276000",
+   "name": "Claude Duet by Anthropic",
+   "developer": "Anthropic PBC",
+   "category": "Productivity",
+   "is_game": null,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-10-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #4（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Claude Duet by Anthropic"
+    },
+    "kr": {
+     "available": true,
+     "name": "Claude Duet by Anthropic"
+    },
+    "tw": {
+     "available": true,
+     "name": "Claude Duet by Anthropic"
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6737597349",
+     "name": "DeepSeek - AI 智能助手",
+     "developer": "杭州深度求索人工智能基础技术研究有限公司",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Productivity",
+     "genre_id": "6007",
+     "url": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349?uo=4",
+     "age_days": 700,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/香港/英国/德国；国区疑似同类：DeepSeek - AI 智能助手",
+   "missing_regions": [
+    "cn",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6745274862",
+   "name": "DealSeek: Coupons & Discounts",
+   "developer": "DealSeek LLC",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-06-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DealSeek：クーポン＆割引"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "DealSeek: Coupons & Discounts"
+    },
+    "de": {
+     "available": true,
+     "name": "DealSeek: Gutscheine & Rabatte"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1613691426",
+     "name": "Dealo - Deals & Coupons",
+     "developer": "Worklet SRL",
+     "releaseDate": "2022-03-15T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dealo-deals-coupons/id1613691426?uo=4",
+     "age_days": 1732,
+     "name_overlap": 1
+    },
+    {
+     "id": "1272023223",
+     "name": "Vipon - Deals & Coupons",
+     "developer": "AMZTRACKER.COM LIMITED",
+     "releaseDate": "2017-08-25T02:07:26Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/vipon-deals-coupons/id1272023223?uo=4",
+     "age_days": 3395,
+     "name_overlap": 1
+    },
+    {
+     "id": "584632814",
+     "name": "Slickdeals: Deals & Discounts",
+     "developer": "Slickdeals, LLC",
+     "releaseDate": "2012-12-15T14:15:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/slickdeals-deals-discounts/id584632814?uo=4",
+     "age_days": 5108,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国/台湾/香港；国区疑似同类：Dealo - Deals & Coupons、Vipon - Deals & Coupons、Slickdeals: Deals & Discounts",
+   "missing_regions": [
+    "cn",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6768593043",
+   "name": "BlinkDrama - HD Short Dramas",
+   "developer": "Atlas Ventures Culture & Technology Limited",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "BlinkDrama - オリジナル高画質ショートドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "BlinkDrama - 오리지널 고화질 숏드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "BlinkDrama - 原創高清短劇"
+    },
+    "hk": {
+     "available": true,
+     "name": "BlinkDrama - 原創高清短劇"
+    },
+    "gb": {
+     "available": true,
+     "name": "BlinkDrama - HD Short Dramas"
+    },
+    "de": {
+     "available": true,
+     "name": "BlinkDrama - HD-Kurzdramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6768240254",
+     "name": "FreeDrama: Watch Short Stories",
+     "developer": "Kuku Technologies Limited",
+     "releaseDate": "2026-09-01T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/freedrama-watch-short-stories/id6768240254?uo=4",
+     "age_days": 101,
+     "name_overlap": 1
+    },
+    {
+     "id": "6761335845",
+     "name": "DramaTok - Drama Reels",
+     "developer": "IgKnight Technologies Ltd",
+     "releaseDate": "2026-06-25T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramatok-drama-reels/id6761335845?uo=4",
+     "age_days": 169,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：FreeDrama: Watch Short Stories、DramaTok - Drama Reels",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T00:05:36-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478868302",
+     "name": "AI Video - AI 视频创作大师",
+     "developer": "HUBX",
+     "releaseDate": "2026-10-30T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai-video-ai-%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%A4%A7%E5%B8%88/id6478868302?uo=4",
+     "age_days": 42,
+     "name_overlap": 3
+    },
+    {
+     "id": "6755663968",
+     "name": "MaybeReal – AI Photo Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-video/id6755663968?uo=4",
+     "age_days": 356,
+     "name_overlap": 2
+    },
+    {
+     "id": "6775953856",
+     "name": "AI水果视频生成器",
+     "developer": "Maurice Dann",
+     "releaseDate": "2026-06-22T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai%E6%B0%B4%E6%9E%9C%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E5%99%A8/id6775953856?uo=4",
+     "age_days": 172,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：AI Video - AI 视频创作大师、MaybeReal – AI Photo Video、AI水果视频生成器",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1510944943",
+   "name": "Cleanup: Phone Storage Cleaner",
+   "developer": "CODEWAY TECHNOLOGIES - FZCO",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-12-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Cleanup：手机存储空间清理工具"
+    },
+    "jp": {
+     "available": true,
+     "name": "Cleanup：スマホ写真をかんたん整理！"
+    },
+    "kr": {
+     "available": true,
+     "name": "Cleanup: 핸드폰 저장 공간 정리"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cleanup: 手机存储清理大师"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cleanup: 手机存储清理大师"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cleanup: Clean Storage Space"
+    },
+    "de": {
+     "available": true,
+     "name": "Cleanup: Speicher-Reiniger"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "787130974",
+   "name": "咪咕视频-上咪咕看NBA",
+   "developer": "咪咕视讯科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-01-15T11:01:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "咪咕视频-看亚洲杯足球直播"
+    },
+    "de": {
+     "available": true,
+     "name": "咪咕视频-上咪咕看NBA"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6744356917",
+   "name": "开局五个亿-超现实模拟经营真人互动影游",
+   "developer": "TIANJIN KUNYU TECHNOLOGY CO LTD",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-08-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #83（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "kr": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "tw": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "hk": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "gb": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    },
+    "de": {
+     "available": true,
+     "name": "开局五个亿-超现实模拟经营真人互动影游"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6472380172",
+   "name": "Kino - Pro Video Camera",
+   "developer": "Lux Optics Incorporated",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2024-05-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #95（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Kino - プロ用ビデオカメラ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Kino - 프로페셔널 비디오 카메라"
+    },
+    "tw": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "hk": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "gb": {
+     "available": true,
+     "name": "Kino - Pro Video Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "Kino - Pro Videokamera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

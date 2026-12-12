@@ -1,0 +1,949 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1828,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "339407922",
+   "name": "iBend Pipe",
+   "developer": "Francisco Alcala",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-11-16T22:52:49Z",
+   "age_days": 6234,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "jp": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "kr": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "tw": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "hk": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "gb": {
+     "available": true,
+     "name": "iBend Pipe"
+    },
+    "de": {
+     "available": true,
+     "name": "iBend Pipe"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1256027729",
+   "name": "Bath & Body Works | B&BW",
+   "developer": "Bath & Body Works Brand Management, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2017-08-29T17:44:20Z",
+   "age_days": 3391,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "624639017",
+     "name": "ZALORA-Online Fashion Shopping",
+     "developer": "Zalora South East Asia Pte Ltd.",
+     "releaseDate": "2014-08-27T09:51:47Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zalora-online-fashion-shopping/id624639017?uo=4",
+     "age_days": 4490,
+     "name_overlap": 0
+    },
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5204,
+     "name_overlap": 0
+    },
+    {
+     "id": "383915209",
+     "name": "Hollister Co.",
+     "developer": "Abercrombie & Fitch",
+     "releaseDate": "2010-07-30T18:13:20Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/hollister-co/id383915209?uo=4",
+     "age_days": 5978,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：ZALORA-Online Fashion Shopping、ZARA、Hollister Co.",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "589653414",
+   "name": "7-Eleven: Rewards & Shopping",
+   "developer": "7-Eleven, Inc.",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-01-20T05:21:09Z",
+   "age_days": 5074,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "758103884",
+     "name": "foodpanda: 美食和生鲜杂货",
+     "developer": "Foodpanda",
+     "releaseDate": "2013-11-25T18:13:11Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/foodpanda-%E7%BE%8E%E9%A3%9F%E5%92%8C%E7%94%9F%E9%B2%9C%E6%9D%82%E8%B4%A7/id758103884?uo=4",
+     "age_days": 4764,
+     "name_overlap": 0
+    },
+    {
+     "id": "719972451",
+     "name": "DoorDash: Food, Grocery, More",
+     "developer": "DoorDash, Inc.",
+     "releaseDate": "2013-10-10T19:46:20Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/doordash-food-grocery-more/id719972451?uo=4",
+     "age_days": 4810,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：foodpanda: 美食和生鲜杂货、DoorDash: Food, Grocery, More",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "535509415",
+   "name": "Costco",
+   "developer": "Costco Wholesale Corporation",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-07-06T15:08:48Z",
+   "age_days": 5271,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6446449789",
+     "name": "Wholesale Club",
+     "developer": "Wholesale Club Ltd",
+     "releaseDate": "2023-04-07T07:00:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/wholesale-club/id6446449789?uo=4",
+     "age_days": 1345,
+     "name_overlap": 0
+    },
+    {
+     "id": "1176725607",
+     "name": "iHerb中国 - 跨境直邮正品保障",
+     "developer": "iHerb LLC",
+     "releaseDate": "2016-11-23T19:17:10Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/iherb%E4%B8%AD%E5%9B%BD-%E8%B7%A8%E5%A2%83%E7%9B%B4%E9%82%AE%E6%AD%A3%E5%93%81%E4%BF%9D%E9%9A%9C/id1176725607?uo=4",
+     "age_days": 3670,
+     "name_overlap": 0
+    },
+    {
+     "id": "375380948",
+     "name": "Apple Store",
+     "developer": "Apple",
+     "releaseDate": "2011-11-08T12:21:00Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/apple-store/id375380948?uo=4",
+     "age_days": 5512,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Wholesale Club、iHerb中国 - 跨境直邮正品保障、Apple Store",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6746114452",
+   "name": "CrimeRadar by TownTalk",
+   "developer": "TownTalk Labs LLC",
+   "category": "News",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-05-27T07:00:00Z",
+   "age_days": 564,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1075599309",
+     "name": "Police Scanner: Crime Radar",
+     "developer": "Sepia Software LLC",
+     "releaseDate": "2016-01-26T21:07:07Z",
+     "genre": "News",
+     "genre_id": "6009",
+     "url": "https://apps.apple.com/cn/app/police-scanner-crime-radar/id1075599309?uo=4",
+     "age_days": 3972,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Police Scanner: Crime Radar",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "436491861",
+   "name": "Domino's Pizza USA",
+   "developer": "Domino's Pizza LLC",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-06-07T17:37:24-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1117081050",
+     "name": "Domino's Pizza Caribbean",
+     "developer": "Domino's Pizza, Inc.",
+     "releaseDate": "2026-10-13T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-caribbean/id1117081050?uo=4",
+     "age_days": 60,
+     "name_overlap": 3
+    },
+    {
+     "id": "1117102350",
+     "name": "Domino's Pizza Guam",
+     "developer": "Domino's Pizza, Inc.",
+     "releaseDate": "2026-10-13T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-guam/id1117102350?uo=4",
+     "age_days": 60,
+     "name_overlap": 3
+    },
+    {
+     "id": "426415753",
+     "name": "Domino's Pizza Delivery UK&ROI",
+     "developer": "Domino's Pizza Group",
+     "releaseDate": "2025-06-11T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/dominos-pizza-delivery-uk-roi/id426415753?uo=4",
+     "age_days": 549,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Domino's Pizza Caribbean、Domino's Pizza Guam、Domino's Pizza Delivery UK&ROI",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs & Music Maker",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs & Music Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs & Music Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "534174796",
+   "name": "起点读书-看小说听书的阅读神器",
+   "developer": "起点中文网",
+   "category": "图书",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2012-08-22T10:19:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "kr": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "tw": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "hk": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "gb": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    },
+    "de": {
+     "available": true,
+     "name": "起点读书-看小说听书的阅读神器"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6841737465",
+   "name": "动漫共和国—海量热门番名迷踪",
+   "developer": "仕波 马",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-12-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Anime Name Trail"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #39（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "Anime Name Trail"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本/韩国/台湾/英国/德国",
+   "missing_regions": [
+    "jp",
+    "kr",
+    "tw",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6839088232",
+   "name": "我带过的最差一届",
+   "developer": "Theresa Keller",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-12-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Worst Class Ever"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #70（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Worst Class Ever"
+    },
+    "kr": {
+     "available": true,
+     "name": "Worst Class Ever"
+    },
+    "tw": {
+     "available": true,
+     "name": "Worst Class Ever"
+    },
+    "hk": {
+     "available": true,
+     "name": "Worst Class Ever"
+    },
+    "gb": {
+     "available": true,
+     "name": "Worst Class Ever"
+    },
+    "de": {
+     "available": true,
+     "name": "Worst Class Ever"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6842364940",
+   "name": "韩剧圈—海量热门揭剧",
+   "developer": "嘉仪 古",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-12-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "JieJu"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #77（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": true,
+     "name": "JieJu"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本/韩国/台湾/香港/英国",
+   "missing_regions": [
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6823616626",
+   "name": "破实验室",
+   "developer": "Shenzhen Julab Cultural Technology Co., Ltd.",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "PoLab"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "PoLab"
+    },
+    "kr": {
+     "available": true,
+     "name": "PoLab"
+    },
+    "tw": {
+     "available": true,
+     "name": "PoLab"
+    },
+    "hk": {
+     "available": true,
+     "name": "PoLab"
+    },
+    "gb": {
+     "available": true,
+     "name": "PoLab"
+    },
+    "de": {
+     "available": true,
+     "name": "PoLab"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "755018884",
+   "name": "新概念英语专业版 - 英语美语全四册",
+   "developer": "ByteTechVista LTD",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-12-19T16:39:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "kr": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "gb": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "de": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "469338840",
+   "name": "飞常准PRO-全球航班查询机票酒店预订",
+   "developer": "FEEYO.COM E-COMMERCE CORP.",
+   "category": "旅游",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-10-05T16:08:30-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #100（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "kr": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "tw": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "hk": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "gb": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    },
+    "de": {
+     "available": true,
+     "name": "飞常准PRO-全球航班查询机票酒店预订"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

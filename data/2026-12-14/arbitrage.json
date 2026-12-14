@@ -1,0 +1,1005 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6768593043",
+   "name": "BlinkDrama - HD Short Dramas",
+   "developer": "Atlas Ventures Culture & Technology Limited",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-05-29T07:00:00Z",
+   "age_days": 199,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #85（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "BlinkDrama - オリジナル高画質ショートドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "BlinkDrama - 오리지널 고화질 숏드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "BlinkDrama - 原創高清短劇"
+    },
+    "hk": {
+     "available": true,
+     "name": "BlinkDrama - 原創高清短劇"
+    },
+    "gb": {
+     "available": true,
+     "name": "BlinkDrama - HD Short Dramas"
+    },
+    "de": {
+     "available": true,
+     "name": "BlinkDrama - HD-Kurzdramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6768240254",
+     "name": "FreeDrama: Watch Short Stories",
+     "developer": "Kuku Technologies Limited",
+     "releaseDate": "2026-09-01T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/freedrama-watch-short-stories/id6768240254?uo=4",
+     "age_days": 104,
+     "name_overlap": 1
+    },
+    {
+     "id": "6775749676",
+     "name": "GoodDrama : Watch Short Drama",
+     "developer": "Kam Hung Li",
+     "releaseDate": "2026-07-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/gooddrama-watch-short-drama/id6775749676?uo=4",
+     "age_days": 158,
+     "name_overlap": 1
+    },
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 182,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：FreeDrama: Watch Short Stories、GoodDrama : Watch Short Drama、Drama Reels - Short Wave Box",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6758667154",
+   "name": "VibeShort: AI Short Dramas",
+   "developer": "AGILE QUADRANT MEDIA LIMITED",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-02-25T08:00:00Z",
+   "age_days": 292,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VibeShort: AI人気ショートドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "VibeShort: AI 숏드라마 & 시리즈"
+    },
+    "tw": {
+     "available": true,
+     "name": "VibeShort：AI 短劇 & 熱門漫劇"
+    },
+    "hk": {
+     "available": true,
+     "name": "VibeShort：AI 短劇 & 熱門漫劇"
+    },
+    "gb": {
+     "available": true,
+     "name": "VibeShort: AI Drama Series"
+    },
+    "de": {
+     "available": true,
+     "name": "VibeShort: AI Dramen & Serien"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 182,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2862,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #41（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739154126",
+     "name": "WeatherFront - Radar & Models",
+     "developer": "WeatherFront LLC",
+     "releaseDate": "2025-05-03T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherfront-radar-models/id6739154126?uo=4",
+     "age_days": 590,
+     "name_overlap": 0
+    },
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 703,
+     "name_overlap": 0
+    },
+    {
+     "id": "1644911162",
+     "name": "天气雷达 · Weather Radar",
+     "developer": "Aviator Assistant LLC",
+     "releaseDate": "2023-05-23T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E6%B0%94%E9%9B%B7%E8%BE%BE-weather-radar/id1644911162?uo=4",
+     "age_days": 1301,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WeatherFront - Radar & Models、MyRadar Live NWS Weather Radar、天气雷达 · Weather Radar",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "317809458",
+   "name": "LiveATC Air Radio",
+   "developer": "Dave Pascoe",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-06-09T21:22:59Z",
+   "age_days": 6396,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "jp": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "kr": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "tw": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "hk": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "gb": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "de": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1400579543",
+   "name": "imo video calls and chat HD",
+   "developer": "Baby Penguin",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-09-02T07:29:35Z",
+   "age_days": 3025,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "583274826",
+     "name": "BiP - Messenger, Video Call",
+     "developer": "Turkcell Iletisim Hizmetleri A.S.",
+     "releaseDate": "2013-01-28T08:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/bip-messenger-video-call/id583274826?uo=4",
+     "age_days": 5068,
+     "name_overlap": 1
+    },
+    {
+     "id": "6763991790",
+     "name": "Imoment Connect",
+     "developer": "Aydonat Celebi",
+     "releaseDate": "2026-06-29T07:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/imoment-connect/id6763991790?uo=4",
+     "age_days": 168,
+     "name_overlap": 0
+    },
+    {
+     "id": "1263036818",
+     "name": "botim",
+     "developer": "Algento Cloud Computing Limited",
+     "releaseDate": "2017-08-14T04:33:10Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/botim/id1263036818?uo=4",
+     "age_days": 3409,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：BiP - Messenger, Video Call、Imoment Connect、botim",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "410148139",
+   "name": "NOAA Weather Radio",
+   "developer": "Christopher Coudriet",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-01-03T23:35:15Z",
+   "age_days": 5823,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "NOAA Weather Radio"
+    },
+    "jp": {
+     "available": true,
+     "name": "NOAA Weather Radio"
+    },
+    "kr": {
+     "available": true,
+     "name": "NOAA Weather Radio"
+    },
+    "tw": {
+     "available": true,
+     "name": "NOAA Weather Radio"
+    },
+    "hk": {
+     "available": true,
+     "name": "NOAA Weather Radio"
+    },
+    "gb": {
+     "available": true,
+     "name": "NOAA Weather Radio"
+    },
+    "de": {
+     "available": true,
+     "name": "NOAA Weather Radio"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1508186374",
+   "name": "Peacock TV: Stream TV & Movies",
+   "developer": "Peacock TV LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-07-14T07:00:00Z",
+   "age_days": 2344,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #41（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6751181562",
+     "name": "Stream TV+",
+     "developer": "Morgan Rai",
+     "releaseDate": "2025-08-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/stream-tv/id6751181562?uo=4",
+     "age_days": 482,
+     "name_overlap": 2
+    },
+    {
+     "id": "6476593751",
+     "name": "Originals for Peacock TV",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2024-02-05T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/originals-for-peacock-tv/id6476593751?uo=4",
+     "age_days": 1043,
+     "name_overlap": 2
+    },
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5949,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Stream TV+、Originals for Peacock TV、Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6788947658",
+   "name": "Latent: Focus Timelapse",
+   "developer": "Weaive, Inc.",
+   "category": "Productivity",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-10-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #67（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Latent: Focus Timelapse"
+    },
+    "jp": {
+     "available": true,
+     "name": "Latent: Focus Timelapse"
+    },
+    "kr": {
+     "available": true,
+     "name": "Latent: Focus Timelapse"
+    },
+    "tw": {
+     "available": true,
+     "name": "Latent: Focus Timelapse"
+    },
+    "hk": {
+     "available": true,
+     "name": "Latent: Focus Timelapse"
+    },
+    "gb": {
+     "available": true,
+     "name": "Latent: Focus Timelapse"
+    },
+    "de": {
+     "available": true,
+     "name": "Latent: Focus Timelapse"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6479529917",
+   "name": "BitePal: Food Calorie Tracker",
+   "developer": "Reface Lithuania UAB",
+   "category": "Health & Fitness",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-06-10T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Fasting Tracker App: BitePal"
+    },
+    "jp": {
+     "available": true,
+     "name": "BitePal: ダイエット・AIカロリー計算・食事記録"
+    },
+    "kr": {
+     "available": true,
+     "name": "BitePal: AI Food Macro Tracker"
+    },
+    "tw": {
+     "available": true,
+     "name": "BitePal: Nutrition Tracker App"
+    },
+    "hk": {
+     "available": true,
+     "name": "BitePal: Nutrition Tracker App"
+    },
+    "gb": {
+     "available": true,
+     "name": "BitePal: AI Calorie Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "BitePal: KI-Kalorienzähler App"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6514312894",
+   "name": "FlickReels - AI Story & Drama",
+   "developer": "FARSUN PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "FlickReels - AIストーリー＆ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "FlickReels - AI 스토리 & 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "FlickReels - AI故事短劇 重新定義敘事邊界"
+    },
+    "hk": {
+     "available": true,
+     "name": "FlickReels - AI故事短劇 重新定義敘事邊界"
+    },
+    "gb": {
+     "available": true,
+     "name": "FlickReels - AI Story & Drama"
+    },
+    "de": {
+     "available": true,
+     "name": "FlickReels - AI Story & Drama"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6768240254",
+     "name": "FreeDrama: Watch Short Stories",
+     "developer": "Kuku Technologies Limited",
+     "releaseDate": "2026-09-01T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/freedrama-watch-short-stories/id6768240254?uo=4",
+     "age_days": 104,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：FreeDrama: Watch Short Stories",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "897446215",
+   "name": "Canva: AI Video & Photo Editor",
+   "developer": "Canva",
+   "category": "Photo & Video",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-10-15T03:23:37-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Canva可画-AI辅助社媒图片海报一键制作设计工具"
+    },
+    "jp": {
+     "available": true,
+     "name": "Canva(キャンバ): 画像・動画編集 & AIデザイン"
+    },
+    "kr": {
+     "available": true,
+     "name": "Canva(캔바): 디자인, 사진편집, 동영상 편집"
+    },
+    "tw": {
+     "available": true,
+     "name": "Canva: AI設計與創作、照片 編輯、影片 編輯"
+    },
+    "hk": {
+     "available": true,
+     "name": "Canva: AI設計與創作、照片 編輯、影片 編輯"
+    },
+    "gb": {
+     "available": true,
+     "name": "Canva: AI Video & Photo Editor"
+    },
+    "de": {
+     "available": true,
+     "name": "Canva: KI-Foto- & Video-Editor"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6445905219",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-04-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaBox（ドラマボックス） -ショートドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaBox - 영화와 숏폼 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaBox - Stream Drama Shorts"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaBox - Filme und Dramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6807409133",
+     "name": "DramaPlay - Watch Drama Shorts",
+     "developer": "IAPPTECHNOLOGIES LLP",
+     "releaseDate": "2026-10-21T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramaplay-watch-drama-shorts/id6807409133?uo=4",
+     "age_days": 54,
+     "name_overlap": 2
+    },
+    {
+     "id": "6740913417",
+     "name": "Shortly: Drama Shorts & Series",
+     "developer": "Gamegears Limited",
+     "releaseDate": "2025-08-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortly-drama-shorts-series/id6740913417?uo=4",
+     "age_days": 492,
+     "name_overlap": 2
+    },
+    {
+     "id": "6498713494",
+     "name": "My Drama - Stream Short Dramas",
+     "developer": "Holy Water Limited",
+     "releaseDate": "2024-05-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/my-drama-stream-short-dramas/id6498713494?uo=4",
+     "age_days": 949,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaPlay - Watch Drama Shorts、Shortly: Drama Shorts & Series、My Drama - Stream Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "754105884",
+   "name": "NightCap 相机：长曝光",
+   "developer": "RTD",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-12-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "NightCap Camera: Long Exposure"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "NightCap カメラ：長時間露光"
+    },
+    "kr": {
+     "available": true,
+     "name": "NightCap 카메라: 장노출 촬영"
+    },
+    "tw": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "hk": {
+     "available": true,
+     "name": "NightCap 相機：長曝光大師"
+    },
+    "gb": {
+     "available": true,
+     "name": "NightCap Camera: Long Exposure"
+    },
+    "de": {
+     "available": true,
+     "name": "NightCap Kamera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: 心脏和活动监测器",
+   "developer": "Tantsissa",
+   "category": "健康健美",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-12-07T13:15:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch： 心拍数の測定と管理"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수 모니터링"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 監測心率"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6503676563",
+   "name": "即梦AI - 抖音旗下AI图片和视频工具",
+   "developer": "深圳市脸萌科技有限公司",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-08-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #91（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

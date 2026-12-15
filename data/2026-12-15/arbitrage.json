@@ -1,0 +1,1008 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1636235979",
+   "name": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2022-08-24T07:00:00Z",
+   "age_days": 1574,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #55（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "ReelShort - オリジナル短尺ドラマ見放題"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "ReelShort - 全網熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "ReelShort - Stream Drama & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6751029554",
+     "name": "PopReel - Stream Drama",
+     "developer": "MetDaan Limited",
+     "releaseDate": "2025-10-16T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/popreel-stream-drama/id6751029554?uo=4",
+     "age_days": 425,
+     "name_overlap": 2
+    },
+    {
+     "id": "6498713494",
+     "name": "My Drama - Stream Short Dramas",
+     "developer": "Holy Water Limited",
+     "releaseDate": "2024-05-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/my-drama-stream-short-dramas/id6498713494?uo=4",
+     "age_days": 950,
+     "name_overlap": 2
+    },
+    {
+     "id": "6807409133",
+     "name": "DramaPlay - Watch Drama Shorts",
+     "developer": "IAPPTECHNOLOGIES LLP",
+     "releaseDate": "2026-10-21T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramaplay-watch-drama-shorts/id6807409133?uo=4",
+     "age_days": 55,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：PopReel - Stream Drama、My Drama - Stream Short Dramas、DramaPlay - Watch Drama Shorts",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1013961111",
+   "name": "Blink Home Monitor",
+   "developer": "Immedia Semiconductor",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-11-20T22:25:24Z",
+   "age_days": 4042,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    },
+    "de": {
+     "available": true,
+     "name": "Blink Home Monitor"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6741758435",
+     "name": "Home Security: Monitor Blink.",
+     "developer": "Isaiah Ehlers",
+     "releaseDate": "2025-03-02T08:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/home-security-monitor-blink/id6741758435?uo=4",
+     "age_days": 653,
+     "name_overlap": 3
+    },
+    {
+     "id": "6503043832",
+     "name": "Blink Camera App－Wifi Analyzer",
+     "developer": "Fredrick Rogers",
+     "releaseDate": "2024-07-04T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/blink-camera-app-wifi-analyzer/id6503043832?uo=4",
+     "age_days": 894,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503432969",
+     "name": "Security Blink Detector",
+     "developer": "Security App LTD",
+     "releaseDate": "2024-06-09T07:00:00Z",
+     "genre": "Utilities",
+     "genre_id": "6002",
+     "url": "https://apps.apple.com/cn/app/security-blink-detector/id6503432969?uo=4",
+     "age_days": 919,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Home Security: Monitor Blink.、Blink Camera App－Wifi Analyzer、Security Blink Detector",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1038369065",
+   "name": "Flo Cycle & Period Tracker",
+   "developer": "FLO HEALTH UK LIMITED",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-10-03T22:28:36Z",
+   "age_days": 4090,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Flo 经期日记-大姨妈助手、排卵期及安全期日历"
+    },
+    "jp": {
+     "available": true,
+     "name": "Flo｜生理管理・排卵日チェックカレンダー＆妊活サポート"
+    },
+    "kr": {
+     "available": true,
+     "name": "Flo-생리 주기 앱, 배란일 및 생리 달력, 임신"
+    },
+    "tw": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "hk": {
+     "available": true,
+     "name": "Flo：經期追蹤、懷孕紀錄、排卵期追蹤器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Flo: Period & Cycle Health"
+    },
+    "de": {
+     "available": true,
+     "name": "Flo Zyklus- & Periodenkalender"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "426826309",
+   "name": "Strava: Run, Bike, Walk",
+   "developer": "Strava, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-03-24T06:41:32Z",
+   "age_days": 5745,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Strava: ランニング、ライド、ハイキング"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "hk": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "gb": {
+     "available": true,
+     "name": "Strava: Run, Bike, Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "Strava: Laufen & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6819768448",
+     "name": "WeeRaa: Run, Bike, Walk, Gym",
+     "developer": "Natarajan G",
+     "releaseDate": "2026-10-20T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/weeraa-run-bike-walk-gym/id6819768448?uo=4",
+     "age_days": 56,
+     "name_overlap": 3
+    },
+    {
+     "id": "6792856589",
+     "name": "Vayra: Run, Bike, Walk",
+     "developer": "Tanveer Dhaliwal",
+     "releaseDate": "2026-08-12T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/vayra-run-bike-walk/id6792856589?uo=4",
+     "age_days": 125,
+     "name_overlap": 3
+    },
+    {
+     "id": "6760733176",
+     "name": "RideMeter: Bike, Run & Walk",
+     "developer": "Tuan Hwing",
+     "releaseDate": "2026-03-22T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/ridemeter-bike-run-walk/id6760733176?uo=4",
+     "age_days": 268,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：WeeRaa: Run, Bike, Walk, Gym、Vayra: Run, Bike, Walk、RideMeter: Bike, Run & Walk",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1164801111",
+   "name": "AutoSleep: Watch Sleep Tracker",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-20T04:18:30Z",
+   "age_days": 3647,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #84（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSleep 睡眠の追跡をWatchで"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSleep - Watch를 이용한 수면 분석"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSleep: Watch Sleep Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSleep - Schlaftracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1596063349",
+   "name": "Stash - Rule Based Proxy",
+   "developer": "STASH NETWORKS LIMITED",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-12-10T08:00:00Z",
+   "age_days": 1831,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "kr": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Stash"
+    },
+    "hk": {
+     "available": true,
+     "name": "Stash"
+    },
+    "gb": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    },
+    "de": {
+     "available": true,
+     "name": "Stash - Rule Based Proxy"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "301387274",
+   "name": "Pocket God",
+   "developer": "Bolt Creative",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-01-09T21:49:21Z",
+   "age_days": 6548,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pocket God"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6754980046",
+     "name": "JOY模拟器 - PS2 Wii NDS PSP GBA街机",
+     "developer": "Emulator Lab",
+     "releaseDate": "2026-02-19T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/joy%E6%A8%A1%E6%8B%9F%E5%99%A8-ps2-wii-nds-psp-gba%E8%A1%97%E6%9C%BA/id6754980046?uo=4",
+     "age_days": 299,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/德国；国区疑似同类：JOY模拟器 - PS2 Wii NDS PSP GBA街机",
+   "missing_regions": [
+    "cn",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482303584",
+   "name": "PDG PROmote 2027+",
+   "developer": "ForceReadiness.com",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-11-23T03:09:45Z",
+   "age_days": 5501,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    },
+    "kr": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    },
+    "de": {
+     "available": true,
+     "name": "PDG PROmote 2027+"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762496327",
+     "name": "WAPS PDG AFH1 2027 - SSgt TSgt",
+     "developer": "Raymond Rothwell",
+     "releaseDate": "2026-04-22T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/waps-pdg-afh1-2027-ssgt-tsgt/id6762496327?uo=4",
+     "age_days": 237,
+     "name_overlap": 2
+    },
+    {
+     "id": "6451348343",
+     "name": "Promotion Ready - Air Force",
+     "developer": "Momentum Apps, LLC",
+     "releaseDate": "2023-08-11T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/promotion-ready-air-force/id6451348343?uo=4",
+     "age_days": 1222,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WAPS PDG AFH1 2027 - SSgt TSgt、Promotion Ready - Air Force",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6829575977",
+   "name": "TrueET Practice",
+   "developer": "JEREMY EDWARD MASON",
+   "category": "Sports",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-11-30T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "TrueET Practice"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760799374",
+   "name": "Sharespot: Social Journal",
+   "developer": "Romeo Hazel",
+   "category": "Social Networking",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-05-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "sharespot: social journal"
+    },
+    "jp": {
+     "available": true,
+     "name": "sharespot：ソーシャル日記"
+    },
+    "kr": {
+     "available": true,
+     "name": "sharespot: 소셜 다이어리"
+    },
+    "tw": {
+     "available": true,
+     "name": "Sharespot: Social Journal"
+    },
+    "hk": {
+     "available": true,
+     "name": "Sharespot: Social Journal"
+    },
+    "gb": {
+     "available": true,
+     "name": "Sharespot: Social Journal"
+    },
+    "de": {
+     "available": true,
+     "name": "Sharespot: Social Journal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy",
+   "developer": "Mobile Jump Pte Ltd",
+   "category": "Productivity",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-05-15T04:50:11-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VPN Super Unlimited 無制限 高速 安全"
+    },
+    "kr": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "gb": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    },
+    "de": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6781198616",
+     "name": "VPN - Speed Network Box",
+     "developer": "Beijing Dingyao Qichuang Technology Co., Ltd",
+     "releaseDate": "2026-07-02T07:00:00Z",
+     "genre": "Productivity",
+     "genre_id": "6007",
+     "url": "https://apps.apple.com/cn/app/vpn-speed-network-box/id6781198616?uo=4",
+     "age_days": 166,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：VPN - Speed Network Box",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1451754591",
+   "name": "DoorDash - Dasher",
+   "developer": "DoorDash, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-03-13T09:03:13-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "jp": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "kr": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "tw": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "hk": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "gb": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "de": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T01:14:14-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2456,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2532,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3661,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "570060128",
+   "name": "Duolingo: Learn Languages",
+   "developer": "Duolingo",
+   "category": "Education",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-11-13T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "多邻国Duolingo英语日语法语"
+    },
+    "jp": {
+     "available": true,
+     "name": "Duolingo：英語のリスニングや、韓国語、中国語を学ぼう"
+    },
+    "kr": {
+     "available": true,
+     "name": "듀오링고(Duolingo): 언어 학습"
+    },
+    "tw": {
+     "available": true,
+     "name": "多鄰國 - 極速學外語"
+    },
+    "hk": {
+     "available": true,
+     "name": "多鄰國 - 極速學外語"
+    },
+    "gb": {
+     "available": true,
+     "name": "Duolingo: Language & Chess"
+    },
+    "de": {
+     "available": true,
+     "name": "Duolingo: Sprachen und Schach"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752552771",
+   "name": "GovAuctions.com - Shop Surplus",
+   "developer": "Auctions",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-09-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "965782383",
+     "name": "DealDash - Bid & Save Auctions",
+     "developer": "DealDash Oyj",
+     "releaseDate": "2015-03-04T04:30:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dealdash-bid-save-auctions/id965782383?uo=4",
+     "age_days": 4304,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DealDash - Bid & Save Auctions",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

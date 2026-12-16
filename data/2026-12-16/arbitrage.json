@@ -1,0 +1,958 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1062745479",
+   "name": "HeartWatch Heart Rate Monitor",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-12-07T21:15:05Z",
+   "age_days": 4026,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #79（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "HeartWatch: 心率监测与心脏健康"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch: 心拍数・血圧・自律神経"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수·HRV·혈압"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 心率監測與心臟健康"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 心率監測與心臟健康"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz & HFV"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1400579543",
+   "name": "imo video calls and chat HD",
+   "developer": "Baby Penguin",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-09-02T07:29:35Z",
+   "age_days": 3027,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "583274826",
+     "name": "BiP - Messenger, Video Call",
+     "developer": "Turkcell Iletisim Hizmetleri A.S.",
+     "releaseDate": "2013-01-28T08:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/bip-messenger-video-call/id583274826?uo=4",
+     "age_days": 5070,
+     "name_overlap": 1
+    },
+    {
+     "id": "6763991790",
+     "name": "Imoment Connect",
+     "developer": "Aydonat Celebi",
+     "releaseDate": "2026-06-29T07:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/imoment-connect/id6763991790?uo=4",
+     "age_days": 170,
+     "name_overlap": 0
+    },
+    {
+     "id": "1263036818",
+     "name": "botim",
+     "developer": "Algento Cloud Computing Limited",
+     "releaseDate": "2017-08-14T04:33:10Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/botim/id1263036818?uo=4",
+     "age_days": 3411,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：BiP - Messenger, Video Call、Imoment Connect、botim",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "949490225",
+   "name": "Print to Size",
+   "developer": "Clafou Ltd",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-01-21T19:02:33Z",
+   "age_days": 4346,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Print to Size – 匹配打印"
+    },
+    "jp": {
+     "available": true,
+     "name": "Print to Size サイズ印刷"
+    },
+    "kr": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "tw": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "hk": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "gb": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "de": {
+     "available": true,
+     "name": "Print to Size"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4426,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298206806",
+   "name": "iReal Pro",
+   "developer": "Technimo LLC",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-02T23:51:38Z",
+   "age_days": 6587,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "iReal Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "iReal Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace",
+   "developer": "Zoom Communications, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-08-15T07:00:00Z",
+   "age_days": 5236,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "jp": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "kr": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "tw": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "hk": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "gb": {
+     "available": true,
+     "name": "Zoom Workplace"
+    },
+    "de": {
+     "available": true,
+     "name": "Zoom Workplace"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1527063669",
+   "name": "Four | Buy Now, Pay Later",
+   "developer": "Four Technologies, Inc",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-10-23T07:00:00Z",
+   "age_days": 2245,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #89（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1281450163",
+     "name": "ZOOD: Buy Now, Pay Later",
+     "developer": "OrientSwiss SA",
+     "releaseDate": "2017-11-28T16:31:41Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zood-buy-now-pay-later/id1281450163?uo=4",
+     "age_days": 3304,
+     "name_overlap": 4
+    },
+    {
+     "id": "390158823",
+     "name": "ContactCars: Buy & Sell Cars",
+     "developer": "Contact Credit",
+     "releaseDate": "2010-09-07T23:18:52Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/contactcars-buy-sell-cars/id390158823?uo=4",
+     "age_days": 5943,
+     "name_overlap": 1
+    },
+    {
+     "id": "1269038866",
+     "name": "noon Shopping, Food, Grocery",
+     "developer": "noon E Commerce",
+     "releaseDate": "2017-10-02T05:58:09Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/noon-shopping-food-grocery/id1269038866?uo=4",
+     "age_days": 3362,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：ZOOD: Buy Now, Pay Later、ContactCars: Buy & Sell Cars、noon Shopping, Food, Grocery",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "967040652",
+   "name": "Affirm: Buy now, pay over time",
+   "developer": "Affirm, Inc.",
+   "category": "Shopping",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-08-24T18:58:53Z",
+   "age_days": 4131,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Affirm: Pay over time"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1281450163",
+     "name": "ZOOD: Buy Now, Pay Later",
+     "developer": "OrientSwiss SA",
+     "releaseDate": "2017-11-28T16:31:41Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zood-buy-now-pay-later/id1281450163?uo=4",
+     "age_days": 3304,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：ZOOD: Buy Now, Pay Later",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670430706",
+   "name": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE LTD",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-09-23T07:00:00Z",
+   "age_days": 814,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaWave - 日本 / 韓国 / 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaWave - Dramas & Reels"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaWave - Drama & Reel"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6762190227",
+     "name": "Drama Reels - Short Wave Box",
+     "developer": "SMART WIDGET LABS COMPANY LIMITED",
+     "releaseDate": "2026-06-15T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/drama-reels-short-wave-box/id6762190227?uo=4",
+     "age_days": 184,
+     "name_overlap": 1
+    },
+    {
+     "id": "6503421271",
+     "name": "Vigloo - Premier Short Dramas",
+     "developer": "Spoonlabs, Inc.",
+     "releaseDate": "2024-06-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/vigloo-premier-short-dramas/id6503421271?uo=4",
+     "age_days": 899,
+     "name_overlap": 1
+    },
+    {
+     "id": "6498713494",
+     "name": "My Drama - Stream Short Dramas",
+     "developer": "Holy Water Limited",
+     "releaseDate": "2024-05-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/my-drama-stream-short-dramas/id6498713494?uo=4",
+     "age_days": 951,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Drama Reels - Short Wave Box、Vigloo - Premier Short Dramas、My Drama - Stream Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1197275827",
+   "name": "金十数据专业版-为交易而生",
+   "developer": "Guangzhou Jinshi Information and Technology Co., Ltd.",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2017-03-27T18:42:58-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "kr": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "tw": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "hk": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "gb": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "de": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6775828757",
+   "name": "新世界：暗影成双",
+   "developer": "ALT Lab",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-09-22T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #88（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "755018884",
+   "name": "新概念英语专业版 - 英语美语全四册",
+   "developer": "ByteTechVista LTD",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2013-12-19T16:39:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #96（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "kr": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "gb": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    },
+    "de": {
+     "available": true,
+     "name": "新概念英语专业版 - 英语美语全四册"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：台湾",
+   "missing_regions": [
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "432274380",
+   "name": "知乎",
+   "developer": "Beijing Zhizhetianxia Technology Co., Ltd.",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-09-01T20:25:19-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "知乎"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "知乎"
+    },
+    "kr": {
+     "available": true,
+     "name": "知乎"
+    },
+    "tw": {
+     "available": true,
+     "name": "知乎"
+    },
+    "hk": {
+     "available": true,
+     "name": "知乎"
+    },
+    "gb": {
+     "available": true,
+     "name": "知乎"
+    },
+    "de": {
+     "available": true,
+     "name": "知乎"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6812625111",
+   "name": "中学受験算数 究極の速さ",
+   "developer": "Wonderfy Inc.",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2026-12-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #57（日本）"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1530841005",
+     "name": "中学受験算数 究極の計算",
+     "developer": "KOYU Inc.",
+     "releaseDate": "2023-03-15T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E7%AE%97%E6%95%B0-%E7%A9%B6%E6%A5%B5%E3%81%AE%E8%A8%88%E7%AE%97/id1530841005?uo=4",
+     "age_days": 1372,
+     "name_overlap": 1
+    },
+    {
+     "id": "1470369523",
+     "name": "中学受験算数 究極の立体＜切断＞",
+     "developer": "KOYU Inc.",
+     "releaseDate": "2020-03-31T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E7%AE%97%E6%95%B0-%E7%A9%B6%E6%A5%B5%E3%81%AE%E7%AB%8B%E4%BD%93-%E5%88%87%E6%96%AD/id1470369523?uo=4",
+     "age_days": 2451,
+     "name_overlap": 1
+    },
+    {
+     "id": "1492028380",
+     "name": "中学受験算数 究極の立体＜展開＞",
+     "developer": "KOYU Inc.",
+     "releaseDate": "2020-03-31T07:00:00Z",
+     "genre": "Education",
+     "genre_id": "6017",
+     "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E7%AE%97%E6%95%B0-%E7%A9%B6%E6%A5%B5%E3%81%AE%E7%AB%8B%E4%BD%93-%E5%B1%95%E9%96%8B/id1492028380?uo=4",
+     "age_days": 2451,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "跨区机会：日本区在榜，未上架：美国/中国/韩国/台湾/香港/英国/德国；国区疑似同类：中学受験算数 究極の計算、中学受験算数 究極の立体＜切断＞、中学受験算数 究極の立体＜展開＞",
+   "missing_regions": [
+    "us",
+    "cn",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6755822636",
+   "name": "GIKA - いろんな写りを、今のスマホで",
+   "developer": "Noahproject Inc.",
+   "category": "写真／ビデオ",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "jp",
+   "releaseDate": "2025-12-01T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "GIKA - Vintage Phone Cam"
+    },
+    "cn": {
+     "available": true,
+     "name": "GIKA - 老旧手机复古相机"
+    },
+    "jp": {
+     "available": true,
+     "evidence": "paid 榜 #84（日本）"
+    },
+    "kr": {
+     "available": true,
+     "name": "GIKA 기카 - 독보적인 올드폰 감성 카메라"
+    },
+    "tw": {
+     "available": true,
+     "name": "GIKA - 老舊手機復古質感相機"
+    },
+    "hk": {
+     "available": true,
+     "name": "GIKA - 老舊手機復古質感相機"
+    },
+    "gb": {
+     "available": true,
+     "name": "GIKA - Vintage Phone Cam"
+    },
+    "de": {
+     "available": true,
+     "name": "GIKA - Vintage Phone Cam"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

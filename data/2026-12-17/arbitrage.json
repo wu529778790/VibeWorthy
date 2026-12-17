@@ -1,0 +1,996 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6746049430",
+   "name": "FOX One: Live News, Sports, TV",
+   "developer": "Fox Digital Services, LLC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-08-20T07:00:00Z",
+   "age_days": 483,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "383457673",
+     "name": "Plex: Find Movies and TV Shows",
+     "developer": "Plex Inc.",
+     "releaseDate": "2010-08-31T07:32:10Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+     "age_days": 5951,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Plex: Find Movies and TV Shows",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1308415878",
+   "name": "GameChanger",
+   "developer": "GameChanger Media, Inc.",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 3,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2017-11-15T11:42:12Z",
+   "age_days": 3318,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #82（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "GameChanger"
+    },
+    "jp": {
+     "available": true,
+     "name": "GameChanger"
+    },
+    "kr": {
+     "available": true,
+     "name": "GameChanger"
+    },
+    "tw": {
+     "available": true,
+     "name": "GameChanger"
+    },
+    "hk": {
+     "available": true,
+     "name": "GameChanger"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：英国/德国",
+   "missing_regions": [
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "426826309",
+   "name": "Strava: Run, Bike, Walk",
+   "developer": "Strava, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-03-24T06:41:32Z",
+   "age_days": 5746,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Strava: ランニング、ライド、ハイキング"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "hk": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "gb": {
+     "available": true,
+     "name": "Strava: Run, Bike, Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "Strava: Laufen & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6819768448",
+     "name": "WeeRaa: Run, Bike, Walk, Gym",
+     "developer": "Natarajan G",
+     "releaseDate": "2026-10-20T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/weeraa-run-bike-walk-gym/id6819768448?uo=4",
+     "age_days": 57,
+     "name_overlap": 3
+    },
+    {
+     "id": "6792856589",
+     "name": "Vayra: Run, Bike, Walk",
+     "developer": "Tanveer Dhaliwal",
+     "releaseDate": "2026-08-12T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/vayra-run-bike-walk/id6792856589?uo=4",
+     "age_days": 126,
+     "name_overlap": 3
+    },
+    {
+     "id": "6760733176",
+     "name": "RideMeter: Bike, Run & Walk",
+     "developer": "Tuan Hwing",
+     "releaseDate": "2026-03-22T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/ridemeter-bike-run-walk/id6760733176?uo=4",
+     "age_days": 269,
+     "name_overlap": 3
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：WeeRaa: Run, Bike, Walk, Gym、Vayra: Run, Bike, Walk、RideMeter: Bike, Run & Walk",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6478287397",
+   "name": "Learna: Speak & Learn English",
+   "developer": "CODEWAY TECHNOLOGIES - FZCO",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-09-25T07:00:00Z",
+   "age_days": 812,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #89（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Learna AI 家教：学习英语、法语和西班牙语"
+    },
+    "jp": {
+     "available": true,
+     "name": "Learna AI: 英語言語学習アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "AI 튜터 (Learna AI): 언어 학습"
+    },
+    "tw": {
+     "available": true,
+     "name": "Learna AI：學習英語、法語和西班牙語"
+    },
+    "hk": {
+     "available": true,
+     "name": "Learna AI：學習英語、法語和西班牙語"
+    },
+    "gb": {
+     "available": true,
+     "name": "Speak & Learn English: Learna"
+    },
+    "de": {
+     "available": true,
+     "name": "Learna: Englisch sprechen"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1531467766",
+   "name": "ViX: TV, Sports and News",
+   "developer": "Univision Communications Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-02-28T08:00:00Z",
+   "age_days": 2117,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1511251409",
+     "name": "TV Mexicana - En Vivo",
+     "developer": "Emmanuel Martinez",
+     "releaseDate": "2020-05-05T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/tv-mexicana-en-vivo/id1511251409?uo=4",
+     "age_days": 2416,
+     "name_overlap": 1
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2774,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：TV Mexicana - En Vivo、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6447090616",
+   "name": "Whisper Notes - Speech to Text",
+   "developer": "SmashMelon LLC",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2023-04-04T07:00:00Z",
+   "age_days": 1352,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #81（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Whisper Notes - 离线AI语音识别转录成文字"
+    },
+    "jp": {
+     "available": true,
+     "name": "Whisper Notes - オフライン音声文字起こし"
+    },
+    "kr": {
+     "available": true,
+     "name": "Whisper Notes - 오프라인 AI 음성 인식"
+    },
+    "tw": {
+     "available": true,
+     "name": "Whisper Notes: 逐字稿語音筆記、AI錄音轉文字"
+    },
+    "hk": {
+     "available": true,
+     "name": "Whisper Notes: 逐字稿語音筆記、AI錄音轉文字"
+    },
+    "gb": {
+     "available": true,
+     "name": "Whisper Notes - Speech to Text"
+    },
+    "de": {
+     "available": true,
+     "name": "Whisper Notes: Sprache zu Text"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6762534169",
+   "name": "StudyWrist",
+   "developer": "Nathan Pawlik",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-05-03T07:00:00Z",
+   "age_days": 227,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "StudyWrist"
+    },
+    "jp": {
+     "available": true,
+     "name": "StudyWrist"
+    },
+    "kr": {
+     "available": true,
+     "name": "StudyWrist"
+    },
+    "tw": {
+     "available": true,
+     "name": "StudyWrist"
+    },
+    "hk": {
+     "available": true,
+     "name": "StudyWrist"
+    },
+    "gb": {
+     "available": true,
+     "name": "StudyWrist"
+    },
+    "de": {
+     "available": true,
+     "name": "StudyWrist"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "601159497",
+   "name": "ecMobile",
+   "developer": "e-Courier, Inc.",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-02-16T00:22:27Z",
+   "age_days": 5052,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6468574606",
+     "name": "EC Mobile as a Service",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2023-10-13T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile-as-a-service/id6468574606?uo=4",
+     "age_days": 1160,
+     "name_overlap": 0
+    },
+    {
+     "id": "1589220941",
+     "name": "EC Mobile",
+     "developer": "Quorum Business Solutions, Inc",
+     "releaseDate": "2021-10-08T07:00:00Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/ec-mobile/id1589220941?uo=4",
+     "age_days": 1895,
+     "name_overlap": 0
+    },
+    {
+     "id": "1125311603",
+     "name": "Bizpower多用户商城系统",
+     "developer": "Tianjin Netcity Networking Limited",
+     "releaseDate": "2016-06-22T21:47:13Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/bizpower%E5%A4%9A%E7%94%A8%E6%88%B7%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F/id1125311603?uo=4",
+     "age_days": 3829,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：EC Mobile as a Service、EC Mobile、Bizpower多用户商城系统",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "430234732",
+   "name": "Site Audit Pro",
+   "developer": "Veam Studios Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-04-26T17:07:48Z",
+   "age_days": 5713,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "jp": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "Site Audit Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "Site Audit Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy",
+   "developer": "Mobile Jump Pte Ltd",
+   "category": "Productivity",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2018-05-15T11:50:11Z",
+   "age_days": 3137,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #73（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "VPN Super Unlimited 無制限 高速 安全"
+    },
+    "kr": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy"
+    },
+    "tw": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "hk": {
+     "available": true,
+     "name": "Lag Free VPN - Super Unlimited"
+    },
+    "gb": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    },
+    "de": {
+     "available": true,
+     "name": "VPN - Super Unlimited Proxy ™"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6781198616",
+     "name": "VPN - Speed Network Box",
+     "developer": "Beijing Dingyao Qichuang Technology Co., Ltd",
+     "releaseDate": "2026-07-02T07:00:00Z",
+     "genre": "Productivity",
+     "genre_id": "6007",
+     "url": "https://apps.apple.com/cn/app/vpn-speed-network-box/id6781198616?uo=4",
+     "age_days": 167,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：VPN - Speed Network Box",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T07:01:08-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #78（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "336377331",
+   "name": "UPS",
+   "developer": "UPS",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-10-28T20:14:23-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "UPS"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "UPS"
+    },
+    "gb": {
+     "available": true,
+     "name": "UPS"
+    },
+    "de": {
+     "available": true,
+     "name": "UPS"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1010729050",
+     "name": "FedEx Mobile",
+     "developer": "FedEx",
+     "releaseDate": "2016-07-29T11:50:27Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/fedex-mobile/id1010729050?uo=4",
+     "age_days": 3792,
+     "name_overlap": 0
+    },
+    {
+     "id": "339597578",
+     "name": "USPS Mobile®",
+     "developer": "United States Postal Service",
+     "releaseDate": "2009-12-03T04:50:12Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/usps-mobile/id339597578?uo=4",
+     "age_days": 6222,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/台湾；国区疑似同类：FedEx Mobile、USPS Mobile®",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670251421",
+   "name": "Quince: Luxury Essentials",
+   "developer": "Lastbrand Inc",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-03-02T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #92（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Quince: Luxury Essentials"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "547951480",
+     "name": "ZARA",
+     "developer": "Industria de Diseno Textil, S.A.",
+     "releaseDate": "2012-09-11T17:16:31Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/zara/id547951480?uo=4",
+     "age_days": 5209,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/德国；国区疑似同类：ZARA",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T13:48:58-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1671,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2242,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2993,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

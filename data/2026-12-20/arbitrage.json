@@ -1,0 +1,888 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1449584007",
+   "name": "Koala Sampler • Beat Maker",
+   "developer": "Mazbox Limited",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-02-28T18:02:40Z",
+   "age_days": 2851,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #86（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "jp": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "kr": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "tw": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Koala Sampler • Beat Maker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "949490225",
+   "name": "Print to Size",
+   "developer": "Clafou Ltd",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-01-21T19:02:33Z",
+   "age_days": 4350,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Print to Size – 匹配打印"
+    },
+    "jp": {
+     "available": true,
+     "name": "Print to Size サイズ印刷"
+    },
+    "kr": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "tw": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "hk": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "gb": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "de": {
+     "available": true,
+     "name": "Print to Size"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1054033219",
+   "name": "VIZIO Remote (Official)",
+   "developer": "VIZIO",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2016-03-21T06:41:49Z",
+   "age_days": 3925,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #61（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6445905219",
+   "name": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-04-18T07:00:00Z",
+   "age_days": 1341,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #70（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "DramaBox（ドラマボックス） -ショートドラマ見放題"
+    },
+    "kr": {
+     "available": true,
+     "name": "DramaBox - 영화와 숏폼 드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "hk": {
+     "available": true,
+     "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看"
+    },
+    "gb": {
+     "available": true,
+     "name": "DramaBox - Stream Drama Shorts"
+    },
+    "de": {
+     "available": true,
+     "name": "DramaBox - Filme und Dramen"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6807409133",
+     "name": "DramaPlay - Watch Drama Shorts",
+     "developer": "IAPPTECHNOLOGIES LLP",
+     "releaseDate": "2026-10-21T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramaplay-watch-drama-shorts/id6807409133?uo=4",
+     "age_days": 59,
+     "name_overlap": 2
+    },
+    {
+     "id": "6740913417",
+     "name": "Shortly: Drama Shorts & Series",
+     "developer": "Gamegears Limited",
+     "releaseDate": "2025-08-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/shortly-drama-shorts-series/id6740913417?uo=4",
+     "age_days": 497,
+     "name_overlap": 2
+    },
+    {
+     "id": "6498713494",
+     "name": "My Drama - Stream Short Dramas",
+     "developer": "Holy Water Limited",
+     "releaseDate": "2024-05-09T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/my-drama-stream-short-dramas/id6498713494?uo=4",
+     "age_days": 954,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaPlay - Watch Drama Shorts、Shortly: Drama Shorts & Series、My Drama - Stream Short Dramas",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "482066631",
+   "name": "Roku Remote (Official)",
+   "developer": "ROKU INC",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-15T08:00:00Z",
+   "age_days": 5483,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "Roku Remote (Official)"
+    },
+    "de": {
+     "available": true,
+     "name": "Roku-Fernbedienung (Offiziell)"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6479988924",
+     "name": "Roku电视遥控器",
+     "developer": "Roqo LLC",
+     "releaseDate": "2024-07-30T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/roku%E7%94%B5%E8%A7%86%E9%81%A5%E6%8E%A7%E5%99%A8/id6479988924?uo=4",
+     "age_days": 872,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Roku电视遥控器",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "570060128",
+   "name": "Duolingo: Learn Languages",
+   "developer": "Duolingo",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2012-11-13T08:00:00Z",
+   "age_days": 5149,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "多邻国Duolingo英语日语法语"
+    },
+    "jp": {
+     "available": true,
+     "name": "Duolingo：英語のリスニングや、韓国語、中国語を学ぼう"
+    },
+    "kr": {
+     "available": true,
+     "name": "듀오링고(Duolingo): 언어 학습"
+    },
+    "tw": {
+     "available": true,
+     "name": "多鄰國 - 極速學外語"
+    },
+    "hk": {
+     "available": true,
+     "name": "多鄰國 - 極速學外語"
+    },
+    "gb": {
+     "available": true,
+     "name": "Duolingo: Language & Chess"
+    },
+    "de": {
+     "available": true,
+     "name": "Duolingo: Sprachen und Schach"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs & Music Maker",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 901,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #93（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs & Music Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs & Music Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery",
+   "developer": "Taco Bell",
+   "category": "Food & Drink",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-01-26T05:14:47Z",
+   "age_days": 5441,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #94（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1028480331",
+     "name": "Fast Food Secret Menu Guide",
+     "developer": "Big Book Apps, LLC",
+     "releaseDate": "2015-08-14T19:11:27Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/fast-food-secret-menu-guide/id1028480331?uo=4",
+     "age_days": 4145,
+     "name_overlap": 2
+    },
+    {
+     "id": "808796222",
+     "name": "EatSure Food Delivery",
+     "developer": "Rebel Marketplace India Private Limited",
+     "releaseDate": "2014-02-15T00:11:09Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/eatsure-food-delivery/id808796222?uo=4",
+     "age_days": 4690,
+     "name_overlap": 2
+    },
+    {
+     "id": "434613896",
+     "name": "Zomato: Food Delivery & Dining",
+     "developer": "Zomato Media Pvt. Ltd.",
+     "releaseDate": "2011-05-24T18:02:45Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/zomato-food-delivery-dining/id434613896?uo=4",
+     "age_days": 5688,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Fast Food Secret Menu Guide、EatSure Food Delivery、Zomato: Food Delivery & Dining",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6810490991",
+   "name": "OrbiScope",
+   "developer": "Beya Network Technology Limited",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-09-17T07:00:00Z",
+   "age_days": 93,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "OrbiScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "OrbiScope"
+    },
+    "tw": {
+     "available": true,
+     "name": "OrbiScope"
+    },
+    "hk": {
+     "available": true,
+     "name": "OrbiScope"
+    },
+    "gb": {
+     "available": true,
+     "name": "OrbiScope"
+    },
+    "de": {
+     "available": true,
+     "name": "OrbiScope"
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "461703208",
+   "name": "高德地图-高德打车,导航公交地铁出行",
+   "developer": "AutoNavi Information Technology Co. Ltd.",
+   "category": "导航",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-09-08T15:19:39-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AMap Global"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #37（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AMap Global"
+    },
+    "kr": {
+     "available": true,
+     "name": "AMap Global"
+    },
+    "tw": {
+     "available": true,
+     "name": "高德地圖-導航巴士地鐵出行，高德打車"
+    },
+    "hk": {
+     "available": true,
+     "name": "高德地圖-導航巴士地鐵出行，高德打車"
+    },
+    "gb": {
+     "available": true,
+     "name": "AMap Global"
+    },
+    "de": {
+     "available": true,
+     "name": "AMap Global"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1093423753",
+   "name": "雷速体育-足球篮球体育赛事直播",
+   "developer": "雷速体育",
+   "category": "体育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-06-23T13:46:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "雷速体育-足球篮球体育迷必备"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #75（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "雷速体育-足球篮球体育赛事直播"
+    },
+    "kr": {
+     "available": true,
+     "name": "雷速体育-足球篮球体育赛事直播"
+    },
+    "tw": {
+     "available": true,
+     "name": "雷速体育-足球篮球体育赛事直播"
+    },
+    "hk": {
+     "available": true,
+     "name": "雷速体育-足球篮球体育赛事直播"
+    },
+    "gb": {
+     "available": true,
+     "name": "雷速体育-足球篮球体育迷必备"
+    },
+    "de": {
+     "available": true,
+     "name": "雷速体育-足球篮球体育赛事直播"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6828383349",
+   "name": "DuoFridge",
+   "developer": "Bigear Company Co., Ltd.",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-08T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #57（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "kr": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "tw": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "hk": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "gb": {
+     "available": true,
+     "name": "DuoFridge"
+    },
+    "de": {
+     "available": true,
+     "name": "DuoFridge"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6808677259",
+   "name": "腕温周期-睡觉测温看例假排卵月经体温曲线",
+   "developer": "福荣 贺",
+   "category": "健康健美",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-09-05T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CycleTemp: Period & BBT Chart"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #88（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "腕温周期 - 生理日予測と基礎体温・排卵妊活アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "사이클템프 - 기초체온·배란일·생리 주기 달력"
+    },
+    "tw": {
+     "available": true,
+     "name": "腕溫週期 - 生理期經期月曆與基礎體溫排卵備孕"
+    },
+    "hk": {
+     "available": true,
+     "name": "腕溫週期 - 生理期經期月曆與基礎體溫排卵備孕"
+    },
+    "gb": {
+     "available": true,
+     "name": "CycleTemp: Period & BBT Chart"
+    },
+    "de": {
+     "available": true,
+     "name": "CycleTemp: Zyklus & Temperatur"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "432850619",
+   "name": "FL Studio Mobile",
+   "developer": "Image Line Software",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-06-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "kr": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "tw": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "hk": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "gb": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    },
+    "de": {
+     "available": true,
+     "name": "FL Studio Mobile"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752319887",
+   "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊",
+   "developer": "莉 李",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #95（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "kr": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "tw": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "hk": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "gb": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    },
+    "de": {
+     "available": true,
+     "name": "海撩-同城约玩漂流瓶，非诚勿扰不闲聊"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

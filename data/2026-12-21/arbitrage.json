@@ -1,0 +1,888 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6845293451",
+   "name": "Pod Duo",
+   "developer": "Tyronne Leon-Fernandez",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": false,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-12-10T08:00:00Z",
+   "age_days": 10,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #56（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pod Duo"
+    },
+    "jp": {
+     "available": true,
+     "name": "Pod Duo"
+    },
+    "kr": {
+     "available": true,
+     "name": "Pod Duo"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pod Duo"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pod Duo"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pod Duo"
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：美国区在榜，未上架：德国",
+   "missing_regions": [
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1473663873",
+   "name": "Angel: Stream TV & Movies",
+   "developer": "Angel Studios, Inc.",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-08-03T07:00:00Z",
+   "age_days": 2696,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Angel: Stream TV & Movies"
+    },
+    "jp": {
+     "available": true,
+     "name": "Angel: Stream TV & Movies"
+    },
+    "kr": {
+     "available": true,
+     "name": "Angel: Stream TV & Movies"
+    },
+    "tw": {
+     "available": true,
+     "name": "Angel: Stream TV & Movies"
+    },
+    "hk": {
+     "available": true,
+     "name": "Angel: Stream TV & Movies"
+    },
+    "gb": {
+     "available": true,
+     "name": "Angel: Stream TV & Movies"
+    },
+    "de": {
+     "available": true,
+     "name": "Angel: Stream TV & Movies"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6478287397",
+   "name": "Learna: Speak & Learn English",
+   "developer": "CODEWAY TECHNOLOGIES - FZCO",
+   "category": "Education",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-09-25T07:00:00Z",
+   "age_days": 816,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Learna AI 家教：学习英语、法语和西班牙语"
+    },
+    "jp": {
+     "available": true,
+     "name": "Learna AI: 英語言語学習アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "AI 튜터 (Learna AI): 언어 학습"
+    },
+    "tw": {
+     "available": true,
+     "name": "Learna AI：學習英語、法語和西班牙語"
+    },
+    "hk": {
+     "available": true,
+     "name": "Learna AI：學習英語、法語和西班牙語"
+    },
+    "gb": {
+     "available": true,
+     "name": "Speak & Learn English: Learna"
+    },
+    "de": {
+     "available": true,
+     "name": "Learna: Englisch sprechen"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "892347083",
+   "name": "FORScan Lite - for Ford, Mazda",
+   "developer": "Aleksei Savin",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2014-11-02T23:26:12Z",
+   "age_days": 4430,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "jp": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "kr": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "tw": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "hk": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "gb": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    },
+    "de": {
+     "available": true,
+     "name": "FORScan Lite - for Ford, Mazda"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "578665578",
+   "name": "Threema. The Secure Messenger",
+   "developer": "Threema GmbH",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2012-12-28T11:53:33Z",
+   "age_days": 5105,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Threema。安全なメッセンジャー"
+    },
+    "kr": {
+     "available": true,
+     "name": "Threema. The Secure Messenger"
+    },
+    "tw": {
+     "available": true,
+     "name": "《Threema》- 安全即時通訊工具"
+    },
+    "hk": {
+     "available": true,
+     "name": "《Threema》- 安全即時通訊工具"
+    },
+    "gb": {
+     "available": true,
+     "name": "Threema. The Secure Messenger"
+    },
+    "de": {
+     "available": true,
+     "name": "Threema. Der sichere Messenger"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1485569419",
+     "name": "Dual Messenger for Chat App",
+     "developer": "Denis Scorobogaci",
+     "releaseDate": "2019-12-03T08:00:00Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/dual-messenger-for-chat-app/id1485569419?uo=4",
+     "age_days": 2574,
+     "name_overlap": 1
+    },
+    {
+     "id": "1105927783",
+     "name": "Threema Work",
+     "developer": "Threema GmbH",
+     "releaseDate": "2016-05-19T15:07:34Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/threema-work/id1105927783?uo=4",
+     "age_days": 3867,
+     "name_overlap": 1
+    },
+    {
+     "id": "454638411",
+     "name": "Messenger",
+     "developer": "Meta Platforms, Inc.",
+     "releaseDate": "2011-10-19T22:39:30Z",
+     "genre": "Social Networking",
+     "genre_id": "6005",
+     "url": "https://apps.apple.com/cn/app/messenger/id454638411?uo=4",
+     "age_days": 5541,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Dual Messenger for Chat App、Threema Work、Messenger",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+",
+   "developer": "CBS Interactive",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2013-03-14T07:41:45Z",
+   "age_days": 5029,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #50（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6465524430",
+     "name": "Discover Streaming Originals",
+     "developer": "Digital Tools Ltd",
+     "releaseDate": "2023-09-19T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/discover-streaming-originals/id6465524430?uo=4",
+     "age_days": 1188,
+     "name_overlap": 0
+    },
+    {
+     "id": "1540866664",
+     "name": "CBS",
+     "developer": "CBS Interactive",
+     "releaseDate": "2021-03-03T08:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/cbs/id1540866664?uo=4",
+     "age_days": 2118,
+     "name_overlap": 0
+    },
+    {
+     "id": "1174078549",
+     "name": "视频",
+     "developer": "Apple",
+     "releaseDate": "2019-05-13T20:55:04Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/%E8%A7%86%E9%A2%91/id1174078549?uo=4",
+     "age_days": 2778,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Discover Streaming Originals、CBS、视频",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "990062908",
+   "name": "Aura Frames",
+   "developer": "Aura Home, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-06-17T22:35:28Z",
+   "age_days": 3838,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #71（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Aura Frames"
+    },
+    "jp": {
+     "available": true,
+     "name": "Aura Frames"
+    },
+    "kr": {
+     "available": true,
+     "name": "Aura Frames"
+    },
+    "tw": {
+     "available": true,
+     "name": "Aura Frames"
+    },
+    "hk": {
+     "available": true,
+     "name": "Aura Frames"
+    },
+    "gb": {
+     "available": true,
+     "name": "Aura Frames"
+    },
+    "de": {
+     "available": true,
+     "name": "Aura Frames"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "developer": "EVOLLY.APP",
+   "category": "Utilities",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2020-11-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #95（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "智能电视通用遥控器"
+    },
+    "jp": {
+     "available": true,
+     "name": "テレビリモコン: TV Remote Control"
+    },
+    "kr": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "tw": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "hk": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "gb": {
+     "available": true,
+     "name": "TV Remote - Universal Control"
+    },
+    "de": {
+     "available": true,
+     "name": "Smart Fernbedienung Universal"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6752552771",
+   "name": "GovAuctions.com - Shop Surplus",
+   "developer": "Auctions",
+   "category": "Shopping",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2025-09-26T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "965782383",
+     "name": "DealDash - Bid & Save Auctions",
+     "developer": "DealDash Oyj",
+     "releaseDate": "2015-03-04T04:30:36Z",
+     "genre": "Shopping",
+     "genre_id": "6024",
+     "url": "https://apps.apple.com/cn/app/dealdash-bid-save-auctions/id965782383?uo=4",
+     "age_days": 4309,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：DealDash - Bid & Save Auctions",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6810959713",
+   "name": "CLIFF: AI Drama",
+   "developer": "Netty Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "CLIFF: AIショートドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "CLIFF: AI 숏드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "hk": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "gb": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "de": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6814210373",
+   "name": "Auday - Watch全天AI录音",
+   "developer": "航江 郭",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-09T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #85（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Auday - Watch録音とAIの振り返り"
+    },
+    "kr": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "tw": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "hk": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "gb": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    },
+    "de": {
+     "available": true,
+     "name": "Auday - All-Day Watch Recorder"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6772103820",
+   "name": "情感反诈模拟器",
+   "developer": "广州云莺科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-07-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #87（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6840494150",
+   "name": "DailyTrack:日迹",
+   "developer": "Jilin Zhongqiao Information Technology Consulting Co., Ltd",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-12-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "DailyTrack:日迹"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "DailyTrack:日迹"
+    },
+    "kr": {
+     "available": true,
+     "name": "DailyTrack:日迹"
+    },
+    "tw": {
+     "available": true,
+     "name": "DailyTrack:日迹"
+    },
+    "hk": {
+     "available": true,
+     "name": "DailyTrack:日迹"
+    },
+    "gb": {
+     "available": true,
+     "name": "DailyTrack:日迹"
+    },
+    "de": {
+     "available": true,
+     "name": "DailyTrack:日迹"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "432274380",
+   "name": "知乎",
+   "developer": "Beijing Zhizhetianxia Technology Co., Ltd.",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2011-09-01T20:25:19-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "知乎"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "知乎"
+    },
+    "kr": {
+     "available": true,
+     "name": "知乎"
+    },
+    "tw": {
+     "available": true,
+     "name": "知乎"
+    },
+    "hk": {
+     "available": true,
+     "name": "知乎"
+    },
+    "gb": {
+     "available": true,
+     "name": "知乎"
+    },
+    "de": {
+     "available": true,
+     "name": "知乎"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6751496092",
+   "name": "灵光-能管事的个人助理",
+   "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-11-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "灵光-能管事的个人助理"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "灵光-能管事的个人助理"
+    },
+    "kr": {
+     "available": true,
+     "name": "灵光-能管事的个人助理"
+    },
+    "tw": {
+     "available": true,
+     "name": "灵光-能管事的个人助理"
+    },
+    "hk": {
+     "available": true,
+     "name": "灵光-能管事的个人助理"
+    },
+    "gb": {
+     "available": true,
+     "name": "灵光-能管事的个人助理"
+    },
+    "de": {
+     "available": true,
+     "name": "灵光-能管事的个人助理"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

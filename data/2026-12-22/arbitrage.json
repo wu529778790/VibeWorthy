@@ -1,0 +1,972 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "6760676546",
+   "name": "Very Good Camera",
+   "developer": "Gray Ribbon, Inc.",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": true,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-10-21T07:00:00Z",
+   "age_days": 61,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #58（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "jp": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "kr": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "tw": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "hk": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "gb": {
+     "available": true,
+     "name": "Very Good Camera"
+    },
+    "de": {
+     "available": true,
+     "name": "Very Good Camera"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "484672289",
+   "name": "NBA: Live Games & Scores",
+   "developer": "NBA MEDIA VENTURES, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-10-27T07:00:00Z",
+   "age_days": 2246,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #83（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NBA：ライブゲームとスコア"
+    },
+    "kr": {
+     "available": true,
+     "name": "NBA: 실시간 스코어 & 일정"
+    },
+    "tw": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "hk": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "gb": {
+     "available": true,
+     "name": "NBA: Live Games & Scores"
+    },
+    "de": {
+     "available": true,
+     "name": "NBA: Live Ergebnisse & Termine"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6767589400",
+     "name": "Live NBA Score 2026",
+     "developer": "Rutu Hirapara",
+     "releaseDate": "2026-05-21T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/live-nba-score-2026/id6767589400?uo=4",
+     "age_days": 214,
+     "name_overlap": 2
+    },
+    {
+     "id": "6752905324",
+     "name": "Spectate Live: NBA Basketball",
+     "developer": "SPECTATE GROUP PTY LTD",
+     "releaseDate": "2025-10-09T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/spectate-live-nba-basketball/id6752905324?uo=4",
+     "age_days": 438,
+     "name_overlap": 2
+    },
+    {
+     "id": "6475382945",
+     "name": "Uniscore - Live Sports Scores",
+     "developer": "Unity Future Bright Sport Limited",
+     "releaseDate": "2024-04-16T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/uniscore-live-sports-scores/id6475382945?uo=4",
+     "age_days": 979,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Live NBA Score 2026、Spectate Live: NBA Basketball、Uniscore - Live Sports Scores",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "426826309",
+   "name": "Strava: Run, Bike, Walk",
+   "developer": "Strava, Inc.",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-03-24T06:41:32Z",
+   "age_days": 5751,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Strava: ランニング、ライド、ハイキング"
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "hk": {
+     "available": true,
+     "name": "Strava：跑步、騎乘、健行"
+    },
+    "gb": {
+     "available": true,
+     "name": "Strava: Run, Bike, Walk"
+    },
+    "de": {
+     "available": true,
+     "name": "Strava: Laufen & Radfahren"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6819768448",
+     "name": "WeeRaa: Run, Bike, Walk, Gym",
+     "developer": "Natarajan G",
+     "releaseDate": "2026-10-20T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/weeraa-run-bike-walk-gym/id6819768448?uo=4",
+     "age_days": 62,
+     "name_overlap": 3
+    },
+    {
+     "id": "6760733176",
+     "name": "RideMeter: Bike, Run & Walk",
+     "developer": "Tuan Hwing",
+     "releaseDate": "2026-03-22T07:00:00Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/ridemeter-bike-run-walk/id6760733176?uo=4",
+     "age_days": 274,
+     "name_overlap": 3
+    },
+    {
+     "id": "447374873",
+     "name": "komoot - hike, bike & run",
+     "developer": "komoot GmbH",
+     "releaseDate": "2011-07-11T19:50:52Z",
+     "genre": "Health & Fitness",
+     "genre_id": "6013",
+     "url": "https://apps.apple.com/cn/app/komoot-hike-bike-run/id447374873?uo=4",
+     "age_days": 5642,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/韩国；国区疑似同类：WeeRaa: Run, Bike, Walk, Gym、RideMeter: Bike, Run & Walk、komoot - hike, bike & run",
+   "missing_regions": [
+    "cn",
+    "kr"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1570996001",
+   "name": "EmergeNYC Sirens & Horns Pro",
+   "developer": "Rafael Fernandez",
+   "category": "Entertainment",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2021-06-09T07:00:00Z",
+   "age_days": 2021,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #87（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "EmergeNYC Sirens & Horns Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "EmergeNYC Sirens & Horns Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "EmergeNYC Sirens & Horns Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "EmergeNYC Sirens & Horns Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "EmergeNYC Sirens & Horns Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "EmergeNYC Sirens & Horns Pro"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "347652275",
+     "name": "SirenBox",
+     "developer": "Trizi Labs, LLC",
+     "releaseDate": "2009-12-24T11:43:14Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/sirenbox/id347652275?uo=4",
+     "age_days": 6206,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：SirenBox",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1375794329",
+   "name": "PassWarrior",
+   "developer": "Doug Fales",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-10-11T10:53:48Z",
+   "age_days": 2993,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #94（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "PassWarrior"
+    },
+    "jp": {
+     "available": true,
+     "name": "PassWarrior"
+    },
+    "kr": {
+     "available": true,
+     "name": "PassWarrior"
+    },
+    "tw": {
+     "available": true,
+     "name": "PassWarrior"
+    },
+    "hk": {
+     "available": true,
+     "name": "PassWarrior"
+    },
+    "gb": {
+     "available": true,
+     "name": "PassWarrior"
+    },
+    "de": {
+     "available": true,
+     "name": "PassWarrior"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1164801111",
+   "name": "AutoSleep: Watch Sleep Tracker",
+   "developer": "Tantsissa",
+   "category": "Health & Fitness",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2016-12-20T04:18:30Z",
+   "age_days": 3653,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟"
+    },
+    "jp": {
+     "available": true,
+     "name": "AutoSleep 睡眠の追跡をWatchで"
+    },
+    "kr": {
+     "available": true,
+     "name": "AutoSleep - Watch를 이용한 수면 분석"
+    },
+    "tw": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "hk": {
+     "available": true,
+     "name": "AutoSleep – 在手錶上追蹤睡眠"
+    },
+    "gb": {
+     "available": true,
+     "name": "AutoSleep: Watch Sleep Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "AutoSleep - Schlaftracker"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760536822",
+   "name": "Health100",
+   "developer": "Health100 LLC",
+   "category": "Medical",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2026-07-01T07:00:00Z",
+   "age_days": 173,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #82（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "309735670",
+   "name": "Indeed Job Search",
+   "developer": "Indeed Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-06-07T21:59:49-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #85（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Indeed 工作搜索"
+    },
+    "jp": {
+     "available": true,
+     "name": "転職・バイトはIndeed（インディード）"
+    },
+    "kr": {
+     "available": true,
+     "name": "Indeed 취업 검색"
+    },
+    "tw": {
+     "available": true,
+     "name": "Indeed 工作搜尋"
+    },
+    "hk": {
+     "available": true,
+     "name": "Indeed 工作搜尋"
+    },
+    "gb": {
+     "available": true,
+     "name": "Indeed Job Search"
+    },
+    "de": {
+     "available": true,
+     "name": "Indeed Jobs"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6449206831",
+   "name": "Scoopz: Your People Your Video",
+   "developer": "Local AI, Inc.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2023-05-18T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #86（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "382952264",
+   "name": "MyChart",
+   "developer": "Epic",
+   "category": "Medical",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2010-09-14T01:14:14-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #88（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "MyChart"
+    },
+    "de": {
+     "available": true,
+     "name": "MyChart"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1498137246",
+     "name": "Quartz MyChart",
+     "developer": "Quartz Health Solutions",
+     "releaseDate": "2020-03-25T07:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/quartz-mychart/id1498137246?uo=4",
+     "age_days": 2462,
+     "name_overlap": 1
+    },
+    {
+     "id": "1481614074",
+     "name": "Trinity Health MyChart",
+     "developer": "Trinity Health Corporation",
+     "releaseDate": "2020-01-09T08:00:00Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/trinity-health-mychart/id1481614074?uo=4",
+     "age_days": 2538,
+     "name_overlap": 1
+    },
+    {
+     "id": "1179164518",
+     "name": "Texas Health MyChart",
+     "developer": "Texas Health Resources",
+     "releaseDate": "2016-12-05T18:57:33Z",
+     "genre": "Medical",
+     "genre_id": "6020",
+     "url": "https://apps.apple.com/cn/app/texas-health-mychart/id1179164518?uo=4",
+     "age_days": 3668,
+     "name_overlap": 1
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港；国区疑似同类：Quartz MyChart、Trinity Health MyChart、Texas Health MyChart",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6504849169",
+   "name": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "category": "Entertainment",
+   "is_game": null,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2024-07-12T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #90（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NetShort - 人気短編ドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "NetShort - 인기 드라마 및 TV 프로그램"
+    },
+    "tw": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "hk": {
+     "available": true,
+     "name": "NetShort - 熱門短劇盡情觀賞"
+    },
+    "gb": {
+     "available": true,
+     "name": "NetShort - Popular Dramas & TV"
+    },
+    "de": {
+     "available": true,
+     "name": "NetShort -Beliebte Dramen & TV"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6807409133",
+     "name": "DramaPlay - Watch Drama Shorts",
+     "developer": "IAPPTECHNOLOGIES LLP",
+     "releaseDate": "2026-10-21T07:00:00Z",
+     "genre": "Entertainment",
+     "genre_id": "6016",
+     "url": "https://apps.apple.com/cn/app/dramaplay-watch-drama-shorts/id6807409133?uo=4",
+     "age_days": 61,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：DramaPlay - Watch Drama Shorts",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1451754591",
+   "name": "DoorDash - Dasher",
+   "developer": "DoorDash, Inc.",
+   "category": "Business",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2019-03-13T09:03:13-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #96（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "jp": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "kr": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "tw": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "hk": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "gb": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    },
+    "de": {
+     "available": true,
+     "name": "DoorDash - Dasher"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "488818252",
+   "name": "Chick-fil-A",
+   "developer": "Chick-fil-A, Inc.",
+   "category": "Food & Drink",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2011-12-16T13:48:58-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #98（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1624678751",
+     "name": "Chick Fillet App",
+     "developer": "INDOLJ",
+     "releaseDate": "2022-05-20T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/chick-fillet-app/id1624678751?uo=4",
+     "age_days": 1676,
+     "name_overlap": 1
+    },
+    {
+     "id": "1530642656",
+     "name": "Raising Cane's Chicken Fingers",
+     "developer": "Raising Cane’s Chicken Fingers",
+     "releaseDate": "2020-10-26T07:00:00Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+     "age_days": 2247,
+     "name_overlap": 0
+    },
+    {
+     "id": "1438166219",
+     "name": "Crumbl",
+     "developer": "Crumbl, LLC",
+     "releaseDate": "2018-10-06T19:57:59Z",
+     "genre": "Food & Drink",
+     "genre_id": "6023",
+     "url": "https://apps.apple.com/cn/app/crumbl/id1438166219?uo=4",
+     "age_days": 2998,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/韩国/台湾/香港/英国/德国；国区疑似同类：Chick Fillet App、Raising Cane's Chicken Fingers、Crumbl",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6739067155",
+   "name": "藏讯预约助手",
+   "developer": "翔宇 付",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-12-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #59（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "藏讯预约助手"
+    },
+    "hk": {
+     "available": true,
+     "name": "藏讯预约助手"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6842351318",
+   "name": "Defilade",
+   "developer": "Anges Girla",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-12-19T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Defilade"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #63（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Defilade"
+    },
+    "kr": {
+     "available": true,
+     "name": "Defilade"
+    },
+    "tw": {
+     "available": true,
+     "name": "Defilade"
+    },
+    "hk": {
+     "available": true,
+     "name": "Defilade"
+    },
+    "gb": {
+     "available": true,
+     "name": "Defilade"
+    },
+    "de": {
+     "available": true,
+     "name": "Defilade"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "checked_at": "2026-12-22",
+ "candidates": 42,
+ "checked": 20,
+ "found": [
+  {
+   "domain": "beachcomb.org",
+   "url": "https://beachcomb.org/discover",
+   "source": "show_hn",
+   "found": [
+    {
+     "platform": "kofi",
+     "handle": "beachcomb",
+     "url": "https://ko-fi.com/beachcomb"
+    }
+   ],
+   "error": null
+  },
+  {
+   "domain": "eise.app",
+   "url": "https://eise.app/",
+   "source": "show_hn",
+   "found": [
+    {
+     "platform": "buymeacoffee",
+     "handle": "timing",
+     "url": "https://buymeacoffee.com/timing"
+    }
+   ],
+   "error": null
+  }
+ ],
+ "errors": 0
+}

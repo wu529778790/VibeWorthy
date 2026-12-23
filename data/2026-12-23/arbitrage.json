@@ -1,0 +1,865 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "949490225",
+   "name": "Print to Size",
+   "developer": "Clafou Ltd",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2015-01-21T19:02:33Z",
+   "age_days": 4353,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #63（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Print to Size – 匹配打印"
+    },
+    "jp": {
+     "available": true,
+     "name": "Print to Size サイズ印刷"
+    },
+    "kr": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "tw": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "hk": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "gb": {
+     "available": true,
+     "name": "Print to Size"
+    },
+    "de": {
+     "available": true,
+     "name": "Print to Size"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1662217862",
+   "name": "Wipr 2",
+   "developer": "Kaylee Calderolla",
+   "category": "Utilities",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-11-12T08:00:00Z",
+   "age_days": 770,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #72（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "jp": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "kr": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "tw": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "hk": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "gb": {
+     "available": true,
+     "name": "Wipr 2"
+    },
+    "de": {
+     "available": true,
+     "name": "Wipr 2"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "336377331",
+   "name": "UPS",
+   "developer": "UPS",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2009-10-29T03:14:23Z",
+   "age_days": 6263,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #77（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "UPS"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": true,
+     "name": "UPS"
+    },
+    "gb": {
+     "available": true,
+     "name": "UPS"
+    },
+    "de": {
+     "available": true,
+     "name": "UPS"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "1010729050",
+     "name": "FedEx Mobile",
+     "developer": "FedEx",
+     "releaseDate": "2016-07-29T11:50:27Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/fedex-mobile/id1010729050?uo=4",
+     "age_days": 3798,
+     "name_overlap": 0
+    },
+    {
+     "id": "339597578",
+     "name": "USPS Mobile®",
+     "developer": "United States Postal Service",
+     "releaseDate": "2009-12-03T04:50:12Z",
+     "genre": "Business",
+     "genre_id": "6000",
+     "url": "https://apps.apple.com/cn/app/usps-mobile/id339597578?uo=4",
+     "age_days": 6228,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/日本/台湾；国区疑似同类：FedEx Mobile、USPS Mobile®",
+   "missing_regions": [
+    "cn",
+    "jp",
+    "tw"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "developer": "JPMorgan Chase & Co.",
+   "category": "Finance",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2008-12-15T08:00:00Z",
+   "age_days": 6581,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #91（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "jp": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "kr": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "tw": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "hk": {
+     "available": true,
+     "name": "Chase Mobile®: Bank & Invest"
+    },
+    "gb": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    },
+    "de": {
+     "available": true,
+     "name": "Chase Mobile® U.S."
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1018368216",
+   "name": "Cantina: AI Video & Characters",
+   "developer": "Cantina, Inc",
+   "category": "Photo & Video",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2015-10-12T07:05:36Z",
+   "age_days": 4089,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "kr": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "tw": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "hk": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "gb": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    },
+    "de": {
+     "available": true,
+     "name": "Cantina: AI Video & Characters"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6478868302",
+     "name": "AI Video - AI 视频创作大师",
+     "developer": "HUBX",
+     "releaseDate": "2026-10-30T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai-video-ai-%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%A4%A7%E5%B8%88/id6478868302?uo=4",
+     "age_days": 53,
+     "name_overlap": 3
+    },
+    {
+     "id": "6755663968",
+     "name": "MaybeReal: AI Photo to Video",
+     "developer": "Cerebri Virtual Corporation",
+     "releaseDate": "2025-12-20T08:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/maybereal-ai-photo-to-video/id6755663968?uo=4",
+     "age_days": 367,
+     "name_overlap": 2
+    },
+    {
+     "id": "6775953856",
+     "name": "AI水果视频生成器",
+     "developer": "Maurice Dann",
+     "releaseDate": "2026-06-22T07:00:00Z",
+     "genre": "Photo & Video",
+     "genre_id": "6008",
+     "url": "https://apps.apple.com/cn/app/ai%E6%B0%B4%E6%9E%9C%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E5%99%A8/id6775953856?uo=4",
+     "age_days": 183,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：AI Video - AI 视频创作大师、MaybeReal: AI Photo to Video、AI水果视频生成器",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6810959713",
+   "name": "CLIFF: AI Drama",
+   "developer": "Netty Co., Ltd.",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-10-21T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #86（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "CLIFF: AIショートドラマ"
+    },
+    "kr": {
+     "available": true,
+     "name": "CLIFF: AI 숏드라마"
+    },
+    "tw": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "hk": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "gb": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    },
+    "de": {
+     "available": true,
+     "name": "CLIFF: AI Drama"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6831618502",
+   "name": "假装钢琴：手表空气乐器",
+   "developer": "天雄 王",
+   "category": "音乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-11T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Pretend Piano: Air Instruments"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #37（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "ふりピアノ Pretend Piano"
+    },
+    "kr": {
+     "available": true,
+     "name": "흉내 피아노 Pretend Piano"
+    },
+    "tw": {
+     "available": true,
+     "name": "假裝鋼琴：手錶空氣樂器"
+    },
+    "hk": {
+     "available": true,
+     "name": "假裝鋼琴：手錶空氣樂器"
+    },
+    "gb": {
+     "available": true,
+     "name": "Pretend Piano: Air Instruments"
+    },
+    "de": {
+     "available": true,
+     "name": "Pretend Piano: Air Instruments"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6844374167",
+   "name": "PawCat小猫键盘 - 萌宠输入法",
+   "developer": "娜 王",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-12-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "PawCat小猫键盘 - 萌宠输入法"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #39（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "PawCat小猫键盘 - 萌宠输入法"
+    },
+    "kr": {
+     "available": true,
+     "name": "PawCat小猫键盘 - 萌宠输入法"
+    },
+    "tw": {
+     "available": true,
+     "name": "PawCat小猫键盘 - 萌宠输入法"
+    },
+    "hk": {
+     "available": true,
+     "name": "PawCat小猫键盘 - 萌宠输入法"
+    },
+    "gb": {
+     "available": true,
+     "name": "PawCat小猫键盘 - 萌宠输入法"
+    },
+    "de": {
+     "available": true,
+     "name": "PawCat小猫键盘 - 萌宠输入法"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6772103820",
+   "name": "情感反诈模拟器",
+   "developer": "广州云莺科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-07-15T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #86（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "373493387",
+   "name": "AnkiMobile Flashcards",
+   "developer": "Anki Software, LLC",
+   "category": "教育",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2010-05-26T21:04:06-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #94（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "kr": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "tw": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "hk": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "gb": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    },
+    "de": {
+     "available": true,
+     "name": "AnkiMobile Flashcards"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1062745479",
+   "name": "HeartWatch: 心率监测与心脏健康",
+   "developer": "Tantsissa",
+   "category": "健康健美",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2015-12-07T13:15:05-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "HeartWatch Heart Rate Monitor"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "HeartWatch: 心拍数・血圧・自律神経"
+    },
+    "kr": {
+     "available": true,
+     "name": "HeartWatch: 심박수·HRV·혈압"
+    },
+    "tw": {
+     "available": true,
+     "name": "HeartWatch: 心率監測與心臟健康"
+    },
+    "hk": {
+     "available": true,
+     "name": "HeartWatch: 心率監測與心臟健康"
+    },
+    "gb": {
+     "available": true,
+     "name": "HeartWatch: Heart Rate Tracker"
+    },
+    "de": {
+     "available": true,
+     "name": "HeartWatch: Herzfrequenz & HFV"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6761360838",
+   "name": "江山北望",
+   "developer": "上海影游网络科技有限公司",
+   "category": "娱乐",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-06-11T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #99（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "kr": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "tw": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "hk": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "gb": {
+     "available": true,
+     "name": "江山北望"
+    },
+    "de": {
+     "available": true,
+     "name": "江山北望"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "337876534",
+   "name": "交通银行",
+   "developer": "交通银行",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2009-11-06T15:41:39-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "交通银行"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #77（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "交通银行"
+    },
+    "kr": {
+     "available": true,
+     "name": "交通银行"
+    },
+    "tw": {
+     "available": true,
+     "name": "交通银行"
+    },
+    "hk": {
+     "available": true,
+     "name": "交通银行"
+    },
+    "gb": {
+     "available": true,
+     "name": "交通银行"
+    },
+    "de": {
+     "available": true,
+     "name": "交通银行"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6670396916",
+   "name": "可灵AI - AI图片&视频创作工具",
+   "developer": "Beijing Kling Technology Co. Ltd.",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2024-11-03T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #91（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6737541723",
+   "name": "沃尔玛",
+   "developer": "沃尔玛(中国)投资有限公司",
+   "category": "购物",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2025-03-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "沃尔玛"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #96（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": true,
+     "name": "沃尔玛"
+    },
+    "hk": {
+     "available": true,
+     "name": "沃尔玛"
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本/韩国/英国/德国",
+   "missing_regions": [
+    "jp",
+    "kr",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}

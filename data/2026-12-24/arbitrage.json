@@ -1,0 +1,877 @@
+{
+ "regions": [
+  {
+   "cc": "us",
+   "label": "美国"
+  },
+  {
+   "cc": "cn",
+   "label": "中国"
+  },
+  {
+   "cc": "jp",
+   "label": "日本"
+  },
+  {
+   "cc": "kr",
+   "label": "韩国"
+  },
+  {
+   "cc": "tw",
+   "label": "台湾"
+  },
+  {
+   "cc": "hk",
+   "label": "香港"
+  },
+  {
+   "cc": "gb",
+   "label": "英国"
+  },
+  {
+   "cc": "de",
+   "label": "德国"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "484672289",
+   "name": "NBA: Live Games & Scores",
+   "developer": "NBA MEDIA VENTURES, LLC",
+   "category": "Sports",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2020-10-27T07:00:00Z",
+   "age_days": 2248,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "grossing 榜 #97（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "NBA：ライブゲームとスコア"
+    },
+    "kr": {
+     "available": true,
+     "name": "NBA: 실시간 스코어 & 일정"
+    },
+    "tw": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "hk": {
+     "available": true,
+     "name": "NBA：直播比賽和比分"
+    },
+    "gb": {
+     "available": true,
+     "name": "NBA: Live Games & Scores"
+    },
+    "de": {
+     "available": true,
+     "name": "NBA: Live Ergebnisse & Termine"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6767589400",
+     "name": "Live NBA Score 2026",
+     "developer": "Rutu Hirapara",
+     "releaseDate": "2026-05-21T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/live-nba-score-2026/id6767589400?uo=4",
+     "age_days": 216,
+     "name_overlap": 2
+    },
+    {
+     "id": "6753730609",
+     "name": "Spectate: Live Sports Scores",
+     "developer": "SPECTATE GROUP PTY LTD",
+     "releaseDate": "2025-11-24T08:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/spectate-live-sports-scores/id6753730609?uo=4",
+     "age_days": 394,
+     "name_overlap": 2
+    },
+    {
+     "id": "6752905324",
+     "name": "Spectate Live: NBA Basketball",
+     "developer": "SPECTATE GROUP PTY LTD",
+     "releaseDate": "2025-10-09T07:00:00Z",
+     "genre": "Sports",
+     "genre_id": "6004",
+     "url": "https://apps.apple.com/cn/app/spectate-live-nba-basketball/id6752905324?uo=4",
+     "age_days": 440,
+     "name_overlap": 2
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国；国区疑似同类：Live NBA Score 2026、Spectate: Live Sports Scores、Spectate Live: NBA Basketball",
+   "missing_regions": [
+    "cn"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "288419283",
+   "name": "RadarScope",
+   "developer": "Base Velocity, LLC",
+   "category": "Weather",
+   "is_game": false,
+   "is_indie": null,
+   "score": 5,
+   "direction": "in",
+   "source_region": "us",
+   "releaseDate": "2019-02-12T08:00:00Z",
+   "age_days": 2871,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #30（美国）"
+    },
+    "cn": {
+     "available": false
+    },
+    "jp": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "kr": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": true,
+     "name": "RadarScope"
+    },
+    "de": {
+     "available": true,
+     "name": "RadarScope"
+    }
+   },
+   "cn_similar": [
+    {
+     "id": "6739154126",
+     "name": "WeatherFront - Radar & Models",
+     "developer": "WeatherFront LLC",
+     "releaseDate": "2025-05-03T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/weatherfront-radar-models/id6739154126?uo=4",
+     "age_days": 599,
+     "name_overlap": 0
+    },
+    {
+     "id": "322439990",
+     "name": "MyRadar Live NWS Weather Radar",
+     "developer": "Aviation Data Systems, Inc",
+     "releaseDate": "2025-01-10T08:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/myradar-live-nws-weather-radar/id322439990?uo=4",
+     "age_days": 712,
+     "name_overlap": 0
+    },
+    {
+     "id": "1644911162",
+     "name": "天气雷达 · Weather Radar",
+     "developer": "Aviator Assistant LLC",
+     "releaseDate": "2023-05-23T07:00:00Z",
+     "genre": "Weather",
+     "genre_id": "6001",
+     "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E6%B0%94%E9%9B%B7%E8%BE%BE-weather-radar/id1644911162?uo=4",
+     "age_days": 1310,
+     "name_overlap": 0
+    }
+   ],
+   "arbitrage_hint": "进国候选：美区在榜，未上架：中国/台湾/香港；国区疑似同类：WeatherFront - Radar & Models、MyRadar Live NWS Weather Radar、天气雷达 · Weather Radar",
+   "missing_regions": [
+    "cn",
+    "tw",
+    "hk"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6777792345",
+   "name": "Blueprint 4-Track",
+   "developer": "MAX B HELGEMO",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2026-07-17T07:00:00Z",
+   "age_days": 159,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #90（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "jp": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "kr": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "tw": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "hk": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "gb": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    },
+    "de": {
+     "available": true,
+     "name": "Blueprint 4-Track"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "317809458",
+   "name": "LiveATC Air Radio",
+   "developer": "Dave Pascoe",
+   "category": "Travel",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2009-06-09T21:22:59Z",
+   "age_days": 6406,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "paid 榜 #98（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "jp": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "kr": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "tw": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "hk": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "gb": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    },
+    "de": {
+     "available": true,
+     "name": "LiveATC Air Radio"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1397865865",
+   "name": "Package Tracker - pkge Mobile",
+   "developer": "DARADDO APPS",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2018-07-25T21:28:47Z",
+   "age_days": 3073,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #80（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Pkge－查快递包裹查询"
+    },
+    "jp": {
+     "available": true,
+     "name": "郵便追跡－pkge アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "배송 조회 우편－Pkge"
+    },
+    "tw": {
+     "available": true,
+     "name": "Pkge－包裹追蹤與郵局查詢"
+    },
+    "hk": {
+     "available": true,
+     "name": "Pkge－包裹追蹤與郵局查詢"
+    },
+    "gb": {
+     "available": true,
+     "name": "Package Tracking - pkge Mobile"
+    },
+    "de": {
+     "available": true,
+     "name": "Sendungsverfolgung - pkge app"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs & Music Maker",
+   "developer": "Suno, Inc.",
+   "category": "Music",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2024-07-01T07:00:00Z",
+   "age_days": 905,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #97（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "Music & Song Creator: Suno"
+    },
+    "jp": {
+     "available": true,
+     "name": "Suno スーノ: AI音楽作成・作曲アプリ"
+    },
+    "kr": {
+     "available": true,
+     "name": "Suno - AI 노래·음악 만들기"
+    },
+    "tw": {
+     "available": true,
+     "name": "Suno - AI Songs & Music Maker"
+    },
+    "hk": {
+     "available": true,
+     "name": "Suno - AI Songs & Music Maker"
+    },
+    "gb": {
+     "available": true,
+     "name": "Suno: Songs & Music Maker"
+    },
+    "de": {
+     "available": true,
+     "name": "Suno - Musik Machen mit KI"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "developer": "ADP, Inc",
+   "category": "Business",
+   "is_game": false,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "us",
+   "releaseDate": "2011-07-13T14:01:08Z",
+   "age_days": 5642,
+   "regions": {
+    "us": {
+     "available": true,
+     "evidence": "free 榜 #99（美国）"
+    },
+    "cn": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "jp": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "kr": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "tw": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "hk": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "gb": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    },
+    "de": {
+     "available": true,
+     "name": "ADP Mobile Solutions"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1126393139",
+   "name": "狼人杀",
+   "developer": "Langren World Network Co., Ltd",
+   "category": "Social Networking",
+   "is_game": false,
+   "is_indie": null,
+   "score": 4,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2016-12-08T03:46:46Z",
+   "age_days": 3667,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "grossing 榜 #33（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "tw": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "hk": {
+     "available": true,
+     "name": "狼人殺-經典版本"
+    },
+    "gb": {
+     "available": true,
+     "name": "狼人杀"
+    },
+    "de": {
+     "available": true,
+     "name": "狼人杀"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本",
+   "missing_regions": [
+    "jp"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6781949759",
+   "name": "好女子",
+   "developer": "Xi'an Xichen Network Technology Co., Ltd",
+   "category": "社交",
+   "is_game": null,
+   "is_indie": null,
+   "score": 5,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-10-17T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #16（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6831588472",
+   "name": "手机警报器Pro",
+   "developer": "继亨 徐",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-11-28T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "手机警报器Pro"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #87（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "手机警报器Pro"
+    },
+    "kr": {
+     "available": true,
+     "name": "手机警报器Pro"
+    },
+    "tw": {
+     "available": true,
+     "name": "手机警报器Pro"
+    },
+    "hk": {
+     "available": true,
+     "name": "手机警报器Pro"
+    },
+    "gb": {
+     "available": true,
+     "name": "手机警报器Pro"
+    },
+    "de": {
+     "available": true,
+     "name": "手机警报器Pro"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1197275827",
+   "name": "金十数据专业版-为交易而生",
+   "developer": "Guangzhou Jinshi Information and Technology Co., Ltd.",
+   "category": "财务",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2017-03-27T18:42:58-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #93（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "kr": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "tw": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "hk": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "gb": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    },
+    "de": {
+     "available": true,
+     "name": "金十数据专业版-为交易而生"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6842364940",
+   "name": "韩剧圈—海量热门揭剧",
+   "developer": "嘉仪 古",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 2,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2026-12-07T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "JieJu"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "paid 榜 #97（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": true,
+     "name": "JieJu"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "跨区机会：中国区在榜，未上架：日本/韩国/台湾/香港/英国",
+   "missing_regions": [
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "6760764666",
+   "name": "椰子相机 - 打开就拍，拍完就发",
+   "developer": "照熠信息科技(上海)有限公司",
+   "category": "摄影与录像",
+   "is_game": null,
+   "is_indie": null,
+   "score": 3,
+   "direction": "out",
+   "source_region": "cn",
+   "releaseDate": "2026-05-29T00:00:00-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": false
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #95（中国）"
+    },
+    "jp": {
+     "available": false
+    },
+    "kr": {
+     "available": false
+    },
+    "tw": {
+     "available": false
+    },
+    "hk": {
+     "available": false
+    },
+    "gb": {
+     "available": false
+    },
+    "de": {
+     "available": false
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": "出海候选：中国区在榜，未上架：美国/日本/韩国/台湾/香港/英国/德国",
+   "missing_regions": [
+    "us",
+    "jp",
+    "kr",
+    "tw",
+    "hk",
+    "gb",
+    "de"
+   ],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "796339836",
+   "name": "平安好车主—奔赴美好生活",
+   "developer": "中国平安财产保险股份有限公司",
+   "category": "生活",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2014-09-28T03:14:20-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "平安好车主—奔赴美好生活"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #97（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "平安好车主—奔赴美好生活"
+    },
+    "kr": {
+     "available": true,
+     "name": "平安好车主—奔赴美好生活"
+    },
+    "tw": {
+     "available": true,
+     "name": "平安好车主—奔赴美好生活"
+    },
+    "hk": {
+     "available": true,
+     "name": "平安好车主—奔赴美好生活"
+    },
+    "gb": {
+     "available": true,
+     "name": "平安好车主—奔赴美好生活"
+    },
+    "de": {
+     "available": true,
+     "name": "平安好车主—奔赴美好生活"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  },
+  {
+   "id": "1130498044",
+   "name": "Apple 支持",
+   "developer": "Apple",
+   "category": "工具",
+   "is_game": null,
+   "is_indie": null,
+   "score": 1,
+   "direction": "cross",
+   "source_region": "cn",
+   "releaseDate": "2017-01-31T10:31:16-07:00",
+   "age_days": null,
+   "regions": {
+    "us": {
+     "available": true,
+     "name": "Apple Support"
+    },
+    "cn": {
+     "available": true,
+     "evidence": "free 榜 #98（中国）"
+    },
+    "jp": {
+     "available": true,
+     "name": "Apple サポート"
+    },
+    "kr": {
+     "available": true,
+     "name": "Apple 지원"
+    },
+    "tw": {
+     "available": true,
+     "name": "Apple 支援"
+    },
+    "hk": {
+     "available": true,
+     "name": "Apple 支援"
+    },
+    "gb": {
+     "available": true,
+     "name": "Apple Support"
+    },
+    "de": {
+     "available": true,
+     "name": "Apple Support"
+    }
+   },
+   "cn_similar": null,
+   "arbitrage_hint": null,
+   "missing_regions": [],
+   "caveat": "未上架≠没人搬运过（可能下架/改名），需人工复核"
+  }
+ ]
+}
